@@ -1,0 +1,2 @@
+2026-12-19 20:59:16
+{"created": 1797741089.3068328, "duration": 59.9657506942749, "exitcode": 0, "root": "/usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_g_v9.0.0/esmf/src/addon/esmpy", "environment": {}, "summary": {"passed": 101, "xfailed": 10, "skipped": 90, "total": 201, "collected": 201}}
