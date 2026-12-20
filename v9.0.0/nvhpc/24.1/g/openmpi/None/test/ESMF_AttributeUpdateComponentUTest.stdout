@@ -1,0 +1,65 @@
+2026-12-20 08:19:22
+  Beginning Test, file ESMF_AttributeUpdateComponentUTest.F90, line 442
+  Beginning Test, file ESMF_AttributeUpdateComponentUTest.F90, line 442
+  NUMBER_OF_PROCESSORS            8
+  Beginning Test, file ESMF_AttributeUpdateComponentUTest.F90, line 442
+  NUMBER_OF_PROCESSORS            8
+  Beginning Test, file ESMF_AttributeUpdateComponentUTest.F90, line 442
+  NUMBER_OF_PROCESSORS            8
+  Beginning Test, file ESMF_AttributeUpdateComponentUTest.F90, line 442
+  NUMBER_OF_PROCESSORS            8
+  Beginning Test, file ESMF_AttributeUpdateComponentUTest.F90, line 442
+  NUMBER_OF_PROCESSORS            8
+  Beginning Test, file ESMF_AttributeUpdateComponentUTest.F90, line 442
+  NUMBER_OF_PROCESSORS            8
+  NUMBER_OF_PROCESSORS            8
+  Beginning Test, file ESMF_AttributeUpdateComponentUTest.F90, line 442
+  NUMBER_OF_PROCESSORS            8
+  PASS  PET             6 : Getting an updated Attribute value from a Component test: value = value1, ESMF_AttributeUpdateComponentUTest.F90, line 526
+  PASS  PET             6 : Getting an updated Attribute value from a Component test: value = value2, ESMF_AttributeUpdateComponentUTest.F90, line 533
+  PASS  PET             6 : Getting an updated Attribute value from a Component test: value = value3, ESMF_AttributeUpdateComponentUTest.F90, line 540
+  PASS  PET             4 : Getting an updated Attribute value from a Component test: value = value1, ESMF_AttributeUpdateComponentUTest.F90, line 526
+  PASS  PET             2 : Getting an updated Attribute value from a Component test: value = value1, ESMF_AttributeUpdateComponentUTest.F90, line 526
+  PASS  PET             7 : Getting an updated Attribute value from a Component test: value = value1, ESMF_AttributeUpdateComponentUTest.F90, line 526
+  PASS  PET             0 : Getting an updated Attribute value from a Component test: value = value1, ESMF_AttributeUpdateComponentUTest.F90, line 526
+  PASS  PET             3 : Getting an updated Attribute value from a Component test: value = value1, ESMF_AttributeUpdateComponentUTest.F90, line 526
+  PASS  PET             4 : Getting an updated Attribute value from a Component test: value = value2, ESMF_AttributeUpdateComponentUTest.F90, line 533
+  PASS  PET             2 : Getting an updated Attribute value from a Component test: value = value2, ESMF_AttributeUpdateComponentUTest.F90, line 533
+  PASS  PET             7 : Getting an updated Attribute value from a Component test: value = value2, ESMF_AttributeUpdateComponentUTest.F90, line 533
+  PASS  PET             0 : Getting an updated Attribute value from a Component test: value = value2, ESMF_AttributeUpdateComponentUTest.F90, line 533
+  PASS  PET             3 : Getting an updated Attribute value from a Component test: value = value2, ESMF_AttributeUpdateComponentUTest.F90, line 533
+  PASS  PET             4 : Getting an updated Attribute value from a Component test: value = value3, ESMF_AttributeUpdateComponentUTest.F90, line 540
+  PASS  PET             2 : Getting an updated Attribute value from a Component test: value = value3, ESMF_AttributeUpdateComponentUTest.F90, line 540
+  PASS  PET             7 : Getting an updated Attribute value from a Component test: value = value3, ESMF_AttributeUpdateComponentUTest.F90, line 540
+  PASS  PET             6 : Getting a lone Attribute from a Component test: value = Lone Attribute, ESMF_AttributeUpdateComponentUTest.F90, line 547
+  PASS  PET             0 : Getting an updated Attribute value from a Component test: value = value3, ESMF_AttributeUpdateComponentUTest.F90, line 540
+  PASS  PET             3 : Getting an updated Attribute value from a Component test: value = value3, ESMF_AttributeUpdateComponentUTest.F90, line 540
+  PASS  PET             4 : Getting a lone Attribute from a Component test: value = Lone Attribute, ESMF_AttributeUpdateComponentUTest.F90, line 547
+  Ending Test, file ESMF_AttributeUpdateComponentUTest.F90, line 572
+  PASS  PET             7 : Getting a lone Attribute from a Component test: value = Lone Attribute, ESMF_AttributeUpdateComponentUTest.F90, line 547
+  PASS  PET             0 : Getting a lone Attribute from a Component test: value = Lone Attribute, ESMF_AttributeUpdateComponentUTest.F90, line 547
+  PASS  PET             2 : Getting a lone Attribute from a Component test: value = Lone Attribute, ESMF_AttributeUpdateComponentUTest.F90, line 547
+  PASS  PET             3 : Getting a lone Attribute from a Component test: value = Lone Attribute, ESMF_AttributeUpdateComponentUTest.F90, line 547
+  Ending Test, file ESMF_AttributeUpdateComponentUTest.F90, line 572
+  Ending Test, file ESMF_AttributeUpdateComponentUTest.F90, line 572
+  Ending Test, file ESMF_AttributeUpdateComponentUTest.F90, line 572
+  Ending Test, file ESMF_AttributeUpdateComponentUTest.F90, line 572
+  Ending Test, file ESMF_AttributeUpdateComponentUTest.F90, line 572
+  PASS  PET             5 : Getting an updated Attribute value from a Component test: value = value1, ESMF_AttributeUpdateComponentUTest.F90, line 526
+  PASS  PET             1 : Getting an updated Attribute value from a Component test: value = value1, ESMF_AttributeUpdateComponentUTest.F90, line 526
+  PASS  PET             5 : Getting an updated Attribute value from a Component test: value = value2, ESMF_AttributeUpdateComponentUTest.F90, line 533
+  PASS  PET             1 : Getting an updated Attribute value from a Component test: value = value2, ESMF_AttributeUpdateComponentUTest.F90, line 533
+  PASS  PET             5 : Getting an updated Attribute value from a Component test: value = value3, ESMF_AttributeUpdateComponentUTest.F90, line 540
+  PASS  PET             1 : Getting an updated Attribute value from a Component test: value = value3, ESMF_AttributeUpdateComponentUTest.F90, line 540
+  PASS  PET             5 : Getting a lone Attribute from a Component test: value = Lone Attribute, ESMF_AttributeUpdateComponentUTest.F90, line 547
+  PASS  PET             1 : Getting a lone Attribute from a Component test: value = Lone Attribute, ESMF_AttributeUpdateComponentUTest.F90, line 547
+  Ending Test, file ESMF_AttributeUpdateComponentUTest.F90, line 572
+  Ending Test, file ESMF_AttributeUpdateComponentUTest.F90, line 572
+  PET            5  Test Elapsed Time     85.44397354125977       msec.
+  PET            1  Test Elapsed Time     85.52312850952148       msec.
+  PET            4  Test Elapsed Time     85.63590049743652       msec.
+  PET            2  Test Elapsed Time     85.62707901000977       msec.
+  PET            6  Test Elapsed Time     85.67309379577637       msec.
+  PET            0  Test Elapsed Time     85.68596839904785       msec.
+  PET            3  Test Elapsed Time     86.00497245788574       msec.
+  PET            7  Test Elapsed Time     85.97493171691895       msec.
