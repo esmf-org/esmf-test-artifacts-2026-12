@@ -1,0 +1,257 @@
+2026-12-20 08:03:58
+20261220 082040.427 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261220 082040.427 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20261220 082040.427 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20261220 082040.427 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20261220 082040.427 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20261220 082040.427 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261220 082040.427 INFO             PET0 Running with ESMF Version   : v9.0.0
+20261220 082040.427 INFO             PET0 ESMF library build date/time: "Dec 20 2026" "08:01:02"
+20261220 082040.427 INFO             PET0 ESMF library build location : /scratch3/NCEPDEV/stmp/Gerhard.Theurich/ESMF-Nightly-Testing-Hera/intel_2023.2.0_intelmpi_O_v9.0.0/esmf
+20261220 082040.427 INFO             PET0 ESMF_COMM                   : intelmpi
+20261220 082040.427 INFO             PET0 ESMF_MOAB                   : enabled
+20261220 082040.427 INFO             PET0 ESMF_LAPACK                 : enabled
+20261220 082040.427 INFO             PET0 ESMF_NETCDF                 : enabled
+20261220 082040.427 INFO             PET0 ESMF_PNETCDF                : disabled
+20261220 082040.427 INFO             PET0 ESMF_PIO                    : enabled
+20261220 082040.427 INFO             PET0 ESMF_YAMLCPP                : enabled
+20261220 082040.427 INFO             PET0 Beginning Test, file ESMC_VMUTest.c, line 45
+20261220 082040.427 INFO             PET0 Beginning Test, file ESMC_VMUTest.c, line 45NUMBER_OF_PROCESSORS 4
+20261220 082040.428 INFO             PET0 Test-Prefix: - MemInfo: [/proc/meminfo - SSI]	MemTotal:       97343076 kB
+20261220 082040.428 INFO             PET0 Test-Prefix: - MemInfo: [/proc/meminfo - SSI]	MemFree:        92404512 kB
+20261220 082040.428 INFO             PET0 Test-Prefix: - MemInfo: [/proc/meminfo - SSI]	MemAvailable:   92612200 kB
+20261220 082040.429 INFO             PET0 Test-Prefix: - MemInfo: [/proc/meminfo - SSI]	Committed_AS:    2533376 kB
+20261220 082040.429 INFO             PET0 Test-Prefix: - MemInfo: [/proc/meminfo - SSI]	CommittedPercent: 2.60252 %
+20261220 082040.429 INFO             PET0 Test-Prefix: - MemInfo: [/proc/self/status]	VmPeak:	 2801948 kB
+20261220 082040.429 INFO             PET0 Test-Prefix: - MemInfo: [/proc/self/status]	VmSize:	 2801948 kB
+20261220 082040.429 INFO             PET0 Test-Prefix: - MemInfo: [/proc/self/status]	VmLck:	       0 kB
+20261220 082040.429 INFO             PET0 Test-Prefix: - MemInfo: [/proc/self/status]	VmPin:	   80636 kB
+20261220 082040.429 INFO             PET0 Test-Prefix: - MemInfo: [/proc/self/status]	VmHWM:	  148948 kB
+20261220 082040.429 INFO             PET0 Test-Prefix: - MemInfo: [/proc/self/status]	VmRSS:	  148948 kB
+20261220 082040.429 INFO             PET0 Test-Prefix: - MemInfo: [/proc/self/status]	VmData:	  224832 kB
+20261220 082040.429 INFO             PET0 Test-Prefix: - MemInfo: [/proc/self/status]	VmStk:	     148 kB
+20261220 082040.429 INFO             PET0 Test-Prefix: - MemInfo: [/proc/self/status]	VmExe:	     332 kB
+20261220 082040.429 INFO             PET0 Test-Prefix: - MemInfo: [/proc/self/status]	VmLib:	   90028 kB
+20261220 082040.429 INFO             PET0 Test-Prefix: - MemInfo: [/proc/self/status]	VmPTE:	     796 kB
+20261220 082040.429 INFO             PET0 Test-Prefix: - MemInfo: [/proc/self/status]	VmSwap:	       0 kB
+20261220 082040.429 INFO             PET0 Test-Prefix: - MemInfo: [/proc/self/status]	VmRSSPercent: 0.153013 %
+20261220 082040.429 INFO             PET0 Test-Prefix: - MemInfo: [malloc] Non-mmapped space allocated:                 7340032 Byte
+20261220 082040.429 INFO             PET0 Test-Prefix: - MemInfo: [malloc] Space allocated in mmapped regions:         85999616 Byte
+20261220 082040.429 INFO             PET0 Test-Prefix: - MemInfo: [malloc] Maximum total allocated space:                     0 Byte
+20261220 082040.429 INFO             PET0 Test-Prefix: - MemInfo: [malloc] Space in freed fastbin blocks:                     0 Byte
+20261220 082040.429 INFO             PET0 Test-Prefix: - MemInfo: [malloc] Total allocated space:                       6843760 Byte
+20261220 082040.429 INFO             PET0 Test-Prefix: - MemInfo: [malloc] Total free space:                             496272 Byte
+20261220 082040.429 INFO             PET0 Test-Prefix: - MemInfo: [malloc] Top-most, releasable space:                   132208 Byte
+20261220 082040.429 INFO             PET0 Test-Prefix: - MemInfo: [malloc] Total space in use, mmap + non-mmap:        92843376 Byte
+20261220 082040.429 INFO             PET0 Test-Prefix: - MemInfo: [malloc] Total space held (mmap + non-mmap):         93339648 Byte
+20261220 082040.429 INFO             PET0 Test-Prefix: - MemInfo: [malloc] Total space used (mmap + non-mmap):         92851584 Byte
+20261220 082040.429 INFO             PET0 Test-Prefix: - MemInfo: Wall-clock time since execution start:               0.011965 seconds
+20261220 082040.429 INFO             PET0 PASS VMLogMemInfo, ESMC_VMUTest.c, line 60
+20261220 082040.429 INFO             PET0 PASS VMGetGlobal, ESMC_VMUTest.c, line 69
+20261220 082040.429 INFO             PET0 PASS VMGetCurrent, ESMC_VMUTest.c, line 78
+20261220 082040.429 INFO             PET0 PASS VMGet, ESMC_VMUTest.c, line 88
+20261220 082040.429 INFO             PET0 PASS VMBarrier, ESMC_VMUTest.c, line 100
+20261220 082040.430 INFO             PET0 PASS VMPrint, ESMC_VMUTest.c, line 109
+20261220 082040.430 INFO             PET0 PASS VMReduceI4, ESMC_VMUTest.c, line 134
+20261220 082040.430 INFO             PET0 PASS VMReduceI8, ESMC_VMUTest.c, line 160
+20261220 082040.430 INFO             PET0 PASS VMReduceR4, ESMC_VMUTest.c, line 186
+20261220 082040.430 INFO             PET0 PASS VMReduceR8, ESMC_VMUTest.c, line 212
+20261220 082040.430 INFO             PET0 PASS VMBroadcastI4, ESMC_VMUTest.c, line 237
+20261220 082040.430 INFO             PET0 PASS VMBroadcastI8, ESMC_VMUTest.c, line 262
+20261220 082040.430 INFO             PET0 PASS VMBroadcastR4, ESMC_VMUTest.c, line 287
+20261220 082040.430 INFO             PET0 PASS VMBroadcastR8, ESMC_VMUTest.c, line 312
+20261220 082040.430 INFO             PET0 PASS VMBroadcastLogical, ESMC_VMUTest.c, line 337
+20261220 082040.430 INFO             PET0 Ending Test, file ESMC_VMUTest.c, line 368
+20261220 082040.430 INFO             PET0  Finalizing ESMF
+20261220 082040.427 INFO             PET1 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261220 082040.428 INFO             PET1 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20261220 082040.428 INFO             PET1 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20261220 082040.428 INFO             PET1 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20261220 082040.428 INFO             PET1 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20261220 082040.428 INFO             PET1 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261220 082040.428 INFO             PET1 Running with ESMF Version   : v9.0.0
+20261220 082040.428 INFO             PET1 ESMF library build date/time: "Dec 20 2026" "08:01:02"
+20261220 082040.428 INFO             PET1 ESMF library build location : /scratch3/NCEPDEV/stmp/Gerhard.Theurich/ESMF-Nightly-Testing-Hera/intel_2023.2.0_intelmpi_O_v9.0.0/esmf
+20261220 082040.428 INFO             PET1 ESMF_COMM                   : intelmpi
+20261220 082040.428 INFO             PET1 ESMF_MOAB                   : enabled
+20261220 082040.428 INFO             PET1 ESMF_LAPACK                 : enabled
+20261220 082040.428 INFO             PET1 ESMF_NETCDF                 : enabled
+20261220 082040.428 INFO             PET1 ESMF_PNETCDF                : disabled
+20261220 082040.428 INFO             PET1 ESMF_PIO                    : enabled
+20261220 082040.428 INFO             PET1 ESMF_YAMLCPP                : enabled
+20261220 082040.428 INFO             PET1 Beginning Test, file ESMC_VMUTest.c, line 45
+20261220 082040.428 INFO             PET1 Beginning Test, file ESMC_VMUTest.c, line 45NUMBER_OF_PROCESSORS 4
+20261220 082040.428 INFO             PET1 Test-Prefix: - MemInfo: [/proc/meminfo - SSI]	MemTotal:       97343076 kB
+20261220 082040.428 INFO             PET1 Test-Prefix: - MemInfo: [/proc/meminfo - SSI]	MemFree:        92404512 kB
+20261220 082040.429 INFO             PET1 Test-Prefix: - MemInfo: [/proc/meminfo - SSI]	MemAvailable:   92612200 kB
+20261220 082040.429 INFO             PET1 Test-Prefix: - MemInfo: [/proc/meminfo - SSI]	Committed_AS:    2533376 kB
+20261220 082040.429 INFO             PET1 Test-Prefix: - MemInfo: [/proc/meminfo - SSI]	CommittedPercent: 2.60252 %
+20261220 082040.429 INFO             PET1 Test-Prefix: - MemInfo: [/proc/self/status]	VmPeak:	 2802016 kB
+20261220 082040.429 INFO             PET1 Test-Prefix: - MemInfo: [/proc/self/status]	VmSize:	 2802016 kB
+20261220 082040.429 INFO             PET1 Test-Prefix: - MemInfo: [/proc/self/status]	VmLck:	       0 kB
+20261220 082040.429 INFO             PET1 Test-Prefix: - MemInfo: [/proc/self/status]	VmPin:	   80636 kB
+20261220 082040.429 INFO             PET1 Test-Prefix: - MemInfo: [/proc/self/status]	VmHWM:	  145632 kB
+20261220 082040.429 INFO             PET1 Test-Prefix: - MemInfo: [/proc/self/status]	VmRSS:	  145632 kB
+20261220 082040.429 INFO             PET1 Test-Prefix: - MemInfo: [/proc/self/status]	VmData:	  224832 kB
+20261220 082040.429 INFO             PET1 Test-Prefix: - MemInfo: [/proc/self/status]	VmStk:	     148 kB
+20261220 082040.429 INFO             PET1 Test-Prefix: - MemInfo: [/proc/self/status]	VmExe:	     332 kB
+20261220 082040.429 INFO             PET1 Test-Prefix: - MemInfo: [/proc/self/status]	VmLib:	   90028 kB
+20261220 082040.429 INFO             PET1 Test-Prefix: - MemInfo: [/proc/self/status]	VmPTE:	     792 kB
+20261220 082040.429 INFO             PET1 Test-Prefix: - MemInfo: [/proc/self/status]	VmSwap:	       0 kB
+20261220 082040.429 INFO             PET1 Test-Prefix: - MemInfo: [/proc/self/status]	VmRSSPercent: 0.149607 %
+20261220 082040.429 INFO             PET1 Test-Prefix: - MemInfo: [malloc] Non-mmapped space allocated:                 7340032 Byte
+20261220 082040.429 INFO             PET1 Test-Prefix: - MemInfo: [malloc] Space allocated in mmapped regions:         85999616 Byte
+20261220 082040.429 INFO             PET1 Test-Prefix: - MemInfo: [malloc] Maximum total allocated space:                     0 Byte
+20261220 082040.429 INFO             PET1 Test-Prefix: - MemInfo: [malloc] Space in freed fastbin blocks:                     0 Byte
+20261220 082040.429 INFO             PET1 Test-Prefix: - MemInfo: [malloc] Total allocated space:                       6841408 Byte
+20261220 082040.429 INFO             PET1 Test-Prefix: - MemInfo: [malloc] Total free space:                             498624 Byte
+20261220 082040.429 INFO             PET1 Test-Prefix: - MemInfo: [malloc] Top-most, releasable space:                   132272 Byte
+20261220 082040.429 INFO             PET1 Test-Prefix: - MemInfo: [malloc] Total space in use, mmap + non-mmap:        92841024 Byte
+20261220 082040.429 INFO             PET1 Test-Prefix: - MemInfo: [malloc] Total space held (mmap + non-mmap):         93339648 Byte
+20261220 082040.429 INFO             PET1 Test-Prefix: - MemInfo: [malloc] Total space used (mmap + non-mmap):         92849232 Byte
+20261220 082040.429 INFO             PET1 Test-Prefix: - MemInfo: Wall-clock time since execution start:              0.0123668 seconds
+20261220 082040.429 INFO             PET1 PASS VMLogMemInfo, ESMC_VMUTest.c, line 60
+20261220 082040.429 INFO             PET1 PASS VMGetGlobal, ESMC_VMUTest.c, line 69
+20261220 082040.429 INFO             PET1 PASS VMGetCurrent, ESMC_VMUTest.c, line 78
+20261220 082040.429 INFO             PET1 PASS VMGet, ESMC_VMUTest.c, line 88
+20261220 082040.429 INFO             PET1 PASS VMBarrier, ESMC_VMUTest.c, line 100
+20261220 082040.430 INFO             PET1 PASS VMPrint, ESMC_VMUTest.c, line 109
+20261220 082040.430 INFO             PET1 PASS VMReduceI4, ESMC_VMUTest.c, line 134
+20261220 082040.430 INFO             PET1 PASS VMReduceI8, ESMC_VMUTest.c, line 160
+20261220 082040.430 INFO             PET1 PASS VMReduceR4, ESMC_VMUTest.c, line 186
+20261220 082040.430 INFO             PET1 PASS VMReduceR8, ESMC_VMUTest.c, line 212
+20261220 082040.430 INFO             PET1 PASS VMBroadcastI4, ESMC_VMUTest.c, line 237
+20261220 082040.430 INFO             PET1 PASS VMBroadcastI8, ESMC_VMUTest.c, line 262
+20261220 082040.430 INFO             PET1 PASS VMBroadcastR4, ESMC_VMUTest.c, line 287
+20261220 082040.430 INFO             PET1 PASS VMBroadcastR8, ESMC_VMUTest.c, line 312
+20261220 082040.430 INFO             PET1 PASS VMBroadcastLogical, ESMC_VMUTest.c, line 337
+20261220 082040.430 INFO             PET1 Ending Test, file ESMC_VMUTest.c, line 368
+20261220 082040.430 INFO             PET1  Finalizing ESMF
+20261220 082040.427 INFO             PET2 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261220 082040.427 INFO             PET2 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20261220 082040.427 INFO             PET2 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20261220 082040.427 INFO             PET2 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20261220 082040.427 INFO             PET2 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20261220 082040.427 INFO             PET2 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261220 082040.427 INFO             PET2 Running with ESMF Version   : v9.0.0
+20261220 082040.427 INFO             PET2 ESMF library build date/time: "Dec 20 2026" "08:01:02"
+20261220 082040.427 INFO             PET2 ESMF library build location : /scratch3/NCEPDEV/stmp/Gerhard.Theurich/ESMF-Nightly-Testing-Hera/intel_2023.2.0_intelmpi_O_v9.0.0/esmf
+20261220 082040.427 INFO             PET2 ESMF_COMM                   : intelmpi
+20261220 082040.427 INFO             PET2 ESMF_MOAB                   : enabled
+20261220 082040.427 INFO             PET2 ESMF_LAPACK                 : enabled
+20261220 082040.427 INFO             PET2 ESMF_NETCDF                 : enabled
+20261220 082040.427 INFO             PET2 ESMF_PNETCDF                : disabled
+20261220 082040.427 INFO             PET2 ESMF_PIO                    : enabled
+20261220 082040.427 INFO             PET2 ESMF_YAMLCPP                : enabled
+20261220 082040.427 INFO             PET2 Beginning Test, file ESMC_VMUTest.c, line 45
+20261220 082040.427 INFO             PET2 Beginning Test, file ESMC_VMUTest.c, line 45NUMBER_OF_PROCESSORS 4
+20261220 082040.428 INFO             PET2 Test-Prefix: - MemInfo: [/proc/meminfo - SSI]	MemTotal:       97343076 kB
+20261220 082040.428 INFO             PET2 Test-Prefix: - MemInfo: [/proc/meminfo - SSI]	MemFree:        92404512 kB
+20261220 082040.428 INFO             PET2 Test-Prefix: - MemInfo: [/proc/meminfo - SSI]	MemAvailable:   92612200 kB
+20261220 082040.429 INFO             PET2 Test-Prefix: - MemInfo: [/proc/meminfo - SSI]	Committed_AS:    2533376 kB
+20261220 082040.429 INFO             PET2 Test-Prefix: - MemInfo: [/proc/meminfo - SSI]	CommittedPercent: 2.60252 %
+20261220 082040.429 INFO             PET2 Test-Prefix: - MemInfo: [/proc/self/status]	VmPeak:	 2789720 kB
+20261220 082040.429 INFO             PET2 Test-Prefix: - MemInfo: [/proc/self/status]	VmSize:	 2789720 kB
+20261220 082040.429 INFO             PET2 Test-Prefix: - MemInfo: [/proc/self/status]	VmLck:	       0 kB
+20261220 082040.429 INFO             PET2 Test-Prefix: - MemInfo: [/proc/self/status]	VmPin:	   70396 kB
+20261220 082040.429 INFO             PET2 Test-Prefix: - MemInfo: [/proc/self/status]	VmHWM:	  136744 kB
+20261220 082040.429 INFO             PET2 Test-Prefix: - MemInfo: [/proc/self/status]	VmRSS:	  136744 kB
+20261220 082040.429 INFO             PET2 Test-Prefix: - MemInfo: [/proc/self/status]	VmData:	  212536 kB
+20261220 082040.429 INFO             PET2 Test-Prefix: - MemInfo: [/proc/self/status]	VmStk:	     148 kB
+20261220 082040.429 INFO             PET2 Test-Prefix: - MemInfo: [/proc/self/status]	VmExe:	     332 kB
+20261220 082040.429 INFO             PET2 Test-Prefix: - MemInfo: [/proc/self/status]	VmLib:	   90028 kB
+20261220 082040.429 INFO             PET2 Test-Prefix: - MemInfo: [/proc/self/status]	VmPTE:	     780 kB
+20261220 082040.429 INFO             PET2 Test-Prefix: - MemInfo: [/proc/self/status]	VmSwap:	       0 kB
+20261220 082040.429 INFO             PET2 Test-Prefix: - MemInfo: [/proc/self/status]	VmRSSPercent: 0.140476 %
+20261220 082040.429 INFO             PET2 Test-Prefix: - MemInfo: [malloc] Non-mmapped space allocated:                 7335936 Byte
+20261220 082040.429 INFO             PET2 Test-Prefix: - MemInfo: [malloc] Space allocated in mmapped regions:         73412608 Byte
+20261220 082040.429 INFO             PET2 Test-Prefix: - MemInfo: [malloc] Maximum total allocated space:                     0 Byte
+20261220 082040.429 INFO             PET2 Test-Prefix: - MemInfo: [malloc] Space in freed fastbin blocks:                     0 Byte
+20261220 082040.429 INFO             PET2 Test-Prefix: - MemInfo: [malloc] Total allocated space:                       6840752 Byte
+20261220 082040.429 INFO             PET2 Test-Prefix: - MemInfo: [malloc] Total free space:                             495184 Byte
+20261220 082040.429 INFO             PET2 Test-Prefix: - MemInfo: [malloc] Top-most, releasable space:                   132208 Byte
+20261220 082040.429 INFO             PET2 Test-Prefix: - MemInfo: [malloc] Total space in use, mmap + non-mmap:        80253360 Byte
+20261220 082040.429 INFO             PET2 Test-Prefix: - MemInfo: [malloc] Total space held (mmap + non-mmap):         80748544 Byte
+20261220 082040.429 INFO             PET2 Test-Prefix: - MemInfo: [malloc] Total space used (mmap + non-mmap):         80261568 Byte
+20261220 082040.429 INFO             PET2 Test-Prefix: - MemInfo: Wall-clock time since execution start:              0.0122937 seconds
+20261220 082040.429 INFO             PET2 PASS VMLogMemInfo, ESMC_VMUTest.c, line 60
+20261220 082040.429 INFO             PET2 PASS VMGetGlobal, ESMC_VMUTest.c, line 69
+20261220 082040.429 INFO             PET2 PASS VMGetCurrent, ESMC_VMUTest.c, line 78
+20261220 082040.429 INFO             PET2 PASS VMGet, ESMC_VMUTest.c, line 88
+20261220 082040.429 INFO             PET2 PASS VMBarrier, ESMC_VMUTest.c, line 100
+20261220 082040.430 INFO             PET2 PASS VMPrint, ESMC_VMUTest.c, line 109
+20261220 082040.430 INFO             PET2 PASS VMReduceI4, ESMC_VMUTest.c, line 134
+20261220 082040.430 INFO             PET2 PASS VMReduceI8, ESMC_VMUTest.c, line 160
+20261220 082040.430 INFO             PET2 PASS VMReduceR4, ESMC_VMUTest.c, line 186
+20261220 082040.430 INFO             PET2 PASS VMReduceR8, ESMC_VMUTest.c, line 212
+20261220 082040.430 INFO             PET2 PASS VMBroadcastI4, ESMC_VMUTest.c, line 237
+20261220 082040.430 INFO             PET2 PASS VMBroadcastI8, ESMC_VMUTest.c, line 262
+20261220 082040.430 INFO             PET2 PASS VMBroadcastR4, ESMC_VMUTest.c, line 287
+20261220 082040.430 INFO             PET2 PASS VMBroadcastR8, ESMC_VMUTest.c, line 312
+20261220 082040.430 INFO             PET2 PASS VMBroadcastLogical, ESMC_VMUTest.c, line 337
+20261220 082040.430 INFO             PET2 Ending Test, file ESMC_VMUTest.c, line 368
+20261220 082040.430 INFO             PET2  Finalizing ESMF
+20261220 082040.427 INFO             PET3 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261220 082040.427 INFO             PET3 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20261220 082040.427 INFO             PET3 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20261220 082040.427 INFO             PET3 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20261220 082040.427 INFO             PET3 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20261220 082040.427 INFO             PET3 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261220 082040.427 INFO             PET3 Running with ESMF Version   : v9.0.0
+20261220 082040.427 INFO             PET3 ESMF library build date/time: "Dec 20 2026" "08:01:02"
+20261220 082040.427 INFO             PET3 ESMF library build location : /scratch3/NCEPDEV/stmp/Gerhard.Theurich/ESMF-Nightly-Testing-Hera/intel_2023.2.0_intelmpi_O_v9.0.0/esmf
+20261220 082040.427 INFO             PET3 ESMF_COMM                   : intelmpi
+20261220 082040.428 INFO             PET3 ESMF_MOAB                   : enabled
+20261220 082040.428 INFO             PET3 ESMF_LAPACK                 : enabled
+20261220 082040.428 INFO             PET3 ESMF_NETCDF                 : enabled
+20261220 082040.428 INFO             PET3 ESMF_PNETCDF                : disabled
+20261220 082040.428 INFO             PET3 ESMF_PIO                    : enabled
+20261220 082040.428 INFO             PET3 ESMF_YAMLCPP                : enabled
+20261220 082040.428 INFO             PET3 Beginning Test, file ESMC_VMUTest.c, line 45
+20261220 082040.428 INFO             PET3 Beginning Test, file ESMC_VMUTest.c, line 45NUMBER_OF_PROCESSORS 4
+20261220 082040.428 INFO             PET3 Test-Prefix: - MemInfo: [/proc/meminfo - SSI]	MemTotal:       97343076 kB
+20261220 082040.428 INFO             PET3 Test-Prefix: - MemInfo: [/proc/meminfo - SSI]	MemFree:        92404512 kB
+20261220 082040.429 INFO             PET3 Test-Prefix: - MemInfo: [/proc/meminfo - SSI]	MemAvailable:   92612200 kB
+20261220 082040.429 INFO             PET3 Test-Prefix: - MemInfo: [/proc/meminfo - SSI]	Committed_AS:    2533376 kB
+20261220 082040.429 INFO             PET3 Test-Prefix: - MemInfo: [/proc/meminfo - SSI]	CommittedPercent: 2.60252 %
+20261220 082040.429 INFO             PET3 Test-Prefix: - MemInfo: [/proc/self/status]	VmPeak:	 2804060 kB
+20261220 082040.429 INFO             PET3 Test-Prefix: - MemInfo: [/proc/self/status]	VmSize:	 2804060 kB
+20261220 082040.429 INFO             PET3 Test-Prefix: - MemInfo: [/proc/self/status]	VmLck:	       0 kB
+20261220 082040.429 INFO             PET3 Test-Prefix: - MemInfo: [/proc/self/status]	VmPin:	   80636 kB
+20261220 082040.429 INFO             PET3 Test-Prefix: - MemInfo: [/proc/self/status]	VmHWM:	  146844 kB
+20261220 082040.429 INFO             PET3 Test-Prefix: - MemInfo: [/proc/self/status]	VmRSS:	  146844 kB
+20261220 082040.429 INFO             PET3 Test-Prefix: - MemInfo: [/proc/self/status]	VmData:	  227080 kB
+20261220 082040.429 INFO             PET3 Test-Prefix: - MemInfo: [/proc/self/status]	VmStk:	     148 kB
+20261220 082040.429 INFO             PET3 Test-Prefix: - MemInfo: [/proc/self/status]	VmExe:	     332 kB
+20261220 082040.429 INFO             PET3 Test-Prefix: - MemInfo: [/proc/self/status]	VmLib:	   90028 kB
+20261220 082040.429 INFO             PET3 Test-Prefix: - MemInfo: [/proc/self/status]	VmPTE:	     800 kB
+20261220 082040.429 INFO             PET3 Test-Prefix: - MemInfo: [/proc/self/status]	VmSwap:	       0 kB
+20261220 082040.429 INFO             PET3 Test-Prefix: - MemInfo: [/proc/self/status]	VmRSSPercent: 0.150852 %
+20261220 082040.429 INFO             PET3 Test-Prefix: - MemInfo: [malloc] Non-mmapped space allocated:                 7544832 Byte
+20261220 082040.429 INFO             PET3 Test-Prefix: - MemInfo: [malloc] Space allocated in mmapped regions:         85999616 Byte
+20261220 082040.429 INFO             PET3 Test-Prefix: - MemInfo: [malloc] Maximum total allocated space:                     0 Byte
+20261220 082040.429 INFO             PET3 Test-Prefix: - MemInfo: [malloc] Space in freed fastbin blocks:                     0 Byte
+20261220 082040.429 INFO             PET3 Test-Prefix: - MemInfo: [malloc] Total allocated space:                       6840640 Byte
+20261220 082040.429 INFO             PET3 Test-Prefix: - MemInfo: [malloc] Total free space:                             704192 Byte
+20261220 082040.429 INFO             PET3 Test-Prefix: - MemInfo: [malloc] Top-most, releasable space:                   132272 Byte
+20261220 082040.429 INFO             PET3 Test-Prefix: - MemInfo: [malloc] Total space in use, mmap + non-mmap:        92840256 Byte
+20261220 082040.429 INFO             PET3 Test-Prefix: - MemInfo: [malloc] Total space held (mmap + non-mmap):         93544448 Byte
+20261220 082040.429 INFO             PET3 Test-Prefix: - MemInfo: [malloc] Total space used (mmap + non-mmap):         92848464 Byte
+20261220 082040.429 INFO             PET3 Test-Prefix: - MemInfo: Wall-clock time since execution start:              0.0122347 seconds
+20261220 082040.429 INFO             PET3 PASS VMLogMemInfo, ESMC_VMUTest.c, line 60
+20261220 082040.429 INFO             PET3 PASS VMGetGlobal, ESMC_VMUTest.c, line 69
+20261220 082040.429 INFO             PET3 PASS VMGetCurrent, ESMC_VMUTest.c, line 78
+20261220 082040.429 INFO             PET3 PASS VMGet, ESMC_VMUTest.c, line 88
+20261220 082040.429 INFO             PET3 PASS VMBarrier, ESMC_VMUTest.c, line 100
+20261220 082040.430 INFO             PET3 PASS VMPrint, ESMC_VMUTest.c, line 109
+20261220 082040.430 INFO             PET3 PASS VMReduceI4, ESMC_VMUTest.c, line 134
+20261220 082040.430 INFO             PET3 PASS VMReduceI8, ESMC_VMUTest.c, line 160
+20261220 082040.430 INFO             PET3 PASS VMReduceR4, ESMC_VMUTest.c, line 186
+20261220 082040.430 INFO             PET3 PASS VMReduceR8, ESMC_VMUTest.c, line 212
+20261220 082040.430 INFO             PET3 PASS VMBroadcastI4, ESMC_VMUTest.c, line 237
+20261220 082040.430 INFO             PET3 PASS VMBroadcastI8, ESMC_VMUTest.c, line 262
+20261220 082040.430 INFO             PET3 PASS VMBroadcastR4, ESMC_VMUTest.c, line 287
+20261220 082040.430 INFO             PET3 PASS VMBroadcastR8, ESMC_VMUTest.c, line 312
+20261220 082040.430 INFO             PET3 PASS VMBroadcastLogical, ESMC_VMUTest.c, line 337
+20261220 082040.430 INFO             PET3 Ending Test, file ESMC_VMUTest.c, line 368
+20261220 082040.430 INFO             PET3  Finalizing ESMF
