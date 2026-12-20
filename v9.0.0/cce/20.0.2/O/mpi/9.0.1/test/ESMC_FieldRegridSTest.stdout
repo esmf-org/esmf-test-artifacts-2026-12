@@ -1,0 +1,3 @@
+2026-12-20 03:33:50
+srun: error: c5n0127: tasks 0-3: Segmentation fault
+srun: Terminating StepId=135899283.240
