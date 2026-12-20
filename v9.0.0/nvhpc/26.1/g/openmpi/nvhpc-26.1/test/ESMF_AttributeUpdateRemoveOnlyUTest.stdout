@@ -1,0 +1,21 @@
+2026-12-19 23:16:56
+  Beginning Test, file ESMF_AttributeUpdateRemoveOnlyUTest.F90, line 533
+  NUMBER_OF_PROCESSORS            4
+  Beginning Test, file ESMF_AttributeUpdateRemoveOnlyUTest.F90, line 533
+  NUMBER_OF_PROCESSORS            4
+  Beginning Test, file ESMF_AttributeUpdateRemoveOnlyUTest.F90, line 533
+  NUMBER_OF_PROCESSORS            4
+  Beginning Test, file ESMF_AttributeUpdateRemoveOnlyUTest.F90, line 533
+  NUMBER_OF_PROCESSORS            4
+  PASS  Getting an updated deleted Attribute value from a Field test, ESMF_AttributeUpdateRemoveOnlyUTest.F90, line 621
+  PASS  Getting an updated deleted Attribute value from a Field test, ESMF_AttributeUpdateRemoveOnlyUTest.F90, line 621
+  PASS  Getting an updated deleted Attribute value from a Field test, ESMF_AttributeUpdateRemoveOnlyUTest.F90, line 621
+  PASS  Getting an updated deleted Attribute value from a Field test, ESMF_AttributeUpdateRemoveOnlyUTest.F90, line 621
+  Ending Test, file ESMF_AttributeUpdateRemoveOnlyUTest.F90, line 646
+  Ending Test, file ESMF_AttributeUpdateRemoveOnlyUTest.F90, line 646
+  Ending Test, file ESMF_AttributeUpdateRemoveOnlyUTest.F90, line 646
+  Ending Test, file ESMF_AttributeUpdateRemoveOnlyUTest.F90, line 646
+  PET            3  Test Elapsed Time     139.0421390533447       msec.
+  PET            2  Test Elapsed Time     139.1849517822266       msec.
+  PET            0  Test Elapsed Time     139.3949985504150       msec.
+  PET            1  Test Elapsed Time     139.9559974670410       msec.
