@@ -1,0 +1,6 @@
+2026-12-20 03:34:05
+srun: error: c5n0128: tasks 0-1: Segmentation fault
+srun: Terminating StepId=135899285.213
+[2026-12-20T04:05:45.519] error: *** STEP 135899285.213 ON c5n0128 CANCELLED AT 2026-12-20T04:05:45 DUE TO TASK FAILURE ***
+srun: error: c5n0128: tasks 2-3: Terminated
+srun: Force Terminated StepId=135899285.213
