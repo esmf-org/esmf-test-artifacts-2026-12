@@ -1,0 +1,1513 @@
+2026-12-19 19:38:38
+  Beginning Test, file ESMF_LocalArrayUTest.F90, line 59
+  Beginning Test, file ESMF_LocalArrayUTest.F90, line 59
+  NUMBER_OF_PROCESSORS           4
+  Beginning Test, file ESMF_LocalArrayUTest.F90, line 59
+  NUMBER_OF_PROCESSORS           4
+  Beginning Test, file ESMF_LocalArrayUTest.F90, line 59
+  NUMBER_OF_PROCESSORS           4
+  NUMBER_OF_PROCESSORS           4
+  PASS  Testing LocalArray IsCreated for uncreated object, ESMF_LocalArrayUTest.F90, line 72
+  PASS  Testing LocalArray IsCreated for uncreated object, ESMF_LocalArrayUTest.F90, line 72
+  PASS  Testing LocalArray IsCreated for uncreated object, ESMF_LocalArrayUTest.F90, line 72
+  PASS  Testing LocalArray IsCreated for uncreated object, ESMF_LocalArrayUTest.F90, line 72
+  PASS  Testing LocalArray IsCreated for uncreated object, ESMF_LocalArrayUTest.F90, line 80
+  PASS  Testing LocalArray IsCreated for uncreated object, ESMF_LocalArrayUTest.F90, line 80
+  PASS  Testing LocalArray IsCreated for uncreated object, ESMF_LocalArrayUTest.F90, line 80
+ first 10 intptr data =           55          66          77          88          99         110         121         132         143         154         165
+  PASS  Testing LocalArray IsCreated for uncreated object, ESMF_LocalArrayUTest.F90, line 80
+  PASS  Creating a Local Array with Integer 1D Data Test, ESMF_LocalArrayUTest.F90, line 97
+ first 10 intptr data =           55          66          77          88          99         110         121         132         143         154         165
+ first 10 intptr data =           55          66          77          88          99         110         121         132         143         154         165
+  PASS  Creating a Local Array with Integer 1D Data Test, ESMF_LocalArrayUTest.F90, line 97
+ isESMFAllocated =  F
+ first 10 intptr data =           55          66          77          88          99         110         121         132         143         154         165
+  PASS  Testing LocalArray is allocated internally or not for docpy ESMF_DATACOPY_REFERENCE, ESMF_LocalArrayUTest.F90, line 105
+ isESMFAllocated =  F
+  PASS  Creating a Local Array with Integer 1D Data Test, ESMF_LocalArrayUTest.F90, line 97
+  PASS  Testing LocalArray is allocated internally or not for docpy ESMF_DATACOPY_REFERENCE, ESMF_LocalArrayUTest.F90, line 105
+  PASS  Creating a Local Array with Integer 1D Data Test, ESMF_LocalArrayUTest.F90, line 97
+  PASS  Testing LocalArray IsCreated for created object, ESMF_LocalArrayUTest.F90, line 112
+  PASS  Testing LocalArray IsCreated for created object, ESMF_LocalArrayUTest.F90, line 112
+ isESMFAllocated =  F
+  PASS  Testing LocalArray IsCreated for created object, ESMF_LocalArrayUTest.F90, line 120
+  PASS  Testing LocalArray is allocated internally or not for docpy ESMF_DATACOPY_REFERENCE, ESMF_LocalArrayUTest.F90, line 105
+ isESMFAllocated =  F
+  PASS  Testing LocalArray IsCreated for created object, ESMF_LocalArrayUTest.F90, line 120
+  PASS  Testing LocalArray is allocated internally or not for docpy ESMF_DATACOPY_REFERENCE, ESMF_LocalArrayUTest.F90, line 105
+  PASS  Local Array Destroy Test, ESMF_LocalArrayUTest.F90, line 131
+  PASS  Local Array Destroy Test, ESMF_LocalArrayUTest.F90, line 131
+  PASS  Testing LocalArray IsCreated for created object, ESMF_LocalArrayUTest.F90, line 112
+  PASS  Testing LocalArray IsCreated for destroyed object, ESMF_LocalArrayUTest.F90, line 139
+  PASS  Testing LocalArray IsCreated for created object, ESMF_LocalArrayUTest.F90, line 112
+  PASS  Testing LocalArray IsCreated for destroyed object, ESMF_LocalArrayUTest.F90, line 139
+  PASS  Testing LocalArray IsCreated for destroyed object, ESMF_LocalArrayUTest.F90, line 147
+  PASS  Testing LocalArray IsCreated for created object, ESMF_LocalArrayUTest.F90, line 120
+  PASS  Testing LocalArray IsCreated for created object, ESMF_LocalArrayUTest.F90, line 120
+  PASS  Testing LocalArray IsCreated for destroyed object, ESMF_LocalArrayUTest.F90, line 147
+ first 10 intptr data =           55          66          77          88          99         110         121         132         143         154         165
+  PASS  Creating a Local Array with Integer 1D Data Test, ESMF_LocalArrayUTest.F90, line 168
+  PASS  Local Array Destroy Test, ESMF_LocalArrayUTest.F90, line 131
+ first 10 intptr data =           55          66          77          88          99         110         121         132         143         154         165
+  PASS  Creating a Local Array with Integer 1D Data Test, ESMF_LocalArrayUTest.F90, line 168
+  PASS  LocalArray equality before assignment Test, ESMF_LocalArrayUTest.F90, line 175
+  PASS  Local Array Destroy Test, ESMF_LocalArrayUTest.F90, line 131
+  PASS  Testing LocalArray IsCreated for destroyed object, ESMF_LocalArrayUTest.F90, line 139
+  PASS  LocalArray equality before assignment Test, ESMF_LocalArrayUTest.F90, line 175
+  PASS  LocalArray assignment and equality Test, ESMF_LocalArrayUTest.F90, line 184
+  PASS  Testing LocalArray IsCreated for destroyed object, ESMF_LocalArrayUTest.F90, line 139
+  PASS  Testing LocalArray IsCreated for destroyed object, ESMF_LocalArrayUTest.F90, line 147
+  PASS  LocalArray assignment and equality Test, ESMF_LocalArrayUTest.F90, line 184
+  PASS  LocalArrayDestroy Test, ESMF_LocalArrayUTest.F90, line 191
+  PASS  Testing LocalArray IsCreated for destroyed object, ESMF_LocalArrayUTest.F90, line 147
+ first 10 intptr data =           55          66          77          88          99         110         121         132         143         154         165
+  PASS  LocalArray equality after destroy Test, ESMF_LocalArrayUTest.F90, line 199
+ first 10 intptr data =           55          66          77          88          99         110         121         132         143         154         165
+  PASS  LocalArrayDestroy Test, ESMF_LocalArrayUTest.F90, line 191
+  PASS  Creating a Local Array with Integer 1D Data Test, ESMF_LocalArrayUTest.F90, line 168
+  PASS  Creating a Local Array with Integer 1D Data Test, ESMF_LocalArrayUTest.F90, line 168
+  PASS  LocalArray non-equality after destroy Test, ESMF_LocalArrayUTest.F90, line 207
+  PASS  LocalArray equality after destroy Test, ESMF_LocalArrayUTest.F90, line 199
+  PASS  LocalArray equality before assignment Test, ESMF_LocalArrayUTest.F90, line 175
+  PASS  LocalArray equality before assignment Test, ESMF_LocalArrayUTest.F90, line 175
+  PASS  LocalArray non-equality after destroy Test, ESMF_LocalArrayUTest.F90, line 207
+  PASS  LocalArray assignment and equality Test, ESMF_LocalArrayUTest.F90, line 184
+  PASS  LocalArray assignment and equality Test, ESMF_LocalArrayUTest.F90, line 184
+  PASS  LocalArrayDestroy Test, ESMF_LocalArrayUTest.F90, line 191
+  PASS  Creating a LocalArray from TKR without counts, lbounds, ubounds, ESMF_LocalArrayUTest.F90, line 214
+  PASS  Creating a LocalArray from TKR without counts, lbounds, ubounds, ESMF_LocalArrayUTest.F90, line 214
+  PASS  LocalArray equality after destroy Test, ESMF_LocalArrayUTest.F90, line 199
+  PASS  LocalArrayDestroy Test, ESMF_LocalArrayUTest.F90, line 191
+  PASS  LocalArray non-equality after destroy Test, ESMF_LocalArrayUTest.F90, line 207
+  PASS  Creating a LocalArray from TKR with counts and without lbounds, ubounds, ESMF_LocalArrayUTest.F90, line 223
+  PASS  Creating a LocalArray from TKR with counts and without lbounds, ubounds, ESMF_LocalArrayUTest.F90, line 223
+  PASS  LocalArray equality after destroy Test, ESMF_LocalArrayUTest.F90, line 199
+  PASS  Local Array Destroy Test, ESMF_LocalArrayUTest.F90, line 230
+  PASS  LocalArray non-equality after destroy Test, ESMF_LocalArrayUTest.F90, line 207
+  PASS  Creating a LocalArray from TKR without counts, lbounds, ubounds, ESMF_LocalArrayUTest.F90, line 214
+  PASS  Local Array Destroy Test, ESMF_LocalArrayUTest.F90, line 230
+  PASS  Creating a LocalArray from TKR with counts and lbounds and without ubounds, ESMF_LocalArrayUTest.F90, line 240
+  PASS  Creating a LocalArray from TKR with counts and lbounds and without ubounds, ESMF_LocalArrayUTest.F90, line 240
+  PASS  Local Array Destroy Test, ESMF_LocalArrayUTest.F90, line 247
+  PASS  Creating a LocalArray from TKR with counts and without lbounds, ubounds, ESMF_LocalArrayUTest.F90, line 223
+  PASS  Local Array Destroy Test, ESMF_LocalArrayUTest.F90, line 247
+  PASS  Creating a LocalArray from TKR with counts and ubounds and without lbounds, ESMF_LocalArrayUTest.F90, line 257
+  PASS  Local Array Destroy Test, ESMF_LocalArrayUTest.F90, line 230
+  PASS  Creating a LocalArray from TKR without counts, lbounds, ubounds, ESMF_LocalArrayUTest.F90, line 214
+  PASS  Creating a LocalArray from TKR with counts and ubounds and without lbounds, ESMF_LocalArrayUTest.F90, line 257
+  PASS  Local Array Destroy Test, ESMF_LocalArrayUTest.F90, line 264
+  PASS  Creating a LocalArray from TKR with counts and lbounds and without ubounds, ESMF_LocalArrayUTest.F90, line 240
+  PASS  Creating a LocalArray from TKR with matching counts, lbounds and ubounds, ESMF_LocalArrayUTest.F90, line 275
+  PASS  Local Array Destroy Test, ESMF_LocalArrayUTest.F90, line 264
+  PASS  Creating a LocalArray from TKR with counts and without lbounds, ubounds, ESMF_LocalArrayUTest.F90, line 223
+  PASS  Local Array Destroy Test, ESMF_LocalArrayUTest.F90, line 247
+  PASS  Local Array Destroy Test, ESMF_LocalArrayUTest.F90, line 282
+  PASS  Creating a LocalArray from TKR with matching counts, lbounds and ubounds, ESMF_LocalArrayUTest.F90, line 275
+  PASS  Creating a LocalArray from TKR with counts and ubounds and without lbounds, ESMF_LocalArrayUTest.F90, line 257
+  PASS  Local Array Destroy Test, ESMF_LocalArrayUTest.F90, line 282
+  PASS  Creating a LocalArray from TKR with mis-matching counts, lbounds and ubounds, ESMF_LocalArrayUTest.F90, line 293
+  PASS  Local Array Destroy Test, ESMF_LocalArrayUTest.F90, line 264
+  PASS  Local Array Destroy Test, ESMF_LocalArrayUTest.F90, line 230
+  PASS  Creating a LocalArray from TKR with matching counts, lbounds and ubounds, ESMF_LocalArrayUTest.F90, line 275
+  PASS  Creating a LocalArray from TKR with mis-matching counts, lbounds and ubounds, ESMF_LocalArrayUTest.F90, line 293
+  PASS  Creating a LocalArray from TKR with rank that does not match bounds, ESMF_LocalArrayUTest.F90, line 304
+  PASS  Creating a LocalArray from TKR with counts and lbounds and without ubounds, ESMF_LocalArrayUTest.F90, line 240
+  PASS  Local Array Destroy Test, ESMF_LocalArrayUTest.F90, line 282
+  PASS  Creating a LocalArray from TKR without counts, ESMF_LocalArrayUTest.F90, line 314
+  PASS  Local Array Destroy Test, ESMF_LocalArrayUTest.F90, line 247
+  PASS  Creating a LocalArray from TKR with rank that does not match bounds, ESMF_LocalArrayUTest.F90, line 304
+  PASS  Creating a LocalArray as a Copy of existing LocalArray, ESMF_LocalArrayUTest.F90, line 321
+  PASS  Creating a LocalArray from TKR with mis-matching counts, lbounds and ubounds, ESMF_LocalArrayUTest.F90, line 293
+  PASS  Creating a LocalArray from TKR with counts and ubounds and without lbounds, ESMF_LocalArrayUTest.F90, line 257
+  PASS  Creating a LocalArray from TKR without counts, ESMF_LocalArrayUTest.F90, line 314
+  PASS  Local Array Destroy Test, ESMF_LocalArrayUTest.F90, line 328
+  PASS  Local Array Destroy Test, ESMF_LocalArrayUTest.F90, line 264
+  PASS  Creating a LocalArray as a Copy of existing LocalArray, ESMF_LocalArrayUTest.F90, line 321
+  PASS  Creating a LocalArray from TKR with rank that does not match bounds, ESMF_LocalArrayUTest.F90, line 304
+LocalArrayPrint: Array at address 0xa0f118700:
+            rank = 1, typekind = 3, base_addr = 0xa0ec66a90
+            dim[0] = 10  
+  PASS  Creating a LocalArray from TKR without counts, ESMF_LocalArrayUTest.F90, line 314
+  PASS  Creating a LocalArray from TKR with matching counts, lbounds and ubounds, ESMF_LocalArrayUTest.F90, line 275
+  Integer, *4, Dim 1, Data values:
+(-5) =  0
+  PASS  Local Array Destroy Test, ESMF_LocalArrayUTest.F90, line 328
+  PASS  Creating a LocalArray as a Copy of existing LocalArray, ESMF_LocalArrayUTest.F90, line 321
+(-4) =  0
+(-3) =  0
+(-2) =  0
+(-1) =  0
+LocalArrayPrint: Array at address 0x105afa6b0:
+            rank = 1, typekind = 3, base_addr = 0x72ed4cd80
+  PASS  Local Array Destroy Test, ESMF_LocalArrayUTest.F90, line 328
+  PASS  Local Array Destroy Test, ESMF_LocalArrayUTest.F90, line 282
+( 0) =  0
+            dim[0] = 10  
+LocalArrayPrint: Array at address 0x1063656d0:
+( 1) =  0
+( 2) =  0
+  Integer, *4, Dim 1, Data values:
+            rank = 1, typekind = 3, base_addr = 0xa84c946c0
+( 3) =  0
+( 4) =  0
+(-5) =  0
+(-4) =  0
+            dim[0] = 10  
+  Integer, *4, Dim 1, Data values:
+  PASS  Creating a LocalArray from TKR with mis-matching counts, lbounds and ubounds, ESMF_LocalArrayUTest.F90, line 293
+(-5) =  0
+(-4) =  0
+(-3) =  0
+(-2) =  0
+  PASS  Printing LocalArray Copy after original LocalArray destroy, ESMF_LocalArrayUTest.F90, line 335
+(-3) =  0
+(-1) =  0
+  PASS  Local Array Copy Destroy Test, ESMF_LocalArrayUTest.F90, line 342
+( 0) =  0
+( 1) =  0
+(-2) =  0
+(-1) =  0
+  PASS  Creating a LocalArray from TKR with rank that does not match bounds, ESMF_LocalArrayUTest.F90, line 304
+( 0) =  0
+( 1) =  0
+( 2) =  0
+( 3) =  0
+( 4) =  0
+( 2) =  0
+( 3) =  0
+  PASS  Creating a LocalArray from TKR without counts, ESMF_LocalArrayUTest.F90, line 314
+( 4) =  0
+  PASS  Printing LocalArray Copy after original LocalArray destroy, ESMF_LocalArrayUTest.F90, line 335
+  PASS  Printing LocalArray Copy after original LocalArray destroy, ESMF_LocalArrayUTest.F90, line 335
+  PASS  Creating a LocalArray from unassociated Fortran pointer with docpy argument, ESMF_LocalArrayUTest.F90, line 350
+  PASS  Creating a LocalArray as a Copy of existing LocalArray, ESMF_LocalArrayUTest.F90, line 321
+  PASS  Local Array Copy Destroy Test, ESMF_LocalArrayUTest.F90, line 342
+  PASS  Local Array Copy Destroy Test, ESMF_LocalArrayUTest.F90, line 342
+  PASS  Validate a non-set ArraySpec, ESMF_LocalArrayUTest.F90, line 359
+  PASS  Local Array Destroy Test, ESMF_LocalArrayUTest.F90, line 328
+  PASS  Creating a LocalArray from unassociated Fortran pointer with docpy argument, ESMF_LocalArrayUTest.F90, line 350
+  PASS  Creating a LocalArray from unassociated Fortran pointer with docpy argument, ESMF_LocalArrayUTest.F90, line 350
+  PASS  Initializing an Array Spec of rank 3 Test, ESMF_LocalArrayUTest.F90, line 367
+  PASS  Validate an ArraySpec, ESMF_LocalArrayUTest.F90, line 375
+LocalArrayPrint: Array at address 0x105dd26f0:
+  PASS  Validate a non-set ArraySpec, ESMF_LocalArrayUTest.F90, line 359
+            rank = 1, typekind = 3, base_addr = 0xa114040f0
+  PASS  Validate a non-set ArraySpec, ESMF_LocalArrayUTest.F90, line 359
+  PASS  Creating a Local Array with Integer 1D Data Test, ESMF_LocalArrayUTest.F90, line 382
+            dim[0] = 10  
+  PASS  Initializing an Array Spec of rank 3 Test, ESMF_LocalArrayUTest.F90, line 367
+  Integer, *4, Dim 1, Data values:
+  PASS  Initializing an Array Spec of rank 3 Test, ESMF_LocalArrayUTest.F90, line 367
+ array 1b create returned
+LocalArrayPrint: Array at address 0xa0edac000:
+(-5) =  0
+(-4) =  0
+  PASS  Validate an ArraySpec, ESMF_LocalArrayUTest.F90, line 375
+(-3) =  0
+            rank = 1, typekind = 3, base_addr = 0xa0f124000
+            dim[0] = 516  
+  PASS  Validate an ArraySpec, ESMF_LocalArrayUTest.F90, line 375
+  PASS  Creating a Local Array with Integer 1D Data Test, ESMF_LocalArrayUTest.F90, line 382
+(-2) =  0
+  Integer, *4, Dim 1, Data values:
+( 5) =  55
+  PASS  Creating a Local Array with Integer 1D Data Test, ESMF_LocalArrayUTest.F90, line 382
+ array 1b create returned
+(-1) =  0
+( 6) =  66
+LocalArrayPrint: Array at address 0x72f1b4000:
+( 0) =  0
+( 1) =  0
+            rank = 1, typekind = 3, base_addr = 0x72f0c9400
+ array 1b create returned
+( 7) =  77
+( 8) =  88
+            dim[0] = 516  
+LocalArrayPrint: Array at address 0xa851a8000:
+( 2) =  0
+( 9) =  99
+            rank = 1, typekind = 3, base_addr = 0xa84d6d400
+  Integer, *4, Dim 1, Data values:
+( 3) =  0
+(10) =  110
+( 5) =  55
+            dim[0] = 516  
+( 4) =  0
+(11) =  121
+(12) =  132
+  Integer, *4, Dim 1, Data values:
+( 5) =  55
+( 6) =  66
+( 7) =  77
+  PASS  Printing LocalArray Copy after original LocalArray destroy, ESMF_LocalArrayUTest.F90, line 335
+( 8) =  88
+( 9) =  99
+(10) =  110
+( 6) =  66
+( 7) =  77
+( 8) =  88
+(13) =  143
+(14) =  154
+  skipping to end ...
+(11) =  121
+( 9) =  99
+(511) =  5621
+  PASS  Local Array Copy Destroy Test, ESMF_LocalArrayUTest.F90, line 342
+(10) =  110
+(11) =  121
+(12) =  132
+(13) =  143
+(512) =  5632
+(513) =  5643
+(12) =  132
+(13) =  143
+(14) =  154
+  skipping to end ...
+(514) =  5654
+(515) =  5665
+(516) =  5676
+(14) =  154
+(511) =  5621
+  skipping to end ...
+(512) =  5632
+(517) =  5687
+(518) =  5698
+(511) =  5621
+(513) =  5643
+(514) =  5654
+(512) =  5632
+(519) =  5709
+(520) =  5720
+  PASS  Creating a LocalArray from unassociated Fortran pointer with docpy argument, ESMF_LocalArrayUTest.F90, line 350
+(513) =  5643
+(514) =  5654
+(515) =  5665
+(516) =  5676
+  PASS  Printing a Local Array with Integer 1D Data Test, ESMF_LocalArrayUTest.F90, line 390
+(515) =  5665
+(516) =  5676
+(517) =  5687
+(517) =  5687
+(518) =  5698
+(519) =  5709
+(520) =  5720
+ array 1b print returned
+(518) =  5698
+  PASS  Getting Local Array with Integer 1D Data Test, ESMF_LocalArrayUTest.F90, line 398
+  PASS  Printing a Local Array with Integer 1D Data Test, ESMF_LocalArrayUTest.F90, line 390
+(519) =  5709
+(520) =  5720
+ array 1b get returned
+  PASS  Validate a non-set ArraySpec, ESMF_LocalArrayUTest.F90, line 359
+  PASS  Printing a Local Array with Integer 1D Data Test, ESMF_LocalArrayUTest.F90, line 390
+ real lb, ub =            5         520   lib return lb, ub =            5         520
+  PASS  Getting lower and upper index bounds, ESMF_LocalArrayUTest.F90, line 410
+ array 1b print returned
+  PASS  Getting Local Array with Integer 1D Data Test, ESMF_LocalArrayUTest.F90, line 398
+ array 1b print returned
+  PASS  Getting Local Array with Integer 1D Data Test, ESMF_LocalArrayUTest.F90, line 398
+ array 1b getbounds returned
+  PASS  Initializing an Array Spec of rank 3 Test, ESMF_LocalArrayUTest.F90, line 367
+ array 1b get returned
+  PASS  Compare Local Array Integer 1D Data Test, ESMF_LocalArrayUTest.F90, line 425
+ array 1b get returned
+ real lb, ub =            5         520   lib return lb, ub =            5         520
+ real lb, ub =            5         520   lib return lb, ub =            5         520
+  PASS  Validate an ArraySpec, ESMF_LocalArrayUTest.F90, line 375
+  PASS  Getting lower and upper index bounds, ESMF_LocalArrayUTest.F90, line 410
+ array 1b get returned
+ first 10 intptr2 data =           55          66          77          88          99         110         121         132         143         154         165
+  PASS  Getting lower and upper index bounds, ESMF_LocalArrayUTest.F90, line 410
+  PASS  Local Array Destroy Test, ESMF_LocalArrayUTest.F90, line 434
+ array 1b getbounds returned
+ array 1b getbounds returned
+  PASS  Creating a Local Array with Integer 1D Data Test, ESMF_LocalArrayUTest.F90, line 382
+ array 1b destroy returned
+  PASS  Compare Local Array Integer 1D Data Test, ESMF_LocalArrayUTest.F90, line 425
+  PASS  Compare Local Array Integer 1D Data Test, ESMF_LocalArrayUTest.F90, line 425
+  PASS  Creating Local Array Based on existing pointer Test, ESMF_LocalArrayUTest.F90, line 455
+ array 1b create returned
+LocalArrayPrint: Array at address 0x105dd2370:
+ array 1b get returned
+ array 1b get returned
+ first 10 intptr2 data =           55          66          77          88          99         110         121         132         143         154         165
+ first 10 intptr2 data =           55          66          77          88          99         110         121         132         143         154         165
+ array 1c create returned
+            rank = 1, typekind = 3, base_addr = 0xa1119c000
+            dim[0] = 516  
+  PASS  Local Array Destroy Test, ESMF_LocalArrayUTest.F90, line 434
+  PASS  Local Array Destroy Test, ESMF_LocalArrayUTest.F90, line 434
+LocalArrayPrint: Array at address 0xa0edac000:
+            rank = 1, typekind = 3, base_addr = 0xa0edb0000
+  Integer, *4, Dim 1, Data values:
+ array 1b destroy returned
+            dim[0] = 835  
+  Integer, *4, Dim 1, Data values:
+ array 1b destroy returned
+( 5) =  55
+( 6) =  66
+  PASS  Creating Local Array Based on existing pointer Test, ESMF_LocalArrayUTest.F90, line 455
+  PASS  Creating Local Array Based on existing pointer Test, ESMF_LocalArrayUTest.F90, line 455
+( 1) =  1
+( 2) =  2
+( 7) =  77
+( 8) =  88
+( 3) =  3
+( 4) =  4
+ array 1c create returned
+LocalArrayPrint: Array at address 0xa851a8000:
+            rank = 1, typekind = 3, base_addr = 0x106365350
+ array 1c create returned
+LocalArrayPrint: Array at address 0x72f1b4000:
+            rank = 1, typekind = 3, base_addr = 0x72f1b8000
+( 9) =  99
+(10) =  110
+( 5) =  5
+( 6) =  6
+( 7) =  7
+            dim[0] = 835  
+  Integer, *4, Dim 1, Data values:
+            dim[0] = 835  
+  Integer, *4, Dim 1, Data values:
+(11) =  121
+(12) =  132
+( 8) =  8
+( 1) =  1
+( 1) =  1
+(13) =  143
+( 2) =  2
+( 3) =  3
+( 9) =  9
+(10) =  10
+  skipping to end ...
+(14) =  154
+  skipping to end ...
+( 2) =  2
+( 3) =  3
+( 4) =  4
+(511) =  5621
+(512) =  5632
+(826) =  826
+( 4) =  4
+( 5) =  5
+( 5) =  5
+( 6) =  6
+(827) =  827
+(513) =  5643
+( 6) =  6
+( 7) =  7
+(828) =  828
+(829) =  829
+( 7) =  7
+( 8) =  8
+(514) =  5654
+( 9) =  9
+(830) =  830
+( 8) =  8
+(515) =  5665
+( 9) =  9
+(10) =  10
+(831) =  831
+(516) =  5676
+(10) =  10
+  skipping to end ...
+  skipping to end ...
+(826) =  826
+(832) =  832
+(833) =  833
+(517) =  5687
+(518) =  5698
+(826) =  826
+(827) =  827
+(834) =  834
+(519) =  5709
+(827) =  827
+(828) =  828
+(835) =  835
+ array 1c print returned
+(828) =  828
+(829) =  829
+(520) =  5720
+  PASS  Printing a Local Array with Integer 1D Data Test, ESMF_LocalArrayUTest.F90, line 390
+(829) =  829
+(830) =  830
+  PASS  Getting Local Array Data Test, ESMF_LocalArrayUTest.F90, line 466
+(831) =  831
+(830) =  830
+(831) =  831
+(832) =  832
+ array 1b print returned
+  PASS  Compare Local Array Data Integer 1D Test, ESMF_LocalArrayUTest.F90, line 479
+  PASS  Getting Local Array with Integer 1D Data Test, ESMF_LocalArrayUTest.F90, line 398
+(832) =  832
+(833) =  833
+(833) =  833
+(834) =  834
+  PASS  Local Array Destroy Test, ESMF_LocalArrayUTest.F90, line 486
+(834) =  834
+(835) =  835
+ array 1c print returned
+(835) =  835
+ array 1c print returned
+ array 1b get returned
+ array 1c destroy returned
+  PASS  Getting Local Array Data Test, ESMF_LocalArrayUTest.F90, line 466
+  PASS  Getting Local Array Data Test, ESMF_LocalArrayUTest.F90, line 466
+ real lb, ub =            5         520   lib return lb, ub =            5         520
+  PASS  Local Array Destroy a destroyed Array Test, ESMF_LocalArrayUTest.F90, line 494
+  PASS  Getting lower and upper index bounds, ESMF_LocalArrayUTest.F90, line 410
+ array 1c re-destroy returned
+  PASS  Compare Local Array Data Integer 1D Test, ESMF_LocalArrayUTest.F90, line 479
+  PASS  Compare Local Array Data Integer 1D Test, ESMF_LocalArrayUTest.F90, line 479
+  PASS  Creating Local Array Based on allocated pointer Test, ESMF_LocalArrayUTest.F90, line 515
+ array 1b getbounds returned
+ array 1d create returned
+LocalArrayPrint: Array at address 0xa0edac000:
+  PASS  Local Array Destroy Test, ESMF_LocalArrayUTest.F90, line 486
+  PASS  Local Array Destroy Test, ESMF_LocalArrayUTest.F90, line 486
+  PASS  Compare Local Array Integer 1D Data Test, ESMF_LocalArrayUTest.F90, line 425
+            rank = 1, typekind = 3, base_addr = 0xa0f130000
+            dim[0] = 1022  
+ array 1c destroy returned
+  Integer, *4, Dim 1, Data values:
+( 1) =  1
+( 2) =  2
+ array 1c destroy returned
+ array 1b get returned
+( 3) =  3
+( 4) =  4
+ first 10 intptr2 data =           55          66          77          88          99         110         121         132         143         154         165
+  PASS  Local Array Destroy a destroyed Array Test, ESMF_LocalArrayUTest.F90, line 494
+  PASS  Local Array Destroy a destroyed Array Test, ESMF_LocalArrayUTest.F90, line 494
+  PASS  Local Array Destroy Test, ESMF_LocalArrayUTest.F90, line 434
+( 5) =  5
+( 6) =  6
+( 7) =  7
+ array 1c re-destroy returned
+  PASS  Creating Local Array Based on allocated pointer Test, ESMF_LocalArrayUTest.F90, line 515
+ array 1c re-destroy returned
+  PASS  Creating Local Array Based on allocated pointer Test, ESMF_LocalArrayUTest.F90, line 515
+( 8) =  8
+ array 1b destroy returned
+( 9) =  9
+(10) =  10
+  PASS  Creating Local Array Based on existing pointer Test, ESMF_LocalArrayUTest.F90, line 455
+  skipping to end ...
+ array 1d create returned
+ array 1d create returned
+LocalArrayPrint: Array at address 0xa851a8000:
+            rank = 1, typekind = 3, base_addr = 0xa84c61000
+LocalArrayPrint: Array at address 0x72f1b4000:
+            rank = 1, typekind = 3, base_addr = 0x72f009000
+(1013) =  1013
+(1014) =  1014
+ array 1c create returned
+(1015) =  1015
+            dim[0] = 1022  
+            dim[0] = 1022  
+LocalArrayPrint: Array at address 0xa10424000:
+            rank = 1, typekind = 3, base_addr = 0x105dd2370
+            dim[0] = 835  
+  Integer, *4, Dim 1, Data values:
+( 1) =  1
+( 2) =  2
+( 3) =  3
+( 4) =  4
+( 5) =  5
+  Integer, *4, Dim 1, Data values:
+( 1) =  1
+( 2) =  2
+( 3) =  3
+( 4) =  4
+( 5) =  5
+( 6) =  6
+( 7) =  7
+( 8) =  8
+( 9) =  9
+(10) =  10
+  Integer, *4, Dim 1, Data values:
+( 1) =  1
+( 2) =  2
+( 3) =  3
+( 4) =  4
+( 5) =  5
+( 6) =  6
+( 7) =  7
+( 8) =  8
+( 9) =  9
+(10) =  10
+  skipping to end ...
+(1016) =  1016
+(1017) =  1017
+(1018) =  1018
+(1019) =  1019
+(1020) =  1020
+(1021) =  1021
+(1022) =  1022
+ array 1d print returned
+  PASS  Getting Local Array with Integer 1D Data Test, ESMF_LocalArrayUTest.F90, line 526
+  PASS  Compare Local Array Data Integer 1D Test, ESMF_LocalArrayUTest.F90, line 540
+( 6) =  6
+( 7) =  7
+(1013) =  1013
+  skipping to end ...
+( 8) =  8
+( 9) =  9
+(1013) =  1013
+(1014) =  1014
+(1014) =  1014
+(1015) =  1015
+ array 1d destroy returned
+(10) =  10
+(1015) =  1015
+(1016) =  1016
+ partial print of realptr data =    303.10000610351562        304.10000610351562        305.10000610351562        306.10000610351562        353.10000610351562        354.10000610351562        355.10000610351562        356.10000610351562        403.10000610351562        404.10000610351562        405.10000610351562        406.10000610351562     
+  skipping to end ...
+(1017) =  1017
+(1018) =  1018
+ Creating array2
+(1016) =  1016
+(1017) =  1017
+(1018) =  1018
+(1019) =  1019
+(826) =  826
+(1020) =  1020
+(1019) =  1019
+(1021) =  1021
+(1020) =  1020
+(827) =  827
+  PASS  Creating Local Array with 2D Real Data Test, ESMF_LocalArrayUTest.F90, line 569
+(828) =  828
+(1021) =  1021
+(1022) =  1022
+(829) =  829
+(1022) =  1022
+ array 1d print returned
+ array 2a create returned
+(830) =  830
+LocalArrayPrint: Array at address 0xa0edac000:
+ array 1d print returned
+  PASS  Getting Local Array with Integer 1D Data Test, ESMF_LocalArrayUTest.F90, line 526
+(831) =  831
+            rank = 2, typekind = 6, base_addr = 0xa0f134000
+  PASS  Getting Local Array with Integer 1D Data Test, ESMF_LocalArrayUTest.F90, line 526
+(832) =  832
+            dim[0] = 51  dim[1] = 31  
+  PASS  Compare Local Array Data Integer 1D Test, ESMF_LocalArrayUTest.F90, line 540
+(833) =  833
+  Real, *8, Dim 2, Data values:
+  PASS  Compare Local Array Data Integer 1D Test, ESMF_LocalArrayUTest.F90, line 540
+(834) =  834
+( 3, 7) =  303.1
+ array 1d destroy returned
+(835) =  835
+( 4, 7) =  304.1
+ array 1d destroy returned
+( 5, 7) =  305.1
+ array 1c print returned
+ partial print of realptr data =    303.10000610351562        304.10000610351562        305.10000610351562        306.10000610351562        353.10000610351562        354.10000610351562        355.10000610351562        356.10000610351562        403.10000610351562        404.10000610351562        405.10000610351562        406.10000610351562     
+  PASS  Getting Local Array Data Test, ESMF_LocalArrayUTest.F90, line 466
+ partial print of realptr data =    303.10000610351562        304.10000610351562        305.10000610351562        306.10000610351562        353.10000610351562        354.10000610351562        355.10000610351562        356.10000610351562        403.10000610351562        404.10000610351562        405.10000610351562        406.10000610351562     
+ Creating array2
+( 6, 7) =  306.1
+( 7, 7) =  307.1
+ Creating array2
+  PASS  Creating Local Array with 2D Real Data Test, ESMF_LocalArrayUTest.F90, line 569
+( 8, 7) =  308.1
+( 9, 7) =  309.1
+  PASS  Creating Local Array with 2D Real Data Test, ESMF_LocalArrayUTest.F90, line 569
+(10, 7) =  310.1
+ array 2a create returned
+(11, 7) =  311.1
+(12, 7) =  312.1
+LocalArrayPrint: Array at address 0x72f1b4000:
+            rank = 2, typekind = 6, base_addr = 0x72f1bc000
+ array 2a create returned
+LocalArrayPrint: Array at address 0xa851a8000:
+  PASS  Compare Local Array Data Integer 1D Test, ESMF_LocalArrayUTest.F90, line 479
+            rank = 2, typekind = 6, base_addr = 0xa851ac000
+  skipping to end ...
+            dim[0] = 51  dim[1] = 31  
+  PASS  Local Array Destroy Test, ESMF_LocalArrayUTest.F90, line 486
+(44,37) =  1844.1
+(45,37) =  1845.1
+            dim[0] = 51  dim[1] = 31  
+  Real, *8, Dim 2, Data values:
+  Real, *8, Dim 2, Data values:
+( 3, 7) =  303.1
+( 4, 7) =  304.1
+( 3, 7) =  303.1
+(46,37) =  1846.1
+(47,37) =  1847.1
+( 5, 7) =  305.1
+( 4, 7) =  304.1
+(48,37) =  1848.1
+ array 1c destroy returned
+( 6, 7) =  306.1
+( 5, 7) =  305.1
+(49,37) =  1849.1
+( 7, 7) =  307.1
+( 8, 7) =  308.1
+( 6, 7) =  306.1
+( 7, 7) =  307.1
+(50,37) =  1850.1
+(51,37) =  1851.1
+  PASS  Local Array Destroy a destroyed Array Test, ESMF_LocalArrayUTest.F90, line 494
+(52,37) =  1852.1
+( 8, 7) =  308.1
+( 9, 7) =  309.1
+( 9, 7) =  309.1
+(10, 7) =  310.1
+(53,37) =  1853.1
+ array 1c re-destroy returned
+(11, 7) =  311.1
+(10, 7) =  310.1
+ array 2a print returned
+(12, 7) =  312.1
+(11, 7) =  311.1
+  PASS  Creating Local Array Based on allocated pointer Test, ESMF_LocalArrayUTest.F90, line 515
+  skipping to end ...
+(44,37) =  1844.1
+(12, 7) =  312.1
+  skipping to end ...
+ realptr data changed after nocopy set, now =    306.00000000000000        308.00000000000000        310.00000000000000        312.00000000000000        356.00000000000000        358.00000000000000        360.00000000000000        362.00000000000000        406.00000000000000        408.00000000000000        410.00000000000000        412.00000000000000     
+(44,37) =  1844.1
+(45,37) =  1845.1
+ array 1d create returned
+(45,37) =  1845.1
+ array 2a get returned
+LocalArrayPrint: Array at address 0xa10424000:
+            rank = 1, typekind = 3, base_addr = 0x105dd2370
+(46,37) =  1846.1
+(46,37) =  1846.1
+(47,37) =  1847.1
+ bounds:            3           7          53          37
+ partial print of realptr2 data =    306.00000000000000        308.00000000000000        310.00000000000000        312.00000000000000        314.00000000000000        356.00000000000000        358.00000000000000        360.00000000000000        362.00000000000000        364.00000000000000        406.00000000000000        408.00000000000000        410.00000000000000        412.00000000000000        414.00000000000000     
+(47,37) =  1847.1
+            dim[0] = 1022  
+(48,37) =  1848.1
+(48,37) =  1848.1
+  Integer, *4, Dim 1, Data values:
+( 1) =  1
+  PASS  Compare Local Array 2D Real Data Test, ESMF_LocalArrayUTest.F90, line 604
+(49,37) =  1849.1
+(49,37) =  1849.1
+(50,37) =  1850.1
+(50,37) =  1850.1
+( 2) =  2
+(51,37) =  1851.1
+(52,37) =  1852.1
+(51,37) =  1851.1
+(52,37) =  1852.1
+ array 2a destroy returned
+( 3) =  3
+( 4) =  4
+(53,37) =  1853.1
+(53,37) =  1853.1
+( 5) =  5
+  PASS  Creating Local Array with 2D Real Data based on an existing F90 pointer Test, ESMF_LocalArrayUTest.F90, line 629
+ array 2a print returned
+( 6) =  6
+ array 2a print returned
+( 7) =  7
+ realptr data changed after nocopy set, now =    306.00000000000000        308.00000000000000        310.00000000000000        312.00000000000000        356.00000000000000        358.00000000000000        360.00000000000000        362.00000000000000        406.00000000000000        408.00000000000000        410.00000000000000        412.00000000000000     
+ array 2b create returned
+ realptr data changed after nocopy set, now =    306.00000000000000        308.00000000000000        310.00000000000000        312.00000000000000        356.00000000000000        358.00000000000000        360.00000000000000        362.00000000000000        406.00000000000000        408.00000000000000        410.00000000000000        412.00000000000000     
+( 8) =  8
+ array 2a get returned
+ array 2b get returned
+ array 2a get returned
+( 9) =  9
+(10) =  10
+ bounds:            3           7          53          37
+ partial print of realptr2 data =    306.00000000000000        308.00000000000000        310.00000000000000        312.00000000000000        314.00000000000000        356.00000000000000        358.00000000000000        360.00000000000000        362.00000000000000        364.00000000000000        406.00000000000000        408.00000000000000        410.00000000000000        412.00000000000000        414.00000000000000     
+ bounds:            3           7          53          37
+ partial print of realptr2 data =    306.00000000000000        308.00000000000000        310.00000000000000        312.00000000000000        314.00000000000000        356.00000000000000        358.00000000000000        360.00000000000000        362.00000000000000        364.00000000000000        406.00000000000000        408.00000000000000        410.00000000000000        412.00000000000000        414.00000000000000     
+ partial print of realptr2 data =    1.1000000238418579        2.0999999046325684        3.0999999046325684        16.100000381469727        17.100000381469727        18.100000381469727        31.100000381469727        32.099998474121094        33.099998474121094     
+  PASS  Compare Local Array 2D Real Data Test, ESMF_LocalArrayUTest.F90, line 652
+  skipping to end ...
+(1013) =  1013
+  PASS  Compare Local Array 2D Real Data Test, ESMF_LocalArrayUTest.F90, line 604
+  PASS  Compare Local Array 2D Real Data Test, ESMF_LocalArrayUTest.F90, line 604
+LocalArrayPrint: Array at address 0xa0edac000:
+(1014) =  1014
+            rank = 2, typekind = 6, base_addr = 0xa0ec3f100
+(1015) =  1015
+            dim[0] = 15  dim[1] = 13  
+ array 2a destroy returned
+ array 2a destroy returned
+(1016) =  1016
+  Real, *8, Dim 2, Data values:
+(1017) =  1017
+  PASS  Creating Local Array with 2D Real Data based on an existing F90 pointer Test, ESMF_LocalArrayUTest.F90, line 629
+  PASS  Creating Local Array with 2D Real Data based on an existing F90 pointer Test, ESMF_LocalArrayUTest.F90, line 629
+( 1, 1) =  1.1
+( 2, 1) =  2.1
+(1018) =  1018
+(1019) =  1019
+( 3, 1) =  3.1
+(1020) =  1020
+(1021) =  1021
+ array 2b create returned
+( 4, 1) =  4.1
+ array 2b create returned
+ array 2b get returned
+ array 2b get returned
+( 5, 1) =  5.1
+( 6, 1) =  6.1
+(1022) =  1022
+ array 1d print returned
+ partial print of realptr2 data =    1.1000000238418579        2.0999999046325684        3.0999999046325684        16.100000381469727        17.100000381469727        18.100000381469727        31.100000381469727        32.099998474121094        33.099998474121094     
+ partial print of realptr2 data =    1.1000000238418579        2.0999999046325684        3.0999999046325684        16.100000381469727        17.100000381469727        18.100000381469727        31.100000381469727        32.099998474121094        33.099998474121094     
+( 7, 1) =  7.1
+  PASS  Getting Local Array with Integer 1D Data Test, ESMF_LocalArrayUTest.F90, line 526
+( 8, 1) =  8.1
+  PASS  Compare Local Array 2D Real Data Test, ESMF_LocalArrayUTest.F90, line 652
+  PASS  Compare Local Array 2D Real Data Test, ESMF_LocalArrayUTest.F90, line 652
+( 9, 1) =  9.1
+(10, 1) =  10.1
+  skipping to end ...
+  PASS  Compare Local Array Data Integer 1D Test, ESMF_LocalArrayUTest.F90, line 540
+( 6,13) =  186.1
+LocalArrayPrint: Array at address 0xa851a8000:
+LocalArrayPrint: Array at address 0x72f1b4000:
+( 7,13) =  187.1
+( 8,13) =  188.1
+            rank = 2, typekind = 6, base_addr = 0xa84c3ea00
+            rank = 2, typekind = 6, base_addr = 0x105afa6b0
+            dim[0] = 15  dim[1] = 13  
+( 9,13) =  189.1
+            dim[0] = 15  dim[1] = 13  
+ array 1d destroy returned
+(10,13) =  190.1
+(11,13) =  191.1
+  Real, *8, Dim 2, Data values:
+( 1, 1) =  1.1
+  Real, *8, Dim 2, Data values:
+( 1, 1) =  1.1
+(12,13) =  192.1
+( 2, 1) =  2.1
+( 2, 1) =  2.1
+ partial print of realptr data =    303.10000610351562        304.10000610351562        305.10000610351562        306.10000610351562        353.10000610351562        354.10000610351562        355.10000610351562        356.10000610351562        403.10000610351562        404.10000610351562        405.10000610351562        406.10000610351562     
+ Creating array2
+(13,13) =  193.1
+( 3, 1) =  3.1
+( 3, 1) =  3.1
+  PASS  Creating Local Array with 2D Real Data Test, ESMF_LocalArrayUTest.F90, line 569
+( 4, 1) =  4.1
+( 5, 1) =  5.1
+(14,13) =  194.1
+(15,13) =  195.1
+ array 2b print returned
+( 4, 1) =  4.1
+( 5, 1) =  5.1
+( 6, 1) =  6.1
+( 6, 1) =  6.1
+ array 2b destroy returned
+ array 2a create returned
+( 7, 1) =  7.1
+( 8, 1) =  8.1
+LocalArrayPrint: Array at address 0xa10424000:
+            rank = 2, typekind = 6, base_addr = 0xa11424000
+( 7, 1) =  7.1
+( 8, 1) =  8.1
+( 9, 1) =  9.1
+(10, 1) =  10.1
+            dim[0] = 51  dim[1] = 31  
+( 9, 1) =  9.1
+  Real, *8, Dim 2, Data values:
+( 3, 7) =  303.1
+  skipping to end ...
+(10, 1) =  10.1
+  skipping to end ...
+( 6,13) =  186.1
+( 4, 7) =  304.1
+( 5, 7) =  305.1
+( 7,13) =  187.1
+( 6,13) =  186.1
+( 8,13) =  188.1
+( 7,13) =  187.1
+( 6, 7) =  306.1
+( 8,13) =  188.1
+( 9,13) =  189.1
+( 9,13) =  189.1
+(10,13) =  190.1
+( 7, 7) =  307.1
+( 8, 7) =  308.1
+(10,13) =  190.1
+(11,13) =  191.1
+(11,13) =  191.1
+(12,13) =  192.1
+( 9, 7) =  309.1
+(10, 7) =  310.1
+(13,13) =  193.1
+(14,13) =  194.1
+(12,13) =  192.1
+(13,13) =  193.1
+(11, 7) =  311.1
+(12, 7) =  312.1
+(14,13) =  194.1
+(15,13) =  195.1
+(15,13) =  195.1
+ array 2b print returned
+  skipping to end ...
+(44,37) =  1844.1
+ array 2b destroy returned
+ array 2b print returned
+ array 2b destroy returned
+(45,37) =  1845.1
+(46,37) =  1846.1
+(47,37) =  1847.1
+(48,37) =  1848.1
+(49,37) =  1849.1
+(50,37) =  1850.1
+(51,37) =  1851.1
+(52,37) =  1852.1
+(53,37) =  1853.1
+ array 2a print returned
+ realptr data changed after nocopy set, now =    306.00000000000000        308.00000000000000        310.00000000000000        312.00000000000000        356.00000000000000        358.00000000000000        360.00000000000000        362.00000000000000        406.00000000000000        408.00000000000000        410.00000000000000        412.00000000000000     
+ array 2a get returned
+ bounds:            3           7          53          37
+ partial print of realptr2 data =    306.00000000000000        308.00000000000000        310.00000000000000        312.00000000000000        314.00000000000000        356.00000000000000        358.00000000000000        360.00000000000000        362.00000000000000        364.00000000000000        406.00000000000000        408.00000000000000        410.00000000000000        412.00000000000000        414.00000000000000     
+  PASS  Creating Local Array with 2D Real Data based on an existing F90 pointer Test, ESMF_LocalArrayUTest.F90, line 681
+  PASS  Compare Local Array 2D Real Data Test, ESMF_LocalArrayUTest.F90, line 604
+ array 2c create returned
+ array 2a destroy returned
+LocalArrayPrint: Array at address 0xa0edac000:
+            rank = 2, typekind = 6, base_addr = 0xa0eaec000
+            dim[0] = 4015  dim[1] = 13  
+  Real, *8, Dim 2, Data values:
+  PASS  Creating Local Array with 2D Real Data based on an existing F90 pointer Test, ESMF_LocalArrayUTest.F90, line 629
+( 1, 1) =  1.1
+ array 2b create returned
+( 2, 1) =  2.1
+ array 2b get returned
+( 3, 1) =  3.1
+( 4, 1) =  4.1
+ partial print of realptr2 data =    1.1000000238418579        2.0999999046325684        3.0999999046325684        16.100000381469727        17.100000381469727        18.100000381469727        31.100000381469727        32.099998474121094        33.099998474121094     
+( 5, 1) =  5.1
+( 6, 1) =  6.1
+  PASS  Compare Local Array 2D Real Data Test, ESMF_LocalArrayUTest.F90, line 652
+( 7, 1) =  7.1
+LocalArrayPrint: Array at address 0xa10424000:
+( 8, 1) =  8.1
+( 9, 1) =  9.1
+            rank = 2, typekind = 6, base_addr = 0x105dd2370
+            dim[0] = 15  dim[1] = 13  
+(10, 1) =  10.1
+  Real, *8, Dim 2, Data values:
+  skipping to end ...
+( 1, 1) =  1.1
+(4006,13) =  52186.1
+( 2, 1) =  2.1
+(4007,13) =  52187.1
+( 3, 1) =  3.1
+(4008,13) =  52188.1
+(4009,13) =  52189.1
+  PASS  Creating Local Array with 2D Real Data based on an existing F90 pointer Test, ESMF_LocalArrayUTest.F90, line 681
+  PASS  Creating Local Array with 2D Real Data based on an existing F90 pointer Test, ESMF_LocalArrayUTest.F90, line 681
+( 4, 1) =  4.1
+(4010,13) =  52190.1
+ array 2c create returned
+( 5, 1) =  5.1
+(4011,13) =  52191.1
+ array 2c create returned
+LocalArrayPrint: Array at address 0xa851a8000:
+( 6, 1) =  6.1
+LocalArrayPrint: Array at address 0x72f1b4000:
+(4012,13) =  52192.1
+            rank = 2, typekind = 6, base_addr = 0xa84aec000
+( 7, 1) =  7.1
+( 8, 1) =  8.1
+(4013,13) =  52193.1
+            dim[0] = 4015  dim[1] = 13  
+            rank = 2, typekind = 6, base_addr = 0x72eaec000
+            dim[0] = 4015  dim[1] = 13  
+(4014,13) =  52194.1
+  Real, *8, Dim 2, Data values:
+( 9, 1) =  9.1
+(10, 1) =  10.1
+  Real, *8, Dim 2, Data values:
+(4015,13) =  52195.1
+ array 2c print returned
+( 1, 1) =  1.1
+( 2, 1) =  2.1
+( 1, 1) =  1.1
+  skipping to end ...
+( 6,13) =  186.1
+( 2, 1) =  2.1
+( 3, 1) =  3.1
+( 3, 1) =  3.1
+( 4, 1) =  4.1
+( 7,13) =  187.1
+( 5, 1) =  5.1
+( 4, 1) =  4.1
+( 8,13) =  188.1
+( 6, 1) =  6.1
+( 5, 1) =  5.1
+( 9,13) =  189.1
+(10,13) =  190.1
+( 6, 1) =  6.1
+( 7, 1) =  7.1
+( 7, 1) =  7.1
+( 8, 1) =  8.1
+(11,13) =  191.1
+(12,13) =  192.1
+( 9, 1) =  9.1
+( 8, 1) =  8.1
+( 9, 1) =  9.1
+(10, 1) =  10.1
+(13,13) =  193.1
+(10, 1) =  10.1
+  skipping to end ...
+(14,13) =  194.1
+  skipping to end ...
+(4006,13) =  52186.1
+(15,13) =  195.1
+(4007,13) =  52187.1
+(4006,13) =  52186.1
+ array 2b print returned
+(4008,13) =  52188.1
+(4009,13) =  52189.1
+(4007,13) =  52187.1
+ array 2b destroy returned
+(4008,13) =  52188.1
+ realptr data changed after datacopyflag set, now =    2.0000000000000000        4.0000000000000000        6.0000000000000000        4017.0000000000000        4019.0000000000000        4021.0000000000000        8032.0000000000000        8034.0000000000000        8036.0000000000000     
+ array 2c get returned
+(4010,13) =  52190.1
+(4011,13) =  52191.1
+(4012,13) =  52192.1
+(4009,13) =  52189.1
+(4010,13) =  52190.1
+ realptr2 data =    1.1000000238418579        2.0999999046325684        3.0999999046325684        4016.1000976562500        4017.1000976562500        4018.1000976562500        8031.1000976562500        8032.1000976562500        8033.1000976562500     
+ isESMFAllocated =  T
+(4013,13) =  52193.1
+(4011,13) =  52191.1
+  PASS  Testing LocalArray is allocated internally or not for docpy ESMF_DATACOPY_VALUE, ESMF_LocalArrayUTest.F90, line 704
+(4014,13) =  52194.1
+(4012,13) =  52192.1
+(4015,13) =  52195.1
+(4013,13) =  52193.1
+ array 2c print returned
+(4014,13) =  52194.1
+(4015,13) =  52195.1
+ array 2c print returned
+  PASS  Getting Local Array 2D Real Data Test, ESMF_LocalArrayUTest.F90, line 711
+ array 2c get returned
+ realptr2 data =    1.1000000238418579        2.0999999046325684        3.0999999046325684        4016.1000976562500        4017.1000976562500        4018.1000976562500        8031.1000976562500        8032.1000976562500        8033.1000976562500     
+  PASS  Compare Local Array 2D Real Data Test, ESMF_LocalArrayUTest.F90, line 729
+ array 2c destroy returned
+  PASS  Creating a Local Array 3D DATACOPY_VALUE Real Data Test, ESMF_LocalArrayUTest.F90, line 757
+ array 4a create returned
+  PASS  Getting Local Array 3D Real Data with wrong dimension array Test, ESMF_LocalArrayUTest.F90, line 766
+ realptr data changed after datacopyflag set, now =    2.0000000000000000        4.0000000000000000        6.0000000000000000        4017.0000000000000        4019.0000000000000        4021.0000000000000        8032.0000000000000        8034.0000000000000        8036.0000000000000     
+ array 2c get returned
+ realptr data changed after datacopyflag set, now =    2.0000000000000000        4.0000000000000000        6.0000000000000000        4017.0000000000000        4019.0000000000000        4021.0000000000000        8032.0000000000000        8034.0000000000000        8036.0000000000000     
+ realptr2 data =    1.1000000238418579        2.0999999046325684        3.0999999046325684        4016.1000976562500        4017.1000976562500        4018.1000976562500        8031.1000976562500        8032.1000976562500        8033.1000976562500     
+ isESMFAllocated =  T
+  PASS  Testing LocalArray is allocated internally or not for docpy ESMF_DATACOPY_VALUE, ESMF_LocalArrayUTest.F90, line 704
+ array 2c get returned
+ realptr2 data =    1.1000000238418579        2.0999999046325684        3.0999999046325684        4016.1000976562500        4017.1000976562500        4018.1000976562500        8031.1000976562500        8032.1000976562500        8033.1000976562500     
+ isESMFAllocated =  T
+  PASS  Testing LocalArray is allocated internally or not for docpy ESMF_DATACOPY_VALUE, ESMF_LocalArrayUTest.F90, line 704
+  PASS  Getting Local Array 3D Real Data without allocating array size Test, ESMF_LocalArrayUTest.F90, line 776
+  PASS  Creating Local Array with 2D Real Data based on an existing F90 pointer Test, ESMF_LocalArrayUTest.F90, line 681
+  PASS  Getting Local Array 2D Real Data Test, ESMF_LocalArrayUTest.F90, line 711
+  PASS  Getting Local Array 2D Real Data Test, ESMF_LocalArrayUTest.F90, line 711
+ array 4a get returned
+ array 2c create returned
+ array 2c get returned
+LocalArrayPrint: Array at address 0xa10424000:
+            rank = 2, typekind = 6, base_addr = 0xa1007c000
+  PASS  Compare Local Array 3D Real Data without allocating array size Test, ESMF_LocalArrayUTest.F90, line 797
+ array 2c get returned
+ realptr2 data =    1.1000000238418579        2.0999999046325684        3.0999999046325684        4016.1000976562500        4017.1000976562500        4018.1000976562500        8031.1000976562500        8032.1000976562500        8033.1000976562500     
+ realptr2 data =    1.1000000238418579        2.0999999046325684        3.0999999046325684        4016.1000976562500        4017.1000976562500        4018.1000976562500        8031.1000976562500        8032.1000976562500        8033.1000976562500     
+            dim[0] = 4015  dim[1] = 13  
+  Real, *8, Dim 2, Data values:
+  PASS  Getting Local Array 3D Real Data Test, ESMF_LocalArrayUTest.F90, line 806
+( 1, 1) =  1.1
+  PASS  Compare Local Array 2D Real Data Test, ESMF_LocalArrayUTest.F90, line 729
+( 2, 1) =  2.1
+ array 4a get returned
+  PASS  Compare Local Array 2D Real Data Test, ESMF_LocalArrayUTest.F90, line 729
+( 3, 1) =  3.1
+ array 2c destroy returned
+( 4, 1) =  4.1
+  PASS  Compare Local Array 3D Real Data Test, ESMF_LocalArrayUTest.F90, line 827
+ array 2c destroy returned
+( 5, 1) =  5.1
+( 6, 1) =  6.1
+( 7, 1) =  7.1
+  PASS  Creating a Local Array 3D DATACOPY_VALUE Real Data Test, ESMF_LocalArrayUTest.F90, line 757
+ array 4a print returned
+  PASS  Creating a Local Array 3D DATACOPY_VALUE Real Data Test, ESMF_LocalArrayUTest.F90, line 757
+ array 4a destroy returned
+( 8, 1) =  8.1
+( 9, 1) =  9.1
+  PASS  Creating a Local Array 3D DATACOPY_REFERENCE Real Data Test, ESMF_LocalArrayUTest.F90, line 852
+ array 4a create returned
+(10, 1) =  10.1
+  skipping to end ...
+ array 4a create returned
+ array 4b create returned
+LocalArrayPrint: Array at address 0xa0edac000:
+(4006,13) =  52186.1
+  PASS  Getting Local Array 3D Real Data with wrong dimension array Test, ESMF_LocalArrayUTest.F90, line 766
+(4007,13) =  52187.1
+            rank = 3, typekind = 6, base_addr = 0xa0ea84000
+  PASS  Getting Local Array 3D Real Data with wrong dimension array Test, ESMF_LocalArrayUTest.F90, line 766
+(4008,13) =  52188.1
+            dim[0] = 33  dim[1] = 8  dim[2] = 160  
+(4009,13) =  52189.1
+(4010,13) =  52190.1
+  PASS  Getting Local Array 3D Real Data without allocating array size Test, ESMF_LocalArrayUTest.F90, line 776
+  Real, *8, Dim 3, Data values:
+  PASS  Getting Local Array 3D Real Data without allocating array size Test, ESMF_LocalArrayUTest.F90, line 776
+( 1, 1, 1) =  2
+( 2, 1, 1) =  4
+(4011,13) =  52191.1
+(4012,13) =  52192.1
+ array 4a get returned
+( 3, 1, 1) =  6
+ array 4a get returned
+(4013,13) =  52193.1
+( 4, 1, 1) =  8
+( 5, 1, 1) =  10
+  PASS  Compare Local Array 3D Real Data without allocating array size Test, ESMF_LocalArrayUTest.F90, line 797
+(4014,13) =  52194.1
+(4015,13) =  52195.1
+  PASS  Compare Local Array 3D Real Data without allocating array size Test, ESMF_LocalArrayUTest.F90, line 797
+( 6, 1, 1) =  12
+ array 2c print returned
+( 7, 1, 1) =  14
+  PASS  Getting Local Array 3D Real Data Test, ESMF_LocalArrayUTest.F90, line 806
+( 8, 1, 1) =  16
+( 9, 1, 1) =  18
+(10, 1, 1) =  20
+  PASS  Getting Local Array 3D Real Data Test, ESMF_LocalArrayUTest.F90, line 806
+ array 4a get returned
+  skipping to end ...
+(24, 8,160) =  44312
+(25, 8,160) =  44314
+ array 4a get returned
+  PASS  Compare Local Array 3D Real Data Test, ESMF_LocalArrayUTest.F90, line 827
+(26, 8,160) =  44316
+(27, 8,160) =  44318
+  PASS  Compare Local Array 3D Real Data Test, ESMF_LocalArrayUTest.F90, line 827
+ array 4a print returned
+(28, 8,160) =  44320
+ array 4a destroy returned
+  PASS  Creating a Local Array 3D DATACOPY_REFERENCE Real Data Test, ESMF_LocalArrayUTest.F90, line 852
+(29, 8,160) =  44322
+(30, 8,160) =  44324
+(31, 8,160) =  44326
+ array 4a print returned
+ array 4a destroy returned
+(32, 8,160) =  44328
+  PASS  Creating a Local Array 3D DATACOPY_REFERENCE Real Data Test, ESMF_LocalArrayUTest.F90, line 852
+(33, 8,160) =  44330
+ array 4b print returned
+ array 4b create returned
+LocalArrayPrint: Array at address 0xa851a8000:
+ array 4b create returned
+ realptr data changed after datacopyflag set, now =    2.0000000000000000        4.0000000000000000        6.0000000000000000        4017.0000000000000        4019.0000000000000        4021.0000000000000        8032.0000000000000        8034.0000000000000        8036.0000000000000     
+ array 4b destroy returned
+LocalArrayPrint: Array at address 0x72f1b4000:
+            rank = 3, typekind = 6, base_addr = 0x72ea84000
+            rank = 3, typekind = 6, base_addr = 0xa84a84000
+            dim[0] = 33  dim[1] = 8  dim[2] = 160  
+ array 2c get returned
+ realptr2 data =    1.1000000238418579        2.0999999046325684        3.0999999046325684        4016.1000976562500        4017.1000976562500        4018.1000976562500        8031.1000976562500        8032.1000976562500        8033.1000976562500     
+  Real, *8, Dim 3, Data values:
+( 1, 1, 1) =  2
+            dim[0] = 33  dim[1] = 8  dim[2] = 160  
+  Real, *8, Dim 3, Data values:
+ isESMFAllocated =  T
+  PASS  Creating a Local Array 3D DATACOPY_REFERENCE Real Data with deallocated array Test, ESMF_LocalArrayUTest.F90, line 877
+  PASS  Testing LocalArray is allocated internally or not for docpy ESMF_DATACOPY_VALUE, ESMF_LocalArrayUTest.F90, line 704
+( 1, 1, 1) =  2
+( 2, 1, 1) =  4
+( 3, 1, 1) =  6
+( 4, 1, 1) =  8
+( 2, 1, 1) =  4
+( 3, 1, 1) =  6
+ array 4c failed create returned
+( 5, 1, 1) =  10
+( 4, 1, 1) =  8
+  PASS  Creating a Local Array 3D DATACOPY_REFERENCE Real Data with an allocated array Test, ESMF_LocalArrayUTest.F90, line 903
+  PASS  Getting Local Array 2D Real Data Test, ESMF_LocalArrayUTest.F90, line 711
+( 6, 1, 1) =  12
+( 5, 1, 1) =  10
+( 7, 1, 1) =  14
+( 8, 1, 1) =  16
+( 6, 1, 1) =  12
+( 7, 1, 1) =  14
+ array 4d create returned
+LocalArrayPrint: Array at address 0xa0edac000:
+ array 2c get returned
+( 9, 1, 1) =  18
+            rank = 3, typekind = 6, base_addr = 0xa0f018000
+( 8, 1, 1) =  16
+ realptr2 data =    1.1000000238418579        2.0999999046325684        3.0999999046325684        4016.1000976562500        4017.1000976562500        4018.1000976562500        8031.1000976562500        8032.1000976562500        8033.1000976562500     
+            dim[0] = 10  dim[1] = 3  dim[2] = 40  
+  Real, *8, Dim 3, Data values:
+( 1, 1, 1) =  0
+(10, 1, 1) =  20
+  skipping to end ...
+(24, 8,160) =  44312
+( 9, 1, 1) =  18
+(10, 1, 1) =  20
+  skipping to end ...
+( 2, 1, 1) =  0
+  PASS  Compare Local Array 2D Real Data Test, ESMF_LocalArrayUTest.F90, line 729
+( 3, 1, 1) =  8.48798e-314
+(24, 8,160) =  44312
+(25, 8,160) =  44314
+(25, 8,160) =  44314
+(26, 8,160) =  44316
+(26, 8,160) =  44316
+(27, 8,160) =  44318
+( 4, 1, 1) =  8.09477e-320
+( 5, 1, 1) =  7.5303e-306
+ array 2c destroy returned
+(28, 8,160) =  44320
+(29, 8,160) =  44322
+( 6, 1, 1) =  7.5303e-306
+( 7, 1, 1) =  0
+(27, 8,160) =  44318
+(28, 8,160) =  44320
+( 8, 1, 1) =  -2.75655e-205
+(30, 8,160) =  44324
+(29, 8,160) =  44322
+(30, 8,160) =  44324
+  PASS  Creating a Local Array 3D DATACOPY_VALUE Real Data Test, ESMF_LocalArrayUTest.F90, line 757
+( 9, 1, 1) =  3.67851e-318
+(31, 8,160) =  44326
+(10, 1, 1) =  0
+(31, 8,160) =  44326
+(32, 8,160) =  44328
+ array 4a create returned
+  skipping to end ...
+(32, 8,160) =  44328
+(33, 8,160) =  44330
+( 1, 3,40) =  0
+(33, 8,160) =  44330
+ array 4b print returned
+( 2, 3,40) =  0
+ array 4b print returned
+ array 4b destroy returned
+( 3, 3,40) =  0
+ array 4b destroy returned
+  PASS  Getting Local Array 3D Real Data with wrong dimension array Test, ESMF_LocalArrayUTest.F90, line 766
+( 4, 3,40) =  0
+( 5, 3,40) =  0
+  PASS  Creating a Local Array 3D DATACOPY_REFERENCE Real Data with deallocated array Test, ESMF_LocalArrayUTest.F90, line 877
+  PASS  Getting Local Array 3D Real Data without allocating array size Test, ESMF_LocalArrayUTest.F90, line 776
+  PASS  Creating a Local Array 3D DATACOPY_REFERENCE Real Data with deallocated array Test, ESMF_LocalArrayUTest.F90, line 877
+( 6, 3,40) =  0
+( 7, 3,40) =  0
+( 8, 3,40) =  0
+ array 4c failed create returned
+( 9, 3,40) =  0
+  PASS  Creating a Local Array 3D DATACOPY_REFERENCE Real Data with an allocated array Test, ESMF_LocalArrayUTest.F90, line 903
+ array 4a get returned
+ array 4c failed create returned
+  PASS  Creating a Local Array 3D DATACOPY_REFERENCE Real Data with an allocated array Test, ESMF_LocalArrayUTest.F90, line 903
+(10, 3,40) =  0
+ array 4d print returned
+  PASS  Compare Local Array 3D Real Data without allocating array size Test, ESMF_LocalArrayUTest.F90, line 797
+ array 4d create returned
+  PASS  Creating a Local Array 3D DATACOPY_REFERENCE Real Data with an allocated array Test, ESMF_LocalArrayUTest.F90, line 926
+LocalArrayPrint: Array at address 0xa851a8000:
+ array 4d create returned
+  PASS  Getting Local Array 3D Real Data Test, ESMF_LocalArrayUTest.F90, line 806
+            rank = 3, typekind = 6, base_addr = 0xa85022000
+            dim[0] = 10  dim[1] = 3  dim[2] = 40  
+LocalArrayPrint: Array at address 0x72f1b4000:
+            rank = 3, typekind = 6, base_addr = 0x72f03c000
+ array 4e create returned
+LocalArrayPrint: Array at address 0xa0edac000:
+ array 4a get returned
+  Real, *8, Dim 3, Data values:
+            rank = 3, typekind = 6, base_addr = 0xa0edd8000
+            dim[0] = 10  dim[1] = 3  dim[2] = 40  
+( 1, 1, 1) =  0
+            dim[0] = 11  dim[1] = 3  dim[2] = 40  
+  Real, *8, Dim 3, Data values:
+  PASS  Compare Local Array 3D Real Data Test, ESMF_LocalArrayUTest.F90, line 827
+( 1, 1, 1) =  0
+  Real, *8, Dim 3, Data values:
+( 2, 1, 1) =  0
+ array 4a print returned
+( 3, 1, 1) =  0
+( 4, 1, 1) =  0
+( 1, 1, 1) =  0
+( 2, 1, 1) =  0
+( 2, 1, 1) =  0
+( 3, 1, 1) =  3.68254e+228
+ array 4a destroy returned
+( 5, 1, 1) =  0
+( 3, 1, 1) =  0
+( 4, 1, 1) =  1.80566e+98
+( 6, 1, 1) =  0
+( 4, 1, 1) =  0
+( 5, 1, 1) =  1.77831e-19
+( 6, 1, 1) =  7.90586e+25
+( 7, 1, 1) =  0
+( 5, 1, 1) =  0
+  PASS  Creating a Local Array 3D DATACOPY_REFERENCE Real Data Test, ESMF_LocalArrayUTest.F90, line 852
+( 6, 1, 1) =  0
+( 8, 1, 1) =  0
+( 7, 1, 1) =  1.7501e+190
+ array 4b create returned
+( 9, 1, 1) =  0
+( 8, 1, 1) =  1.75488e+64
+( 7, 1, 1) =  0
+LocalArrayPrint: Array at address 0xa10424000:
+( 9, 1, 1) =  5.76715e-66
+(10, 1, 1) =  0
+( 8, 1, 1) =  0
+( 9, 1, 1) =  0
+            rank = 3, typekind = 6, base_addr = 0xa10014000
+  skipping to end ...
+            dim[0] = 33  dim[1] = 8  dim[2] = 160  
+(10, 1, 1) =  1.77828e-19
+(10, 1, 1) =  0
+( 1, 3,40) =  0
+  Real, *8, Dim 3, Data values:
+  skipping to end ...
+  skipping to end ...
+( 2, 3,40) =  0
+( 1, 1, 1) =  2
+( 1, 3,40) =  0
+( 3, 3,40) =  0
+( 2, 3,40) =  0
+( 2, 1, 1) =  4
+( 2, 3,40) =  0
+( 3, 3,40) =  0
+( 4, 3,40) =  0
+( 3, 1, 1) =  6
+( 3, 3,40) =  0
+( 4, 3,40) =  0
+( 5, 3,40) =  0
+( 4, 1, 1) =  8
+( 5, 3,40) =  0
+( 4, 3,40) =  0
+( 6, 3,40) =  0
+( 5, 1, 1) =  10
+( 6, 3,40) =  0
+( 7, 3,40) =  0
+( 5, 3,40) =  0
+( 6, 1, 1) =  12
+( 7, 3,40) =  0
+( 6, 3,40) =  0
+( 8, 3,40) =  0
+( 9, 3,40) =  0
+(10, 3,40) =  0
+( 7, 3,40) =  0
+( 8, 3,40) =  0
+( 8, 3,40) =  0
+( 9, 3,40) =  0
+( 7, 1, 1) =  14
+( 8, 1, 1) =  16
+ array 4d print returned
+( 9, 3,40) =  0
+(10, 3,40) =  0
+( 9, 1, 1) =  18
+(10, 3,40) =  0
+(11, 3,40) =  0
+ array 4e print returned
+  PASS  Creating a Local Array 3D DATACOPY_REFERENCE Real Data with an allocated array Test, ESMF_LocalArrayUTest.F90, line 926
+(10, 1, 1) =  20
+ array 4d print returned
+  skipping to end ...
+ array 4e destroy returned
+(24, 8,160) =  44312
+  PASS  Creating a Local Array 3D DATACOPY_REFERENCE Real Data with an allocated array Test, ESMF_LocalArrayUTest.F90, line 926
+ array 4e create returned
+  PASS  Initializing an Array Spec of rank 2 Test, ESMF_LocalArrayUTest.F90, line 947
+LocalArrayPrint: Array at address 0xa851a8000:
+            rank = 3, typekind = 6, base_addr = 0xa850e7000
+            dim[0] = 11  dim[1] = 3  dim[2] = 40  
+  Real, *8, Dim 3, Data values:
+( 1, 1, 1) =  0
+( 2, 1, 1) =  0
+( 3, 1, 1) =  0
+( 4, 1, 1) =  0
+ array 4e create returned
+LocalArrayPrint: Array at address 0x72f1b4000:
+            rank = 3, typekind = 6, base_addr = 0x72ecc3000
+            dim[0] = 11  dim[1] = 3  dim[2] = 40  
+  Real, *8, Dim 3, Data values:
+( 1, 1, 1) =  0
+( 2, 1, 1) =  0
+(25, 8,160) =  44314
+(26, 8,160) =  44316
+(27, 8,160) =  44318
+(28, 8,160) =  44320
+(29, 8,160) =  44322
+(30, 8,160) =  44324
+  PASS  Creating an Array Spec Test, ESMF_LocalArrayUTest.F90, line 959
+  PASS  Get Spec rank and verify Test, ESMF_LocalArrayUTest.F90, line 966
+( 5, 1, 1) =  0
+(31, 8,160) =  44326
+( 6, 1, 1) =  0
+  PASS  Get Spec kind and verify Test, ESMF_LocalArrayUTest.F90, line 973
+( 3, 1, 1) =  3.68254e+228
+(32, 8,160) =  44328
+( 7, 1, 1) =  0
+( 8, 1, 1) =  0
+( 4, 1, 1) =  1.80566e+98
+( 5, 1, 1) =  1.77831e-19
+(33, 8,160) =  44330
+ array 4b print returned
+( 9, 1, 1) =  0
+( 6, 1, 1) =  7.90586e+25
+ array 4b destroy returned
+(10, 1, 1) =  0
+( 7, 1, 1) =  1.7501e+190
+  PASS  Initializing an Array Spec of rank 10 Test, ESMF_LocalArrayUTest.F90, line 984
+  skipping to end ...
+( 8, 1, 1) =  1.75488e+64
+( 9, 1, 1) =  3.12638e-85
+(10, 1, 1) =  8.03035e+251
+( 2, 3,40) =  0
+( 3, 3,40) =  0
+  PASS  Creating a Local Array 3D DATACOPY_REFERENCE Real Data with deallocated array Test, ESMF_LocalArrayUTest.F90, line 877
+( 4, 3,40) =  0
+  skipping to end ...
+( 5, 3,40) =  0
+( 2, 3,40) =  4.27256e+180
+  PASS  Creating an Array from a Spec with rank of 10 Test, ESMF_LocalArrayUTest.F90, line 991
+ array 4c failed create returned
+( 3, 3,40) =  5.98159e-154
+( 6, 3,40) =  0
+( 7, 3,40) =  0
+  PASS  Creating a Local Array 3D DATACOPY_REFERENCE Real Data with an allocated array Test, ESMF_LocalArrayUTest.F90, line 903
+  PASS  Initializing an Array Spec of rank 5 Test, ESMF_LocalArrayUTest.F90, line 999
+( 4, 3,40) =  2.5844e+185
+( 5, 3,40) =  9.41658e-144
+( 8, 3,40) =  0
+( 9, 3,40) =  0
+( 6, 3,40) =  5.23584e-143
+ array 4d create returned
+( 7, 3,40) =  9.41662e-144
+(10, 3,40) =  0
+LocalArrayPrint: Array at address 0xa10424000:
+( 8, 3,40) =  1.20563e-81
+(11, 3,40) =  0
+  PASS  Creating an Array from a Spec with rank of 5 Test, ESMF_LocalArrayUTest.F90, line 1009
+            rank = 3, typekind = 6, base_addr = 0xa11061000
+ array 4e print returned
+( 9, 3,40) =  6.01347e-154
+            dim[0] = 10  dim[1] = 3  dim[2] = 40  
+ array 4e destroy returned
+(10, 3,40) =  2.11777e+161
+  PASS  Initializing an Array Spec of rank 4 Test, ESMF_LocalArrayUTest.F90, line 1019
+  Real, *8, Dim 3, Data values:
+(11, 3,40) =  6.19962e+223
+  PASS  Initializing an Array Spec of rank 2 Test, ESMF_LocalArrayUTest.F90, line 947
+( 1, 1, 1) =  0
+ array 4e print returned
+( 2, 1, 1) =  0
+( 3, 1, 1) =  0
+ array 4e destroy returned
+  PASS  Initializing an Array Spec of rank 2 Test, ESMF_LocalArrayUTest.F90, line 947
+( 4, 1, 1) =  0
+( 5, 1, 1) =  0
+( 6, 1, 1) =  0
+  PASS  Creating an Array from a Spec with rank of 4 Test, ESMF_LocalArrayUTest.F90, line 1026
+  PASS  Creating an Array Spec Test, ESMF_LocalArrayUTest.F90, line 959
+  PASS  Creating an Array Spec Test, ESMF_LocalArrayUTest.F90, line 959
+( 7, 1, 1) =  0
+( 8, 1, 1) =  0
+( 9, 1, 1) =  0
+(10, 1, 1) =  0
+  PASS  Initializing an Array with data type integer Test, ESMF_LocalArrayUTest.F90, line 1049
+  skipping to end ...
+( 1, 3,40) =  0
+  PASS  Get Spec rank and verify Test, ESMF_LocalArrayUTest.F90, line 966
+  PASS  Get Spec rank and verify Test, ESMF_LocalArrayUTest.F90, line 966
+( 2, 3,40) =  0
+ array 1f create returned
+ array 1f destroy returned
+( 3, 3,40) =  0
+( 4, 3,40) =  0
+  PASS  Get Spec kind and verify Test, ESMF_LocalArrayUTest.F90, line 973
+  PASS  Get Spec kind and verify Test, ESMF_LocalArrayUTest.F90, line 973
+  Ending Test, file ESMF_LocalArrayUTest.F90, line 1060
+( 5, 3,40) =  0
+( 6, 3,40) =  0
+( 7, 3,40) =  0
+  PASS  Initializing an Array Spec of rank 10 Test, ESMF_LocalArrayUTest.F90, line 984
+( 8, 3,40) =  0
+( 9, 3,40) =  0
+  PASS  Initializing an Array Spec of rank 10 Test, ESMF_LocalArrayUTest.F90, line 984
+(10, 3,40) =  0
+ array 4d print returned
+  PASS  Creating an Array from a Spec with rank of 10 Test, ESMF_LocalArrayUTest.F90, line 991
+  PASS  Creating an Array from a Spec with rank of 10 Test, ESMF_LocalArrayUTest.F90, line 991
+  PASS  Creating a Local Array 3D DATACOPY_REFERENCE Real Data with an allocated array Test, ESMF_LocalArrayUTest.F90, line 926
+  PASS  Initializing an Array Spec of rank 5 Test, ESMF_LocalArrayUTest.F90, line 999
+  PASS  Initializing an Array Spec of rank 5 Test, ESMF_LocalArrayUTest.F90, line 999
+ array 4e create returned
+LocalArrayPrint: Array at address 0xa10424000:
+            rank = 3, typekind = 6, base_addr = 0xa10da3000
+            dim[0] = 11  dim[1] = 3  dim[2] = 40  
+  PASS  Creating an Array from a Spec with rank of 5 Test, ESMF_LocalArrayUTest.F90, line 1009
+  PASS  Creating an Array from a Spec with rank of 5 Test, ESMF_LocalArrayUTest.F90, line 1009
+  Real, *8, Dim 3, Data values:
+( 1, 1, 1) =  0
+( 2, 1, 1) =  0
+  PASS  Initializing an Array Spec of rank 4 Test, ESMF_LocalArrayUTest.F90, line 1019
+  PASS  Initializing an Array Spec of rank 4 Test, ESMF_LocalArrayUTest.F90, line 1019
+( 3, 1, 1) =  0
+( 4, 1, 1) =  0
+  PASS  Creating an Array from a Spec with rank of 4 Test, ESMF_LocalArrayUTest.F90, line 1026
+  PASS  Creating an Array from a Spec with rank of 4 Test, ESMF_LocalArrayUTest.F90, line 1026
+( 5, 1, 1) =  0
+( 6, 1, 1) =  0
+( 7, 1, 1) =  0
+( 8, 1, 1) =  0
+( 9, 1, 1) =  0
+(10, 1, 1) =  0
+  skipping to end ...
+  PASS  Initializing an Array with data type integer Test, ESMF_LocalArrayUTest.F90, line 1049
+  PASS  Initializing an Array with data type integer Test, ESMF_LocalArrayUTest.F90, line 1049
+( 2, 3,40) =  0
+( 3, 3,40) =  0
+ array 1f create returned
+ array 1f create returned
+( 4, 3,40) =  0
+ array 1f destroy returned
+ array 1f destroy returned
+( 5, 3,40) =  0
+  Ending Test, file ESMF_LocalArrayUTest.F90, line 1060
+  Ending Test, file ESMF_LocalArrayUTest.F90, line 1060
+( 6, 3,40) =  0
+( 7, 3,40) =  0
+( 8, 3,40) =  0
+( 9, 3,40) =  0
+(10, 3,40) =  0
+(11, 3,40) =  0
+ array 4e print returned
+ array 4e destroy returned
+  PASS  Initializing an Array Spec of rank 2 Test, ESMF_LocalArrayUTest.F90, line 947
+  PASS  Creating an Array Spec Test, ESMF_LocalArrayUTest.F90, line 959
+  PASS  Get Spec rank and verify Test, ESMF_LocalArrayUTest.F90, line 966
+  PASS  Get Spec kind and verify Test, ESMF_LocalArrayUTest.F90, line 973
+  PASS  Initializing an Array Spec of rank 10 Test, ESMF_LocalArrayUTest.F90, line 984
+  PASS  Creating an Array from a Spec with rank of 10 Test, ESMF_LocalArrayUTest.F90, line 991
+  PASS  Initializing an Array Spec of rank 5 Test, ESMF_LocalArrayUTest.F90, line 999
+  PASS  Creating an Array from a Spec with rank of 5 Test, ESMF_LocalArrayUTest.F90, line 1009
+  PASS  Initializing an Array Spec of rank 4 Test, ESMF_LocalArrayUTest.F90, line 1019
+  PASS  Creating an Array from a Spec with rank of 4 Test, ESMF_LocalArrayUTest.F90, line 1026
+  PASS  Initializing an Array with data type integer Test, ESMF_LocalArrayUTest.F90, line 1049
+ array 1f create returned
+ array 1f destroy returned
+  Ending Test, file ESMF_LocalArrayUTest.F90, line 1060
+  PET           3  Test Elapsed Time    21.861000000000018       msec.
+  PET           2  Test Elapsed Time    21.479000000000028       msec.
+  PET           0  Test Elapsed Time    23.127000000000010       msec.
+  PET           1  Test Elapsed Time    22.377999999999954       msec.
