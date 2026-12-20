@@ -1,0 +1,298 @@
+2026-12-20 01:39:15
+20261220 023947.526 INFO             PET3 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261220 023947.526 INFO             PET3 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20261220 023947.526 INFO             PET3 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20261220 023947.526 INFO             PET3 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20261220 023947.526 INFO             PET3 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20261220 023947.526 INFO             PET3 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261220 023947.526 INFO             PET3 Running with ESMF Version   : v9.0.0
+20261220 023947.526 INFO             PET3 ESMF library build date/time: "Dec 20 2026" "01:36:26"
+20261220 023947.526 INFO             PET3 ESMF library build location : /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf
+20261220 023947.526 INFO             PET3 ESMF_COMM                   : mpi
+20261220 023947.527 INFO             PET3 ESMF_MOAB                   : enabled
+20261220 023947.527 INFO             PET3 ESMF_LAPACK                 : enabled
+20261220 023947.527 INFO             PET3 ESMF_NETCDF                 : enabled
+20261220 023947.527 INFO             PET3 ESMF_PNETCDF                : disabled
+20261220 023947.527 INFO             PET3 ESMF_PIO                    : enabled
+20261220 023947.527 INFO             PET3 ESMF_YAMLCPP                : enabled
+20261220 023947.877 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261220 023947.877 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 023947.877 ERROR            PET3 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 023947.890 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261220 023947.890 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 023947.890 ERROR            PET3 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 023948.076 ERROR            PET3 ESMF_Grid.F90:29697 ESMF_GridCreateDistgridReg Input argument out of range  - - decompFlag isn't allowed to be ESMF_DECOMP_CYCLIC when creating a Grid.
+20261220 023948.076 ERROR            PET3 ESMF_Grid.F90:9350 ESMF_GridCreate1PeriDimR Input argument out of range  - Internal subroutine call returned Error
+20261220 023948.076 ERROR            PET3 ESMF_Grid.F90:6794 ESMF_GridCreateFrmScrip Input argument out of range  - Internal subroutine call returned Error
+20261220 023948.076 ERROR            PET3 ESMF_Grid.F90:6520 ESMF_GridCreateFrmNCFile Input argument out of range  - Internal subroutine call returned Error
+20261220 023948.076 ERROR            PET3 ESMF_Grid_C.F90:319 f_esmf_gridcreatefromfile Input argument out of range  - Internal subroutine call returned Error
+20261220 023948.076 ERROR            PET3 ESMCI_Grid.C:658 ESMCI::Grid::createfromfile() Input argument out of range  - Internal subroutine call returned Error
+20261220 023948.076 ERROR            PET3 ESMC_Grid.C:180 ESMC_GridCreateFromFile() Input argument out of range  - Internal subroutine call returned Error
+20261220 023948.151 ERROR            PET3 ESMF_Grid.F90:29697 ESMF_GridCreateDistgridReg Input argument out of range  - - decompFlag isn't allowed to be ESMF_DECOMP_CYCLIC when creating a Grid.
+20261220 023948.151 ERROR            PET3 ESMF_Grid.F90:9350 ESMF_GridCreate1PeriDimR Input argument out of range  - Internal subroutine call returned Error
+20261220 023948.151 ERROR            PET3 ESMF_Grid.F90:6794 ESMF_GridCreateFrmScrip Input argument out of range  - Internal subroutine call returned Error
+20261220 023948.151 ERROR            PET3 ESMF_Grid.F90:6520 ESMF_GridCreateFrmNCFile Input argument out of range  - Internal subroutine call returned Error
+20261220 023948.151 ERROR            PET3 ESMF_Grid_C.F90:319 f_esmf_gridcreatefromfile Input argument out of range  - Internal subroutine call returned Error
+20261220 023948.151 ERROR            PET3 ESMCI_Grid.C:658 ESMCI::Grid::createfromfile() Input argument out of range  - Internal subroutine call returned Error
+20261220 023948.151 ERROR            PET3 ESMC_Grid.C:180 ESMC_GridCreateFromFile() Input argument out of range  - Internal subroutine call returned Error
+20261220 023948.225 ERROR            PET3 ESMF_Grid.F90:29697 ESMF_GridCreateDistgridReg Input argument out of range  - - decompFlag isn't allowed to be ESMF_DECOMP_CYCLIC when creating a Grid.
+20261220 023948.225 ERROR            PET3 ESMF_Grid.F90:9350 ESMF_GridCreate1PeriDimR Input argument out of range  - Internal subroutine call returned Error
+20261220 023948.225 ERROR            PET3 ESMF_Grid.F90:6794 ESMF_GridCreateFrmScrip Input argument out of range  - Internal subroutine call returned Error
+20261220 023948.225 ERROR            PET3 ESMF_Grid.F90:6520 ESMF_GridCreateFrmNCFile Input argument out of range  - Internal subroutine call returned Error
+20261220 023948.225 ERROR            PET3 ESMF_Grid_C.F90:319 f_esmf_gridcreatefromfile Input argument out of range  - Internal subroutine call returned Error
+20261220 023948.225 ERROR            PET3 ESMCI_Grid.C:658 ESMCI::Grid::createfromfile() Input argument out of range  - Internal subroutine call returned Error
+20261220 023948.225 ERROR            PET3 ESMC_Grid.C:180 ESMC_GridCreateFromFile() Input argument out of range  - Internal subroutine call returned Error
+20261220 023948.281 ERROR            PET3 ESMF_Grid.F90:29697 ESMF_GridCreateDistgridReg Input argument out of range  - - decompFlag isn't allowed to be ESMF_DECOMP_CYCLIC when creating a Grid.
+20261220 023948.281 ERROR            PET3 ESMF_Grid.F90:9350 ESMF_GridCreate1PeriDimR Input argument out of range  - Internal subroutine call returned Error
+20261220 023948.281 ERROR            PET3 ESMF_Grid.F90:6794 ESMF_GridCreateFrmScrip Input argument out of range  - Internal subroutine call returned Error
+20261220 023948.281 ERROR            PET3 ESMF_Grid.F90:6520 ESMF_GridCreateFrmNCFile Input argument out of range  - Internal subroutine call returned Error
+20261220 023948.281 ERROR            PET3 ESMF_Grid_C.F90:319 f_esmf_gridcreatefromfile Input argument out of range  - Internal subroutine call returned Error
+20261220 023948.281 ERROR            PET3 ESMCI_Grid.C:658 ESMCI::Grid::createfromfile() Input argument out of range  - Internal subroutine call returned Error
+20261220 023948.281 ERROR            PET3 ESMC_Grid.C:180 ESMC_GridCreateFromFile() Input argument out of range  - Internal subroutine call returned Error
+20261220 023948.357 ERROR            PET3 ESMF_Grid.F90:29697 ESMF_GridCreateDistgridReg Input argument out of range  - - decompFlag isn't allowed to be ESMF_DECOMP_CYCLIC when creating a Grid.
+20261220 023948.357 ERROR            PET3 ESMF_Grid.F90:9350 ESMF_GridCreate1PeriDimR Input argument out of range  - Internal subroutine call returned Error
+20261220 023948.357 ERROR            PET3 ESMF_Grid.F90:6794 ESMF_GridCreateFrmScrip Input argument out of range  - Internal subroutine call returned Error
+20261220 023948.357 ERROR            PET3 ESMF_Grid.F90:6520 ESMF_GridCreateFrmNCFile Input argument out of range  - Internal subroutine call returned Error
+20261220 023948.357 ERROR            PET3 ESMF_Grid_C.F90:319 f_esmf_gridcreatefromfile Input argument out of range  - Internal subroutine call returned Error
+20261220 023948.357 ERROR            PET3 ESMCI_Grid.C:658 ESMCI::Grid::createfromfile() Input argument out of range  - Internal subroutine call returned Error
+20261220 023948.357 ERROR            PET3 ESMC_Grid.C:180 ESMC_GridCreateFromFile() Input argument out of range  - Internal subroutine call returned Error
+20261220 023948.418 ERROR            PET3 ESMF_Grid.F90:29697 ESMF_GridCreateDistgridReg Input argument out of range  - - decompFlag isn't allowed to be ESMF_DECOMP_CYCLIC when creating a Grid.
+20261220 023948.418 ERROR            PET3 ESMF_Grid.F90:9350 ESMF_GridCreate1PeriDimR Input argument out of range  - Internal subroutine call returned Error
+20261220 023948.418 ERROR            PET3 ESMF_Grid.F90:6794 ESMF_GridCreateFrmScrip Input argument out of range  - Internal subroutine call returned Error
+20261220 023948.418 ERROR            PET3 ESMF_Grid.F90:6520 ESMF_GridCreateFrmNCFile Input argument out of range  - Internal subroutine call returned Error
+20261220 023948.418 ERROR            PET3 ESMF_Grid_C.F90:319 f_esmf_gridcreatefromfile Input argument out of range  - Internal subroutine call returned Error
+20261220 023948.418 ERROR            PET3 ESMCI_Grid.C:658 ESMCI::Grid::createfromfile() Input argument out of range  - Internal subroutine call returned Error
+20261220 023948.418 ERROR            PET3 ESMC_Grid.C:180 ESMC_GridCreateFromFile() Input argument out of range  - Internal subroutine call returned Error
+20261220 023948.491 ERROR            PET3 ESMF_Grid.F90:29697 ESMF_GridCreateDistgridReg Input argument out of range  - - decompFlag isn't allowed to be ESMF_DECOMP_CYCLIC when creating a Grid.
+20261220 023948.491 ERROR            PET3 ESMF_Grid.F90:9350 ESMF_GridCreate1PeriDimR Input argument out of range  - Internal subroutine call returned Error
+20261220 023948.491 ERROR            PET3 ESMF_Grid.F90:6794 ESMF_GridCreateFrmScrip Input argument out of range  - Internal subroutine call returned Error
+20261220 023948.491 ERROR            PET3 ESMF_Grid.F90:6520 ESMF_GridCreateFrmNCFile Input argument out of range  - Internal subroutine call returned Error
+20261220 023948.491 ERROR            PET3 ESMF_Grid_C.F90:319 f_esmf_gridcreatefromfile Input argument out of range  - Internal subroutine call returned Error
+20261220 023948.491 ERROR            PET3 ESMCI_Grid.C:658 ESMCI::Grid::createfromfile() Input argument out of range  - Internal subroutine call returned Error
+20261220 023948.491 ERROR            PET3 ESMC_Grid.C:180 ESMC_GridCreateFromFile() Input argument out of range  - Internal subroutine call returned Error
+20261220 023948.606 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261220 023948.606 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 023948.606 ERROR            PET3 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 023948.608 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261220 023948.608 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 023948.608 ERROR            PET3 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 023948.610 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261220 023948.610 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 023948.610 ERROR            PET3 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 023948.612 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261220 023948.612 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 023948.612 ERROR            PET3 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 023948.641 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_MBMesh_Glue.C:1183 MBMesh_getlocalelemcoords() Wrong argument specified  - - this mesh doesn't contain element coordinates.
+20261220 023948.664 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_MBMesh_Glue.C:1221 MBMesh_getlocalelemcoords() Wrong argument specified  - Internal subroutine call returned Error
+20261220 023948.664 ERROR            PET3 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Wrong argument specified  - Internal subroutine call returned Error
+20261220 023948.667 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261220 023948.667 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 023948.667 ERROR            PET3 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 023948.669 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261220 023948.669 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 023948.669 ERROR            PET3 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 023948.678 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261220 023948.678 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 023948.678 ERROR            PET3 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 023948.830 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261220 023948.830 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 023948.830 ERROR            PET3 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 023948.838 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261220 023948.838 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 023948.838 ERROR            PET3 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 023949.104 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261220 023949.104 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 023949.104 ERROR            PET3 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 023949.480 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261220 023949.480 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 023949.480 ERROR            PET3 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 023955.363 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261220 023955.363 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 023955.363 ERROR            PET3 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 023955.375 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261220 023955.375 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 023955.375 ERROR            PET3 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 023955.384 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261220 023955.384 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 023955.384 ERROR            PET3 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 023955.401 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261220 023955.401 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 023955.401 ERROR            PET3 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 023955.420 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261220 023955.420 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 023955.420 ERROR            PET3 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 023955.429 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261220 023955.429 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 023955.429 ERROR            PET3 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 023955.430 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261220 023955.430 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 023955.430 ERROR            PET3 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 024003.170 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261220 024003.170 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 024003.170 ERROR            PET3 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 024007.470 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261220 024007.470 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 024007.470 ERROR            PET3 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 024113.648 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261220 024113.648 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 024113.648 ERROR            PET3 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 024113.656 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261220 024113.656 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 024113.656 ERROR            PET3 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 024113.790 INFO             PET3  Finalizing ESMF
+20261220 024114.758 INFO             PET3 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261220 024114.758 INFO             PET3 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20261220 024114.758 INFO             PET3 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20261220 024114.758 INFO             PET3 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20261220 024114.758 INFO             PET3 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20261220 024114.758 INFO             PET3 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261220 024114.758 INFO             PET3 Running with ESMF Version   : v9.0.0
+20261220 024114.758 INFO             PET3 ESMF library build date/time: "Dec 20 2026" "01:36:26"
+20261220 024114.758 INFO             PET3 ESMF library build location : /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf
+20261220 024114.758 INFO             PET3 ESMF_COMM                   : mpi
+20261220 024114.758 INFO             PET3 ESMF_MOAB                   : enabled
+20261220 024114.758 INFO             PET3 ESMF_LAPACK                 : enabled
+20261220 024114.758 INFO             PET3 ESMF_NETCDF                 : enabled
+20261220 024114.758 INFO             PET3 ESMF_PNETCDF                : disabled
+20261220 024114.758 INFO             PET3 ESMF_PIO                    : enabled
+20261220 024114.758 INFO             PET3 ESMF_YAMLCPP                : enabled
+20261220 024115.237 ERROR            PET3 ESMF_Grid.F90:29697 ESMF_GridCreateDistgridReg Input argument out of range  - - decompFlag isn't allowed to be ESMF_DECOMP_CYCLIC when creating a Grid.
+20261220 024115.238 ERROR            PET3 ESMF_Grid.F90:9350 ESMF_GridCreate1PeriDimR Input argument out of range  - Internal subroutine call returned Error
+20261220 024115.238 ERROR            PET3 ESMF_Grid.F90:6794 ESMF_GridCreateFrmScrip Input argument out of range  - Internal subroutine call returned Error
+20261220 024115.238 ERROR            PET3 ESMF_Grid.F90:6520 ESMF_GridCreateFrmNCFile Input argument out of range  - Internal subroutine call returned Error
+20261220 024115.238 ERROR            PET3 ESMF_Grid_C.F90:319 f_esmf_gridcreatefromfile Input argument out of range  - Internal subroutine call returned Error
+20261220 024115.238 ERROR            PET3 ESMCI_Grid.C:658 ESMCI::Grid::createfromfile() Input argument out of range  - Internal subroutine call returned Error
+20261220 024115.238 ERROR            PET3 ESMC_Grid.C:180 ESMC_GridCreateFromFile() Input argument out of range  - Internal subroutine call returned Error
+20261220 024115.319 ERROR            PET3 ESMF_Grid.F90:29697 ESMF_GridCreateDistgridReg Input argument out of range  - - decompFlag isn't allowed to be ESMF_DECOMP_CYCLIC when creating a Grid.
+20261220 024115.319 ERROR            PET3 ESMF_Grid.F90:9350 ESMF_GridCreate1PeriDimR Input argument out of range  - Internal subroutine call returned Error
+20261220 024115.319 ERROR            PET3 ESMF_Grid.F90:6794 ESMF_GridCreateFrmScrip Input argument out of range  - Internal subroutine call returned Error
+20261220 024115.319 ERROR            PET3 ESMF_Grid.F90:6520 ESMF_GridCreateFrmNCFile Input argument out of range  - Internal subroutine call returned Error
+20261220 024115.319 ERROR            PET3 ESMF_Grid_C.F90:319 f_esmf_gridcreatefromfile Input argument out of range  - Internal subroutine call returned Error
+20261220 024115.319 ERROR            PET3 ESMCI_Grid.C:658 ESMCI::Grid::createfromfile() Input argument out of range  - Internal subroutine call returned Error
+20261220 024115.319 ERROR            PET3 ESMC_Grid.C:180 ESMC_GridCreateFromFile() Input argument out of range  - Internal subroutine call returned Error
+20261220 024115.399 ERROR            PET3 ESMF_Grid.F90:29697 ESMF_GridCreateDistgridReg Input argument out of range  - - decompFlag isn't allowed to be ESMF_DECOMP_CYCLIC when creating a Grid.
+20261220 024115.399 ERROR            PET3 ESMF_Grid.F90:9350 ESMF_GridCreate1PeriDimR Input argument out of range  - Internal subroutine call returned Error
+20261220 024115.399 ERROR            PET3 ESMF_Grid.F90:6794 ESMF_GridCreateFrmScrip Input argument out of range  - Internal subroutine call returned Error
+20261220 024115.399 ERROR            PET3 ESMF_Grid.F90:6520 ESMF_GridCreateFrmNCFile Input argument out of range  - Internal subroutine call returned Error
+20261220 024115.399 ERROR            PET3 ESMF_Grid_C.F90:319 f_esmf_gridcreatefromfile Input argument out of range  - Internal subroutine call returned Error
+20261220 024115.399 ERROR            PET3 ESMCI_Grid.C:658 ESMCI::Grid::createfromfile() Input argument out of range  - Internal subroutine call returned Error
+20261220 024115.399 ERROR            PET3 ESMC_Grid.C:180 ESMC_GridCreateFromFile() Input argument out of range  - Internal subroutine call returned Error
+20261220 024115.456 ERROR            PET3 ESMF_Grid.F90:29697 ESMF_GridCreateDistgridReg Input argument out of range  - - decompFlag isn't allowed to be ESMF_DECOMP_CYCLIC when creating a Grid.
+20261220 024115.456 ERROR            PET3 ESMF_Grid.F90:9350 ESMF_GridCreate1PeriDimR Input argument out of range  - Internal subroutine call returned Error
+20261220 024115.456 ERROR            PET3 ESMF_Grid.F90:6794 ESMF_GridCreateFrmScrip Input argument out of range  - Internal subroutine call returned Error
+20261220 024115.456 ERROR            PET3 ESMF_Grid.F90:6520 ESMF_GridCreateFrmNCFile Input argument out of range  - Internal subroutine call returned Error
+20261220 024115.456 ERROR            PET3 ESMF_Grid_C.F90:319 f_esmf_gridcreatefromfile Input argument out of range  - Internal subroutine call returned Error
+20261220 024115.456 ERROR            PET3 ESMCI_Grid.C:658 ESMCI::Grid::createfromfile() Input argument out of range  - Internal subroutine call returned Error
+20261220 024115.456 ERROR            PET3 ESMC_Grid.C:180 ESMC_GridCreateFromFile() Input argument out of range  - Internal subroutine call returned Error
+20261220 024115.536 ERROR            PET3 ESMF_Grid.F90:29697 ESMF_GridCreateDistgridReg Input argument out of range  - - decompFlag isn't allowed to be ESMF_DECOMP_CYCLIC when creating a Grid.
+20261220 024115.536 ERROR            PET3 ESMF_Grid.F90:9350 ESMF_GridCreate1PeriDimR Input argument out of range  - Internal subroutine call returned Error
+20261220 024115.536 ERROR            PET3 ESMF_Grid.F90:6794 ESMF_GridCreateFrmScrip Input argument out of range  - Internal subroutine call returned Error
+20261220 024115.537 ERROR            PET3 ESMF_Grid.F90:6520 ESMF_GridCreateFrmNCFile Input argument out of range  - Internal subroutine call returned Error
+20261220 024115.537 ERROR            PET3 ESMF_Grid_C.F90:319 f_esmf_gridcreatefromfile Input argument out of range  - Internal subroutine call returned Error
+20261220 024115.537 ERROR            PET3 ESMCI_Grid.C:658 ESMCI::Grid::createfromfile() Input argument out of range  - Internal subroutine call returned Error
+20261220 024115.537 ERROR            PET3 ESMC_Grid.C:180 ESMC_GridCreateFromFile() Input argument out of range  - Internal subroutine call returned Error
+20261220 024115.599 ERROR            PET3 ESMF_Grid.F90:29697 ESMF_GridCreateDistgridReg Input argument out of range  - - decompFlag isn't allowed to be ESMF_DECOMP_CYCLIC when creating a Grid.
+20261220 024115.599 ERROR            PET3 ESMF_Grid.F90:9350 ESMF_GridCreate1PeriDimR Input argument out of range  - Internal subroutine call returned Error
+20261220 024115.599 ERROR            PET3 ESMF_Grid.F90:6794 ESMF_GridCreateFrmScrip Input argument out of range  - Internal subroutine call returned Error
+20261220 024115.599 ERROR            PET3 ESMF_Grid.F90:6520 ESMF_GridCreateFrmNCFile Input argument out of range  - Internal subroutine call returned Error
+20261220 024115.599 ERROR            PET3 ESMF_Grid_C.F90:319 f_esmf_gridcreatefromfile Input argument out of range  - Internal subroutine call returned Error
+20261220 024115.599 ERROR            PET3 ESMCI_Grid.C:658 ESMCI::Grid::createfromfile() Input argument out of range  - Internal subroutine call returned Error
+20261220 024115.599 ERROR            PET3 ESMC_Grid.C:180 ESMC_GridCreateFromFile() Input argument out of range  - Internal subroutine call returned Error
+20261220 024115.679 ERROR            PET3 ESMF_Grid.F90:29697 ESMF_GridCreateDistgridReg Input argument out of range  - - decompFlag isn't allowed to be ESMF_DECOMP_CYCLIC when creating a Grid.
+20261220 024115.679 ERROR            PET3 ESMF_Grid.F90:9350 ESMF_GridCreate1PeriDimR Input argument out of range  - Internal subroutine call returned Error
+20261220 024115.679 ERROR            PET3 ESMF_Grid.F90:6794 ESMF_GridCreateFrmScrip Input argument out of range  - Internal subroutine call returned Error
+20261220 024115.679 ERROR            PET3 ESMF_Grid.F90:6520 ESMF_GridCreateFrmNCFile Input argument out of range  - Internal subroutine call returned Error
+20261220 024115.679 ERROR            PET3 ESMF_Grid_C.F90:319 f_esmf_gridcreatefromfile Input argument out of range  - Internal subroutine call returned Error
+20261220 024115.679 ERROR            PET3 ESMCI_Grid.C:658 ESMCI::Grid::createfromfile() Input argument out of range  - Internal subroutine call returned Error
+20261220 024115.679 ERROR            PET3 ESMC_Grid.C:180 ESMC_GridCreateFromFile() Input argument out of range  - Internal subroutine call returned Error
+20261220 024115.817 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261220 024115.817 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 024115.817 ERROR            PET3 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 024128.502 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261220 024128.502 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 024128.502 ERROR            PET3 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 024215.923 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261220 024215.923 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 024215.923 ERROR            PET3 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 024215.930 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261220 024215.930 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 024215.930 ERROR            PET3 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 024216.018 INFO             PET3  Finalizing ESMF
+20261220 024217.009 INFO             PET3 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261220 024217.009 INFO             PET3 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20261220 024217.009 INFO             PET3 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20261220 024217.009 INFO             PET3 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20261220 024217.009 INFO             PET3 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20261220 024217.009 INFO             PET3 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261220 024217.009 INFO             PET3 Running with ESMF Version   : v9.0.0
+20261220 024217.009 INFO             PET3 ESMF library build date/time: "Dec 20 2026" "01:36:26"
+20261220 024217.009 INFO             PET3 ESMF library build location : /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf
+20261220 024217.009 INFO             PET3 ESMF_COMM                   : mpi
+20261220 024217.009 INFO             PET3 ESMF_MOAB                   : enabled
+20261220 024217.009 INFO             PET3 ESMF_LAPACK                 : enabled
+20261220 024217.009 INFO             PET3 ESMF_NETCDF                 : enabled
+20261220 024217.009 INFO             PET3 ESMF_PNETCDF                : disabled
+20261220 024217.009 INFO             PET3 ESMF_PIO                    : enabled
+20261220 024217.009 INFO             PET3 ESMF_YAMLCPP                : enabled
+20261220 024217.504 ERROR            PET3 ESMF_Grid.F90:29697 ESMF_GridCreateDistgridReg Input argument out of range  - - decompFlag isn't allowed to be ESMF_DECOMP_CYCLIC when creating a Grid.
+20261220 024217.504 ERROR            PET3 ESMF_Grid.F90:9350 ESMF_GridCreate1PeriDimR Input argument out of range  - Internal subroutine call returned Error
+20261220 024217.504 ERROR            PET3 ESMF_Grid.F90:6794 ESMF_GridCreateFrmScrip Input argument out of range  - Internal subroutine call returned Error
+20261220 024217.504 ERROR            PET3 ESMF_Grid.F90:6520 ESMF_GridCreateFrmNCFile Input argument out of range  - Internal subroutine call returned Error
+20261220 024217.504 ERROR            PET3 ESMF_Grid_C.F90:319 f_esmf_gridcreatefromfile Input argument out of range  - Internal subroutine call returned Error
+20261220 024217.504 ERROR            PET3 ESMCI_Grid.C:658 ESMCI::Grid::createfromfile() Input argument out of range  - Internal subroutine call returned Error
+20261220 024217.504 ERROR            PET3 ESMC_Grid.C:180 ESMC_GridCreateFromFile() Input argument out of range  - Internal subroutine call returned Error
+20261220 024217.590 ERROR            PET3 ESMF_Grid.F90:29697 ESMF_GridCreateDistgridReg Input argument out of range  - - decompFlag isn't allowed to be ESMF_DECOMP_CYCLIC when creating a Grid.
+20261220 024217.590 ERROR            PET3 ESMF_Grid.F90:9350 ESMF_GridCreate1PeriDimR Input argument out of range  - Internal subroutine call returned Error
+20261220 024217.590 ERROR            PET3 ESMF_Grid.F90:6794 ESMF_GridCreateFrmScrip Input argument out of range  - Internal subroutine call returned Error
+20261220 024217.590 ERROR            PET3 ESMF_Grid.F90:6520 ESMF_GridCreateFrmNCFile Input argument out of range  - Internal subroutine call returned Error
+20261220 024217.590 ERROR            PET3 ESMF_Grid_C.F90:319 f_esmf_gridcreatefromfile Input argument out of range  - Internal subroutine call returned Error
+20261220 024217.591 ERROR            PET3 ESMCI_Grid.C:658 ESMCI::Grid::createfromfile() Input argument out of range  - Internal subroutine call returned Error
+20261220 024217.591 ERROR            PET3 ESMC_Grid.C:180 ESMC_GridCreateFromFile() Input argument out of range  - Internal subroutine call returned Error
+20261220 024217.676 ERROR            PET3 ESMF_Grid.F90:29697 ESMF_GridCreateDistgridReg Input argument out of range  - - decompFlag isn't allowed to be ESMF_DECOMP_CYCLIC when creating a Grid.
+20261220 024217.676 ERROR            PET3 ESMF_Grid.F90:9350 ESMF_GridCreate1PeriDimR Input argument out of range  - Internal subroutine call returned Error
+20261220 024217.676 ERROR            PET3 ESMF_Grid.F90:6794 ESMF_GridCreateFrmScrip Input argument out of range  - Internal subroutine call returned Error
+20261220 024217.676 ERROR            PET3 ESMF_Grid.F90:6520 ESMF_GridCreateFrmNCFile Input argument out of range  - Internal subroutine call returned Error
+20261220 024217.676 ERROR            PET3 ESMF_Grid_C.F90:319 f_esmf_gridcreatefromfile Input argument out of range  - Internal subroutine call returned Error
+20261220 024217.676 ERROR            PET3 ESMCI_Grid.C:658 ESMCI::Grid::createfromfile() Input argument out of range  - Internal subroutine call returned Error
+20261220 024217.676 ERROR            PET3 ESMC_Grid.C:180 ESMC_GridCreateFromFile() Input argument out of range  - Internal subroutine call returned Error
+20261220 024217.733 ERROR            PET3 ESMF_Grid.F90:29697 ESMF_GridCreateDistgridReg Input argument out of range  - - decompFlag isn't allowed to be ESMF_DECOMP_CYCLIC when creating a Grid.
+20261220 024217.733 ERROR            PET3 ESMF_Grid.F90:9350 ESMF_GridCreate1PeriDimR Input argument out of range  - Internal subroutine call returned Error
+20261220 024217.733 ERROR            PET3 ESMF_Grid.F90:6794 ESMF_GridCreateFrmScrip Input argument out of range  - Internal subroutine call returned Error
+20261220 024217.733 ERROR            PET3 ESMF_Grid.F90:6520 ESMF_GridCreateFrmNCFile Input argument out of range  - Internal subroutine call returned Error
+20261220 024217.733 ERROR            PET3 ESMF_Grid_C.F90:319 f_esmf_gridcreatefromfile Input argument out of range  - Internal subroutine call returned Error
+20261220 024217.734 ERROR            PET3 ESMCI_Grid.C:658 ESMCI::Grid::createfromfile() Input argument out of range  - Internal subroutine call returned Error
+20261220 024217.734 ERROR            PET3 ESMC_Grid.C:180 ESMC_GridCreateFromFile() Input argument out of range  - Internal subroutine call returned Error
+20261220 024217.819 ERROR            PET3 ESMF_Grid.F90:29697 ESMF_GridCreateDistgridReg Input argument out of range  - - decompFlag isn't allowed to be ESMF_DECOMP_CYCLIC when creating a Grid.
+20261220 024217.819 ERROR            PET3 ESMF_Grid.F90:9350 ESMF_GridCreate1PeriDimR Input argument out of range  - Internal subroutine call returned Error
+20261220 024217.819 ERROR            PET3 ESMF_Grid.F90:6794 ESMF_GridCreateFrmScrip Input argument out of range  - Internal subroutine call returned Error
+20261220 024217.819 ERROR            PET3 ESMF_Grid.F90:6520 ESMF_GridCreateFrmNCFile Input argument out of range  - Internal subroutine call returned Error
+20261220 024217.819 ERROR            PET3 ESMF_Grid_C.F90:319 f_esmf_gridcreatefromfile Input argument out of range  - Internal subroutine call returned Error
+20261220 024217.819 ERROR            PET3 ESMCI_Grid.C:658 ESMCI::Grid::createfromfile() Input argument out of range  - Internal subroutine call returned Error
+20261220 024217.819 ERROR            PET3 ESMC_Grid.C:180 ESMC_GridCreateFromFile() Input argument out of range  - Internal subroutine call returned Error
+20261220 024217.889 ERROR            PET3 ESMF_Grid.F90:29697 ESMF_GridCreateDistgridReg Input argument out of range  - - decompFlag isn't allowed to be ESMF_DECOMP_CYCLIC when creating a Grid.
+20261220 024217.890 ERROR            PET3 ESMF_Grid.F90:9350 ESMF_GridCreate1PeriDimR Input argument out of range  - Internal subroutine call returned Error
+20261220 024217.890 ERROR            PET3 ESMF_Grid.F90:6794 ESMF_GridCreateFrmScrip Input argument out of range  - Internal subroutine call returned Error
+20261220 024217.890 ERROR            PET3 ESMF_Grid.F90:6520 ESMF_GridCreateFrmNCFile Input argument out of range  - Internal subroutine call returned Error
+20261220 024217.890 ERROR            PET3 ESMF_Grid_C.F90:319 f_esmf_gridcreatefromfile Input argument out of range  - Internal subroutine call returned Error
+20261220 024217.890 ERROR            PET3 ESMCI_Grid.C:658 ESMCI::Grid::createfromfile() Input argument out of range  - Internal subroutine call returned Error
+20261220 024217.890 ERROR            PET3 ESMC_Grid.C:180 ESMC_GridCreateFromFile() Input argument out of range  - Internal subroutine call returned Error
+20261220 024217.978 ERROR            PET3 ESMF_Grid.F90:29697 ESMF_GridCreateDistgridReg Input argument out of range  - - decompFlag isn't allowed to be ESMF_DECOMP_CYCLIC when creating a Grid.
+20261220 024217.978 ERROR            PET3 ESMF_Grid.F90:9350 ESMF_GridCreate1PeriDimR Input argument out of range  - Internal subroutine call returned Error
+20261220 024217.978 ERROR            PET3 ESMF_Grid.F90:6794 ESMF_GridCreateFrmScrip Input argument out of range  - Internal subroutine call returned Error
+20261220 024217.978 ERROR            PET3 ESMF_Grid.F90:6520 ESMF_GridCreateFrmNCFile Input argument out of range  - Internal subroutine call returned Error
+20261220 024217.978 ERROR            PET3 ESMF_Grid_C.F90:319 f_esmf_gridcreatefromfile Input argument out of range  - Internal subroutine call returned Error
+20261220 024217.978 ERROR            PET3 ESMCI_Grid.C:658 ESMCI::Grid::createfromfile() Input argument out of range  - Internal subroutine call returned Error
+20261220 024217.978 ERROR            PET3 ESMC_Grid.C:180 ESMC_GridCreateFromFile() Input argument out of range  - Internal subroutine call returned Error
+20261220 024218.131 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261220 024218.131 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 024218.131 ERROR            PET3 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 024228.276 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261220 024228.277 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 024228.277 ERROR            PET3 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 024310.157 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261220 024310.157 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 024310.157 ERROR            PET3 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 024310.163 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261220 024310.163 ERROR            PET3 /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/gfortran_12.2.0_pio2.6.2_mpi_g_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 024310.163 ERROR            PET3 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261220 024310.245 INFO             PET3  Finalizing ESMF
