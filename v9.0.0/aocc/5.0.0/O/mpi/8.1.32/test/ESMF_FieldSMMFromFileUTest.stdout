@@ -1,22 +1,22 @@
-2026-12-20 03:36:05
+2026-12-21 03:42:21
   Beginning Test, file ESMF_FieldSMMFromFileUTest.F90, line 287
   NUMBER_OF_PROCESSORS            4
   PASS  ESMF_FieldSMMFromFile Unit Test, ESMF_FieldSMMFromFileUTest.F90, line 300
   PASS  ESMF_FieldRegridStoreFromFile Unit Test, ESMF_FieldSMMFromFileUTest.F90, line 315
   Ending Test, file ESMF_FieldSMMFromFileUTest.F90, line 322
-  PET            1  Test Elapsed Time     90.28435400000001       msec.
+  PET            1  Test Elapsed Time     90.36144800000000       msec.
   Beginning Test, file ESMF_FieldSMMFromFileUTest.F90, line 287
   NUMBER_OF_PROCESSORS            4
   PASS  ESMF_FieldSMMFromFile Unit Test, ESMF_FieldSMMFromFileUTest.F90, line 300
   PASS  ESMF_FieldRegridStoreFromFile Unit Test, ESMF_FieldSMMFromFileUTest.F90, line 315
   Ending Test, file ESMF_FieldSMMFromFileUTest.F90, line 322
-  PET            2  Test Elapsed Time     90.26841600000000       msec.
+  PET            2  Test Elapsed Time     90.27499700000000       msec.
   Beginning Test, file ESMF_FieldSMMFromFileUTest.F90, line 287
   NUMBER_OF_PROCESSORS            4
   PASS  ESMF_FieldSMMFromFile Unit Test, ESMF_FieldSMMFromFileUTest.F90, line 300
   PASS  ESMF_FieldRegridStoreFromFile Unit Test, ESMF_FieldSMMFromFileUTest.F90, line 315
   Ending Test, file ESMF_FieldSMMFromFileUTest.F90, line 322
-  PET            3  Test Elapsed Time     90.47815600000000       msec.
+  PET            3  Test Elapsed Time     90.47840500000000       msec.
   Beginning Test, file ESMF_FieldSMMFromFileUTest.F90, line 287
   NUMBER_OF_PROCESSORS            4
  data/test_smm_from_file_weights.nc - ESMF Offline Regridding Weight Generator
@@ -39,4 +39,4 @@
   PASS  ESMF_FieldSMMFromFile Unit Test, ESMF_FieldSMMFromFileUTest.F90, line 300
   PASS  ESMF_FieldRegridStoreFromFile Unit Test, ESMF_FieldSMMFromFileUTest.F90, line 315
   Ending Test, file ESMF_FieldSMMFromFileUTest.F90, line 322
-  PET            0  Test Elapsed Time     92.05804200000000       msec.
+  PET            0  Test Elapsed Time     92.29453200000002       msec.

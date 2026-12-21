@@ -1,5 +1,5 @@
 ---------------------------------------------------------------------------
-Sun Dec 20 04:19:07 AM EST 2026
+Mon Dec 21 04:27:30 AM EST 2026
 STARTING: AsyncIOBlockingProto
 rm -f PET*.ESMF_LogFile *.nc *.stdout
 rm -f asyncIOApp *.o *.mod
@@ -12,11 +12,11 @@ ftn -pthread -Wl,--no-as-needed  -fopenmp -L/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/DE
 + local result=0
 + set +x
 FINISHED: AsyncIOBlockingProto
-Sun Dec 20 04:19:18 AM EST 2026
+Mon Dec 21 04:27:42 AM EST 2026
 ---------------------------------------------------------------------------
 
 ---------------------------------------------------------------------------
-Sun Dec 20 04:19:18 AM EST 2026
+Mon Dec 21 04:27:42 AM EST 2026
 STARTING: AsyncIONonblockingProto
 rm -f PET*.ESMF_LogFile *.nc *.stdout
 rm -f asyncIOApp *.o *.mod
@@ -30,11 +30,11 @@ ftn -pthread -Wl,--no-as-needed  -fopenmp -L/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/DE
 + local result=0
 + set +x
 FINISHED: AsyncIONonblockingProto
-Sun Dec 20 04:19:33 AM EST 2026
+Mon Dec 21 04:27:57 AM EST 2026
 ---------------------------------------------------------------------------
 
 ---------------------------------------------------------------------------
-Sun Dec 20 04:19:33 AM EST 2026
+Mon Dec 21 04:27:57 AM EST 2026
 STARTING: AtmOcnConOptsProto
 rm -rf PET*.ESMF_LogFile traceout *.nc *.stdout
 rm -f esmApp *.o *.mod
@@ -47,11 +47,11 @@ ftn -pthread -Wl,--no-as-needed  -fopenmp -L/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/DE
 + local result=0
 + set +x
 FINISHED: AtmOcnConOptsProto
-Sun Dec 20 04:19:43 AM EST 2026
+Mon Dec 21 04:28:07 AM EST 2026
 ---------------------------------------------------------------------------
 
 ---------------------------------------------------------------------------
-Sun Dec 20 04:19:43 AM EST 2026
+Mon Dec 21 04:28:07 AM EST 2026
 STARTING: AtmOcnConProto
 rm -f PET*.ESMF_LogFile *.nc *.stdout
 rm -f esmApp *.o *.mod
@@ -65,11 +65,11 @@ ftn -pthread -Wl,--no-as-needed  -fopenmp -L/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/DE
 + local result=0
 + set +x
 FINISHED: AtmOcnConProto
-Sun Dec 20 04:19:53 AM EST 2026
+Mon Dec 21 04:28:17 AM EST 2026
 ---------------------------------------------------------------------------
 
 ---------------------------------------------------------------------------
-Sun Dec 20 04:19:53 AM EST 2026
+Mon Dec 21 04:28:17 AM EST 2026
 STARTING: AtmOcnCplListProto
 rm -f PET*.ESMF_LogFile *.nc *.stdout
 rm -f esmApp *.o *.mod
@@ -82,11 +82,11 @@ ftn -pthread -Wl,--no-as-needed  -fopenmp -L/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/DE
 + local result=0
 + set +x
 FINISHED: AtmOcnCplListProto
-Sun Dec 20 04:20:03 AM EST 2026
+Mon Dec 21 04:28:26 AM EST 2026
 ---------------------------------------------------------------------------
 
 ---------------------------------------------------------------------------
-Sun Dec 20 04:20:03 AM EST 2026
+Mon Dec 21 04:28:26 AM EST 2026
 STARTING: AtmOcnCplSetProto
 rm -f PET*.ESMF_LogFile err out core* *.nc *.stdout
 rm -f esmApp *.o *.mod
@@ -99,11 +99,11 @@ ftn -pthread -Wl,--no-as-needed  -fopenmp -L/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/DE
 + local result=0
 + set +x
 FINISHED: AtmOcnCplSetProto
-Sun Dec 20 04:20:12 AM EST 2026
+Mon Dec 21 04:28:36 AM EST 2026
 ---------------------------------------------------------------------------
 
 ---------------------------------------------------------------------------
-Sun Dec 20 04:20:12 AM EST 2026
+Mon Dec 21 04:28:36 AM EST 2026
 STARTING: AtmOcnFDSynoProto
 rm -f PET*.ESMF_LogFile *.nc *.stdout
 rm -f esmApp *.o *.mod
@@ -116,11 +116,11 @@ ftn -pthread -Wl,--no-as-needed  -fopenmp -L/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/DE
 + local result=0
 + set +x
 FINISHED: AtmOcnFDSynoProto
-Sun Dec 20 04:20:21 AM EST 2026
+Mon Dec 21 04:28:44 AM EST 2026
 ---------------------------------------------------------------------------
 
 ---------------------------------------------------------------------------
-Sun Dec 20 04:20:21 AM EST 2026
+Mon Dec 21 04:28:44 AM EST 2026
 STARTING: AtmOcnIceSimpleImplicitProto
 rm -f PET*.ESMF_LogFile *.nc *.stdout
 rm -f esmApp *.o *.mod
@@ -134,11 +134,11 @@ ftn -pthread -Wl,--no-as-needed  -fopenmp -L/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/DE
 + local result=0
 + set +x
 FINISHED: AtmOcnIceSimpleImplicitProto
-Sun Dec 20 04:20:33 AM EST 2026
+Mon Dec 21 04:28:56 AM EST 2026
 ---------------------------------------------------------------------------
 
 ---------------------------------------------------------------------------
-Sun Dec 20 04:20:33 AM EST 2026
+Mon Dec 21 04:28:56 AM EST 2026
 STARTING: AtmOcnImplicitProto
 rm -f PET*.ESMF_LogFile *.nc *.stdout
 rm -f esmApp *.o *.mod
@@ -151,11 +151,11 @@ ftn -pthread -Wl,--no-as-needed  -fopenmp -L/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/DE
 + local result=0
 + set +x
 FINISHED: AtmOcnImplicitProto
-Sun Dec 20 04:20:43 AM EST 2026
+Mon Dec 21 04:29:07 AM EST 2026
 ---------------------------------------------------------------------------
 
 ---------------------------------------------------------------------------
-Sun Dec 20 04:20:43 AM EST 2026
+Mon Dec 21 04:29:07 AM EST 2026
 STARTING: AtmOcnLndProto
 rm -f PET*.ESMF_LogFile *.nc *.stdout
 rm -f esmApp *.o *.mod
@@ -169,11 +169,11 @@ ftn -pthread -Wl,--no-as-needed  -fopenmp -L/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/DE
 + local result=0
 + set +x
 FINISHED: AtmOcnLndProto
-Sun Dec 20 04:20:54 AM EST 2026
+Mon Dec 21 04:29:17 AM EST 2026
 ---------------------------------------------------------------------------
 
 ---------------------------------------------------------------------------
-Sun Dec 20 04:20:54 AM EST 2026
+Mon Dec 21 04:29:17 AM EST 2026
 STARTING: AtmOcnLogNoneProto
 rm -rf PET*.ESMF_LogFile traceout *.nc *.stdout
 rm -f esmApp *.o *.mod
@@ -187,11 +187,11 @@ ftn -pthread -Wl,--no-as-needed  -fopenmp -L/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/DE
 + set +x
 cat: 'PET*.ESMF_LogFile': No such file or directory
 FINISHED: AtmOcnLogNoneProto
-Sun Dec 20 04:21:02 AM EST 2026
+Mon Dec 21 04:29:26 AM EST 2026
 ---------------------------------------------------------------------------
 
 ---------------------------------------------------------------------------
-Sun Dec 20 04:21:02 AM EST 2026
+Mon Dec 21 04:29:26 AM EST 2026
 STARTING: AtmOcnMedIngestFromConfigProto
 rm -f PET*.ESMF_LogFile *.nc *.stdout
 rm -f esmApp *.o *.mod
@@ -205,11 +205,11 @@ ftn -pthread -Wl,--no-as-needed  -fopenmp -L/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/DE
 + local result=0
 + set +x
 FINISHED: AtmOcnMedIngestFromConfigProto
-Sun Dec 20 04:21:14 AM EST 2026
+Mon Dec 21 04:29:37 AM EST 2026
 ---------------------------------------------------------------------------
 
 ---------------------------------------------------------------------------
-Sun Dec 20 04:21:14 AM EST 2026
+Mon Dec 21 04:29:37 AM EST 2026
 STARTING: AtmOcnMedIngestFromInternalProto
 rm -f PET*.ESMF_LogFile *.nc *.stdout
 rm -f esmApp *.o *.mod
@@ -223,11 +223,11 @@ ftn -pthread -Wl,--no-as-needed  -fopenmp -L/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/DE
 + local result=0
 + set +x
 FINISHED: AtmOcnMedIngestFromInternalProto
-Sun Dec 20 04:21:25 AM EST 2026
+Mon Dec 21 04:29:49 AM EST 2026
 ---------------------------------------------------------------------------
 
 ---------------------------------------------------------------------------
-Sun Dec 20 04:21:25 AM EST 2026
+Mon Dec 21 04:29:49 AM EST 2026
 STARTING: AtmOcnMedPetListProto
 rm -f PET*.ESMF_LogFile *.nc *.stdout
 rm -f esmApp *.o *.mod
@@ -241,11 +241,11 @@ ftn -pthread -Wl,--no-as-needed  -fopenmp -L/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/DE
 + local result=0
 + set +x
 FINISHED: AtmOcnMedPetListProto
-Sun Dec 20 04:21:36 AM EST 2026
+Mon Dec 21 04:30:00 AM EST 2026
 ---------------------------------------------------------------------------
 
 ---------------------------------------------------------------------------
-Sun Dec 20 04:21:36 AM EST 2026
+Mon Dec 21 04:30:00 AM EST 2026
 STARTING: AtmOcnMedPetListTimescalesProto
 rm -f PET*.ESMF_LogFile *.nc *.stdout
 rm -f esmApp *.o *.mod
@@ -259,11 +259,11 @@ ftn -pthread -Wl,--no-as-needed  -fopenmp -L/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/DE
 + local result=0
 + set +x
 FINISHED: AtmOcnMedPetListTimescalesProto
-Sun Dec 20 04:21:48 AM EST 2026
+Mon Dec 21 04:30:12 AM EST 2026
 ---------------------------------------------------------------------------
 
 ---------------------------------------------------------------------------
-Sun Dec 20 04:21:48 AM EST 2026
+Mon Dec 21 04:30:12 AM EST 2026
 STARTING: AtmOcnMedPetListTimescalesSplitFastProto
 rm -f PET*.ESMF_LogFile *.nc *.stdout
 rm -f esmApp *.o *.mod
@@ -277,11 +277,11 @@ ftn -pthread -Wl,--no-as-needed  -fopenmp -L/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/DE
 + local result=0
 + set +x
 FINISHED: AtmOcnMedPetListTimescalesSplitFastProto
-Sun Dec 20 04:22:01 AM EST 2026
+Mon Dec 21 04:30:24 AM EST 2026
 ---------------------------------------------------------------------------
 
 ---------------------------------------------------------------------------
-Sun Dec 20 04:22:01 AM EST 2026
+Mon Dec 21 04:30:24 AM EST 2026
 STARTING: AtmOcnMedProto
 rm -f PET*.ESMF_LogFile *.nc *.stdout
 rm -f esmApp *.o *.mod
@@ -295,11 +295,11 @@ ftn -pthread -Wl,--no-as-needed  -fopenmp -L/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/DE
 + local result=0
 + set +x
 FINISHED: AtmOcnMedProto
-Sun Dec 20 04:22:11 AM EST 2026
+Mon Dec 21 04:30:35 AM EST 2026
 ---------------------------------------------------------------------------
 
 ---------------------------------------------------------------------------
-Sun Dec 20 04:22:11 AM EST 2026
+Mon Dec 21 04:30:35 AM EST 2026
 STARTING: AtmOcnMirrorFieldsProto
 rm -f PET*.ESMF_LogFile *.nc *.stdout
 rm -f esmApp *.o *.mod
@@ -312,11 +312,11 @@ ftn -pthread -Wl,--no-as-needed  -fopenmp -L/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/DE
 + local result=0
 + set +x
 FINISHED: AtmOcnMirrorFieldsProto
-Sun Dec 20 04:22:21 AM EST 2026
+Mon Dec 21 04:30:45 AM EST 2026
 ---------------------------------------------------------------------------
 
 ---------------------------------------------------------------------------
-Sun Dec 20 04:22:21 AM EST 2026
+Mon Dec 21 04:30:45 AM EST 2026
 STARTING: AtmOcnMirrorFieldsWithNamespaceProto
 rm -f PET*.ESMF_LogFile *.nc *.stdout
 rm -f esmApp *.o *.mod
@@ -329,11 +329,11 @@ ftn -pthread -Wl,--no-as-needed  -fopenmp -L/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/DE
 + local result=0
 + set +x
 FINISHED: AtmOcnMirrorFieldsWithNamespaceProto
-Sun Dec 20 04:22:30 AM EST 2026
+Mon Dec 21 04:30:53 AM EST 2026
 ---------------------------------------------------------------------------
 
 ---------------------------------------------------------------------------
-Sun Dec 20 04:22:30 AM EST 2026
+Mon Dec 21 04:30:53 AM EST 2026
 STARTING: AtmOcnPetListProto
 rm -f PET*.ESMF_LogFile *.nc *.stdout* *.stderr*
 rm -f esmApp *.o *.mod
@@ -346,11 +346,11 @@ ftn -pthread -Wl,--no-as-needed  -fopenmp -L/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/DE
 + local result=0
 + set +x
 FINISHED: AtmOcnPetListProto
-Sun Dec 20 04:22:39 AM EST 2026
+Mon Dec 21 04:31:03 AM EST 2026
 ---------------------------------------------------------------------------
 
 ---------------------------------------------------------------------------
-Sun Dec 20 04:22:39 AM EST 2026
+Mon Dec 21 04:31:03 AM EST 2026
 STARTING: AtmOcnProto
 rm -rf PET*.ESMF_LogFile traceout *.nc *.stdout
 rm -f esmApp *.o *.mod
@@ -363,11 +363,11 @@ ftn -pthread -Wl,--no-as-needed  -fopenmp -L/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/DE
 + local result=0
 + set +x
 FINISHED: AtmOcnProto
-Sun Dec 20 04:22:48 AM EST 2026
+Mon Dec 21 04:31:12 AM EST 2026
 ---------------------------------------------------------------------------
 
 ---------------------------------------------------------------------------
-Sun Dec 20 04:22:48 AM EST 2026
+Mon Dec 21 04:31:12 AM EST 2026
 STARTING: AtmOcnRtmTwoTimescalesProto
 rm -f PET*.ESMF_LogFile *.nc *.stdout
 rm -f esmApp *.o *.mod
@@ -381,11 +381,11 @@ ftn -pthread -Wl,--no-as-needed  -fopenmp -L/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/DE
 + local result=0
 + set +x
 FINISHED: AtmOcnRtmTwoTimescalesProto
-Sun Dec 20 04:22:59 AM EST 2026
+Mon Dec 21 04:31:23 AM EST 2026
 ---------------------------------------------------------------------------
 
 ---------------------------------------------------------------------------
-Sun Dec 20 04:22:59 AM EST 2026
+Mon Dec 21 04:31:23 AM EST 2026
 STARTING: AtmOcnScalarProto
 rm -f PET*.ESMF_LogFile *.nc *.stdout
 rm -f esmApp *.o *.mod
@@ -398,11 +398,11 @@ ftn -pthread -Wl,--no-as-needed  -fopenmp -L/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/DE
 + local result=0
 + set +x
 FINISHED: AtmOcnScalarProto
-Sun Dec 20 04:23:08 AM EST 2026
+Mon Dec 21 04:31:32 AM EST 2026
 ---------------------------------------------------------------------------
 
 ---------------------------------------------------------------------------
-Sun Dec 20 04:23:08 AM EST 2026
+Mon Dec 21 04:31:32 AM EST 2026
 STARTING: AtmOcnSelectProto
 rm -f PET*.ESMF_LogFile *.nc *.stdout
 rm -f esmApp *.o *.mod
@@ -441,11 +441,11 @@ ftn -pthread -Wl,--no-as-needed  -fopenmp -L/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/DE
 + local result=0
 + set +x
 FINISHED: AtmOcnSelectProto
-Sun Dec 20 04:23:46 AM EST 2026
+Mon Dec 21 04:32:10 AM EST 2026
 ---------------------------------------------------------------------------
 
 ---------------------------------------------------------------------------
-Sun Dec 20 04:23:46 AM EST 2026
+Mon Dec 21 04:32:10 AM EST 2026
 STARTING: AtmOcnSimpleImplicitProto
 rm -f PET*.ESMF_LogFile *.nc *.stdout
 rm -f esmApp *.o *.mod
@@ -458,11 +458,11 @@ ftn -pthread -Wl,--no-as-needed  -fopenmp -L/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/DE
 + local result=0
 + set +x
 FINISHED: AtmOcnSimpleImplicitProto
-Sun Dec 20 04:23:55 AM EST 2026
+Mon Dec 21 04:32:19 AM EST 2026
 ---------------------------------------------------------------------------
 
 ---------------------------------------------------------------------------
-Sun Dec 20 04:23:55 AM EST 2026
+Mon Dec 21 04:32:19 AM EST 2026
 STARTING: AtmOcnTransferGridProto
 rm -f PET*.ESMF_LogFile *.nc *.vtk *.stdout fort.*
 rm -f esmApp *.o *.mod
@@ -475,11 +475,11 @@ ftn -pthread -Wl,--no-as-needed  -fopenmp -L/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/DE
 + local result=0
 + set +x
 FINISHED: AtmOcnTransferGridProto
-Sun Dec 20 04:24:07 AM EST 2026
+Mon Dec 21 04:32:31 AM EST 2026
 ---------------------------------------------------------------------------
 
 ---------------------------------------------------------------------------
-Sun Dec 20 04:24:07 AM EST 2026
+Mon Dec 21 04:32:31 AM EST 2026
 STARTING: AtmOcnTransferLocStreamProto
 rm -f PET*.ESMF_LogFile *.nc *.stdout
 rm -f esmApp *.o *.mod
@@ -492,11 +492,11 @@ ftn -pthread -Wl,--no-as-needed  -fopenmp -L/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/DE
 + local result=0
 + set +x
 FINISHED: AtmOcnTransferLocStreamProto
-Sun Dec 20 04:24:17 AM EST 2026
+Mon Dec 21 04:32:41 AM EST 2026
 ---------------------------------------------------------------------------
 
 ---------------------------------------------------------------------------
-Sun Dec 20 04:24:17 AM EST 2026
+Mon Dec 21 04:32:41 AM EST 2026
 STARTING: AtmOcnTransferMeshProto
 rm -f PET*.ESMF_LogFile field*.nc *.vtk *.stdout fort.*
 rm -f esmApp *.o *.mod
@@ -509,11 +509,11 @@ ftn -pthread -Wl,--no-as-needed  -fopenmp -L/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/DE
 + local result=0
 + set +x
 FINISHED: AtmOcnTransferMeshProto
-Sun Dec 20 04:24:28 AM EST 2026
+Mon Dec 21 04:32:51 AM EST 2026
 ---------------------------------------------------------------------------
 
 ---------------------------------------------------------------------------
-Sun Dec 20 04:24:28 AM EST 2026
+Mon Dec 21 04:32:51 AM EST 2026
 STARTING: CustomFieldDictionaryProto
 rm -f PET*.ESMF_LogFile *.nc *.stdout
 rm -f mainApp *.o *.mod
@@ -526,11 +526,11 @@ ftn -pthread -Wl,--no-as-needed  -fopenmp -L/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/DE
 + local result=0
 + set +x
 FINISHED: CustomFieldDictionaryProto
-Sun Dec 20 04:24:47 AM EST 2026
+Mon Dec 21 04:33:12 AM EST 2026
 ---------------------------------------------------------------------------
 
 ---------------------------------------------------------------------------
-Sun Dec 20 04:24:47 AM EST 2026
+Mon Dec 21 04:33:12 AM EST 2026
 STARTING: DriverInDriverDataDepProto
 rm -f PET*.ESMF_LogFile *.nc *.stdout
 rm -f mainApp *.o *.mod
@@ -544,11 +544,11 @@ ftn -pthread -Wl,--no-as-needed  -fopenmp -L/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/DE
 + local result=0
 + set +x
 FINISHED: DriverInDriverDataDepProto
-Sun Dec 20 04:24:58 AM EST 2026
+Mon Dec 21 04:33:23 AM EST 2026
 ---------------------------------------------------------------------------
 
 ---------------------------------------------------------------------------
-Sun Dec 20 04:24:58 AM EST 2026
+Mon Dec 21 04:33:23 AM EST 2026
 STARTING: DriverInDriverProto
 rm -f PET*.ESMF_LogFile *.nc *.stdout
 rm -f mainApp *.o *.mod
@@ -562,11 +562,11 @@ ftn -pthread -Wl,--no-as-needed  -fopenmp -L/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/DE
 + local result=0
 + set +x
 FINISHED: DriverInDriverProto
-Sun Dec 20 04:25:09 AM EST 2026
+Mon Dec 21 04:33:33 AM EST 2026
 ---------------------------------------------------------------------------
 
 ---------------------------------------------------------------------------
-Sun Dec 20 04:25:09 AM EST 2026
+Mon Dec 21 04:33:33 AM EST 2026
 STARTING: DynPhyProto
 rm -f PET*.ESMF_LogFile *.nc *.stdout
 rm -f esmApp *.o *.mod
@@ -579,11 +579,11 @@ ftn -pthread -Wl,--no-as-needed  -fopenmp -L/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/DE
 + local result=0
 + set +x
 FINISHED: DynPhyProto
-Sun Dec 20 04:25:18 AM EST 2026
+Mon Dec 21 04:33:42 AM EST 2026
 ---------------------------------------------------------------------------
 
 ---------------------------------------------------------------------------
-Sun Dec 20 04:25:18 AM EST 2026
+Mon Dec 21 04:33:42 AM EST 2026
 STARTING: ExternalDriverAPIProto
 rm -f PET*.ESMF_LogFile *.nc *.stdout
 rm -f externalApp *.o *.mod
@@ -596,11 +596,11 @@ ftn -pthread -Wl,--no-as-needed  -fopenmp -L/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/DE
 + local result=0
 + set +x
 FINISHED: ExternalDriverAPIProto
-Sun Dec 20 04:25:27 AM EST 2026
+Mon Dec 21 04:33:51 AM EST 2026
 ---------------------------------------------------------------------------
 
 ---------------------------------------------------------------------------
-Sun Dec 20 04:25:27 AM EST 2026
+Mon Dec 21 04:33:51 AM EST 2026
 STARTING: ExternalDriverAPIWeakCplDAProto
 rm -f PET*.ESMF_LogFile *.nc *.stdout
 rm -f externalApp *.o *.mod
@@ -616,11 +616,11 @@ ftn -pthread -Wl,--no-as-needed  -fopenmp -L/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/DE
 + local result=0
 + set +x
 FINISHED: ExternalDriverAPIWeakCplDAProto
-Sun Dec 20 04:25:41 AM EST 2026
+Mon Dec 21 04:34:06 AM EST 2026
 ---------------------------------------------------------------------------
 
 ---------------------------------------------------------------------------
-Sun Dec 20 04:25:41 AM EST 2026
+Mon Dec 21 04:34:06 AM EST 2026
 STARTING: GenericMediatorProto
 rm -f PET*.ESMF_LogFile *.nc *.stdout
 rm -f app *.o *.mod
@@ -634,11 +634,11 @@ ftn -pthread -Wl,--no-as-needed  -fopenmp -L/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/DE
 + local result=0
 + set +x
 FINISHED: GenericMediatorProto
-Sun Dec 20 04:25:53 AM EST 2026
+Mon Dec 21 04:34:18 AM EST 2026
 ---------------------------------------------------------------------------
 
 ---------------------------------------------------------------------------
-Sun Dec 20 04:25:53 AM EST 2026
+Mon Dec 21 04:34:18 AM EST 2026
 STARTING: HierarchyProto
 rm -f PET*.ESMF_LogFile *.nc *.stdout
 rm -f esmApp *.o *.mod
@@ -653,11 +653,11 @@ ftn -pthread -Wl,--no-as-needed  -fopenmp -L/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/DE
 + local result=0
 + set +x
 FINISHED: HierarchyProto
-Sun Dec 20 04:26:07 AM EST 2026
+Mon Dec 21 04:34:31 AM EST 2026
 ---------------------------------------------------------------------------
 
 ---------------------------------------------------------------------------
-Sun Dec 20 04:26:07 AM EST 2026
+Mon Dec 21 04:34:31 AM EST 2026
 STARTING: NamespaceProto
 rm -f PET*.ESMF_LogFile *.nc *.stdout
 rm -f mainApp *.o *.mod
@@ -670,11 +670,11 @@ ftn -pthread -Wl,--no-as-needed  -fopenmp -L/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/DE
 + local result=0
 + set +x
 FINISHED: NamespaceProto
-Sun Dec 20 04:26:16 AM EST 2026
+Mon Dec 21 04:34:40 AM EST 2026
 ---------------------------------------------------------------------------
 
 ---------------------------------------------------------------------------
-Sun Dec 20 04:26:16 AM EST 2026
+Mon Dec 21 04:34:40 AM EST 2026
 STARTING: NestingMultipleProto
 rm -f PET*.ESMF_LogFile *.nc *.stdout
 rm -f mainApp *.o *.mod
@@ -686,11 +686,11 @@ ftn -pthread -Wl,--no-as-needed  -fopenmp -L/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/DE
 + local result=0
 + set +x
 FINISHED: NestingMultipleProto
-Sun Dec 20 04:26:24 AM EST 2026
+Mon Dec 21 04:34:48 AM EST 2026
 ---------------------------------------------------------------------------
 
 ---------------------------------------------------------------------------
-Sun Dec 20 04:26:24 AM EST 2026
+Mon Dec 21 04:34:48 AM EST 2026
 STARTING: NestingSingleProto
 rm -f PET*.ESMF_LogFile *.nc *.stdout
 rm -f mainApp *.o *.mod
@@ -702,11 +702,11 @@ ftn -pthread -Wl,--no-as-needed  -fopenmp -L/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/DE
 + local result=0
 + set +x
 FINISHED: NestingSingleProto
-Sun Dec 20 04:26:32 AM EST 2026
+Mon Dec 21 04:34:56 AM EST 2026
 ---------------------------------------------------------------------------
 
 ---------------------------------------------------------------------------
-Sun Dec 20 04:26:32 AM EST 2026
+Mon Dec 21 04:34:56 AM EST 2026
 STARTING: NestingTelescopeMultipleProto
 rm -f PET*.ESMF_LogFile *.nc *.stdout
 rm -f mainApp *.o *.mod
@@ -718,11 +718,11 @@ ftn -pthread -Wl,--no-as-needed  -fopenmp -L/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/DE
 + local result=0
 + set +x
 FINISHED: NestingTelescopeMultipleProto
-Sun Dec 20 04:26:43 AM EST 2026
+Mon Dec 21 04:35:07 AM EST 2026
 ---------------------------------------------------------------------------
 
 ---------------------------------------------------------------------------
-Sun Dec 20 04:26:43 AM EST 2026
+Mon Dec 21 04:35:07 AM EST 2026
 STARTING: SingleModelProto
 rm -f PET*.ESMF_LogFile *.nc *.stdout
 rm -f mainApp *.o *.mod
@@ -734,11 +734,11 @@ ftn -pthread -Wl,--no-as-needed  -fopenmp -L/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/DE
 + local result=0
 + set +x
 FINISHED: SingleModelProto
-Sun Dec 20 04:26:49 AM EST 2026
+Mon Dec 21 04:35:14 AM EST 2026
 ---------------------------------------------------------------------------
 
 ---------------------------------------------------------------------------
-Sun Dec 20 04:26:49 AM EST 2026
+Mon Dec 21 04:35:14 AM EST 2026
 STARTING: SingleModelOpenMPProto
 rm -f PET*.ESMF_LogFile *.nc *.stdout
 rm -f mainApp *.o *.mod
@@ -750,11 +750,11 @@ ftn -pthread -Wl,--no-as-needed  -fopenmp -L/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/DE
 + local result=0
 + set +x
 FINISHED: SingleModelOpenMPProto
-Sun Dec 20 04:26:56 AM EST 2026
+Mon Dec 21 04:35:20 AM EST 2026
 ---------------------------------------------------------------------------
 
 ---------------------------------------------------------------------------
-Sun Dec 20 04:26:56 AM EST 2026
+Mon Dec 21 04:35:20 AM EST 2026
 STARTING: SingleModelOpenMPUnawareProto
 rm -f PET*.ESMF_LogFile *.nc *.stdout
 rm -f mainApp *.o *.mod
@@ -766,11 +766,11 @@ ftn -pthread -Wl,--no-as-needed  -fopenmp -L/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/DE
 + local result=0
 + set +x
 FINISHED: SingleModelOpenMPUnawareProto
-Sun Dec 20 04:27:03 AM EST 2026
+Mon Dec 21 04:35:27 AM EST 2026
 ---------------------------------------------------------------------------
 
 ---------------------------------------------------------------------------
-Sun Dec 20 04:27:03 AM EST 2026
+Mon Dec 21 04:35:27 AM EST 2026
 STARTING: ESMX_StartHereProto
 rm -f PET*.ESMF_LogFile *.nc *.stdout
 rm -rf build install
@@ -923,77 +923,77 @@ gmake[1]: Leaving directory '/tmp/aocc_5.0.0_mpi_O_v9.0.0/nuopc-app-prototypes/E
 + local result=0
 + set +x
 FINISHED: ESMX_StartHereProto
-Sun Dec 20 04:27:30 AM EST 2026
+Mon Dec 21 04:35:54 AM EST 2026
 ---------------------------------------------------------------------------
 
 ---------------------------------------------------------------------------
-Sun Dec 20 04:27:30 AM EST 2026
+Mon Dec 21 04:35:54 AM EST 2026
 STARTING: ESMX_StartHereProto-Step1
 rm -f PET*.ESMF_LogFile *.nc *.stdout
 + /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/scripts/mpirun.srun -np 4 ./install/bin/esmx_app esmxRunStep1.yaml
 + local result=0
 + set +x
 FINISHED: ESMX_StartHereProto-Step1
-Sun Dec 20 04:27:30 AM EST 2026
+Mon Dec 21 04:35:54 AM EST 2026
 ---------------------------------------------------------------------------
 
 ---------------------------------------------------------------------------
-Sun Dec 20 04:27:30 AM EST 2026
+Mon Dec 21 04:35:54 AM EST 2026
 STARTING: ESMX_StartHereProto-Step2
 rm -f PET*.ESMF_LogFile *.nc *.stdout
 + /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/scripts/mpirun.srun -np 4 ./install/bin/esmx_app esmxRunStep2.yaml
 + local result=0
 + set +x
 FINISHED: ESMX_StartHereProto-Step2
-Sun Dec 20 04:27:31 AM EST 2026
+Mon Dec 21 04:35:54 AM EST 2026
 ---------------------------------------------------------------------------
 
 ---------------------------------------------------------------------------
-Sun Dec 20 04:27:31 AM EST 2026
+Mon Dec 21 04:35:55 AM EST 2026
 STARTING: ESMX_StartHereProto-Step3
 rm -f PET*.ESMF_LogFile *.nc *.stdout
 + /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/scripts/mpirun.srun -np 4 ./install/bin/esmx_app esmxRunStep3.yaml
 + local result=0
 + set +x
 FINISHED: ESMX_StartHereProto-Step3
-Sun Dec 20 04:27:31 AM EST 2026
+Mon Dec 21 04:35:55 AM EST 2026
 ---------------------------------------------------------------------------
 
 ---------------------------------------------------------------------------
-Sun Dec 20 04:27:31 AM EST 2026
+Mon Dec 21 04:35:55 AM EST 2026
 STARTING: ESMX_StartHereProto-Step4
 rm -f PET*.ESMF_LogFile *.nc *.stdout
 + /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/scripts/mpirun.srun -np 4 ./install/bin/esmx_app esmxRunStep4.yaml
 + local result=0
 + set +x
 FINISHED: ESMX_StartHereProto-Step4
-Sun Dec 20 04:27:32 AM EST 2026
+Mon Dec 21 04:35:56 AM EST 2026
 ---------------------------------------------------------------------------
 
 ---------------------------------------------------------------------------
-Sun Dec 20 04:27:32 AM EST 2026
+Mon Dec 21 04:35:56 AM EST 2026
 STARTING: ESMX_StartHereProto-Step5
 rm -f PET*.ESMF_LogFile *.nc *.stdout
 + /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/scripts/mpirun.srun -np 4 ./install/bin/esmx_app esmxRunStep5.yaml
 + local result=0
 + set +x
 FINISHED: ESMX_StartHereProto-Step5
-Sun Dec 20 04:27:34 AM EST 2026
+Mon Dec 21 04:35:58 AM EST 2026
 ---------------------------------------------------------------------------
 
 ---------------------------------------------------------------------------
-Sun Dec 20 04:27:34 AM EST 2026
+Mon Dec 21 04:35:58 AM EST 2026
 STARTING: ESMX_StartHereProto-Step6
 rm -f PET*.ESMF_LogFile *.nc *.stdout
 + /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/scripts/mpirun.srun -np 4 ./install/bin/esmx_app esmxRunStep6.yaml
 + local result=0
 + set +x
 FINISHED: ESMX_StartHereProto-Step6
-Sun Dec 20 04:27:36 AM EST 2026
+Mon Dec 21 04:36:00 AM EST 2026
 ---------------------------------------------------------------------------
 
 ---------------------------------------------------------------------------
-Sun Dec 20 04:27:36 AM EST 2026
+Mon Dec 21 04:36:00 AM EST 2026
 STARTING: ESMX_SingleModelInFortranBuilderProto
 rm -f PET*.ESMF_LogFile *.nc *.stdout* *.stderr*
 rm -rf build install
@@ -1049,7 +1049,7 @@ ESMX_DISABLE_COMPS .......... --disable_comps;ESMX_Data
 -- ESMX Found CMake subdirectory for SiMoCo: /tmp/aocc_5.0.0_mpi_O_v9.0.0/nuopc-app-prototypes/ESMX_SingleModelInFortranBuilderProto/SiMoCo
 -- ESMX Use add_subdirectory() for SiMoCo
 -- ESMX Found CMake target dependency for SiMoCo: SiMoCo
--- Configuring done (4.2s)
+-- Configuring done (4.5s)
 -- Generating done (0.0s)
 -- Build files have been written to: /tmp/aocc_5.0.0_mpi_O_v9.0.0/nuopc-app-prototypes/ESMX_SingleModelInFortranBuilderProto/build
 + RC=0
@@ -1189,7 +1189,7 @@ ESMX_DISABLE_COMPS .......... --disable_comps;ESMX_Data
 
 -- ESMX Found CMake subdirectory for SiMoCo: /tmp/aocc_5.0.0_mpi_O_v9.0.0/nuopc-app-prototypes/ESMX_SingleModelInFortranBuilderProto/SiMoCo
 -- ESMX Use add_subdirectory() for SiMoCo
--- Configuring done (4.5s)
+-- Configuring done (4.2s)
 -- Generating done (0.0s)
 -- Build files have been written to: /tmp/aocc_5.0.0_mpi_O_v9.0.0/nuopc-app-prototypes/ESMX_SingleModelInFortranBuilderProto/build
 + RC=0
@@ -1276,11 +1276,11 @@ gmake[1]: Leaving directory '/tmp/aocc_5.0.0_mpi_O_v9.0.0/nuopc-app-prototypes/E
 + local result=0
 + set +x
 FINISHED: ESMX_SingleModelInFortranBuilderProto
-Sun Dec 20 04:28:10 AM EST 2026
+Mon Dec 21 04:36:34 AM EST 2026
 ---------------------------------------------------------------------------
 
 ---------------------------------------------------------------------------
-Sun Dec 20 04:28:10 AM EST 2026
+Mon Dec 21 04:36:34 AM EST 2026
 STARTING: ESMX_SingleModelInFortranCMakeProto
 rm -f PET*.ESMF_LogFile *.nc *.stdout* *.stderr*
 rm -rf build install
@@ -1427,7 +1427,7 @@ ESMX_BUILD_FILE ............. ./esmxBuildDL.yaml
 ESMX_EXE_NAME ............... esmx_app
 ESMX_DISABLE_COMPS .......... --disable_comps;ESMX_Data
 
--- Configuring done (4.2s)
+-- Configuring done (4.1s)
 -- Generating done (0.0s)
 -- Build files have been written to: /tmp/aocc_5.0.0_mpi_O_v9.0.0/nuopc-app-prototypes/ESMX_SingleModelInFortranCMakeProto/build
 cmake --build ./build --parallel --verbose
@@ -1445,15 +1445,15 @@ gmake[3]: Entering directory '/tmp/aocc_5.0.0_mpi_O_v9.0.0/nuopc-app-prototypes/
 cd /tmp/aocc_5.0.0_mpi_O_v9.0.0/nuopc-app-prototypes/ESMX_SingleModelInFortranCMakeProto/build && /autofs/ncrc-svm1_sw/gaea-c5/spack-envs/core-24.10/opt/gcc-7.5.0/cmake-3.27.9-ybfu3n4t3rp32q32sd4ysfhr33d35gyf/bin/cmake -E cmake_depends "Unix Makefiles" /tmp/aocc_5.0.0_mpi_O_v9.0.0/nuopc-app-prototypes/ESMX_SingleModelInFortranCMakeProto /tmp/aocc_5.0.0_mpi_O_v9.0.0/nuopc-app-prototypes/ESMX_SingleModelInFortranCMakeProto/SiMoCo /tmp/aocc_5.0.0_mpi_O_v9.0.0/nuopc-app-prototypes/ESMX_SingleModelInFortranCMakeProto/build /tmp/aocc_5.0.0_mpi_O_v9.0.0/nuopc-app-prototypes/ESMX_SingleModelInFortranCMakeProto/build/SiMoCo /tmp/aocc_5.0.0_mpi_O_v9.0.0/nuopc-app-prototypes/ESMX_SingleModelInFortranCMakeProto/build/SiMoCo/CMakeFiles/SiMoCo.dir/DependInfo.cmake "--color="
 gmake[3]: Entering directory '/tmp/aocc_5.0.0_mpi_O_v9.0.0/nuopc-app-prototypes/ESMX_SingleModelInFortranCMakeProto/build'
 cd /tmp/aocc_5.0.0_mpi_O_v9.0.0/nuopc-app-prototypes/ESMX_SingleModelInFortranCMakeProto/build && /autofs/ncrc-svm1_sw/gaea-c5/spack-envs/core-24.10/opt/gcc-7.5.0/cmake-3.27.9-ybfu3n4t3rp32q32sd4ysfhr33d35gyf/bin/cmake -E cmake_depends "Unix Makefiles" /tmp/aocc_5.0.0_mpi_O_v9.0.0/nuopc-app-prototypes/ESMX_SingleModelInFortranCMakeProto /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/DEFAULTINSTALLDIR/include/ESMX/Driver /tmp/aocc_5.0.0_mpi_O_v9.0.0/nuopc-app-prototypes/ESMX_SingleModelInFortranCMakeProto/build /tmp/aocc_5.0.0_mpi_O_v9.0.0/nuopc-app-prototypes/ESMX_SingleModelInFortranCMakeProto/build/ESMX/Driver /tmp/aocc_5.0.0_mpi_O_v9.0.0/nuopc-app-prototypes/ESMX_SingleModelInFortranCMakeProto/build/ESMX/Driver/CMakeFiles/esmx_driver.dir/DependInfo.cmake "--color="
-Dependee "/tmp/aocc_5.0.0_mpi_O_v9.0.0/nuopc-app-prototypes/ESMX_SingleModelInFortranCMakeProto/build/ESMX/Driver/CMakeFiles/esmx_driver.dir/DependInfo.cmake" is newer than depender "/tmp/aocc_5.0.0_mpi_O_v9.0.0/nuopc-app-prototypes/ESMX_SingleModelInFortranCMakeProto/build/ESMX/Driver/CMakeFiles/esmx_driver.dir/depend.internal".
-Dependee "/tmp/aocc_5.0.0_mpi_O_v9.0.0/nuopc-app-prototypes/ESMX_SingleModelInFortranCMakeProto/build/ESMX/Driver/CMakeFiles/CMakeDirectoryInformation.cmake" is newer than depender "/tmp/aocc_5.0.0_mpi_O_v9.0.0/nuopc-app-prototypes/ESMX_SingleModelInFortranCMakeProto/build/ESMX/Driver/CMakeFiles/esmx_driver.dir/depend.internal".
 Dependee "/tmp/aocc_5.0.0_mpi_O_v9.0.0/nuopc-app-prototypes/ESMX_SingleModelInFortranCMakeProto/build/SiMoCo/CMakeFiles/SiMoCo.dir/DependInfo.cmake" is newer than depender "/tmp/aocc_5.0.0_mpi_O_v9.0.0/nuopc-app-prototypes/ESMX_SingleModelInFortranCMakeProto/build/SiMoCo/CMakeFiles/SiMoCo.dir/depend.internal".
 Dependee "/tmp/aocc_5.0.0_mpi_O_v9.0.0/nuopc-app-prototypes/ESMX_SingleModelInFortranCMakeProto/build/SiMoCo/CMakeFiles/CMakeDirectoryInformation.cmake" is newer than depender "/tmp/aocc_5.0.0_mpi_O_v9.0.0/nuopc-app-prototypes/ESMX_SingleModelInFortranCMakeProto/build/SiMoCo/CMakeFiles/SiMoCo.dir/depend.internal".
 Scanning dependencies of target SiMoCo
+gmake[3]: Leaving directory '/tmp/aocc_5.0.0_mpi_O_v9.0.0/nuopc-app-prototypes/ESMX_SingleModelInFortranCMakeProto/build'
+Dependee "/tmp/aocc_5.0.0_mpi_O_v9.0.0/nuopc-app-prototypes/ESMX_SingleModelInFortranCMakeProto/build/ESMX/Driver/CMakeFiles/esmx_driver.dir/DependInfo.cmake" is newer than depender "/tmp/aocc_5.0.0_mpi_O_v9.0.0/nuopc-app-prototypes/ESMX_SingleModelInFortranCMakeProto/build/ESMX/Driver/CMakeFiles/esmx_driver.dir/depend.internal".
+Dependee "/tmp/aocc_5.0.0_mpi_O_v9.0.0/nuopc-app-prototypes/ESMX_SingleModelInFortranCMakeProto/build/ESMX/Driver/CMakeFiles/CMakeDirectoryInformation.cmake" is newer than depender "/tmp/aocc_5.0.0_mpi_O_v9.0.0/nuopc-app-prototypes/ESMX_SingleModelInFortranCMakeProto/build/ESMX/Driver/CMakeFiles/esmx_driver.dir/depend.internal".
+/usr/bin/gmake  -f SiMoCo/CMakeFiles/SiMoCo.dir/build.make SiMoCo/CMakeFiles/SiMoCo.dir/build
 Scanning dependencies of target esmx_driver
 gmake[3]: Leaving directory '/tmp/aocc_5.0.0_mpi_O_v9.0.0/nuopc-app-prototypes/ESMX_SingleModelInFortranCMakeProto/build'
-gmake[3]: Leaving directory '/tmp/aocc_5.0.0_mpi_O_v9.0.0/nuopc-app-prototypes/ESMX_SingleModelInFortranCMakeProto/build'
-/usr/bin/gmake  -f SiMoCo/CMakeFiles/SiMoCo.dir/build.make SiMoCo/CMakeFiles/SiMoCo.dir/build
 /usr/bin/gmake  -f ESMX/Driver/CMakeFiles/esmx_driver.dir/build.make ESMX/Driver/CMakeFiles/esmx_driver.dir/build
 gmake[3]: Entering directory '/tmp/aocc_5.0.0_mpi_O_v9.0.0/nuopc-app-prototypes/ESMX_SingleModelInFortranCMakeProto/build'
 gmake[3]: Entering directory '/tmp/aocc_5.0.0_mpi_O_v9.0.0/nuopc-app-prototypes/ESMX_SingleModelInFortranCMakeProto/build'
@@ -1507,11 +1507,11 @@ cmake --install ./build --verbose
 + local result=0
 + set +x
 FINISHED: ESMX_SingleModelInFortranCMakeProto
-Sun Dec 20 04:28:39 AM EST 2026
+Mon Dec 21 04:37:03 AM EST 2026
 ---------------------------------------------------------------------------
 
 ---------------------------------------------------------------------------
-Sun Dec 20 04:28:39 AM EST 2026
+Mon Dec 21 04:37:03 AM EST 2026
 STARTING: ESMX_SingleModelInFortranScriptBuilderProto
 rm -f PET*.ESMF_LogFile *.nc *.stdout* *.stderr*
 rm -rf build install
@@ -1578,7 +1578,7 @@ rm SiMoCo.o
 make[1]: Leaving directory '/tmp/aocc_5.0.0_mpi_O_v9.0.0/nuopc-app-prototypes/ESMX_SingleModelInFortranScriptBuilderProto/SiMoCo'
 -- ESMX Found Fortran module simoco.mod for SiMoCo in: /tmp/aocc_5.0.0_mpi_O_v9.0.0/nuopc-app-prototypes/ESMX_SingleModelInFortranScriptBuilderProto/SiMoCo/./
 -- ESMX Found link library for SiMoCo: /tmp/aocc_5.0.0_mpi_O_v9.0.0/nuopc-app-prototypes/ESMX_SingleModelInFortranScriptBuilderProto/SiMoCo/./libSiMoCo.so
--- Configuring done (11.6s)
+-- Configuring done (11.1s)
 -- Generating done (0.0s)
 -- Build files have been written to: /tmp/aocc_5.0.0_mpi_O_v9.0.0/nuopc-app-prototypes/ESMX_SingleModelInFortranScriptBuilderProto/build
 + RC=0
@@ -1711,7 +1711,7 @@ ar cr libSiMoCo.a SiMoCo.o
 rm SiMoCo.o
 make[1]: Leaving directory '/tmp/aocc_5.0.0_mpi_O_v9.0.0/nuopc-app-prototypes/ESMX_SingleModelInFortranScriptBuilderProto/SiMoCo'
 -- ESMX Found Fortran module simoco.mod for SiMoCo in: /tmp/aocc_5.0.0_mpi_O_v9.0.0/nuopc-app-prototypes/ESMX_SingleModelInFortranScriptBuilderProto/SiMoCo/./
--- Configuring done (11.4s)
+-- Configuring done (11.2s)
 -- Generating done (0.0s)
 -- Build files have been written to: /tmp/aocc_5.0.0_mpi_O_v9.0.0/nuopc-app-prototypes/ESMX_SingleModelInFortranScriptBuilderProto/build
 + RC=0
@@ -1780,11 +1780,11 @@ gmake[1]: Leaving directory '/tmp/aocc_5.0.0_mpi_O_v9.0.0/nuopc-app-prototypes/E
 + local result=0
 + set +x
 FINISHED: ESMX_SingleModelInFortranScriptBuilderProto
-Sun Dec 20 04:29:14 AM EST 2026
+Mon Dec 21 04:37:37 AM EST 2026
 ---------------------------------------------------------------------------
 
 ---------------------------------------------------------------------------
-Sun Dec 20 04:29:14 AM EST 2026
+Mon Dec 21 04:37:37 AM EST 2026
 STARTING: ESMX_SingleModelInFortranScriptCMakeProto
 rm -f PET*.ESMF_LogFile *.nc *.stdout* *.stderr*
 rm -rf build install
@@ -1832,7 +1832,7 @@ rm SiMoCo.o
 make[1]: Leaving directory '/tmp/aocc_5.0.0_mpi_O_v9.0.0/nuopc-app-prototypes/ESMX_SingleModelInFortranScriptCMakeProto/SiMoCo'
 -- ESMX Found Fortran module simoco.mod for SiMoCo in: /tmp/aocc_5.0.0_mpi_O_v9.0.0/nuopc-app-prototypes/ESMX_SingleModelInFortranScriptCMakeProto/SiMoCo/./
 -- ESMX Found link library for SiMoCo: /tmp/aocc_5.0.0_mpi_O_v9.0.0/nuopc-app-prototypes/ESMX_SingleModelInFortranScriptCMakeProto/SiMoCo/./libSiMoCo.so
--- Configuring done (11.7s)
+-- Configuring done (11.1s)
 -- Generating done (0.0s)
 -- Build files have been written to: /tmp/aocc_5.0.0_mpi_O_v9.0.0/nuopc-app-prototypes/ESMX_SingleModelInFortranScriptCMakeProto/build
 cmake --build ./build --parallel --verbose
@@ -2001,11 +2001,11 @@ cmake --install ./build --verbose
 + local result=0
 + set +x
 FINISHED: ESMX_SingleModelInFortranScriptCMakeProto
-Sun Dec 20 04:29:48 AM EST 2026
+Mon Dec 21 04:38:11 AM EST 2026
 ---------------------------------------------------------------------------
 
 ---------------------------------------------------------------------------
-Sun Dec 20 04:29:48 AM EST 2026
+Mon Dec 21 04:38:11 AM EST 2026
 STARTING: ESMX_SingleModelInCProto
 rm -f PET*.ESMF_LogFile *.nc *.stdout
 rm -rf build install
@@ -2064,7 +2064,7 @@ CMake Warning at /tmp/aocc_5.0.0_mpi_O_v9.0.0/nuopc-app-prototypes/ESMX_SingleMo
   Clang C compiler will be used with default options
 
 
--- Configuring done (4.2s)
+-- Configuring done (4.3s)
 -- Generating done (0.0s)
 -- Build files have been written to: /tmp/aocc_5.0.0_mpi_O_v9.0.0/nuopc-app-prototypes/ESMX_SingleModelInCProto/build
 + RC=0
@@ -2146,11 +2146,11 @@ gmake[1]: Leaving directory '/tmp/aocc_5.0.0_mpi_O_v9.0.0/nuopc-app-prototypes/E
 + local result=0
 + set +x
 FINISHED: ESMX_SingleModelInCProto
-Sun Dec 20 04:29:58 AM EST 2026
+Mon Dec 21 04:38:21 AM EST 2026
 ---------------------------------------------------------------------------
 
 ---------------------------------------------------------------------------
-Sun Dec 20 04:29:58 AM EST 2026
+Mon Dec 21 04:38:21 AM EST 2026
 STARTING: ESMX_AtmOcnProto
 rm -f PET*.ESMF_LogFile *.nc *.stdout* *.stderr* *.out *.err
 rm -rf build install
@@ -2351,11 +2351,11 @@ rm -f PET*.ESMF_LogFile *.nc *.stdout* *.stderr* *.out *.err
 + local result=0
 + set +x
 FINISHED: ESMX_AtmOcnProto
-Sun Dec 20 04:30:30 AM EST 2026
+Mon Dec 21 04:38:52 AM EST 2026
 ---------------------------------------------------------------------------
 
 ---------------------------------------------------------------------------
-Sun Dec 20 04:30:30 AM EST 2026
+Mon Dec 21 04:38:52 AM EST 2026
 STARTING: ESMX_AtmOcnFortranAndCProto
 rm -f PET*.ESMF_LogFile *.nc *.stdout
 rm -rf build install
@@ -2531,11 +2531,11 @@ gmake[1]: Leaving directory '/tmp/aocc_5.0.0_mpi_O_v9.0.0/nuopc-app-prototypes/E
 + local result=0
 + set +x
 FINISHED: ESMX_AtmOcnFortranAndCProto
-Sun Dec 20 04:30:45 AM EST 2026
+Mon Dec 21 04:39:08 AM EST 2026
 ---------------------------------------------------------------------------
 
 ---------------------------------------------------------------------------
-Sun Dec 20 04:30:45 AM EST 2026
+Mon Dec 21 04:39:08 AM EST 2026
 STARTING: ESMX_ExternalDriverAPIProto
 rm -f PET*.ESMF_LogFile *.nc *.stdout
 rm -rf build install
@@ -2600,7 +2600,7 @@ gmake[1]: Leaving directory '/tmp/aocc_5.0.0_mpi_O_v9.0.0/nuopc-app-prototypes/E
 -- ESMX Found CMake subdirectory for ESMX_Data: /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/DEFAULTINSTALLDIR/include/ESMX/Comps/ESMX_Data
 -- ESMX Use add_subdirectory() for ESMX_Data
 -- ESMX Found CMake target dependency for ESMX_Data: ESMX_Data
--- Configuring done (8.6s)
+-- Configuring done (8.7s)
 -- Generating done (0.0s)
 -- Build files have been written to: /tmp/aocc_5.0.0_mpi_O_v9.0.0/nuopc-app-prototypes/ESMX_ExternalDriverAPIProto/build
 cmake --build ./build
@@ -2646,10 +2646,10 @@ cmake --install ./build
 + local result=0
 + set +x
 FINISHED: ESMX_ExternalDriverAPIProto
-Sun Dec 20 04:31:16 AM EST 2026
+Mon Dec 21 04:39:38 AM EST 2026
 ---------------------------------------------------------------------------
 
-Sun Dec 20 04:31:16 AM EST 2026
+Mon Dec 21 04:39:38 AM EST 2026
 == TEST SUMMARY START ==
 PASS: AsyncIOBlockingProto
 PASS: AsyncIONonblockingProto
@@ -2717,6 +2717,6 @@ PASS: ESMX_AtmOcnProto-Alt
 PASS: ESMX_AtmOcnFortranAndCProto
 PASS: ESMX_ExternalDriverAPIProto
 == TEST SUMMARY STOP ==
-Sun Dec 20 04:31:16 AM EST 2026
+Mon Dec 21 04:39:38 AM EST 2026
 
 ---------------------------------------------------------------------------

@@ -1,4 +1,4 @@
-2026-12-20 03:36:05
+2026-12-21 03:42:21
  
   System Test ESMF_DirectCouplingSTest
   SUCCESS:  System Test ESMF_DirectCouplingSTest finished correctly.
@@ -23,28 +23,6 @@
   System Test ESMF_DirectCouplingSTest
   SUCCESS:  System Test ESMF_DirectCouplingSTest finished correctly.
  
- --------------------------------------- 
- Start of  System Test ESMF_DirectCouplingSTest
- --------------------------------------- 
-  System Test ESMF_DirectCouplingSTest                                                                                                                                                                                                                           
-  complete.
- ------------------------------------------------------------
- ------------------------------------------------------------
- Test finished, localPet =             3
- ------------------------------------------------------------
- ------------------------------------------------------------
-  PASS  System Test ESMF_DirectCouplingSTest, ESMF_DirectCouplingSTest.F90, line 459
- --------------------------------------- 
- Start of  System Test ESMF_DirectCouplingSTest
- --------------------------------------- 
-  System Test ESMF_DirectCouplingSTest                                                                                                                                                                                                                           
-  complete.
- ------------------------------------------------------------
- ------------------------------------------------------------
- Test finished, localPet =             1
- ------------------------------------------------------------
- ------------------------------------------------------------
-  PASS  System Test ESMF_DirectCouplingSTest, ESMF_DirectCouplingSTest.F90, line 459
  --------------------------------------- 
  Start of  System Test ESMF_DirectCouplingSTest
  --------------------------------------- 
@@ -54,17 +32,6 @@
  ------------------------------------------------------------
  ------------------------------------------------------------
  Test finished, localPet =             0
- ------------------------------------------------------------
- ------------------------------------------------------------
-  PASS  System Test ESMF_DirectCouplingSTest, ESMF_DirectCouplingSTest.F90, line 459
- --------------------------------------- 
- Start of  System Test ESMF_DirectCouplingSTest
- --------------------------------------- 
-  System Test ESMF_DirectCouplingSTest                                                                                                                                                                                                                           
-  complete.
- ------------------------------------------------------------
- ------------------------------------------------------------
- Test finished, localPet =             4
  ------------------------------------------------------------
  ------------------------------------------------------------
   PASS  System Test ESMF_DirectCouplingSTest, ESMF_DirectCouplingSTest.F90, line 459
@@ -86,7 +53,40 @@
   complete.
  ------------------------------------------------------------
  ------------------------------------------------------------
+ Test finished, localPet =             4
+ ------------------------------------------------------------
+ ------------------------------------------------------------
+  PASS  System Test ESMF_DirectCouplingSTest, ESMF_DirectCouplingSTest.F90, line 459
+ --------------------------------------- 
+ Start of  System Test ESMF_DirectCouplingSTest
+ --------------------------------------- 
+  System Test ESMF_DirectCouplingSTest                                                                                                                                                                                                                           
+  complete.
+ ------------------------------------------------------------
+ ------------------------------------------------------------
+ Test finished, localPet =             3
+ ------------------------------------------------------------
+ ------------------------------------------------------------
+  PASS  System Test ESMF_DirectCouplingSTest, ESMF_DirectCouplingSTest.F90, line 459
+ --------------------------------------- 
+ Start of  System Test ESMF_DirectCouplingSTest
+ --------------------------------------- 
+  System Test ESMF_DirectCouplingSTest                                                                                                                                                                                                                           
+  complete.
+ ------------------------------------------------------------
+ ------------------------------------------------------------
  Test finished, localPet =             5
+ ------------------------------------------------------------
+ ------------------------------------------------------------
+  PASS  System Test ESMF_DirectCouplingSTest, ESMF_DirectCouplingSTest.F90, line 459
+ --------------------------------------- 
+ Start of  System Test ESMF_DirectCouplingSTest
+ --------------------------------------- 
+  System Test ESMF_DirectCouplingSTest                                                                                                                                                                                                                           
+  complete.
+ ------------------------------------------------------------
+ ------------------------------------------------------------
+ Test finished, localPet =             1
  ------------------------------------------------------------
  ------------------------------------------------------------
   PASS  System Test ESMF_DirectCouplingSTest, ESMF_DirectCouplingSTest.F90, line 459

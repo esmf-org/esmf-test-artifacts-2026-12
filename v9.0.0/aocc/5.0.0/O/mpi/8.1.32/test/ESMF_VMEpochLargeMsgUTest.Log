@@ -1,69 +1,69 @@
-2026-12-20 03:36:05
-20261220 035757.679 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-20261220 035757.679 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
-20261220 035757.679 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
-20261220 035757.679 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
-20261220 035757.679 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
-20261220 035757.679 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-20261220 035757.679 INFO             PET0 Running with ESMF Version   : v9.0.0
-20261220 035757.679 INFO             PET0 ESMF library build date/time: "Dec 20 2026" "03:33:39"
-20261220 035757.679 INFO             PET0 ESMF library build location : /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf
-20261220 035757.679 INFO             PET0 ESMF_COMM                   : mpi
-20261220 035757.679 INFO             PET0 ESMF_MOAB                   : enabled
-20261220 035757.679 INFO             PET0 ESMF_LAPACK                 : enabled
-20261220 035757.679 INFO             PET0 ESMF_NETCDF                 : enabled
-20261220 035757.679 INFO             PET0 ESMF_PNETCDF                : disabled
-20261220 035757.679 INFO             PET0 ESMF_PIO                    : enabled
-20261220 035757.679 INFO             PET0 ESMF_YAMLCPP                : enabled
-20261220 035757.680 INFO             PET0  Beginning Test, file ESMF_VMEpochLargeMsgUTest.F90, line 65
-20261220 035757.680 INFO             PET0  NUMBER_OF_PROCESSORS            2
-20261220 035757.680 INFO             PET0  src=            0  dst=            1
-20261220 035800.121 INFO             PET0  PASS  Sending local data R8 Blocking Test, ESMF_VMEpochLargeMsgUTest.F90, line 112
-20261220 035800.121 INFO             PET0  PASS  Dummy Receiving R8 Blocking Test, ESMF_VMEpochLargeMsgUTest.F90, line 125
-20261220 035800.121 INFO             PET0  PASS  Dummy verify local data after receive R8 Blocking Test, ESMF_VMEpochLargeMsgUTest.F90, line 141
-20261220 035800.421 INFO             PET0  PASS  Sending local data R8 Non-Blocking Test, ESMF_VMEpochLargeMsgUTest.F90, line 170
-20261220 035800.421 INFO             PET0  PASS  Dummy Receiving R8 Non-Blocking Test, ESMF_VMEpochLargeMsgUTest.F90, line 184
-20261220 035800.421 INFO             PET0  PASS  Dummy Waiting for all outstanding comms for R8 Non-Blocking Test, ESMF_VMEpochLargeMsgUTest.F90, line 197
-20261220 035800.421 INFO             PET0  PASS  Dummy verify local data after receive R8 Non-Blocking Test, ESMF_VMEpochLargeMsgUTest.F90, line 213
-20261220 035802.702 INFO             PET0  PASS  ESMF_VMEpochEnter() Test, ESMF_VMEpochLargeMsgUTest.F90, line 234
-20261220 035803.300 INFO             PET0  PASS  Sending local data R8 Non-Blocking Test, ESMF_VMEpochLargeMsgUTest.F90, line 251
-20261220 035803.300 INFO             PET0  PASS  Dummy Receiving R8 Non-Blocking Test, ESMF_VMEpochLargeMsgUTest.F90, line 265
-20261220 035803.300 INFO             PET0  PASS  Dummy Waiting for all outstanding comms for R8 Non-Blocking Test, ESMF_VMEpochLargeMsgUTest.F90, line 278
-20261220 035803.301 INFO             PET0  PASS  ESMF_VMEpochExit() Test, ESMF_VMEpochLargeMsgUTest.F90, line 286
-20261220 035803.301 INFO             PET0  PASS  Dummy verify local data after receive R8 Non-Blocking Test, ESMF_VMEpochLargeMsgUTest.F90, line 302
-20261220 035803.309 INFO             PET0  Ending Test, file ESMF_VMEpochLargeMsgUTest.F90, line 308
-20261220 035803.309 INFO             PET0  Finalizing ESMF
-20261220 035757.679 INFO             PET1 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-20261220 035757.679 INFO             PET1 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
-20261220 035757.679 INFO             PET1 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
-20261220 035757.679 INFO             PET1 !!! FOR PRODUCTION RUNS, USE:                      !!!
-20261220 035757.679 INFO             PET1 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
-20261220 035757.679 INFO             PET1 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-20261220 035757.679 INFO             PET1 Running with ESMF Version   : v9.0.0
-20261220 035757.679 INFO             PET1 ESMF library build date/time: "Dec 20 2026" "03:33:39"
-20261220 035757.679 INFO             PET1 ESMF library build location : /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf
-20261220 035757.679 INFO             PET1 ESMF_COMM                   : mpi
-20261220 035757.679 INFO             PET1 ESMF_MOAB                   : enabled
-20261220 035757.679 INFO             PET1 ESMF_LAPACK                 : enabled
-20261220 035757.680 INFO             PET1 ESMF_NETCDF                 : enabled
-20261220 035757.680 INFO             PET1 ESMF_PNETCDF                : disabled
-20261220 035757.680 INFO             PET1 ESMF_PIO                    : enabled
-20261220 035757.680 INFO             PET1 ESMF_YAMLCPP                : enabled
-20261220 035757.680 INFO             PET1  Beginning Test, file ESMF_VMEpochLargeMsgUTest.F90, line 65
-20261220 035757.680 INFO             PET1  NUMBER_OF_PROCESSORS            2
-20261220 035757.680 INFO             PET1  src=            0  dst=            1
-20261220 035757.680 INFO             PET1  PASS  Dummy Sending R8 Blocking Test, ESMF_VMEpochLargeMsgUTest.F90, line 112
-20261220 035800.121 INFO             PET1  PASS  Receiving local data R8 Blocking Test, ESMF_VMEpochLargeMsgUTest.F90, line 125
-20261220 035800.389 INFO             PET1  PASS  Verify local data after receive R8 Blocking Test, ESMF_VMEpochLargeMsgUTest.F90, line 141
-20261220 035800.397 INFO             PET1  PASS  Dummy Sending R8 Non-Blocking Test, ESMF_VMEpochLargeMsgUTest.F90, line 170
-20261220 035800.397 INFO             PET1  PASS  Receiving local data R8 Non-Blocking Test, ESMF_VMEpochLargeMsgUTest.F90, line 184
-20261220 035802.642 INFO             PET1  PASS  Waiting for all outstanding comms for R8 Non-Blocking Test, ESMF_VMEpochLargeMsgUTest.F90, line 197
-20261220 035802.912 INFO             PET1  PASS  Verify local data after receive R8 Non-Blocking Test, ESMF_VMEpochLargeMsgUTest.F90, line 213
-20261220 035802.920 INFO             PET1  PASS  ESMF_VMEpochEnter() Test, ESMF_VMEpochLargeMsgUTest.F90, line 234
-20261220 035802.921 INFO             PET1  PASS  Dummy Sending R8 Non-Blocking Test, ESMF_VMEpochLargeMsgUTest.F90, line 251
-20261220 035805.870 INFO             PET1  PASS  Receiving local data R8 Non-Blocking Test, ESMF_VMEpochLargeMsgUTest.F90, line 265
-20261220 035805.870 INFO             PET1  PASS  Waiting for all outstanding comms for R8 Non-Blocking Test, ESMF_VMEpochLargeMsgUTest.F90, line 278
-20261220 035805.870 INFO             PET1  PASS  ESMF_VMEpochExit() Test, ESMF_VMEpochLargeMsgUTest.F90, line 286
-20261220 035806.138 INFO             PET1  PASS  Verify local data after receive R8 Non-Blocking Test, ESMF_VMEpochLargeMsgUTest.F90, line 302
-20261220 035806.146 INFO             PET1  Ending Test, file ESMF_VMEpochLargeMsgUTest.F90, line 308
-20261220 035806.146 INFO             PET1  Finalizing ESMF
+2026-12-21 03:42:21
+20261221 040628.945 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261221 040628.946 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20261221 040628.946 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20261221 040628.946 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20261221 040628.946 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20261221 040628.946 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261221 040628.946 INFO             PET0 Running with ESMF Version   : v9.0.0
+20261221 040628.946 INFO             PET0 ESMF library build date/time: "Dec 21 2026" "03:39:57"
+20261221 040628.946 INFO             PET0 ESMF library build location : /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf
+20261221 040628.946 INFO             PET0 ESMF_COMM                   : mpi
+20261221 040628.946 INFO             PET0 ESMF_MOAB                   : enabled
+20261221 040628.946 INFO             PET0 ESMF_LAPACK                 : enabled
+20261221 040628.946 INFO             PET0 ESMF_NETCDF                 : enabled
+20261221 040628.946 INFO             PET0 ESMF_PNETCDF                : disabled
+20261221 040628.946 INFO             PET0 ESMF_PIO                    : enabled
+20261221 040628.946 INFO             PET0 ESMF_YAMLCPP                : enabled
+20261221 040628.946 INFO             PET0  Beginning Test, file ESMF_VMEpochLargeMsgUTest.F90, line 65
+20261221 040628.946 INFO             PET0  NUMBER_OF_PROCESSORS            2
+20261221 040628.946 INFO             PET0  src=            0  dst=            1
+20261221 040631.402 INFO             PET0  PASS  Sending local data R8 Blocking Test, ESMF_VMEpochLargeMsgUTest.F90, line 112
+20261221 040631.402 INFO             PET0  PASS  Dummy Receiving R8 Blocking Test, ESMF_VMEpochLargeMsgUTest.F90, line 125
+20261221 040631.402 INFO             PET0  PASS  Dummy verify local data after receive R8 Blocking Test, ESMF_VMEpochLargeMsgUTest.F90, line 141
+20261221 040631.700 INFO             PET0  PASS  Sending local data R8 Non-Blocking Test, ESMF_VMEpochLargeMsgUTest.F90, line 170
+20261221 040631.701 INFO             PET0  PASS  Dummy Receiving R8 Non-Blocking Test, ESMF_VMEpochLargeMsgUTest.F90, line 184
+20261221 040631.701 INFO             PET0  PASS  Dummy Waiting for all outstanding comms for R8 Non-Blocking Test, ESMF_VMEpochLargeMsgUTest.F90, line 197
+20261221 040631.701 INFO             PET0  PASS  Dummy verify local data after receive R8 Non-Blocking Test, ESMF_VMEpochLargeMsgUTest.F90, line 213
+20261221 040633.961 INFO             PET0  PASS  ESMF_VMEpochEnter() Test, ESMF_VMEpochLargeMsgUTest.F90, line 234
+20261221 040634.557 INFO             PET0  PASS  Sending local data R8 Non-Blocking Test, ESMF_VMEpochLargeMsgUTest.F90, line 251
+20261221 040634.557 INFO             PET0  PASS  Dummy Receiving R8 Non-Blocking Test, ESMF_VMEpochLargeMsgUTest.F90, line 265
+20261221 040634.557 INFO             PET0  PASS  Dummy Waiting for all outstanding comms for R8 Non-Blocking Test, ESMF_VMEpochLargeMsgUTest.F90, line 278
+20261221 040634.557 INFO             PET0  PASS  ESMF_VMEpochExit() Test, ESMF_VMEpochLargeMsgUTest.F90, line 286
+20261221 040634.557 INFO             PET0  PASS  Dummy verify local data after receive R8 Non-Blocking Test, ESMF_VMEpochLargeMsgUTest.F90, line 302
+20261221 040634.565 INFO             PET0  Ending Test, file ESMF_VMEpochLargeMsgUTest.F90, line 308
+20261221 040634.565 INFO             PET0  Finalizing ESMF
+20261221 040628.945 INFO             PET1 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261221 040628.946 INFO             PET1 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20261221 040628.946 INFO             PET1 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20261221 040628.946 INFO             PET1 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20261221 040628.946 INFO             PET1 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20261221 040628.946 INFO             PET1 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261221 040628.946 INFO             PET1 Running with ESMF Version   : v9.0.0
+20261221 040628.946 INFO             PET1 ESMF library build date/time: "Dec 21 2026" "03:39:57"
+20261221 040628.946 INFO             PET1 ESMF library build location : /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf
+20261221 040628.946 INFO             PET1 ESMF_COMM                   : mpi
+20261221 040628.946 INFO             PET1 ESMF_MOAB                   : enabled
+20261221 040628.946 INFO             PET1 ESMF_LAPACK                 : enabled
+20261221 040628.946 INFO             PET1 ESMF_NETCDF                 : enabled
+20261221 040628.946 INFO             PET1 ESMF_PNETCDF                : disabled
+20261221 040628.946 INFO             PET1 ESMF_PIO                    : enabled
+20261221 040628.946 INFO             PET1 ESMF_YAMLCPP                : enabled
+20261221 040628.946 INFO             PET1  Beginning Test, file ESMF_VMEpochLargeMsgUTest.F90, line 65
+20261221 040628.946 INFO             PET1  NUMBER_OF_PROCESSORS            2
+20261221 040628.946 INFO             PET1  src=            0  dst=            1
+20261221 040628.946 INFO             PET1  PASS  Dummy Sending R8 Blocking Test, ESMF_VMEpochLargeMsgUTest.F90, line 112
+20261221 040631.402 INFO             PET1  PASS  Receiving local data R8 Blocking Test, ESMF_VMEpochLargeMsgUTest.F90, line 125
+20261221 040631.670 INFO             PET1  PASS  Verify local data after receive R8 Blocking Test, ESMF_VMEpochLargeMsgUTest.F90, line 141
+20261221 040631.678 INFO             PET1  PASS  Dummy Sending R8 Non-Blocking Test, ESMF_VMEpochLargeMsgUTest.F90, line 170
+20261221 040631.678 INFO             PET1  PASS  Receiving local data R8 Non-Blocking Test, ESMF_VMEpochLargeMsgUTest.F90, line 184
+20261221 040633.902 INFO             PET1  PASS  Waiting for all outstanding comms for R8 Non-Blocking Test, ESMF_VMEpochLargeMsgUTest.F90, line 197
+20261221 040634.169 INFO             PET1  PASS  Verify local data after receive R8 Non-Blocking Test, ESMF_VMEpochLargeMsgUTest.F90, line 213
+20261221 040634.177 INFO             PET1  PASS  ESMF_VMEpochEnter() Test, ESMF_VMEpochLargeMsgUTest.F90, line 234
+20261221 040634.177 INFO             PET1  PASS  Dummy Sending R8 Non-Blocking Test, ESMF_VMEpochLargeMsgUTest.F90, line 251
+20261221 040637.116 INFO             PET1  PASS  Receiving local data R8 Non-Blocking Test, ESMF_VMEpochLargeMsgUTest.F90, line 265
+20261221 040637.116 INFO             PET1  PASS  Waiting for all outstanding comms for R8 Non-Blocking Test, ESMF_VMEpochLargeMsgUTest.F90, line 278
+20261221 040637.116 INFO             PET1  PASS  ESMF_VMEpochExit() Test, ESMF_VMEpochLargeMsgUTest.F90, line 286
+20261221 040637.384 INFO             PET1  PASS  Verify local data after receive R8 Non-Blocking Test, ESMF_VMEpochLargeMsgUTest.F90, line 302
+20261221 040637.392 INFO             PET1  Ending Test, file ESMF_VMEpochLargeMsgUTest.F90, line 308
+20261221 040637.392 INFO             PET1  Finalizing ESMF

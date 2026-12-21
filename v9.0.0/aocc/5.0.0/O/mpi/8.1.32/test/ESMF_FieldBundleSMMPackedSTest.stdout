@@ -1,4 +1,4 @@
-2026-12-20 03:36:05
+2026-12-21 03:42:21
  
   System Test ESMF_FieldBundleSMMPacked
   SUCCESS:  System Test ESMF_FieldBundleSMMPacked finished correctly.
@@ -277,7 +277,7 @@
   complete.
  ------------------------------------------------------------
  ------------------------------------------------------------
- Test finished, localPet =             4
+ Test finished, localPet =             5
  ------------------------------------------------------------
  ------------------------------------------------------------
   PASS  System Test ESMF_FieldBundleSMMPacked, ESMF_FieldBundleSMMPackedSTest.F90, line 376
@@ -327,7 +327,7 @@
   complete.
  ------------------------------------------------------------
  ------------------------------------------------------------
- Test finished, localPet =             5
+ Test finished, localPet =             4
  ------------------------------------------------------------
  ------------------------------------------------------------
   PASS  System Test ESMF_FieldBundleSMMPacked, ESMF_FieldBundleSMMPackedSTest.F90, line 376

@@ -1,4 +1,4 @@
-2026-12-20 03:36:05
+2026-12-21 03:42:21
   Beginning Test, file ESMF_VMSendRecvNbUTest.F90, line 85
   NUMBER_OF_PROCESSORS            4
   PASS  SendRecvNb local I4 data Test, ESMF_VMSendRecvNbUTest.F90, line 170
@@ -45,7 +45,7 @@
             1 After recv: logical_soln(2) is False
   PASS  Verify local LOGICAL data after receive Test, ESMF_VMSendRecvNbUTest.F90, line 452
   Ending Test, file ESMF_VMSendRecvNbUTest.F90, line 469
-  PET            1  Test Elapsed Time     1.119980000000000       msec.
+  PET            1  Test Elapsed Time     1.129617999999999       msec.
   Beginning Test, file ESMF_VMSendRecvNbUTest.F90, line 85
   NUMBER_OF_PROCESSORS            4
   PASS  SendRecvNb local I4 data Test, ESMF_VMSendRecvNbUTest.F90, line 170
@@ -92,7 +92,7 @@
             3 After recv: logical_soln(2) is False
   PASS  Verify local LOGICAL data after receive Test, ESMF_VMSendRecvNbUTest.F90, line 452
   Ending Test, file ESMF_VMSendRecvNbUTest.F90, line 469
-  PET            3  Test Elapsed Time     1.144586000000003       msec.
+  PET            3  Test Elapsed Time     1.114149000000002       msec.
   Beginning Test, file ESMF_VMSendRecvNbUTest.F90, line 85
   NUMBER_OF_PROCESSORS            4
   PASS  SendRecvNb local I4 data Test, ESMF_VMSendRecvNbUTest.F90, line 170
@@ -139,7 +139,7 @@
             0 After recv: logical_soln(2) is True
   PASS  Verify local LOGICAL data after receive Test, ESMF_VMSendRecvNbUTest.F90, line 452
   Ending Test, file ESMF_VMSendRecvNbUTest.F90, line 469
-  PET            0  Test Elapsed Time     1.182057000000000       msec.
+  PET            0  Test Elapsed Time     1.156068000000000       msec.
   Beginning Test, file ESMF_VMSendRecvNbUTest.F90, line 85
   NUMBER_OF_PROCESSORS            4
   PASS  SendRecvNb local I4 data Test, ESMF_VMSendRecvNbUTest.F90, line 170
@@ -186,4 +186,4 @@
             2 After recv: logical_soln(2) is True
   PASS  Verify local LOGICAL data after receive Test, ESMF_VMSendRecvNbUTest.F90, line 452
   Ending Test, file ESMF_VMSendRecvNbUTest.F90, line 469
-  PET            2  Test Elapsed Time     1.444198000000001       msec.
+  PET            2  Test Elapsed Time     1.378925999999999       msec.

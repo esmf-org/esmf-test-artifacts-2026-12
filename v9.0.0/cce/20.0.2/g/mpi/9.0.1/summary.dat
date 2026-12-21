@@ -1,18 +1,18 @@
 ESMF hash: v9.0.0
-Collection timestamp: 2026-12-21 03:52:48
+Collection timestamp: 2026-12-21 04:36:15
 Build timestamp: 2026-12-21 03:40:10
 Clone timestamp: 2026-12-21 02:26:20
 Test dir: /gpfs/f5/nggps_emc/world-shared/Gerhard.Theurich/ESMF-Nightly-Testing-C5/cce_20.0.2_mpi_g_v9.0.0
 Machine: gaeaC5
-Job: 135899565
+Job: 135899566
 
 RESULTS:
 ================================
 build:			PASS
-unit tests:		NONE
-system tests:		NONE
-example tests:		NONE
-nuopc tests:		NONE
+unit tests:		PASS 9782 FAIL 4325
+system tests:		PASS 48 FAIL 3
+example tests:		PASS 77 FAIL 4
+nuopc tests:		PASS 55 FAIL 10
 esmpy install:		NONE
 esmpy tests:		NONE
 

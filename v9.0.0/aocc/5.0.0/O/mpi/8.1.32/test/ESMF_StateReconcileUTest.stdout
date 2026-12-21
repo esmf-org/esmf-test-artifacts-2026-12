@@ -1,4 +1,4 @@
-2026-12-20 03:36:05
+2026-12-21 03:42:21
   Beginning Test, file ESMF_StateReconcileUTest.F90, line 680
   NUMBER_OF_PROCESSORS            4
   PASS  Creating a Gridded Component, ESMF_StateReconcileUTest.F90, line 702
@@ -490,7 +490,7 @@
   PASS  Calling GridCompDestroy for shared Grid test, ESMF_StateReconcileUTest.F90, line 1793
   PASS  Calling StateDestroy for shared Grid test, ESMF_StateReconcileUTest.F90, line 1800
   Ending Test, file ESMF_StateReconcileUTest.F90, line 1805
-  PET            1  Test Elapsed Time     26.70369700000000       msec.
+  PET            1  Test Elapsed Time     27.33534300000000       msec.
   PASS  ReconcileExchgAttributes to exchange State attributes test, ESMF_StateReconcileUTest.F90, line 1532
   PASS  Verifying exchange reconciled Base attributes test, ESMF_StateReconcileUTest.F90, line 1545
   PASS  Adding Field to State on PET 0 test, ESMF_StateReconcileUTest.F90, line 1571
@@ -530,7 +530,7 @@
   PASS  Calling GridCompDestroy for shared Grid test, ESMF_StateReconcileUTest.F90, line 1793
   PASS  Calling StateDestroy for shared Grid test, ESMF_StateReconcileUTest.F90, line 1800
   Ending Test, file ESMF_StateReconcileUTest.F90, line 1805
-  PET            3  Test Elapsed Time     26.70179500000000       msec.
+  PET            3  Test Elapsed Time     27.42557400000000       msec.
   PASS  ReconcileExchgAttributes to exchange State attributes test, ESMF_StateReconcileUTest.F90, line 1532
   PASS  Verifying exchange reconciled Base attributes test, ESMF_StateReconcileUTest.F90, line 1545
   PASS  Adding Field to State on PET 0 test, ESMF_StateReconcileUTest.F90, line 1571
@@ -570,7 +570,7 @@
   PASS  Calling GridCompDestroy for shared Grid test, ESMF_StateReconcileUTest.F90, line 1793
   PASS  Calling StateDestroy for shared Grid test, ESMF_StateReconcileUTest.F90, line 1800
   Ending Test, file ESMF_StateReconcileUTest.F90, line 1805
-  PET            0  Test Elapsed Time     27.00810100000000       msec.
+  PET            0  Test Elapsed Time     27.69227700000000       msec.
   PASS  ReconcileExchgAttributes to exchange State attributes test, ESMF_StateReconcileUTest.F90, line 1532
   PASS  Verifying exchange reconciled Base attributes test, ESMF_StateReconcileUTest.F90, line 1545
   PASS  Adding Field to State on PET 0 test, ESMF_StateReconcileUTest.F90, line 1571
@@ -610,4 +610,4 @@
   PASS  Calling GridCompDestroy for shared Grid test, ESMF_StateReconcileUTest.F90, line 1793
   PASS  Calling StateDestroy for shared Grid test, ESMF_StateReconcileUTest.F90, line 1800
   Ending Test, file ESMF_StateReconcileUTest.F90, line 1805
-  PET            2  Test Elapsed Time     27.09323699999999       msec.
+  PET            2  Test Elapsed Time     27.54141000000000       msec.

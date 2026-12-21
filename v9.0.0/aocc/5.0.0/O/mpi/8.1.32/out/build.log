@@ -213,8 +213,8 @@ ESMF_F90ESMFPRELOADLINKLIBS=-lesmf -lesmftrace_preload -lpioc -lnetcdff -lnetcdf
 
 
 --------------------------------------------------------------
-Compiling on Sun Dec 20 03:14:39 AM EST 2026 on c5n0122
-Machine characteristics: Linux c5n0122 6.4.0-150600.23.135_15.0.28-cray_shasta_c #1 SMP Tue Sep 29 23:51:12 UTC 2026 (edd99fc) x86_64 x86_64 x86_64 GNU/Linux
+Compiling on Mon Dec 21 03:21:00 AM EST 2026 on c5n0450
+Machine characteristics: Linux c5n0450 6.4.0-150600.23.135_15.0.28-cray_shasta_c #1 SMP Tue Sep 29 23:51:12 UTC 2026 (edd99fc) x86_64 x86_64 x86_64 GNU/Linux
 ==============================================================
  
 make[1]: Entering directory '/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf'
@@ -1684,8 +1684,17 @@ CC -c -std=c++11 -O -DNDEBUG  -fPIC -pthread  -fopenmp -I/tmp/aocc_5.0.0_mpi_O_v
 /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/TimeMgr/src/ESMCI_Alarm.C:907:9: warning: 'this' pointer cannot be null in well-defined C++ code; comparison may be assumed to always evaluate to false [-Wtautological-undefined-compare]
   907 |     if (this == ESMC_NULL_POINTER) {
       |         ^~~~    ~~~~~~~~~~~~~~~~~
-/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/TimeMgr/src/ESMCI_Alarm.C:1087:9: warning: 'this' pointer cannot be null in well-defined C++ code; comparison may be assumed to always evaluate to false [-Wtautological-undefined-compare]
- 1087 |     if (this == ESMC_NULL_POINTER) {
+/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/TimeMgr/src/ESMCI_Clock.C:109:9: warning: array index 511 is past the end of the array (that has type 'char[256]') [-Warray-bounds]
+  109 |         clock->name[2*ESMF_MAXSTR-1] = '\0';  // null terminat/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/TimeMgr/src/ESMCI_Alarm.Ce:
+1087      :| 9        ^           ~~~~~~~~~~~~~~~:
+ warning: 'this' pointer cannot be null in well-defined C++ code; comparison may be assumed to always evaluate to false [-Wtautological-undefined-compare]
+ 1087 |     if (t/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/TimeMgr/src/../include/ESMCI_Clock.hhi:s86 :5=:=  note: Earray 'name' declared here
+SMC_NUL   L86_ | P O I N TcEhRa)r   { 
+        |          ^~~~    ~~~~~~~~~~~~~~~~~  
+ name[ESMF_MAXSTR];  // name of clock
+      |     ^
+/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/TimeMgr/src/ESMCI_Clock.C:317:9: warning: 'this' pointer cannot be null in well-defined C++ code; comparison may be assumed to always evaluate to false [-Wtautological-undefined-compare]
+  317 |     if (this == ESMC_NULL_POINTER) {
       |         ^~~~    ~~~~~~~~~~~~~~~~~
 /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/TimeMgr/src/ESMCI_Alarm.C:1180:9: warning: 'this' pointer cannot be null in well-defined C++ code; comparison may be assumed to always evaluate to false [-Wtautological-undefined-compare]
  1180 |     if (this == ESMC_NULL_POINTER) {
@@ -1702,38 +1711,14 @@ CC -c -std=c++11 -O -DNDEBUG  -fPIC -pthread  -fopenmp -I/tmp/aocc_5.0.0_mpi_O_v
 /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/TimeMgr/src/ESMCI_Alarm.C:1351:9: warning: 'this' pointer cannot be null in well-defined C++ code; comparison may be assumed to always evaluate to false [-Wtautological-undefined-compare]
  1351 |     if (this == ESMC_NULL_POINTER) {
       |         ^~~~    ~~~~~~~~~~~~~~~~~
-/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/TimeMgr/src/ESMCI_Clock.C:109:9: warning: array index 511 is past the end of the array (that has type 'char[256]') [-Warray-bounds]
-  109 |         clock->name[2*ESMF_MAXSTR-1] = '\0';  // null terminate
-      |         ^           ~~~~~~~~~~~~~~~
-/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/TimeMgr/src/../include/ESMCI_Clock.h:86:5: note: array 'name' declared here
-   86 |     char         name[ESMF_MAXSTR];  // name of clock
-      |     ^
-/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/TimeMgr/src/ESMCI_Clock.C:317:9: warning: 'this' pointer cannot be null in well-defined C++ code; comparison may be assumed to always evaluate to false [-Wtautological-undefined-compare]
-  317 |     if (this == ESMC_NULL_POINTER) {
-      |         ^~~~    ~~~~~~~~~~~~~~~~~
-/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/TimeMgr/src/ESMCI_Alarm.C:1820:9: warning: 'this' pointer cannot be null in well-defined C++ code; comparison may be assumed to always evaluate to false [-Wtautological-undefined-compare]
- 1820 |     if (this == ESMC_NULL_POINTER) {
-      |         ^~~~    ~~~~~~~~~~~~~~~~~
-/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/TimeMgr/src/ESMCI_Alarm.C:1854:9: warning: 'this' pointer cannot be null in well-defined C++ code; comparison may be assumed to always evaluate to false [-Wtautological-undefined-compare]
- 1854 |     if (this == ESMC_NULL_POINTER) {
-      |         ^~~~    ~~~~~~~~~~~~~~~~~
-/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/TimeMgr/src/ESMCI_Alarm.C:1926:9: warning: 'this' pointer cannot be null in well-defined C++ code; comparison may be assumed to always evaluate to false [-Wtautological-undefined-compare]
- 1926 |     i/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/TimeMgr/src/ESMCI_Clock.Cf: 334(:t9h:i swarning:  =array index 511 is past the end of the array (that has type 'char[256]') [-Warray-bounds]=
- ESMC_NULL_PO  I334N | T E R )   { 
-        | t        ^~~~    ~~~~~~~~~~~~~~~~~h
-is->name[2*ESMF_MAXSTR-1] = '\0';  // null terminate
+/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/TimeMgr/src/ESMCI_Clock.C:334:9: warning: array index 511 is past the end of the array (that has type 'char[256]') [-Warray-bounds]
+  334 |         this->name[2*ESMF_MAXSTR-1] = '\0';  // null terminate
       |         ^          ~~~~~~~~~~~~~~~
 /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/TimeMgr/src/../include/ESMCI_Clock.h:86:5: note: array 'name' declared here
    86 |     char         name[ESMF_MAXSTR];  // name of clock
       |     ^
-/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/TimeMgr/src/ESMCI_Alarm.C:1966:9: warning: 'this' pointer cannot be null in well-defined C++ code; comparison may be assumed to always evaluate to false [-Wtautological-undefined-compare]
- 1966 |     if (this == ESMC_NULL_POINTER) {
-      |         ^~~~    ~~~~~~~~~~~~~~~~~
 /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/TimeMgr/src/ESMCI_Clock.C:467:9: warning: 'this' pointer cannot be null in well-defined C++ code; comparison may be assumed to always evaluate to false [-Wtautological-undefined-compare]
   467 |     if (this == ESMC_NULL_POINTER) {
-      |         ^~~~    ~~~~~~~~~~~~~~~~~
-/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/TimeMgr/src/ESMCI_Alarm.C:2020:9: warning: 'this' pointer cannot be null in well-defined C++ code; comparison may be assumed to always evaluate to false [-Wtautological-undefined-compare]
- 2020 |     if (this == ESMC_NULL_POINTER) {
       |         ^~~~    ~~~~~~~~~~~~~~~~~
 /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/TimeMgr/src/ESMCI_Clock.C:615:9: warning: 'this' pointer cannot be null in well-defined C++ code; comparison may be assumed to always evaluate to false [-Wtautological-undefined-compare]
   615 |     if (this == ESMC_NULL_POINTER) {
@@ -1753,14 +1738,29 @@ is->name[2*ESMF_MAXSTR-1] = '\0';  // null terminate
 /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/TimeMgr/src/ESMCI_Clock.C:958:9: warning: 'this' pointer cannot be null in well-defined C++ code; comparison may be assumed to always evaluate to false [-Wtautological-undefined-compare]
   958 |     if (this == ESMC_NULL_POINTER) {
       |         ^~~~    ~~~~~~~~~~~~~~~~~
-/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/TimeMgr/src/ESMCI_Clock.C:1024:9: warning: 'this' pointer cannot be null in well-defined C++ code; comparison may be assumed to always evaluate to false [-Wtautological-undefined-compare]
- 1024 |     if (this == ESMC_NULL_POINTER) {
+/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/TimeMgr/src/ESMCI_Alarm.C:1820:9: warning: 'this' pointer cannot be null in well-defined C++ code; comparison may be assumed to always evaluate to false [-Wtautological-undefined-compare]
+ 1820 |     if (this == ESMC_NULL_POINTER) {
       |         ^~~~    ~~~~~~~~~~~~~~~~~
-/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/TimeMgr/src/ESMCI_Clock.C:1061:9: warning: 'this' pointer cannot be null in well-defined C++ code; comparison may be assumed to always evaluate to false [-Wtautological-undefined-compare]
- 1061 |     if (this == ESMC_NULL_POINTER) {
+/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/TimeMgr/src/ESMCI_Clock.C:1024:9: warning: /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/TimeMgr/src/ESMCI_Alarm.C'this' pointer cannot be null in well-defined C++ code; comparison may be assumed to always evaluate to false [-Wtautological-undefined-compare]:
+1854:9: warning: 'this' pointer cannot be null in well-defined C++ code; comparison may be assumed to always evaluate to false [-Wtautological-undefined-compare]
+ 1024 |     if  1854( | t h i s  i=f=  (EtShMiCs_ N=U=L LE_SPMOCI_NNTUELRL)_ P{O
+I      N| T        ^~~~    ~~~~~~~~~~~~~~~~~E
+R) {
+      |         ^~~~    ~~~~~~~~~~~~~~~~~
+/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/TimeMgr/src/ESMCI_Alarm.C:1926:9: warning: 'this' pointer cannot be null in well-defined C++ code; comparison may be assumed to always evaluate to false [-Wtautological-undefined-compare]
+ 1926 |     i/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/TimeMgr/src/ESMCI_Clock.Cf: 1061(:t9h:i swarning:  'this' pointer cannot be null in well-defined C++ code; comparison may be assumed to always evaluate to false [-Wtautological-undefined-compare]=
+= ESMC_NULL_PO I1061N | T E R )  i{f
+       (| t        ^~~~    ~~~~~~~~~~~~~~~~~
+his == ESMC_NULL_POINTER) {
+      |         ^~~~    ~~~~~~~~~~~~~~~~~
+/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/TimeMgr/src/ESMCI_Alarm.C:1966:9: warning: 'this' pointer cannot be null in well-defined C++ code; comparison may be assumed to always evaluate to false [-Wtautological-undefined-compare]
+ 1966 |     if (this == ESMC_NULL_POINTER) {
       |         ^~~~    ~~~~~~~~~~~~~~~~~
 /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/TimeMgr/src/ESMCI_Clock.C:1149:9: warning: 'this' pointer cannot be null in well-defined C++ code; comparison may be assumed to always evaluate to false [-Wtautological-undefined-compare]
  1149 |     if (this == ESMC_NULL_POINTER) {
+      |         ^~~~    ~~~~~~~~~~~~~~~~~
+/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/TimeMgr/src/ESMCI_Alarm.C:2020:9: warning: 'this' pointer cannot be null in well-defined C++ code; comparison may be assumed to always evaluate to false [-Wtautological-undefined-compare]
+ 2020 |     if (this == ESMC_NULL_POINTER) {
       |         ^~~~    ~~~~~~~~~~~~~~~~~
 /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/TimeMgr/src/ESMCI_Clock.C:1220:9: warning: 'this' pointer cannot be null in well-defined C++ code; comparison may be assumed to always evaluate to false [-Wtautological-undefined-compare]
  1220 |     if (this == ESMC_NULL_POINTER) {
@@ -1783,15 +1783,15 @@ is->name[2*ESMF_MAXSTR-1] = '\0';  // null terminate
 /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/TimeMgr/src/ESMCI_Clock.C:1882:9: warning: 'this' pointer cannot be null in well-defined C++ code; comparison may be assumed to always evaluate to false [-Wtautological-undefined-compare]
  1882 |     if (this == ESMC_NULL_POINTER) {
       |         ^~~~    ~~~~~~~~~~~~~~~~~
-/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/TimeMgr/src/ESMCI_Time.C:833:13: warning: enumeration values 'ESMC_CALKIND_GREGORIAN' and 'ESMC_CALKIND_JULIAN' not handled in switch [-Wswitch]
-  833 |     switch (this->calendar->calkindflag)
-      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~
 /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/TimeMgr/src/ESMCI_Clock.C:2160:9: warning: 'this' pointer cannot be null in well-defined C++ code; comparison may be assumed to always evaluate to false [-Wtautological-undefined-compare]
  2160 |     if (this == ESMC_NULL_POINTER) {
       |         ^~~~    ~~~~~~~~~~~~~~~~~
 /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/TimeMgr/src/ESMCI_Clock.C:2240:9: warning: 'this' pointer cannot be null in well-defined C++ code; comparison may be assumed to always evaluate to false [-Wtautological-undefined-compare]
  2240 |     if (this == ESMC_NULL_POINTER) {
       |         ^~~~    ~~~~~~~~~~~~~~~~~
+/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/TimeMgr/src/ESMCI_Time.C:833:13: warning: enumeration values 'ESMC_CALKIND_GREGORIAN' and 'ESMC_CALKIND_JULIAN' not handled in switch [-Wswitch]
+  833 |     switch (this->calendar->calkindflag)
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~
 /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/TimeMgr/src/ESMCI_Calendar.C:594:9: warning: 'this' pointer cannot be null in well-defined C++ code; comparison may be assumed to always evaluate to false [-Wtautological-undefined-compare]
   594 |     if (this == ESMC_NULL_POINTER) {
       |         ^~~~    ~~~~~~~~~~~~~~~~~
@@ -2369,7 +2369,7 @@ CMAKE_EXE_LINKER_FLAGS
 # General
 -------
 PIO Version:		2.6.6
-Configured On:		Sun Dec 20 03:22:18 AM EST 2026
+Configured On:		Mon Dec 21 03:28:36 AM EST 2026
 Host System:		x86_64-Linux-6.4.0-150600.23.135_15.0.28-cray_shasta_c
 Build Directory: 	/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/IO/PIO/Build
 Install Prefix:         /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/IO/PIO/Install
@@ -2401,7 +2401,7 @@ PIO Logging:		no
 MPIEXEC:		mpiexec
 Fortran:		no
 
--- Configuring done (6.2s)
+-- Configuring done (6.3s)
 -- Generating done (0.1s)
 -- Build files have been written to: /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/IO/PIO/Build
 make[7]: Entering directory '/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/IO/PIO/Build'
@@ -2684,8 +2684,8 @@ In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/
 /usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1945:46: note: expanded from macro '_GLIBCXX_DEPRECATED'
  1945 | # define _GLIBCXX_DEPRECATED __attribute__ ((__deprecated__))
       |                                              ^
-In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh.C:13:
-In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/ESMCI_Mesh.h:16:
+In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_MeshDual.C:15:
+In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_MeshObjConn.h:16:
 /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_CommRel.h:64:32: warning: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' is deprecated [-Wdeprecated-declarations]
    64 | class range_sort : public std::binary_function<CommRel::CommNode,CommRel::CommNode,bool> {
       |                                ^
@@ -2712,7 +2712,7 @@ In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/
 /usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1945:46: note: expanded from macro '_GLIBCXX_DEPRECATED'
  1945 | # define _GLIBCXX_DEPRECATED __attribute__ ((__deprecated__))
       |                                              ^
-In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_MeshDual.C:15:
+In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_MeshRedist.C:15:
 In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_MeshObjConn.h:16:
 /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_CommRel.h:64:32: warning: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' is deprecated [-Wdeprecated-declarations]
    64 | class range_sort : public std::binary_function<CommRel::CommNode,CommRel::CommNode,bool> {
@@ -2726,8 +2726,8 @@ In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/
 /usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1945:46: note: expanded from macro '_GLIBCXX_DEPRECATED'
  1945 | # define _GLIBCXX_DEPRECATED __attribute__ ((__deprecated__))
       |                                              ^
-In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_MeshRedist.C:15:
-In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_MeshObjConn.h:16:
+In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh.C:13:
+In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/ESMCI_Mesh.h:16:
 /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_CommRel.h:64:32: warning: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' is deprecated [-Wdeprecated-declarations]
    64 | class range_sort : public std::binary_function<CommRel::CommNode,CommRel::CommNode,bool> {
       |                                ^
@@ -2768,7 +2768,7 @@ In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/
 /usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1945:46: note: expanded from macro '_GLIBCXX_DEPRECATED'
  1945 | # define _GLIBCXX_DEPRECATED __attribute__ ((__deprecated__))
       |                                              ^
-In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_ESMFMesh_Util.C:36:
+In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:34:
 In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/ESMCI_Mesh.h:16:
 /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_CommRel.h:64:32: warning: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' is deprecated [-Wdeprecated-declarations]
    64 | class range_sort : public std::binary_function<CommRel::CommNode,CommRel::CommNode,bool> {
@@ -2810,20 +2810,6 @@ In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/
 /usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1945:46: note: expanded from macro '_GLIBCXX_DEPRECATED'
  1945 | # define _GLIBCXX_DEPRECATED __attribute__ ((__deprecated__))
       |                                              ^
-In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:34:
-In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/ESMCI_Mesh.h:16:
-/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_CommRel.h:64:32: warning: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' is deprecated [-Wdeprecated-declarations]
-   64 | class range_sort : public std::binary_function<CommRel::CommNode,CommRel::CommNode,bool> {
-      |                                ^
-/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/bits/stl_function.h:141:7: note: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' has been explicitly marked deprecated here
-  141 |     } _GLIBCXX11_DEPRECATED;
-      |       ^
-/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1954:32: note: expanded from macro '_GLIBCXX11_DEPRECATED'
- 1954 | # define _GLIBCXX11_DEPRECATED _GLIBCXX_DEPRECATED
-      |                                ^
-/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1945:46: note: expanded from macro '_GLIBCXX_DEPRECATED'
- 1945 | # define _GLIBCXX_DEPRECATED __attribute__ ((__deprecated__))
-      |                                              ^
 In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_GToM_Glue.C:23:
 In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/../include/ESMCI_Mesh_GToM_Glue.h:25:
 In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/ESMCI_Mesh.h:16:
@@ -2839,7 +2825,36 @@ In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/
 /usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1945:46: note: expanded from macro '_GLIBCXX_DEPRECATED'
  1945 | # define _GLIBCXX_DEPRECATED __attribute__ ((__deprecated__))
       |                                              ^
+In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_FileIO_Util.C:36:
+In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/ESMCI_Mesh.h:16:
+/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_CommRel.h:64:32: warning: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' is deprecated [-Wdeprecated-declarations]
+   64 | class range_sort : public std::binary_function<CommRel::CommNode,CommRel::CommNode,bool> {
+      |                                ^
+/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/bits/stl_function.h:141:7: note: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' has been explicitly marked deprecated here
+  141 |     } _GLIBCXX11_DEPRECATED;
+      |       ^
+/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1954:32: note: expanded from macro '_GLIBCXX11_DEPRECATED'
+ 1954 | # define _GLIBCXX11_DEPRECATED _GLIBCXX_DEPRECATED
+      |                                ^
+/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1945:46: note: expanded from macro '_GLIBCXX_DEPRECATED'
+ 1945 | # define _GLIBCXX_DEPRECATED __attribute__ ((__deprecated__))
+      |                                              ^
 In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Vector_Regrid.C:24:
+In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/include/ESMCI_GridToMesh.h:26:
+In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/ESMCI_Mesh.h:16:
+/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_CommRel.h:64:32: warning: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' is deprecated [-Wdeprecated-declarations]
+   64 | class range_sort : public std::binary_function<CommRel::CommNode,CommRel::CommNode,bool> {
+      |                                ^
+/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/bits/stl_function.h:141:7: note: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' has been explicitly marked deprecated here
+  141 |     } _GLIBCXX11_DEPRECATED;
+      |       ^
+/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1954:32: note: expanded from macro '_GLIBCXX11_DEPRECATED'
+ 1954 | # define _GLIBCXX11_DEPRECATED _GLIBCXX_DEPRECATED
+      |                                ^
+/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1945:46: note: expanded from macro '_GLIBCXX_DEPRECATED'
+ 1945 | # define _GLIBCXX_DEPRECATED __attribute__ ((__deprecated__))
+      |                                              ^
+In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Regrid_Glue.C:24:
 In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/include/ESMCI_GridToMesh.h:26:
 In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/ESMCI_Mesh.h:16:
 /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_CommRel.h:64:32: warning: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' is deprecated [-Wdeprecated-declarations]
@@ -2869,22 +2884,7 @@ In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/
 /usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1945:46: note: expanded from macro '_GLIBCXX_DEPRECATED'
  1945 | # define _GLIBCXX_DEPRECATED __attribute__ ((__deprecated__))
       |                                              ^
-In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_FileIO_Util.C:36:
-In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/ESMCI_Mesh.h:16:
-/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_CommRel.h:64:32: warning: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' is deprecated [-Wdeprecated-declarations]
-   64 | class range_sort : public std::binary_function<CommRel::CommNode,CommRel::CommNode,bool> {
-      |                                ^
-/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/bits/stl_function.h:141:7: note: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' has been explicitly marked deprecated here
-  141 |     } _GLIBCXX11_DEPRECATED;
-      |       ^
-/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1954:32: note: expanded from macro '_GLIBCXX11_DEPRECATED'
- 1954 | # define _GLIBCXX11_DEPRECATED _GLIBCXX_DEPRECATED
-      |                                ^
-/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1945:46: note: expanded from macro '_GLIBCXX_DEPRECATED'
- 1945 | # define _GLIBCXX_DEPRECATED __attribute__ ((__deprecated__))
-      |                                              ^
-In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Regrid_Glue.C:24:
-In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/include/ESMCI_GridToMesh.h:26:
+In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_ESMFMesh_Util.C:36:
 In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/ESMCI_Mesh.h:16:
 /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_CommRel.h:64:32: warning: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' is deprecated [-Wdeprecated-declarations]
    64 | class range_sort : public std::binary_function<CommRel::CommNode,CommRel::CommNode,bool> {
@@ -2934,22 +2934,6 @@ In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/
 /usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1945:46: note: expanded from macro '_GLIBCXX_DEPRECATED'
  1945 | # define _GLIBCXX_DEPRECATED __attribute__ ((__deprecated__))
       |                                              ^
-In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_XGridUtil.C:12:
-In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Regridding/ESMCI_Interp.h:17:
-In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_GeomRendezvous.h:17:
-In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_CommReg.h:15:
-/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_CommRel.h:64:32: warning: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' is deprecated [-Wdeprecated-declarations]
-   64 | class range_sort : public std::binary_function<CommRel::CommNode,CommRel::CommNode,bool> {
-      |                                ^
-/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/bits/stl_function.h:141:7: note: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' has been explicitly marked deprecated here
-  141 |     } _GLIBCXX11_DEPRECATED;
-      |       ^
-/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1954:32: note: expanded from macro '_GLIBCXX11_DEPRECATED'
- 1954 | # define _GLIBCXX11_DEPRECATED _GLIBCXX_DEPRECATED
-      |                                ^
-/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1945:46: note: expanded from macro '_GLIBCXX_DEPRECATED'
- 1945 | # define _GLIBCXX_DEPRECATED __attribute__ ((__deprecated__))
-      |                                              ^
 /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:545:1: warning: non-void function does not return a value in all control paths [-Wreturn-type]
   545 | }
       | ^
@@ -2972,6 +2956,9 @@ In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/
 /usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1945:46: note: expanded from macro '_GLIBCXX_DEPRECATED'
  1945 | # define _GLIBCXX_DEPRECATED __attribute__ ((__deprecated__))
       |                                              ^
+/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:2535:1: warning: non-void function does not return a value in all control paths [-Wreturn-type]
+ 2535 | }
+      | ^
 /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Regrid_Glue.C:193:25: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
   193 |       if ((*regridMethod==ESMC_REGRID_METHOD_BINNING)) {
       |            ~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -2982,6 +2969,22 @@ In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/
   193 |       if ((*regridMethod==ESMC_REGRID_METHOD_BINNING)) {
       |                         ^~
       |                         =
+In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_XGridUtil.C:12:
+In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Regridding/ESMCI_Interp.h:17:
+In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_GeomRendezvous.h:17:
+In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_CommReg.h:15:
+/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_CommRel.h:64:32: warning: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' is deprecated [-Wdeprecated-declarations]
+   64 | class range_sort : public std::binary_function<CommRel::CommNode,CommRel::CommNode,bool> {
+      |                                ^
+/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/bits/stl_function.h:141:7: note: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' has been explicitly marked deprecated here
+  141 |     } _GLIBCXX11_DEPRECATED;
+      |       ^
+/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1954:32: note: expanded from macro '_GLIBCXX11_DEPRECATED'
+ 1954 | # define _GLIBCXX11_DEPRECATED _GLIBCXX_DEPRECATED
+      |                                ^
+/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1945:46: note: expanded from macro '_GLIBCXX_DEPRECATED'
+ 1945 | # define _GLIBCXX_DEPRECATED __attribute__ ((__deprecated__))
+      |                                              ^
 /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Vector_Regrid.C:158:53: warning: 'binary_function<CoordFromId::CoordFromIdEntry, CoordFromId::CoordFromIdEntry, bool>' is deprecated [-Wdeprecated-declarations]
   158 |   class CoordFromIdEntry_just_id_less : public std::binary_function<CoordFromIdEntry, CoordFromIdEntry, bool> {
       |                                                     ^
@@ -3013,6 +3016,21 @@ In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/
 /usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1945:46: note: expanded from macro '_GLIBCXX_DEPRECATED'
  1945 | # define _GLIBCXX_DEPRECATED __attribute__ ((__deprecated__))
       |                                              ^
+In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_MBMesh_Glue.C:38:
+In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Regridding/ESMCI_MeshRegrid.h:15:
+In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/ESMCI_Mesh.h:16:
+/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_CommRel.h:64:32: warning: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' is deprecated [-Wdeprecated-declarations]
+   64 | class range_sort : public std::binary_function<CommRel::CommNode,CommRel::CommNode,bool> {
+      |                                ^
+/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/bits/stl_function.h:141:7: note: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' has been explicitly marked deprecated here
+  141 |     } _GLIBCXX11_DEPRECATED;
+      |       ^
+/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1954:32: note: expanded from macro '_GLIBCXX11_DEPRECATED'
+ 1954 | # define _GLIBCXX11_DEPRECATED _GLIBCXX_DEPRECATED
+      |                                ^
+/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1945:46: note: expanded from macro '_GLIBCXX_DEPRECATED'
+ 1945 | # define _GLIBCXX_DEPRECATED __attribute__ ((__deprecated__))
+      |                                              ^
 In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_MBMesh_Regrid_Glue.C:28:
 In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/include/ESMCI_GridToMesh.h:26:
 In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/ESMCI_Mesh.h:16:
@@ -3028,12 +3046,8 @@ In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/
 /usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1945:46: note: expanded from macro '_GLIBCXX_DEPRECATED'
  1945 | # define _GLIBCXX_DEPRECATED __attribute__ ((__deprecated__))
       |                                              ^
-/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:2535:1: warning: non-void function does not return a value in all control paths [-Wreturn-type]
- 2535 | }
-      | ^
-In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_MBMesh_Glue.C:38:
-In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Regridding/ESMCI_MeshRegrid.h:15:
-In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/ESMCI_Mesh.h:16:
+In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_MBMesh_Search_EtoP.C:30:
+In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_MeshObjConn.h:16:
 /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_CommRel.h:64:32: warning: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' is deprecated [-Wdeprecated-declarations]
    64 | class range_sort : public std::binary_function<CommRel::CommNode,CommRel::CommNode,bool> {
       |                                ^
@@ -3062,26 +3076,6 @@ In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/
 /usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1945:46: note: expanded from macro '_GLIBCXX_DEPRECATED'
  1945 | # define _GLIBCXX_DEPRECATED __attribute__ ((__deprecated__))
       |                                              ^
-/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_MeshCXX.C:296:9: warning: expression result unused [-Wunused-value]
-  296 |    for (ni2; ni2 != ne2; ++ni2) {
-      |         ^~~
-/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_MeshCXX.C:369:9: warning: expression result unused [-Wunused-value]
-  369 |    for (ni2; ni2 != ne2; ++ni2) {
-      |         ^~~
-In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_MBMesh_Search_EtoP.C:30:
-In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_MeshObjConn.h:16:
-/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_CommRel.h:64:32: warning: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' is deprecated [-Wdeprecated-declarations]
-   64 | class range_sort : public std::binary_function<CommRel::CommNode,CommRel::CommNode,bool> {
-      |                                ^
-/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/bits/stl_function.h:141:7: note: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' has been explicitly marked deprecated here
-  141 |     } _GLIBCXX11_DEPRECATED;
-      |       ^
-/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1954:32: note: expanded from macro '_GLIBCXX11_DEPRECATED'
- 1954 | # define _GLIBCXX11_DEPRECATED _GLIBCXX_DEPRECATED
-      |                                ^
-/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1945:46: note: expanded from macro '_GLIBCXX_DEPRECATED'
- 1945 | # define _GLIBCXX_DEPRECATED __attribute__ ((__deprecated__))
-      |                                              ^
 In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_MBMesh_Extrapolation.C:25:
 In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/ESMCI_MBMesh_Regrid_Glue.h:30:
 In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/include/ESMCI_GridToMesh.h:26:
@@ -3098,11 +3092,8 @@ In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/
 /usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1945:46: note: expanded from macro '_GLIBCXX_DEPRECATED'
  1945 | # define _GLIBCXX_DEPRECATED __attribute__ ((__deprecated__))
       |                                              ^
-/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_MeshCXX.C:629:1: warning: non-void function does not return a value in all control paths [-Wreturn-type]
-  629 | }
-      | ^
-/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_MeshCXX.C:650:1: warning: non-void function does not return a value in all control paths [-Wreturn-type]
-  650 | }
+/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_MeshDual.C:1157:1: warning: non-void function does not return a value in all control paths [-Wreturn-type]
+ 1157 | }
       | ^
 In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_MBMesh_Patch.C:16:
 In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Regridding/ESMCI_Interp.h:17:
@@ -3120,12 +3111,21 @@ In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/
 /usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1945:46: note: expanded from macro '_GLIBCXX_DEPRECATED'
  1945 | # define _GLIBCXX_DEPRECATED __attribute__ ((__deprecated__))
       |                                              ^
+/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_MeshCXX.C:296:9: warning: expression result unused [-Wunused-value]
+  296 |    for (ni2; ni2 != ne2; ++ni2) {
+      |         ^~~
+/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_MeshCXX.C:369:9: warning: expression result unused [-Wunused-value]
+  369 |    for (ni2; ni2 != ne2; ++ni2) {
+      |         ^~~
+/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_MeshCXX.C:629:1: warning: non-void function does not return a value in all control paths [-Wreturn-type]
+  629 | }
+      | ^
+/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_MeshCXX.C:650:1: warning: non-void function does not return a value in all control paths [-Wreturn-type]
+  650 | }
+      | ^
 /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_MeshCXX.C:802:8: warning: expression result unused [-Wunused-value]
   802 |   for (ni2; ni2 != ne2; ++ni2) {
       |        ^~~
-/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_MeshDual.C:1157:1: warning: non-void function does not return a value in all control paths [-Wreturn-type]
- 1157 | }
-      | ^
 /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_MBMesh.C:465:10: warning: expression result unused [-Wunused-value]
   465 |     for (ni; ni != ne; ++ni) {
       |          ^~
@@ -3171,6 +3171,10 @@ In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/
 /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_MBMesh_Glue.C:1864:5: warning: expression result unused [-Wunused-value]
  1864 |     static_cast<int>(*ip++);
       |     ^~~~~~~~~~~~~~~~~~~~~~~
+/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_MBMesh_Search_EtoP.C:648:13: warning: implicit conversion of NULL constant to 'EntityHandle' (aka 'unsigned long') [-Wnull-conversion]
+  648 |     si.elem=NULL;
+      |            ~^~~~
+      |             0
 /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_MBMesh_Redist.C:787:10: warning: expression result unused [-Wunused-value]
   787 |     for (pb; pb !=  pe; ++pb) {
       |          ^~
@@ -3183,10 +3187,6 @@ In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/
 /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_MBMesh_Redist.C:1454:1: warning: non-void function does not return a value in all control paths [-Wreturn-type]
  1454 | }
       | ^
-/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_MBMesh_Search_EtoP.C:648:13: warning: implicit conversion of NULL constant to 'EntityHandle' (aka 'unsigned long') [-Wnull-conversion]
-  648 |     si.elem=NULL;
-      |            ~^~~~
-      |             0
 In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Vector_Regrid.C:36:
 /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/ESMCI_DInfo.h:294:45: warning: 'binary_function<DInfo<int, Coord>::DInfoEntry, DInfo<int, Coord>::DInfoEntry, bool>' is deprecated [-Wdeprecated-declarations]
   294 | class DInfoEntry_just_id_less : public std::binary_function<typename DInfo<IDTYPE, INFOTYPE>::DInfoEntry,typename  DInfo<IDTYPE, INFOTYPE>::DInfoEntry, bool> {
@@ -3221,15 +3221,15 @@ In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/
 2 warnings generated.
 6 warnings generated.
 2 warnings generated.
-3 warnings generated.
-1 warning generated.
-1 warning generated.
 1 warning generated.
 3 warnings generated.
 1 warning generated.
+1 warning generated.
+1 warning generated.
+3 warnings generated.
 2 warnings generated.
-1 warning generated.
 9 warnings generated.
+1 warning generated.
 5 warnings generated.
 1 warning generated.
 4 warnings generated.
@@ -3294,19 +3294,6 @@ CC -c -std=c++11 -O -DNDEBUG  -fPIC -pthread  -fopenmp -I/tmp/aocc_5.0.0_mpi_O_v
 CC -c -std=c++11 -O -DNDEBUG  -fPIC -pthread  -fopenmp -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Legacy -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Legacy/../include -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/build_config/Unicos.aocc.default -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Superstructure -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/stubs/pthread  -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/include  -I/opt/cray/pe/netcdf/4.9.0.11/aocc/4.1/include -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/prologue/yaml-cpp/include -DMPICH_IGNORE_CXX_SEEK -DESMF_NO_INTEGER_1_BYTE -DESMF_NO_INTEGER_2_BYTE -DESMF_VERSION_STRING_GIT='"v9.0.0"' -DESMF_COMPILER_AOCC -DESMF_LOWERCASE_SINGLEUNDERSCORE -DESMF_MOAB=1 -DESMF_LAPACK=1 -DESMF_LAPACK_INTERNAL=1 -DESMF_NO_ACC_SOFTWARE_STACK=1 -DESMF_PIO=1 -DESMF_NETCDF=1 -DYAML=ESMF_YAML -DESMF_YAMLCPP=1 -DESMF_NO_OPENACC -DESMF_TESTEXHAUSTIVE -DESMF_BOPT_O -DESMF_TESTPERFORMANCE -DESMF_TESTCOMPTUNNEL -DESMF_TESTWITHTHREADS -DS64=1 -DESMF_OS_Unicos=1 -DESMF_COMM=mpi -DESMF_DIR=/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf -D__SDIR__='"src/Infrastructure/Mesh/src/Legacy"' -DESMF_CXXSTD=11 -x c++ -DESMF_NO_F2018ASSUMEDTYPE -DESMF_NO_POSIXIPC -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Legacy/.. -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Legacy/../Moab -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Legacy/../Moab/parallel -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Legacy/../Moab/LocalDiscretization /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Legacy/ESMCI_WriteWeightsPar.C -o /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/obj/objO/Unicos.aocc.64.mpi.default/ESMCI_WriteWeightsPar.o
 CC -c -std=c++11 -O -DNDEBUG  -fPIC -pthread  -fopenmp -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Legacy -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Legacy/../include -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/build_config/Unicos.aocc.default -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Superstructure -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/stubs/pthread  -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/include  -I/opt/cray/pe/netcdf/4.9.0.11/aocc/4.1/include -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/prologue/yaml-cpp/include -DMPICH_IGNORE_CXX_SEEK -DESMF_NO_INTEGER_1_BYTE -DESMF_NO_INTEGER_2_BYTE -DESMF_VERSION_STRING_GIT='"v9.0.0"' -DESMF_COMPILER_AOCC -DESMF_LOWERCASE_SINGLEUNDERSCORE -DESMF_MOAB=1 -DESMF_LAPACK=1 -DESMF_LAPACK_INTERNAL=1 -DESMF_NO_ACC_SOFTWARE_STACK=1 -DESMF_PIO=1 -DESMF_NETCDF=1 -DYAML=ESMF_YAML -DESMF_YAMLCPP=1 -DESMF_NO_OPENACC -DESMF_TESTEXHAUSTIVE -DESMF_BOPT_O -DESMF_TESTPERFORMANCE -DESMF_TESTCOMPTUNNEL -DESMF_TESTWITHTHREADS -DS64=1 -DESMF_OS_Unicos=1 -DESMF_COMM=mpi -DESMF_DIR=/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf -D__SDIR__='"src/Infrastructure/Mesh/src/Legacy"' -DESMF_CXXSTD=11 -x c++ -DESMF_NO_F2018ASSUMEDTYPE -DESMF_NO_POSIXIPC -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Legacy/.. -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Legacy/../Moab -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Legacy/../Moab/parallel -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Legacy/../Moab/LocalDiscretization /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Legacy/ESMCI_FindPnts.C -o /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/obj/objO/Unicos.aocc.64.mpi.default/ESMCI_FindPnts.o
 CC -c -std=c++11 -O -DNDEBUG  -fPIC -pthread  -fopenmp -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Legacy -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Legacy/../include -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/build_config/Unicos.aocc.default -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Superstructure -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/stubs/pthread  -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/include  -I/opt/cray/pe/netcdf/4.9.0.11/aocc/4.1/include -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/prologue/yaml-cpp/include -DMPICH_IGNORE_CXX_SEEK -DESMF_NO_INTEGER_1_BYTE -DESMF_NO_INTEGER_2_BYTE -DESMF_VERSION_STRING_GIT='"v9.0.0"' -DESMF_COMPILER_AOCC -DESMF_LOWERCASE_SINGLEUNDERSCORE -DESMF_MOAB=1 -DESMF_LAPACK=1 -DESMF_LAPACK_INTERNAL=1 -DESMF_NO_ACC_SOFTWARE_STACK=1 -DESMF_PIO=1 -DESMF_NETCDF=1 -DYAML=ESMF_YAML -DESMF_YAMLCPP=1 -DESMF_NO_OPENACC -DESMF_TESTEXHAUSTIVE -DESMF_BOPT_O -DESMF_TESTPERFORMANCE -DESMF_TESTCOMPTUNNEL -DESMF_TESTWITHTHREADS -DS64=1 -DESMF_OS_Unicos=1 -DESMF_COMM=mpi -DESMF_DIR=/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf -D__SDIR__='"src/Infrastructure/Mesh/src/Legacy"' -DESMF_CXXSTD=11 -x c++ -DESMF_NO_F2018ASSUMEDTYPE -DESMF_NO_POSIXIPC -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Legacy/.. -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Legacy/../Moab -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Legacy/../Moab/parallel -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Legacy/../Moab/LocalDiscretization /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Legacy/ESMCI_SM.C -o /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/obj/objO/Unicos.aocc.64.mpi.default/ESMCI_SM.o
-In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Legacy/ESMCI_CommRel.C:12:
-/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_CommRel.h:64:32: warning: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' is deprecated [-Wdeprecated-declarations]
-   64 | class range_sort : public std::binary_function<CommRel::CommNode,CommRel::CommNode,bool> {
-      |                                ^
-/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/bits/stl_function.h:141:7: note: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' has been explicitly marked deprecated here
-  141 |     } _GLIBCXX11_DEPRECATED;
-      |       ^
-/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1954:32: note: expanded from macro '_GLIBCXX11_DEPRECATED'
- 1954 | # define _GLIBCXX11_DEPRECATED _GLIBCXX_DEPRECATED
-      |                                ^
-/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1945:46: note: expanded from macro '_GLIBCXX_DEPRECATED'
- 1945 | # define _GLIBCXX_DEPRECATED __attribute__ ((__deprecated__))
-      |                                              ^
 In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Legacy/ESMCI_CommReg.C:12:
 In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_CommReg.h:15:
 /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_CommRel.h:64:32: warning: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' is deprecated [-Wdeprecated-declarations]
@@ -3369,46 +3356,7 @@ In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/
 /usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1945:46: note: expanded from macro '_GLIBCXX_DEPRECATED'
  1945 | # define _GLIBCXX_DEPRECATED __attribute__ ((__deprecated__))
       |                                              ^
-/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Legacy/ESMCI_CommRel.C:264:31: warning: 'binary_function<const ESMCI::MeshObj *, const ESMCI::MeshObj *, bool>' is deprecated [-Wdeprecated-declarations]
-  264 | class robj_sort : public std::binary_function<const MeshObj*, const MeshObj*, bool> {
-      |                               ^
-/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/bits/stl_function.h:141:7: note: 'binary_function<const ESMCI::MeshObj *, const ESMCI::MeshObj *, bool>' has been explicitly marked deprecated here
-  141 |     } _GLIBCXX11_DEPRECATED;
-      |       ^
-/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1954:32: note: expanded from macro '_GLIBCXX11_DEPRECATED'
- 1954 | # define _GLIBCXX11_DEPRECATED _GLIBCXX_DEPRECATED
-      |                                ^
-/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1945:46: note: expanded from macro '_GLIBCXX_DEPRECATED'
- 1945 | # define _GLIBCXX_DEPRECATED __attribute__ ((__deprecated__))
-      |                                              ^
-/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Legacy/ESMCI_CommRel.C:272:29: warning: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::MeshObj *, bool>' is deprecated [-Wdeprecated-declarations]
-  272 | class id_sort : public std::binary_function<CommRel::CommNode,MeshObj *,bool> {
-      |                             ^
-/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/bits/stl_function.h:141:7: note: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::MeshObj *, bool>' has been explicitly marked deprecated here
-  141 |     } _GLIBCXX11_DEPRECATED;
-      |       ^
-/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1954:32: note: expanded from macro '_GLIBCXX11_DEPRECATED'
- 1954 | # define _GLIBCXX11_DEPRECATED _GLIBCXX_DEPRECATED
-      |                                ^
-/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1945:46: note: expanded from macro '_GLIBCXX_DEPRECATED'
- 1945 | # define _GLIBCXX_DEPRECATED __attribute__ ((__deprecated__))
-      |                                              ^
-In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Legacy/ESMCI_HAdapt.C:13:
-In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/ESMCI_Mesh.h:16:
-/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_CommRel.h:64:32: warning: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' is deprecated [-Wdeprecated-declarations]
-   64 | class range_sort : public std::binary_function<CommRel::CommNode,CommRel::CommNode,bool> {
-      |                                ^
-/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/bits/stl_function.h:141:7: note: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' has been explicitly marked deprecated here
-  141 |     } _GLIBCXX11_DEPRECATED;
-      |       ^
-/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1954:32: note: expanded from macro '_GLIBCXX11_DEPRECATED'
- 1954 | # define _GLIBCXX11_DEPRECATED _GLIBCXX_DEPRECATED
-      |                                ^
-/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1945:46: note: expanded from macro '_GLIBCXX_DEPRECATED'
- 1945 | # define _GLIBCXX_DEPRECATED __attribute__ ((__deprecated__))
-      |                                              ^
-In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Legacy/ESMCI_MEImprint.C:13:
-In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_MeshObjConn.h:16:
+In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Legacy/ESMCI_CommRel.C:12:
 /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_CommRel.h:64:32: warning: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' is deprecated [-Wdeprecated-declarations]
    64 | class range_sort : public std::binary_function<CommRel::CommNode,CommRel::CommNode,bool> {
       |                                ^
@@ -3435,8 +3383,21 @@ In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/
 /usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1945:46: note: expanded from macro '_GLIBCXX_DEPRECATED'
  1945 | # define _GLIBCXX_DEPRECATED __attribute__ ((__deprecated__))
       |                                              ^
-In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Legacy/ESMCI_MEField.C:14:
-In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_MeshUtils.h:17:
+In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Legacy/ESMCI_MEImprint.C:13:
+In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_MeshObjConn.h:16:
+/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_CommRel.h:64:32: warning: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' is deprecated [-Wdeprecated-declarations]
+   64 | class range_sort : public std::binary_function<CommRel::CommNode,CommRel::CommNode,bool> {
+      |                                ^
+/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/bits/stl_function.h:141:7: note: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' has been explicitly marked deprecated here
+  141 |     } _GLIBCXX11_DEPRECATED;
+      |       ^
+/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1954:32: note: expanded from macro '_GLIBCXX11_DEPRECATED'
+ 1954 | # define _GLIBCXX11_DEPRECATED _GLIBCXX_DEPRECATED
+      |                                ^
+/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1945:46: note: expanded from macro '_GLIBCXX_DEPRECATED'
+ 1945 | # define _GLIBCXX_DEPRECATED __attribute__ ((__deprecated__))
+      |                                              ^
+In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Legacy/ESMCI_HAdapt.C:13:
 In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/ESMCI_Mesh.h:16:
 /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_CommRel.h:64:32: warning: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' is deprecated [-Wdeprecated-declarations]
    64 | class range_sort : public std::binary_function<CommRel::CommNode,CommRel::CommNode,bool> {
@@ -3450,7 +3411,60 @@ In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/
 /usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1945:46: note: expanded from macro '_GLIBCXX_DEPRECATED'
  1945 | # define _GLIBCXX_DEPRECATED __attribute__ ((__deprecated__))
       |                                              ^
+/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Legacy/ESMCI_CommRel.C:264:31: warning: 'binary_function<const ESMCI::MeshObj *, const ESMCI::MeshObj *, bool>' is deprecated [-Wdeprecated-declarations]
+  264 | class robj_sort : public std::binary_function<const MeshObj*, const MeshObj*, bool> {
+      |                               ^
+/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/bits/stl_function.h:141:7: note: 'binary_function<const ESMCI::MeshObj *, const ESMCI::MeshObj *, bool>' has been explicitly marked deprecated here
+  141 |     } _GLIBCXX11_DEPRECATED;
+      |       ^
+/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1954:32: note: expanded from macro '_GLIBCXX11_DEPRECATED'
+ 1954 | # define _GLIBCXX11_DEPRECATED _GLIBCXX_DEPRECATED
+      |                                ^
+/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1945:46: note: expanded from macro '_GLIBCXX_DEPRECATED'
+ 1945 | # define _GLIBCXX_DEPRECATED __attribute__ ((__deprecated__))
+      |                                              ^
+/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Legacy/ESMCI_CommRel.C:272:29: warning: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::MeshObj *, bool>' is deprecated [-Wdeprecated-declarations]
+  272 | class id_sort : public std::binary_function<CommRel::CommNode,MeshObj *,bool> {
+      |                             ^
+/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/bits/stl_function.h:141:7: note: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::MeshObj *, bool>' has been explicitly marked deprecated here
+  141 |     } _GLIBCXX11_DEPRECATED;
+      |       ^
+/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1954:32: note: expanded from macro '_GLIBCXX11_DEPRECATED'
+ 1954 | # define _GLIBCXX11_DEPRECATED _GLIBCXX_DEPRECATED
+      |                                ^
+/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1945:46: note: expanded from macro '_GLIBCXX_DEPRECATED'
+ 1945 | # define _GLIBCXX_DEPRECATED __attribute__ ((__deprecated__))
+      |                                              ^
+In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Legacy/ESMCI_MeshDB.C:16:
+In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_MeshObjConn.h:16:
+/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_CommRel.h:64:32: warning: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' is deprecated [-Wdeprecated-declarations]
+   64 | class range_sort : public std::binary_function<CommRel::CommNode,CommRel::CommNode,bool> {
+      |                                ^
+/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/bits/stl_function.h:141:7: note: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' has been explicitly marked deprecated here
+  141 |     } _GLIBCXX11_DEPRECATED;
+      |       ^
+/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1954:32: note: expanded from macro '_GLIBCXX11_DEPRECATED'
+ 1954 | # define _GLIBCXX11_DEPRECATED _GLIBCXX_DEPRECATED
+      |                                ^
+/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1945:46: note: expanded from macro '_GLIBCXX_DEPRECATED'
+ 1945 | # define _GLIBCXX_DEPRECATED __attribute__ ((__deprecated__))
+      |                                              ^
 In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Legacy/ESMCI_MeshGen.C:14:
+In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/ESMCI_Mesh.h:16:
+/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_CommRel.h:64:32: warning: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' is deprecated [-Wdeprecated-declarations]
+   64 | class range_sort : public std::binary_function<CommRel::CommNode,CommRel::CommNode,bool> {
+      |                                ^
+/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/bits/stl_function.h:141:7: note: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' has been explicitly marked deprecated here
+  141 |     } _GLIBCXX11_DEPRECATED;
+      |       ^
+/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1954:32: note: expanded from macro '_GLIBCXX11_DEPRECATED'
+ 1954 | # define _GLIBCXX11_DEPRECATED _GLIBCXX_DEPRECATED
+      |                                ^
+/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1945:46: note: expanded from macro '_GLIBCXX_DEPRECATED'
+ 1945 | # define _GLIBCXX_DEPRECATED __attribute__ ((__deprecated__))
+      |                                              ^
+In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Legacy/ESMCI_MEField.C:14:
+In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_MeshUtils.h:17:
 In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/ESMCI_Mesh.h:16:
 /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_CommRel.h:64:32: warning: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' is deprecated [-Wdeprecated-declarations]
    64 | class range_sort : public std::binary_function<CommRel::CommNode,CommRel::CommNode,bool> {
@@ -3479,8 +3493,22 @@ In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/
 /usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1945:46: note: expanded from macro '_GLIBCXX_DEPRECATED'
  1945 | # define _GLIBCXX_DEPRECATED __attribute__ ((__deprecated__))
       |                                              ^
-In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Legacy/ESMCI_MeshDB.C:16:
+In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Legacy/ESMCI_MeshObjConn.C:12:
 In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_MeshObjConn.h:16:
+/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_CommRel.h:64:32: warning: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' is deprecated [-Wdeprecated-declarations]
+   64 | class range_sort : public std::binary_function<CommRel::CommNode,CommRel::CommNode,bool> {
+      |                                ^
+/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/bits/stl_function.h:141:7: note: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' has been explicitly marked deprecated here
+  141 |     } _GLIBCXX11_DEPRECATED;
+      |       ^
+/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1954:32: note: expanded from macro '_GLIBCXX11_DEPRECATED'
+ 1954 | # define _GLIBCXX11_DEPRECATED _GLIBCXX_DEPRECATED
+      |                                ^
+/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1945:46: note: expanded from macro '_GLIBCXX_DEPRECATED'
+ 1945 | # define _GLIBCXX_DEPRECATED __attribute__ ((__deprecated__))
+      |                                              ^
+In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Legacy/ESMCI_MeshObjPack.C:12:
+In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_MeshObjPack.h:16:
 /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_CommRel.h:64:32: warning: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' is deprecated [-Wdeprecated-declarations]
    64 | class range_sort : public std::binary_function<CommRel::CommNode,CommRel::CommNode,bool> {
       |                                ^
@@ -3508,12 +3536,10 @@ In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/
 /usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1945:46: note: expanded from macro '_GLIBCXX_DEPRECATED'
  1945 | # define _GLIBCXX_DEPRECATED __attribute__ ((__deprecated__))
       |                                              ^
-In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Legacy/ESMCI_MeshObjConn.C:12:
-In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_MeshObjConn.h:16:
-/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_CommRel.h:64:32: warning: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' is deprecated [-Wdeprecated-declarations]
-   64 | class range_sort : public std::binary_function<CommRel::CommNode,CommRel::CommNode,bool> {
-      |                                ^
-/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/bits/stl_function.h:141:7: note: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' has been explicitly marked deprecated here
+/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Legacy/ESMCI_MeshDB.C:165:34: warning: 'binary_function<ESMCI::Kernel, ESMCI::Attr, bool>' is deprecated [-Wdeprecated-declarations]
+  165 | class md_attr_comp : public std::binary_function<Kernel,Attr,bool> {
+      |                                  ^
+/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/bits/stl_function.h:141:7: note: 'binary_function<ESMCI::Kernel, ESMCI::Attr, bool>' has been explicitly marked deprecated here
   141 |     } _GLIBCXX11_DEPRECATED;
       |       ^
 /usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1954:32: note: expanded from macro '_GLIBCXX11_DEPRECATED'
@@ -3567,24 +3593,13 @@ In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/
 /usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1945:46: note: expanded from macro '_GLIBCXX_DEPRECATED'
  1945 | # define _GLIBCXX_DEPRECATED __attribute__ ((__deprecated__))
       |                                              ^
-In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Legacy/ESMCI_MeshObjPack.C:12:
-In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_MeshObjPack.h:16:
+In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Legacy/ESMCI_MeshSkin.C:12:
+In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_MeshSkin.h:15:
+In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/ESMCI_Mesh.h:16:
 /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_CommRel.h:64:32: warning: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' is deprecated [-Wdeprecated-declarations]
    64 | class range_sort : public std::binary_function<CommRel::CommNode,CommRel::CommNode,bool> {
       |                                ^
 /usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/bits/stl_function.h:141:7: note: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' has been explicitly marked deprecated here
-  141 |     } _GLIBCXX11_DEPRECATED;
-      |       ^
-/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1954:32: note: expanded from macro '_GLIBCXX11_DEPRECATED'
- 1954 | # define _GLIBCXX11_DEPRECATED _GLIBCXX_DEPRECATED
-      |                                ^
-/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1945:46: note: expanded from macro '_GLIBCXX_DEPRECATED'
- 1945 | # define _GLIBCXX_DEPRECATED __attribute__ ((__deprecated__))
-      |                                              ^
-/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Legacy/ESMCI_MeshDB.C:165:34: warning: 'binary_function<ESMCI::Kernel, ESMCI::Attr, bool>' is deprecated [-Wdeprecated-declarations]
-  165 | class md_attr_comp : public std::binary_function<Kernel,Attr,bool> {
-      |                                  ^
-/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/bits/stl_function.h:141:7: note: 'binary_function<ESMCI::Kernel, ESMCI::Attr, bool>' has been explicitly marked deprecated here
   141 |     } _GLIBCXX11_DEPRECATED;
       |       ^
 /usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1954:32: note: expanded from macro '_GLIBCXX11_DEPRECATED'
@@ -3675,21 +3690,6 @@ In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/
 /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_SFuncAdaptor.h:76:59: note: add an explicit instantiation declaration to suppress this warning if 'ESMCI::dg0_shape_func<3>::dof_description' is explicitly instantiated in another translation unit
    76 |   const int *DofDescriptionTable() const { return &SFUNC::dof_description[0][0]; }
       |                                                           ^
-In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Legacy/ESMCI_MeshSkin.C:12:
-In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_MeshSkin.h:15:
-In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/ESMCI_Mesh.h:16:
-/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_CommRel.h:64:32: warning: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' is deprecated [-Wdeprecated-declarations]
-   64 | class range_sort : public std::binary_function<CommRel::CommNode,CommRel::CommNode,bool> {
-      |                                ^
-/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/bits/stl_function.h:141:7: note: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' has been explicitly marked deprecated here
-  141 |     } _GLIBCXX11_DEPRECATED;
-      |       ^
-/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1954:32: note: expanded from macro '_GLIBCXX11_DEPRECATED'
- 1954 | # define _GLIBCXX11_DEPRECATED _GLIBCXX_DEPRECATED
-      |                                ^
-/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1945:46: note: expanded from macro '_GLIBCXX_DEPRECATED'
- 1945 | # define _GLIBCXX_DEPRECATED __attribute__ ((__deprecated__))
-      |                                              ^
 In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Legacy/ESMCI_MeshRefine.C:15:
 In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_MeshObjConn.h:16:
 /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_CommRel.h:64:32: warning: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' is deprecated [-Wdeprecated-declarations]
@@ -3708,7 +3708,12 @@ In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/
   117 |   std::vector<MPI_Request> request(num_incoming+1, NULL);
       |                            ~~~~~~~                 ^~~~
       |                                                    0
-In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Legacy/ESMCI_MeshUtils.C:12:
+/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Legacy/ESMCI_SparseMsg.C:202:52: warning: implicit conversion of NULL constant to 'const value_type' (aka 'const int') [-Wnull-conversion]
+  202 |   std::vector<MPI_Request> request(num_incoming+1, NULL);
+      |                            ~~~~~~~                 ^~~~
+      |                                                    0
+In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Legacy/ESMCI_MEValues.C:12:
+In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_MEValues.h:17:
 In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_MeshUtils.h:17:
 In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/ESMCI_Mesh.h:16:
 /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_CommRel.h:64:32: warning: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' is deprecated [-Wdeprecated-declarations]
@@ -3723,12 +3728,7 @@ In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/
 /usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1945:46: note: expanded from macro '_GLIBCXX_DEPRECATED'
  1945 | # define _GLIBCXX_DEPRECATED __attribute__ ((__deprecated__))
       |                                              ^
-/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Legacy/ESMCI_SparseMsg.C:202:52: warning: implicit conversion of NULL constant to 'const value_type' (aka 'const int') [-Wnull-conversion]
-  202 |   std::vector<MPI_Request> request(num_incoming+1, NULL);
-      |                            ~~~~~~~                 ^~~~
-      |                                                    0
-In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Legacy/ESMCI_MEValues.C:12:
-In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_MEValues.h:17:
+In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Legacy/ESMCI_MeshUtils.C:12:
 In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_MeshUtils.h:17:
 In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/ESMCI_Mesh.h:16:
 /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_CommRel.h:64:32: warning: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' is deprecated [-Wdeprecated-declarations]
@@ -3787,6 +3787,7 @@ In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/
 /usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1945:46: note: expanded from macro '_GLIBCXX_DEPRECATED'
  1945 | # define _GLIBCXX_DEPRECATED __attribute__ ((__deprecated__))
       |                                              ^
+1 warning generated.
 In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Legacy/ESMCI_SM.C:14:
 In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_MeshObjConn.h:16:
 /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_CommRel.h:64:32: warning: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' is deprecated [-Wdeprecated-declarations]
@@ -3801,7 +3802,6 @@ In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/
 /usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1945:46: note: expanded from macro '_GLIBCXX_DEPRECATED'
  1945 | # define _GLIBCXX_DEPRECATED __attribute__ ((__deprecated__))
       |                                              ^
-1 warning generated.
 1 warning generated.
 9 warnings generated.
 /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Legacy/ESMCI_GeomRendezvous.C:1531:22: warning: expression result unused [-Wunused-value]
@@ -3829,30 +3829,6 @@ In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/
    64 | class range_sort : public std::binary_function<CommRel::CommNode,CommRel::CommNode,bool> {
       |                                ^
 /usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/bits/stl_function.h:141:7: note: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' has been explicitly marked deprecated here
-  141 |     } _GLIBCXX11_DEPRECATED;
-      |       ^
-/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1954:32: note: expanded from macro '_GLIBCXX11_DEPRECATED'
- 1954 | # define _GLIBCXX11_DEPRECATED _GLIBCXX_DEPRECATED
-      |                                ^
-/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1945:46: note: expanded from macro '_GLIBCXX_DEPRECATED'
- 1945 | # define _GLIBCXX_DEPRECATED __attribute__ ((__deprecated__))
-      |                                              ^
-/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Legacy/ESMCI_MeshPartition.C:309:29: warning: 'binary_function<std::pair<ESMCI::MeshObj *, ESMCI::Attr>, std::pair<ESMCI::MeshObj *, ESMCI::Attr>, bool>' is deprecated [-Wdeprecated-declarations]
-  309 | class id_less : public std::binary_function<std::pair<MeshObj*,Attr>,std::pair<MeshObj*,Attr>,bool> {
-      |                             ^
-/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/bits/stl_function.h:141:7: note: 'binary_function<std::pair<ESMCI::MeshObj *, ESMCI::Attr>, std::pair<ESMCI::MeshObj *, ESMCI::Attr>, bool>' has been explicitly marked deprecated here
-  141 |     } _GLIBCXX11_DEPRECATED;
-      |       ^
-/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1954:32: note: expanded from macro '_GLIBCXX11_DEPRECATED'
- 1954 | # define _GLIBCXX11_DEPRECATED _GLIBCXX_DEPRECATED
-      |                                ^
-/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1945:46: note: expanded from macro '_GLIBCXX_DEPRECATED'
- 1945 | # define _GLIBCXX_DEPRECATED __attribute__ ((__deprecated__))
-      |                                              ^
-/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Legacy/ESMCI_MeshPartition.C:317:30: warning: 'binary_function<std::pair<ESMCI::MeshObj *, ESMCI::Attr>, std::pair<ESMCI::MeshObj *, ESMCI::Attr>, bool>' is deprecated [-Wdeprecated-declarations]
-  317 | class id_equal : public std::binary_function<std::pair<MeshObj*,Attr>,std::pair<MeshObj*,Attr>,bool> {
-      |                              ^
-/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/bits/stl_function.h:141:7: note: 'binary_function<std::pair<ESMCI::MeshObj *, ESMCI::Attr>, std::pair<ESMCI::MeshObj *, ESMCI::Attr>, bool>' has been explicitly marked deprecated here
   141 |     } _GLIBCXX11_DEPRECATED;
       |       ^
 /usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1954:32: note: expanded from macro '_GLIBCXX11_DEPRECATED'
@@ -3901,6 +3877,30 @@ In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/
   496 |       for (; (cl != ce && cl->obj == *ni) && cl->processor < procs[i]; cl++);
       |                                                                             ^
 /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Legacy/ESMCI_MeshObjConn.C:496:77: note: put the semicolon on a separate line to silence this warning
+/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Legacy/ESMCI_MeshPartition.C:309:29: warning: 'binary_function<std::pair<ESMCI::MeshObj *, ESMCI::Attr>, std::pair<ESMCI::MeshObj *, ESMCI::Attr>, bool>' is deprecated [-Wdeprecated-declarations]
+  309 | class id_less : public std::binary_function<std::pair<MeshObj*,Attr>,std::pair<MeshObj*,Attr>,bool> {
+      |                             ^
+/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/bits/stl_function.h:141:7: note: 'binary_function<std::pair<ESMCI::MeshObj *, ESMCI::Attr>, std::pair<ESMCI::MeshObj *, ESMCI::Attr>, bool>' has been explicitly marked deprecated here
+  141 |     } _GLIBCXX11_DEPRECATED;
+      |       ^
+/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1954:32: note: expanded from macro '_GLIBCXX11_DEPRECATED'
+ 1954 | # define _GLIBCXX11_DEPRECATED _GLIBCXX_DEPRECATED
+      |                                ^
+/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1945:46: note: expanded from macro '_GLIBCXX_DEPRECATED'
+ 1945 | # define _GLIBCXX_DEPRECATED __attribute__ ((__deprecated__))
+      |                                              ^
+/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Legacy/ESMCI_MeshPartition.C:317:30: warning: 'binary_function<std::pair<ESMCI::MeshObj *, ESMCI::Attr>, std::pair<ESMCI::MeshObj *, ESMCI::Attr>, bool>' is deprecated [-Wdeprecated-declarations]
+  317 | class id_equal : public std::binary_function<std::pair<MeshObj*,Attr>,std::pair<MeshObj*,Attr>,bool> {
+      |                              ^
+/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/bits/stl_function.h:141:7: note: 'binary_function<std::pair<ESMCI::MeshObj *, ESMCI::Attr>, std::pair<ESMCI::MeshObj *, ESMCI::Attr>, bool>' has been explicitly marked deprecated here
+  141 |     } _GLIBCXX11_DEPRECATED;
+      |       ^
+/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1954:32: note: expanded from macro '_GLIBCXX11_DEPRECATED'
+ 1954 | # define _GLIBCXX11_DEPRECATED _GLIBCXX_DEPRECATED
+      |                                ^
+/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1945:46: note: expanded from macro '_GLIBCXX_DEPRECATED'
+ 1945 | # define _GLIBCXX_DEPRECATED __attribute__ ((__deprecated__))
+      |                                              ^
 2 warnings generated.
 In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Legacy/ESMCI_WriteWeights.C:13:
 In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Regridding/ESMCI_Interp.h:17:
@@ -3919,7 +3919,6 @@ In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/
  1945 | # define _GLIBCXX_DEPRECATED __attribute__ ((__deprecated__))
       |                                              ^
 1 warning generated.
-1 warning generated.
 2 warnings generated.
 1 warning generated.
 1 warning generated.
@@ -3937,11 +3936,12 @@ In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/
 1 warning generated.
 1 warning generated.
 1 warning generated.
-3 warnings generated.
-3 warnings generated.
 1 warning generated.
+3 warnings generated.
+3 warnings generated.
 1 warning generated.
 5 warnings generated.
+1 warning generated.
 2 warnings generated.
 1 warning generated.
 1 warning generated.
@@ -3974,21 +3974,6 @@ CC -c -std=c++11 -O -DNDEBUG  -fPIC -pthread  -fopenmp -I/tmp/aocc_5.0.0_mpi_O_v
 CC -c -std=c++11 -O -DNDEBUG  -fPIC -pthread  -fopenmp -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Regridding -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Regridding/../include -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/build_config/Unicos.aocc.default -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Superstructure -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/stubs/pthread  -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/include  -I/opt/cray/pe/netcdf/4.9.0.11/aocc/4.1/include -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/prologue/yaml-cpp/include -DMPICH_IGNORE_CXX_SEEK -DESMF_NO_INTEGER_1_BYTE -DESMF_NO_INTEGER_2_BYTE -DESMF_VERSION_STRING_GIT='"v9.0.0"' -DESMF_COMPILER_AOCC -DESMF_LOWERCASE_SINGLEUNDERSCORE -DESMF_MOAB=1 -DESMF_LAPACK=1 -DESMF_LAPACK_INTERNAL=1 -DESMF_NO_ACC_SOFTWARE_STACK=1 -DESMF_PIO=1 -DESMF_NETCDF=1 -DYAML=ESMF_YAML -DESMF_YAMLCPP=1 -DESMF_NO_OPENACC -DESMF_TESTEXHAUSTIVE -DESMF_BOPT_O -DESMF_TESTPERFORMANCE -DESMF_TESTCOMPTUNNEL -DESMF_TESTWITHTHREADS -DS64=1 -DESMF_OS_Unicos=1 -DESMF_COMM=mpi -DESMF_DIR=/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf -D__SDIR__='"src/Infrastructure/Mesh/src/Regridding"' -DESMF_CXXSTD=11 -x c++ -DESMF_NO_F2018ASSUMEDTYPE -DESMF_NO_POSIXIPC -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Regridding/../Moab -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Regridding/../Moab/parallel -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Regridding/../Moab/LocalDiscretization /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Regridding/ESMCI_ShapeFunc.C -o /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/obj/objO/Unicos.aocc.64.mpi.default/ESMCI_ShapeFunc.o
 CC -c -std=c++11 -O -DNDEBUG  -fPIC -pthread  -fopenmp -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Regridding -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Regridding/../include -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/build_config/Unicos.aocc.default -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Superstructure -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/stubs/pthread  -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/include  -I/opt/cray/pe/netcdf/4.9.0.11/aocc/4.1/include -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/prologue/yaml-cpp/include -DMPICH_IGNORE_CXX_SEEK -DESMF_NO_INTEGER_1_BYTE -DESMF_NO_INTEGER_2_BYTE -DESMF_VERSION_STRING_GIT='"v9.0.0"' -DESMF_COMPILER_AOCC -DESMF_LOWERCASE_SINGLEUNDERSCORE -DESMF_MOAB=1 -DESMF_LAPACK=1 -DESMF_LAPACK_INTERNAL=1 -DESMF_NO_ACC_SOFTWARE_STACK=1 -DESMF_PIO=1 -DESMF_NETCDF=1 -DYAML=ESMF_YAML -DESMF_YAMLCPP=1 -DESMF_NO_OPENACC -DESMF_TESTEXHAUSTIVE -DESMF_BOPT_O -DESMF_TESTPERFORMANCE -DESMF_TESTCOMPTUNNEL -DESMF_TESTWITHTHREADS -DS64=1 -DESMF_OS_Unicos=1 -DESMF_COMM=mpi -DESMF_DIR=/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf -D__SDIR__='"src/Infrastructure/Mesh/src/Regridding"' -DESMF_CXXSTD=11 -x c++ -DESMF_NO_F2018ASSUMEDTYPE -DESMF_NO_POSIXIPC -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Regridding/../Moab -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Regridding/../Moab/parallel -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Regridding/../Moab/LocalDiscretization /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Regridding/ESMCI_SpaceDir.C -o /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/obj/objO/Unicos.aocc.64.mpi.default/ESMCI_SpaceDir.o
 CC -c -std=c++11 -O -DNDEBUG  -fPIC -pthread  -fopenmp -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Regridding -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Regridding/../include -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/build_config/Unicos.aocc.default -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Superstructure -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/stubs/pthread  -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/include  -I/opt/cray/pe/netcdf/4.9.0.11/aocc/4.1/include -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/prologue/yaml-cpp/include -DMPICH_IGNORE_CXX_SEEK -DESMF_NO_INTEGER_1_BYTE -DESMF_NO_INTEGER_2_BYTE -DESMF_VERSION_STRING_GIT='"v9.0.0"' -DESMF_COMPILER_AOCC -DESMF_LOWERCASE_SINGLEUNDERSCORE -DESMF_MOAB=1 -DESMF_LAPACK=1 -DESMF_LAPACK_INTERNAL=1 -DESMF_NO_ACC_SOFTWARE_STACK=1 -DESMF_PIO=1 -DESMF_NETCDF=1 -DYAML=ESMF_YAML -DESMF_YAMLCPP=1 -DESMF_NO_OPENACC -DESMF_TESTEXHAUSTIVE -DESMF_BOPT_O -DESMF_TESTPERFORMANCE -DESMF_TESTCOMPTUNNEL -DESMF_TESTWITHTHREADS -DS64=1 -DESMF_OS_Unicos=1 -DESMF_COMM=mpi -DESMF_DIR=/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf -D__SDIR__='"src/Infrastructure/Mesh/src/Regridding"' -DESMF_CXXSTD=11 -x c++ -DESMF_NO_F2018ASSUMEDTYPE -DESMF_NO_POSIXIPC -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Regridding/../Moab -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Regridding/../Moab/parallel -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Regridding/../Moab/LocalDiscretization /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Regridding/ESMCI_WMat.C -o /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/obj/objO/Unicos.aocc.64.mpi.default/ESMCI_WMat.o
-In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Regridding/ESMCI_MeshRegrid.C:13:
-In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Regridding/ESMCI_MeshRegrid.h:15:
-In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/ESMCI_Mesh.h:16:
-/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_CommRel.h:64:32: warning: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' is deprecated [-Wdeprecated-declarations]
-   64 | class range_sort : public std::binary_function<CommRel::CommNode,CommRel::CommNode,bool> {
-      |                                ^
-/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/bits/stl_function.h:141:7: note: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' has been explicitly marked deprecated here
-  141 |     } _GLIBCXX11_DEPRECATED;
-      |       ^
-/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1954:32: note: expanded from macro '_GLIBCXX11_DEPRECATED'
- 1954 | # define _GLIBCXX11_DEPRECATED _GLIBCXX_DEPRECATED
-      |                                ^
-/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1945:46: note: expanded from macro '_GLIBCXX_DEPRECATED'
- 1945 | # define _GLIBCXX_DEPRECATED __attribute__ ((__deprecated__))
-      |                                              ^
 In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Regridding/ESMCI_Conserve2ndInterp.C:12:
 In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Regridding/ESMCI_Conserve2ndInterp.h:24:
 In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/ESMCI_XGridUtil.h:16:
@@ -4005,8 +3990,9 @@ In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/
 /usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1945:46: note: expanded from macro '_GLIBCXX_DEPRECATED'
  1945 | # define _GLIBCXX_DEPRECATED __attribute__ ((__deprecated__))
       |                                              ^
-In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Regridding/ESMCI_ConserveInterp.C:14:
-In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_MeshObjConn.h:16:
+In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Regridding/ESMCI_MeshRegrid.C:13:
+In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Regridding/ESMCI_MeshRegrid.h:15:
+In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/ESMCI_Mesh.h:16:
 /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_CommRel.h:64:32: warning: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' is deprecated [-Wdeprecated-declarations]
    64 | class range_sort : public std::binary_function<CommRel::CommNode,CommRel::CommNode,bool> {
       |                                ^
@@ -4065,8 +4051,36 @@ In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/
 /usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1945:46: note: expanded from macro '_GLIBCXX_DEPRECATED'
  1945 | # define _GLIBCXX_DEPRECATED __attribute__ ((__deprecated__))
       |                                              ^
+In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Regridding/ESMCI_ConserveInterp.C:14:
+In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_MeshObjConn.h:16:
+/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_CommRel.h:64:32: warning: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' is deprecated [-Wdeprecated-declarations]
+   64 | class range_sort : public std::binary_function<CommRel::CommNode,CommRel::CommNode,bool> {
+      |                                ^
+/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/bits/stl_function.h:141:7: note: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' has been explicitly marked deprecated here
+  141 |     } _GLIBCXX11_DEPRECATED;
+      |       ^
+/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1954:32: note: expanded from macro '_GLIBCXX11_DEPRECATED'
+ 1954 | # define _GLIBCXX11_DEPRECATED _GLIBCXX_DEPRECATED
+      |                                ^
+/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1945:46: note: expanded from macro '_GLIBCXX_DEPRECATED'
+ 1945 | # define _GLIBCXX_DEPRECATED __attribute__ ((__deprecated__))
+      |                                              ^
 In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Regridding/ESMCI_Regrid_Helper.C:24:
 In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/include/ESMCI_GridToMesh.h:26:
+In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/ESMCI_Mesh.h:16:
+/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_CommRel.h:64:32: warning: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' is deprecated [-Wdeprecated-declarations]
+   64 | class range_sort : public std::binary_function<CommRel::CommNode,CommRel::CommNode,bool> {
+      |                                ^
+/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/bits/stl_function.h:141:7: note: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' has been explicitly marked deprecated here
+  141 |     } _GLIBCXX11_DEPRECATED;
+      |       ^
+/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1954:32: note: expanded from macro '_GLIBCXX11_DEPRECATED'
+ 1954 | # define _GLIBCXX11_DEPRECATED _GLIBCXX_DEPRECATED
+      |                                ^
+/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1945:46: note: expanded from macro '_GLIBCXX_DEPRECATED'
+ 1945 | # define _GLIBCXX_DEPRECATED __attribute__ ((__deprecated__))
+      |                                              ^
+In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Regridding/ESMCI_CreepFill.C:17:
 In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/ESMCI_Mesh.h:16:
 /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_CommRel.h:64:32: warning: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' is deprecated [-Wdeprecated-declarations]
    64 | class range_sort : public std::binary_function<CommRel::CommNode,CommRel::CommNode,bool> {
@@ -4084,20 +4098,6 @@ In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/
 In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Regridding/ESMCI_Interp.h:17:
 In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_GeomRendezvous.h:17:
 In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_CommReg.h:15:
-/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_CommRel.h:64:32: warning: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' is deprecated [-Wdeprecated-declarations]
-   64 | class range_sort : public std::binary_function<CommRel::CommNode,CommRel::CommNode,bool> {
-      |                                ^
-/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/bits/stl_function.h:141:7: note: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' has been explicitly marked deprecated here
-  141 |     } _GLIBCXX11_DEPRECATED;
-      |       ^
-/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1954:32: note: expanded from macro '_GLIBCXX11_DEPRECATED'
- 1954 | # define _GLIBCXX11_DEPRECATED _GLIBCXX_DEPRECATED
-      |                                ^
-/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1945:46: note: expanded from macro '_GLIBCXX_DEPRECATED'
- 1945 | # define _GLIBCXX_DEPRECATED __attribute__ ((__deprecated__))
-      |                                              ^
-In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Regridding/ESMCI_CreepFill.C:17:
-In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/ESMCI_Mesh.h:16:
 /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_CommRel.h:64:32: warning: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' is deprecated [-Wdeprecated-declarations]
    64 | class range_sort : public std::binary_function<CommRel::CommNode,CommRel::CommNode,bool> {
       |                                ^
@@ -4229,8 +4229,8 @@ In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/
 1 warning generated.
 1 warning generated.
 1 warning generated.
-1 warning generated.
 4 warnings generated.
+1 warning generated.
 1 warning generated.
 1 warning generated.
 1 warning generated.
@@ -4845,27 +4845,27 @@ make[7]: Entering directory '/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/mod/modO/Unicos.a
 make[8]: Entering directory '/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/mod/modO/Unicos.aocc.64.mpi.default'
 CC -c -std=c++11 -O -DNDEBUG  -fPIC -pthread  -fopenmp -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/interface -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/interface/../include -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/build_config/Unicos.aocc.default -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Superstructure -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/stubs/pthread  -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/include  -I/opt/cray/pe/netcdf/4.9.0.11/aocc/4.1/include -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/prologue/yaml-cpp/include -DMPICH_IGNORE_CXX_SEEK -DESMF_NO_INTEGER_1_BYTE -DESMF_NO_INTEGER_2_BYTE -DESMF_VERSION_STRING_GIT='"v9.0.0"' -DESMF_COMPILER_AOCC -DESMF_LOWERCASE_SINGLEUNDERSCORE -DESMF_MOAB=1 -DESMF_LAPACK=1 -DESMF_LAPACK_INTERNAL=1 -DESMF_NO_ACC_SOFTWARE_STACK=1 -DESMF_PIO=1 -DESMF_NETCDF=1 -DYAML=ESMF_YAML -DESMF_YAMLCPP=1 -DESMF_NO_OPENACC -DESMF_TESTEXHAUSTIVE -DESMF_BOPT_O -DESMF_TESTPERFORMANCE -DESMF_TESTCOMPTUNNEL -DESMF_TESTWITHTHREADS -DS64=1 -DESMF_OS_Unicos=1 -DESMF_COMM=mpi -DESMF_DIR=/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf -D__SDIR__='"src/Infrastructure/Mesh/interface"' -DESMF_CXXSTD=11 -x c++ -DESMF_NO_F2018ASSUMEDTYPE -DESMF_NO_POSIXIPC -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Moab /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/interface/ESMCI_Mesh_F.C -o /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/obj/objO/Unicos.aocc.64.mpi.default/ESMCI_Mesh_F.o
 CC -c -std=c++11 -O -DNDEBUG  -fPIC -pthread  -fopenmp -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/interface -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/interface/../include -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/build_config/Unicos.aocc.default -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Superstructure -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/stubs/pthread  -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/include  -I/opt/cray/pe/netcdf/4.9.0.11/aocc/4.1/include -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/prologue/yaml-cpp/include -DMPICH_IGNORE_CXX_SEEK -DESMF_NO_INTEGER_1_BYTE -DESMF_NO_INTEGER_2_BYTE -DESMF_VERSION_STRING_GIT='"v9.0.0"' -DESMF_COMPILER_AOCC -DESMF_LOWERCASE_SINGLEUNDERSCORE -DESMF_MOAB=1 -DESMF_LAPACK=1 -DESMF_LAPACK_INTERNAL=1 -DESMF_NO_ACC_SOFTWARE_STACK=1 -DESMF_PIO=1 -DESMF_NETCDF=1 -DYAML=ESMF_YAML -DESMF_YAMLCPP=1 -DESMF_NO_OPENACC -DESMF_TESTEXHAUSTIVE -DESMF_BOPT_O -DESMF_TESTPERFORMANCE -DESMF_TESTCOMPTUNNEL -DESMF_TESTWITHTHREADS -DS64=1 -DESMF_OS_Unicos=1 -DESMF_COMM=mpi -DESMF_DIR=/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf -D__SDIR__='"src/Infrastructure/Mesh/interface"' -DESMF_CXXSTD=11 -x c++ -DESMF_NO_F2018ASSUMEDTYPE -DESMF_NO_POSIXIPC -I/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/Moab /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/interface/ESMC_Mesh.C -o /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/obj/objO/Unicos.aocc.64.mpi.default/ESMC_Mesh.o
+In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/interface/ESMCI_Mesh_F.C:30:
+In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/ESMCI_MeshCap.h:15:
+In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/ESMCI_Mesh.h:16:
+/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_CommRel.h:64:32: warning: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' is deprecated [-Wdeprecated-declarations]
+   64 | class range_sort : public std::binary_function<CommRel::CommNode,CommRel::CommNode,bool> {
+      |                                ^
+/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/bits/stl_function.h:141:7: note: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' has been explicitly marked deprecated here
+  141 |     } _GLIBCXX11_DEPRECATED;
+      |       ^
+/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1954:32: note: expanded from macro '_GLIBCXX11_DEPRECATED'
+ 1954 | # define _GLIBCXX11_DEPRECATED _GLIBCXX_DEPRECATED
+      |                                ^
+/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1945:46: note: expanded from macro '_GLIBCXX_DEPRECATED'
+ 1945 | # define _GLIBCXX_DEPRECATED __attribute__ ((__deprecated__))
+      |                                              ^
 In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/interface/ESMC_Mesh.C:29:
 In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/ESMCI_MeshCap.h:15:
 In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/ESMCI_Mesh.h:16:
 /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_CommRel.h:64:32: warning: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' is deprecated [-Wdeprecated-declarations]
    64 | class range_sort : public std::binary_function<CommRel::CommNode,CommRel::CommNode,bool> {
       |                                ^
-In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/interface/ESMCI_Mesh_F.C:30:
-In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/ESMCI_MeshCap.h:15:
-In file included from /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/ESMCI_Mesh.h:16:
-/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/include/Legacy/ESMCI_CommRel.h:64:32: warning: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' is deprecated [-Wdeprecated-declarations]
-/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/bits/stl_function.h:141:7: note: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' has been explicitly marked deprecated here
-  141 |     } _GLIBCXX11_DEPRECATED;
-      |       ^
-/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.h:1954:32: note: expanded from macro '_GLIBCXX11_DEPRECATED'
- 1954 | # de   f64i | ncel a_sGsLI BrCaXnXg1e1__sDoErPtR E:C ApTuEbDl i_cG LsItBdC:X:Xb_iDnEaPrRyE_CfuATnEcDt
-i      o| n                               ^<
-Comm/usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/x86_64-suse-linux/bits/c++config.hR:e1945l::46:C:o mnote: mexpanded from macro '_GLIBCXX_DEPRECATED'N
-ode,Comm R1945e | l:#: CdoemfmiNnoed e_,GbLoIoBlC> X{X
-_      D| E                               ^P
-RECATED __attribute__ ((__deprecated__))
-      |                                              ^
 /usr/lib64/gcc/x86_64-suse-linux/14/../../../../include/c++/14/bits/stl_function.h:141:7: note: 'binary_function<ESMCI::CommRel::CommNode, ESMCI::CommRel::CommNode, bool>' has been explicitly marked deprecated here
   141 |     } _GLIBCXX11_DEPRECATED;
       |       ^
@@ -6454,6 +6454,6 @@ make[1]: Leaving directory '/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf'
 /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/cmake/generate_config.py --esmfmkfile=/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/lib/libO/Unicos.aocc.64.mpi.default/esmf.mk --template=/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/cmake/ESMFConfig.cmake.in --outputdir=/tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/lib/libO/Unicos.aocc.64.mpi.default/cmake/ESMF
 Successfully generated config: /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/lib/libO/Unicos.aocc.64.mpi.default/cmake/ESMF/ESMFConfig.cmake (MPI: TRUE, Imported Target: libesmf.so)
 Successfully generated version handler: /tmp/aocc_5.0.0_mpi_O_v9.0.0/esmf/lib/libO/Unicos.aocc.64.mpi.default/cmake/ESMF/ESMFConfigVersion.cmake
-ESMF library built successfully on Sun Dec 20 03:36:05 AM EST 2026
+ESMF library built successfully on Mon Dec 21 03:42:22 AM EST 2026
 To verify, build and run the unit and system tests with: make check
  or the more extensive: make all_tests

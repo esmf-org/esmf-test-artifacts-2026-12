@@ -1,4 +1,4 @@
-2026-12-20 03:36:05
+2026-12-21 03:42:21
   Beginning Test, file ESMF_StdCompMethodsUTest.F90, line 383
   NUMBER_OF_PROCESSORS            4
 --- ESMCI::VM::print() start ---
@@ -8,9 +8,9 @@
   localID = 0
 --- ESMCI::VMId::print() end ---
 --- VMK::print() start ---
-vm located at: 0x55893e206ea0
+vm located at: 0x558c219b7ea0
 npets = 4, mypet=0
-  pth_mutex =		 0x55893e3519d0
+  pth_mutex =		 0x558c21b029d0
   pth_finish_count =	 (nil)
 MPI_Comm_size: 4
 MPI_Comm_rank in local MPI communicator: 0
@@ -39,9 +39,9 @@ ncores = 4
   localID = 0
 --- ESMCI::VMId::print() end ---
 --- VMK::print() start ---
-vm located at: 0x55c228964ea0
+vm located at: 0x555d1b016ea0
 npets = 4, mypet=1
-  pth_mutex =		 0x55c228aafa80
+  pth_mutex =		 0x555d1b161a80
   pth_finish_count =	 (nil)
 MPI_Comm_size: 4
 MPI_Comm_rank in local MPI communicator: 1
@@ -70,9 +70,9 @@ ncores = 4
   localID = 0
 --- ESMCI::VMId::print() end ---
 --- VMK::print() start ---
-vm located at: 0x555739848ea0
+vm located at: 0x55e3a270dea0
 npets = 4, mypet=2
-  pth_mutex =		 0x555739993a80
+  pth_mutex =		 0x55e3a2858a80
   pth_finish_count =	 (nil)
 MPI_Comm_size: 4
 MPI_Comm_rank in local MPI communicator: 2
@@ -101,9 +101,9 @@ ncores = 4
   localID = 0
 --- ESMCI::VMId::print() end ---
 --- VMK::print() start ---
-vm located at: 0x55f00ad24ea0
+vm located at: 0x55ec6c575ea0
 npets = 4, mypet=3
-  pth_mutex =		 0x55f00ae6fa80
+  pth_mutex =		 0x55ec6c6c0a80
   pth_finish_count =	 (nil)
 MPI_Comm_size: 4
 MPI_Comm_rank in local MPI communicator: 3
@@ -161,7 +161,7 @@ ncores = 4
   PASS  Coupler Component ReadRestart() Test, ESMF_StdCompMethodsUTest.F90, line 649
   PASS  Coupler Component Destroy() Test, ESMF_StdCompMethodsUTest.F90, line 656
   Ending Test, file ESMF_StdCompMethodsUTest.F90, line 659
-  PET            0  Test Elapsed Time     3.932834000000000       msec.
+  PET            0  Test Elapsed Time     4.108723999999998       msec.
   PASS  Gridded Component Create() Test, ESMF_StdCompMethodsUTest.F90, line 398
   PASS  Gridded Component SetVM() Test, ESMF_StdCompMethodsUTest.F90, line 405
   PASS  Gridded Component SetServices() Test, ESMF_StdCompMethodsUTest.F90, line 412
@@ -200,7 +200,7 @@ ncores = 4
   PASS  Coupler Component ReadRestart() Test, ESMF_StdCompMethodsUTest.F90, line 649
   PASS  Coupler Component Destroy() Test, ESMF_StdCompMethodsUTest.F90, line 656
   Ending Test, file ESMF_StdCompMethodsUTest.F90, line 659
-  PET            1  Test Elapsed Time     3.582518000000000       msec.
+  PET            3  Test Elapsed Time     4.079698999999999       msec.
   PASS  Gridded Component Create() Test, ESMF_StdCompMethodsUTest.F90, line 398
   PASS  Gridded Component SetVM() Test, ESMF_StdCompMethodsUTest.F90, line 405
   PASS  Gridded Component SetServices() Test, ESMF_StdCompMethodsUTest.F90, line 412
@@ -239,7 +239,7 @@ ncores = 4
   PASS  Coupler Component ReadRestart() Test, ESMF_StdCompMethodsUTest.F90, line 649
   PASS  Coupler Component Destroy() Test, ESMF_StdCompMethodsUTest.F90, line 656
   Ending Test, file ESMF_StdCompMethodsUTest.F90, line 659
-  PET            2  Test Elapsed Time     3.919058000000000       msec.
+  PET            1  Test Elapsed Time     3.770679999999999       msec.
   PASS  Gridded Component Create() Test, ESMF_StdCompMethodsUTest.F90, line 398
   PASS  Gridded Component SetVM() Test, ESMF_StdCompMethodsUTest.F90, line 405
   PASS  Gridded Component SetServices() Test, ESMF_StdCompMethodsUTest.F90, line 412
@@ -278,4 +278,4 @@ ncores = 4
   PASS  Coupler Component ReadRestart() Test, ESMF_StdCompMethodsUTest.F90, line 649
   PASS  Coupler Component Destroy() Test, ESMF_StdCompMethodsUTest.F90, line 656
   Ending Test, file ESMF_StdCompMethodsUTest.F90, line 659
-  PET            3  Test Elapsed Time     4.192971999999999       msec.
+  PET            2  Test Elapsed Time     4.427880999999998       msec.

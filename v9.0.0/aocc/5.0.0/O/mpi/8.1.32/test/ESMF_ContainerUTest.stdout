@@ -1,4 +1,4 @@
-2026-12-20 03:36:05
+2026-12-21 03:42:21
   Beginning Test, file ESMF_ContainerUTest.F90, line 96
   NUMBER_OF_PROCESSORS            4
   PASS  Container Create Test, ESMF_ContainerUTest.F90, line 105
@@ -23,27 +23,16 @@
  testField5                                                                                                                                                                                                                                                      
   PASS  Container turn garbage feature OFF Test, ESMF_ContainerUTest.F90, line 189
   PASS  Container clear garbage Test, ESMF_ContainerUTest.F90, line 196
-Container::print() multipmap:item=0 key=testField1 value=0x55e469a64ea0
-Container::print() multipmap:item=1 key=testField2 value=0x55e469a65450
-Container::print() multipmap:item=2 key=testField3 value=0x55e469a65b00
-Container::print() multipmap:item=3 key=testField4 value=0x55e469a662b0
-Container::print() multipmap:item=4 key=testField5 value=0x55e469a66ac0
-Container::print()      list:item=0 key=testField1 value=0x55e469a64ea0
-Container::print()      list:item=1 key=testField2 value=0x55e469a65450
-Container::print()      list:item=2 key=testField3 value=0x55e469a65b00
-Container::print()      list:item=3 key=testField4 value=0x55e469a662b0
-Container::print()      list:item=4 key=testField5 value=0x55e469a66ac0
-  PASS  Container Print Test, ESMF_ContainerUTest.F90, line 203
-  PASS  Container Get item Test, ESMF_ContainerUTest.F90, line 210
-  PASS  Verify Container Get item Test, ESMF_ContainerUTest.F90, line 221
-  PASS  Container Get isPresent Test, ESMF_ContainerUTest.F90, line 229
-  PASS  Verify Container Get isPresent Test, ESMF_ContainerUTest.F90, line 235
-  PASS  Container Remove item Test, ESMF_ContainerUTest.F90, line 248
-  PASS  Container garbage Get Test, ESMF_ContainerUTest.F90, line 256
-  PASS  Verify garbageList Test, ESMF_ContainerUTest.F90, line 262
- size of fieldGarbageList:             1
- fieldGarbageList(            1 )=
- testField3                                                                                                                                                                                                                                                      
+Container::print() multipmap:item=0 key=testField1 value=0x564afb6e80a0
+Container::print() multipmap:item=1 key=testField2 value=0x564afb6e8650
+Container::print() multipmap:item=2 key=testField3 value=0x564afb6e8d00
+Container::print() multipmap:item=3 key=testField4 value=0x564afb6e94b0
+Container::print() multipmap:item=4 key=testField5 value=0x564afb6e9cc0
+Container::print()      list:item=0 key=testField1 value=0x564afb6e80a0
+Container::print()      list:item=1 key=testField2 value=0x564afb6e8650
+Container::print()      list:item=2 key=testField3 value=0x564afb6e8d00
+Container::print()      list:item=3 key=testField4 value=0x564afb6e94b0
+Container::print()      list:item=4 key=testField5 value=0x564afb6e9cc0
   Beginning Test, file ESMF_ContainerUTest.F90, line 96
   NUMBER_OF_PROCESSORS            4
   PASS  Container Create Test, ESMF_ContainerUTest.F90, line 105
@@ -68,27 +57,16 @@ Container::print()      list:item=4 key=testField5 value=0x55e469a66ac0
  testField5                                                                                                                                                                                                                                                      
   PASS  Container turn garbage feature OFF Test, ESMF_ContainerUTest.F90, line 189
   PASS  Container clear garbage Test, ESMF_ContainerUTest.F90, line 196
-Container::print() multipmap:item=0 key=testField1 value=0x557b6651f730
-Container::print() multipmap:item=1 key=testField2 value=0x557b6651fce0
-Container::print() multipmap:item=2 key=testField3 value=0x557b66520390
-Container::print() multipmap:item=3 key=testField4 value=0x557b66520b40
-Container::print() multipmap:item=4 key=testField5 value=0x557b66521350
-Container::print()      list:item=0 key=testField1 value=0x557b6651f730
-Container::print()      list:item=1 key=testField2 value=0x557b6651fce0
-Container::print()      list:item=2 key=testField3 value=0x557b66520390
-Container::print()      list:item=3 key=testField4 value=0x557b66520b40
-Container::print()      list:item=4 key=testField5 value=0x557b66521350
-  PASS  Container Print Test, ESMF_ContainerUTest.F90, line 203
-  PASS  Container Get item Test, ESMF_ContainerUTest.F90, line 210
-  PASS  Verify Container Get item Test, ESMF_ContainerUTest.F90, line 221
-  PASS  Container Get isPresent Test, ESMF_ContainerUTest.F90, line 229
-  PASS  Verify Container Get isPresent Test, ESMF_ContainerUTest.F90, line 235
-  PASS  Container Remove item Test, ESMF_ContainerUTest.F90, line 248
-  PASS  Container garbage Get Test, ESMF_ContainerUTest.F90, line 256
-  PASS  Verify garbageList Test, ESMF_ContainerUTest.F90, line 262
- size of fieldGarbageList:             1
- fieldGarbageList(            1 )=
- testField3                                                                                                                                                                                                                                                      
+Container::print() multipmap:item=0 key=testField1 value=0x5608d0410730
+Container::print() multipmap:item=1 key=testField2 value=0x5608d0410ce0
+Container::print() multipmap:item=2 key=testField3 value=0x5608d0411390
+Container::print() multipmap:item=3 key=testField4 value=0x5608d0411b40
+Container::print() multipmap:item=4 key=testField5 value=0x5608d0412350
+Container::print()      list:item=0 key=testField1 value=0x5608d0410730
+Container::print()      list:item=1 key=testField2 value=0x5608d0410ce0
+Container::print()      list:item=2 key=testField3 value=0x5608d0411390
+Container::print()      list:item=3 key=testField4 value=0x5608d0411b40
+Container::print()      list:item=4 key=testField5 value=0x5608d0412350
   Beginning Test, file ESMF_ContainerUTest.F90, line 96
   NUMBER_OF_PROCESSORS            4
   PASS  Container Create Test, ESMF_ContainerUTest.F90, line 105
@@ -113,27 +91,16 @@ Container::print()      list:item=4 key=testField5 value=0x557b66521350
  testField5                                                                                                                                                                                                                                                      
   PASS  Container turn garbage feature OFF Test, ESMF_ContainerUTest.F90, line 189
   PASS  Container clear garbage Test, ESMF_ContainerUTest.F90, line 196
-Container::print() multipmap:item=0 key=testField1 value=0x55a956d52940
-Container::print() multipmap:item=1 key=testField2 value=0x55a956d52ef0
-Container::print() multipmap:item=2 key=testField3 value=0x55a956d535a0
-Container::print() multipmap:item=3 key=testField4 value=0x55a956d53d50
-Container::print() multipmap:item=4 key=testField5 value=0x55a956d54560
-Container::print()      list:item=0 key=testField1 value=0x55a956d52940
-Container::print()      list:item=1 key=testField2 value=0x55a956d52ef0
-Container::print()      list:item=2 key=testField3 value=0x55a956d535a0
-Container::print()      list:item=3 key=testField4 value=0x55a956d53d50
-Container::print()      list:item=4 key=testField5 value=0x55a956d54560
-  PASS  Container Print Test, ESMF_ContainerUTest.F90, line 203
-  PASS  Container Get item Test, ESMF_ContainerUTest.F90, line 210
-  PASS  Verify Container Get item Test, ESMF_ContainerUTest.F90, line 221
-  PASS  Container Get isPresent Test, ESMF_ContainerUTest.F90, line 229
-  PASS  Verify Container Get isPresent Test, ESMF_ContainerUTest.F90, line 235
-  PASS  Container Remove item Test, ESMF_ContainerUTest.F90, line 248
-  PASS  Container garbage Get Test, ESMF_ContainerUTest.F90, line 256
-  PASS  Verify garbageList Test, ESMF_ContainerUTest.F90, line 262
- size of fieldGarbageList:             1
- fieldGarbageList(            1 )=
- testField3                                                                                                                                                                                                                                                      
+Container::print() multipmap:item=0 key=testField1 value=0x55b226e57940
+Container::print() multipmap:item=1 key=testField2 value=0x55b226e57ef0
+Container::print() multipmap:item=2 key=testField3 value=0x55b226e585a0
+Container::print() multipmap:item=3 key=testField4 value=0x55b226e58d50
+Container::print() multipmap:item=4 key=testField5 value=0x55b226e59560
+Container::print()      list:item=0 key=testField1 value=0x55b226e57940
+Container::print()      list:item=1 key=testField2 value=0x55b226e57ef0
+Container::print()      list:item=2 key=testField3 value=0x55b226e585a0
+Container::print()      list:item=3 key=testField4 value=0x55b226e58d50
+Container::print()      list:item=4 key=testField5 value=0x55b226e59560
   Beginning Test, file ESMF_ContainerUTest.F90, line 96
   NUMBER_OF_PROCESSORS            4
   PASS  Container Create Test, ESMF_ContainerUTest.F90, line 105
@@ -158,16 +125,27 @@ Container::print()      list:item=4 key=testField5 value=0x55a956d54560
  testField5                                                                                                                                                                                                                                                      
   PASS  Container turn garbage feature OFF Test, ESMF_ContainerUTest.F90, line 189
   PASS  Container clear garbage Test, ESMF_ContainerUTest.F90, line 196
-Container::print() multipmap:item=0 key=testField1 value=0x5564d12ca730
-Container::print() multipmap:item=1 key=testField2 value=0x5564d12cace0
-Container::print() multipmap:item=2 key=testField3 value=0x5564d12cb390
-Container::print() multipmap:item=3 key=testField4 value=0x5564d12cbb40
-Container::print() multipmap:item=4 key=testField5 value=0x5564d12cc350
-Container::print()      list:item=0 key=testField1 value=0x5564d12ca730
-Container::print()      list:item=1 key=testField2 value=0x5564d12cace0
-Container::print()      list:item=2 key=testField3 value=0x5564d12cb390
-Container::print()      list:item=3 key=testField4 value=0x5564d12cbb40
-Container::print()      list:item=4 key=testField5 value=0x5564d12cc350
+Container::print() multipmap:item=0 key=testField1 value=0x555eb5550730
+Container::print() multipmap:item=1 key=testField2 value=0x555eb5550ce0
+Container::print() multipmap:item=2 key=testField3 value=0x555eb5551390
+Container::print() multipmap:item=3 key=testField4 value=0x555eb5551b40
+Container::print() multipmap:item=4 key=testField5 value=0x555eb5552350
+Container::print()      list:item=0 key=testField1 value=0x555eb5550730
+Container::print()      list:item=1 key=testField2 value=0x555eb5550ce0
+Container::print()      list:item=2 key=testField3 value=0x555eb5551390
+Container::print()      list:item=3 key=testField4 value=0x555eb5551b40
+Container::print()      list:item=4 key=testField5 value=0x555eb5552350
+  PASS  Container Print Test, ESMF_ContainerUTest.F90, line 203
+  PASS  Container Get item Test, ESMF_ContainerUTest.F90, line 210
+  PASS  Verify Container Get item Test, ESMF_ContainerUTest.F90, line 221
+  PASS  Container Get isPresent Test, ESMF_ContainerUTest.F90, line 229
+  PASS  Verify Container Get isPresent Test, ESMF_ContainerUTest.F90, line 235
+  PASS  Container Remove item Test, ESMF_ContainerUTest.F90, line 248
+  PASS  Container garbage Get Test, ESMF_ContainerUTest.F90, line 256
+  PASS  Verify garbageList Test, ESMF_ContainerUTest.F90, line 262
+ size of fieldGarbageList:             1
+ fieldGarbageList(            1 )=
+ testField3                                                                                                                                                                                                                                                      
   PASS  Container Print Test, ESMF_ContainerUTest.F90, line 203
   PASS  Container Get item Test, ESMF_ContainerUTest.F90, line 210
   PASS  Verify Container Get item Test, ESMF_ContainerUTest.F90, line 221
@@ -181,72 +159,56 @@ Container::print()      list:item=4 key=testField5 value=0x5564d12cc350
  testField3                                                                                                                                                                                                                                                      
   PASS  Container Remove item 2nd time strict Test, ESMF_ContainerUTest.F90, line 284
   PASS  Container Remove item 2nd time relaxed Test, ESMF_ContainerUTest.F90, line 292
-Container::print() multipmap:item=0 key=testField1 value=0x55e469a64ea0
-Container::print() multipmap:item=1 key=testField2 value=0x55e469a65450
-Container::print() multipmap:item=2 key=testField4 value=0x55e469a662b0
-Container::print() multipmap:item=3 key=testField5 value=0x55e469a66ac0
-Container::print()      list:item=0 key=testField1 value=0x55e469a64ea0
-Container::print()      list:item=1 key=testField2 value=0x55e469a65450
-Container::print()      list:item=2 key=testField4 value=0x55e469a662b0
-Container::print()      list:item=3 key=testField5 value=0x55e469a66ac0
-  PASS  Container Print Test, ESMF_ContainerUTest.F90, line 299
-  PASS  Container Get isPresent Test, ESMF_ContainerUTest.F90, line 307
-  PASS  Verify Container Get isPresent Test, ESMF_ContainerUTest.F90, line 313
-  PASS  Container Get count Test, ESMF_ContainerUTest.F90, line 320
-  PASS  Verify Container Get fieldCountOut Test, ESMF_ContainerUTest.F90, line 326
-  PASS  Container Replace Field with one not present strict Test, ESMF_ContainerUTest.F90, line 333
-  PASS  Container Replace Field with one not present relaxed Test, ESMF_ContainerUTest.F90, line 341
-  PASS  Container AddReplace Field Test, ESMF_ContainerUTest.F90, line 348
-  PASS  Container Replace Field with all present strict Test, ESMF_ContainerUTest.F90, line 355
-Container::print() multipmap:item=0 key=testField1 value=0x55e469a64ea0
-Container::print() multipmap:item=1 key=testField2 value=0x55e469a65450
-Container::print() multipmap:item=2 key=testField3 value=0x55e469a65b00
-Container::print() multipmap:item=3 key=testField4 value=0x55e469a662b0
-Container::print() multipmap:item=4 key=testField5 value=0x55e469a66ac0
-Container::print()      list:item=0 key=testField1 value=0x55e469a64ea0
-Container::print()      list:item=1 key=testField2 value=0x55e469a65450
-Container::print()      list:item=2 key=testField4 value=0x55e469a662b0
-Container::print()      list:item=3 key=testField5 value=0x55e469a66ac0
-Container::print()      list:item=4 key=testField3 value=0x55e469a65b00
+Container::print() multipmap:item=0 key=testField1 value=0x564afb6e80a0
+Container::print() multipmap:item=1 key=testField2 value=0x564afb6e8650
+Container::print() multipmap:item=2 key=testField4 value=0x564afb6e94b0
+Container::print() multipmap:item=3 key=testField5 value=0x564afb6e9cc0
+Container::print()      list:item=0 key=testField1 value=0x564afb6e80a0
+Container::print()      list:item=1 key=testField2 value=0x564afb6e8650
+Container::print()      list:item=2 key=testField4 value=0x564afb6e94b0
+Container::print()      list:item=3 key=testField5 value=0x564afb6e9cc0
+  PASS  Container Print Test, ESMF_ContainerUTest.F90, line 203
+  PASS  Container Get item Test, ESMF_ContainerUTest.F90, line 210
+  PASS  Verify Container Get item Test, ESMF_ContainerUTest.F90, line 221
+  PASS  Container Get isPresent Test, ESMF_ContainerUTest.F90, line 229
+  PASS  Verify Container Get isPresent Test, ESMF_ContainerUTest.F90, line 235
+  PASS  Container Remove item Test, ESMF_ContainerUTest.F90, line 248
+  PASS  Container garbage Get Test, ESMF_ContainerUTest.F90, line 256
+  PASS  Verify garbageList Test, ESMF_ContainerUTest.F90, line 262
+ size of fieldGarbageList:             1
+ fieldGarbageList(            1 )=
+ testField3                                                                                                                                                                                                                                                      
   PASS  Container Remove item 2nd time strict Test, ESMF_ContainerUTest.F90, line 284
   PASS  Container Remove item 2nd time relaxed Test, ESMF_ContainerUTest.F90, line 292
-Container::print() multipmap:item=0 key=testField1 value=0x557b6651f730
-Container::print() multipmap:item=1 key=testField2 value=0x557b6651fce0
-Container::print() multipmap:item=2 key=testField4 value=0x557b66520b40
-Container::print() multipmap:item=3 key=testField5 value=0x557b66521350
-Container::print()      list:item=0 key=testField1 value=0x557b6651f730
-Container::print()      list:item=1 key=testField2 value=0x557b6651fce0
-Container::print()      list:item=2 key=testField4 value=0x557b66520b40
-Container::print()      list:item=3 key=testField5 value=0x557b66521350
-  PASS  Container Print Test, ESMF_ContainerUTest.F90, line 299
-  PASS  Container Get isPresent Test, ESMF_ContainerUTest.F90, line 307
-  PASS  Verify Container Get isPresent Test, ESMF_ContainerUTest.F90, line 313
-  PASS  Container Get count Test, ESMF_ContainerUTest.F90, line 320
-  PASS  Verify Container Get fieldCountOut Test, ESMF_ContainerUTest.F90, line 326
-  PASS  Container Replace Field with one not present strict Test, ESMF_ContainerUTest.F90, line 333
-  PASS  Container Replace Field with one not present relaxed Test, ESMF_ContainerUTest.F90, line 341
-  PASS  Container AddReplace Field Test, ESMF_ContainerUTest.F90, line 348
-  PASS  Container Replace Field with all present strict Test, ESMF_ContainerUTest.F90, line 355
-Container::print() multipmap:item=0 key=testField1 value=0x557b6651f730
-Container::print() multipmap:item=1 key=testField2 value=0x557b6651fce0
-Container::print() multipmap:item=2 key=testField3 value=0x557b66520390
-Container::print() multipmap:item=3 key=testField4 value=0x557b66520b40
-Container::print() multipmap:item=4 key=testField5 value=0x557b66521350
-Container::print()      list:item=0 key=testField1 value=0x557b6651f730
-Container::print()      list:item=1 key=testField2 value=0x557b6651fce0
-Container::print()      list:item=2 key=testField4 value=0x557b66520b40
-Container::print()      list:item=3 key=testField5 value=0x557b66521350
-Container::print()      list:item=4 key=testField3 value=0x557b66520390
+Container::print() multipmap:item=0 key=testField1 value=0x5608d0410730
+Container::print() multipmap:item=1 key=testField2 value=0x5608d0410ce0
+Container::print() multipmap:item=2 key=testField4 value=0x5608d0411b40
+Container::print() multipmap:item=3 key=testField5 value=0x5608d0412350
+Container::print()      list:item=0 key=testField1 value=0x5608d0410730
+Container::print()      list:item=1 key=testField2 value=0x5608d0410ce0
+Container::print()      list:item=2 key=testField4 value=0x5608d0411b40
+Container::print()      list:item=3 key=testField5 value=0x5608d0412350
+  PASS  Container Print Test, ESMF_ContainerUTest.F90, line 203
+  PASS  Container Get item Test, ESMF_ContainerUTest.F90, line 210
+  PASS  Verify Container Get item Test, ESMF_ContainerUTest.F90, line 221
+  PASS  Container Get isPresent Test, ESMF_ContainerUTest.F90, line 229
+  PASS  Verify Container Get isPresent Test, ESMF_ContainerUTest.F90, line 235
+  PASS  Container Remove item Test, ESMF_ContainerUTest.F90, line 248
+  PASS  Container garbage Get Test, ESMF_ContainerUTest.F90, line 256
+  PASS  Verify garbageList Test, ESMF_ContainerUTest.F90, line 262
+ size of fieldGarbageList:             1
+ fieldGarbageList(            1 )=
+ testField3                                                                                                                                                                                                                                                      
   PASS  Container Remove item 2nd time strict Test, ESMF_ContainerUTest.F90, line 284
   PASS  Container Remove item 2nd time relaxed Test, ESMF_ContainerUTest.F90, line 292
-Container::print() multipmap:item=0 key=testField1 value=0x55a956d52940
-Container::print() multipmap:item=1 key=testField2 value=0x55a956d52ef0
-Container::print() multipmap:item=2 key=testField4 value=0x55a956d53d50
-Container::print() multipmap:item=3 key=testField5 value=0x55a956d54560
-Container::print()      list:item=0 key=testField1 value=0x55a956d52940
-Container::print()      list:item=1 key=testField2 value=0x55a956d52ef0
-Container::print()      list:item=2 key=testField4 value=0x55a956d53d50
-Container::print()      list:item=3 key=testField5 value=0x55a956d54560
+Container::print() multipmap:item=0 key=testField1 value=0x55b226e57940
+Container::print() multipmap:item=1 key=testField2 value=0x55b226e57ef0
+Container::print() multipmap:item=2 key=testField4 value=0x55b226e58d50
+Container::print() multipmap:item=3 key=testField5 value=0x55b226e59560
+Container::print()      list:item=0 key=testField1 value=0x55b226e57940
+Container::print()      list:item=1 key=testField2 value=0x55b226e57ef0
+Container::print()      list:item=2 key=testField4 value=0x55b226e58d50
+Container::print()      list:item=3 key=testField5 value=0x55b226e59560
   PASS  Container Print Test, ESMF_ContainerUTest.F90, line 299
   PASS  Container Get isPresent Test, ESMF_ContainerUTest.F90, line 307
   PASS  Verify Container Get isPresent Test, ESMF_ContainerUTest.F90, line 313
@@ -256,26 +218,26 @@ Container::print()      list:item=3 key=testField5 value=0x55a956d54560
   PASS  Container Replace Field with one not present relaxed Test, ESMF_ContainerUTest.F90, line 341
   PASS  Container AddReplace Field Test, ESMF_ContainerUTest.F90, line 348
   PASS  Container Replace Field with all present strict Test, ESMF_ContainerUTest.F90, line 355
-Container::print() multipmap:item=0 key=testField1 value=0x55a956d52940
-Container::print() multipmap:item=1 key=testField2 value=0x55a956d52ef0
-Container::print() multipmap:item=2 key=testField3 value=0x55a956d535a0
-Container::print() multipmap:item=3 key=testField4 value=0x55a956d53d50
-Container::print() multipmap:item=4 key=testField5 value=0x55a956d54560
-Container::print()      list:item=0 key=testField1 value=0x55a956d52940
-Container::print()      list:item=1 key=testField2 value=0x55a956d52ef0
-Container::print()      list:item=2 key=testField4 value=0x55a956d53d50
-Container::print()      list:item=3 key=testField5 value=0x55a956d54560
-Container::print()      list:item=4 key=testField3 value=0x55a956d535a0
+Container::print() multipmap:item=0 key=testField1 value=0x55b226e57940
+Container::print() multipmap:item=1 key=testField2 value=0x55b226e57ef0
+Container::print() multipmap:item=2 key=testField3 value=0x55b226e585a0
+Container::print() multipmap:item=3 key=testField4 value=0x55b226e58d50
+Container::print() multipmap:item=4 key=testField5 value=0x55b226e59560
+Container::print()      list:item=0 key=testField1 value=0x55b226e57940
+Container::print()      list:item=1 key=testField2 value=0x55b226e57ef0
+Container::print()      list:item=2 key=testField4 value=0x55b226e58d50
+Container::print()      list:item=3 key=testField5 value=0x55b226e59560
+Container::print()      list:item=4 key=testField3 value=0x55b226e585a0
   PASS  Container Remove item 2nd time strict Test, ESMF_ContainerUTest.F90, line 284
   PASS  Container Remove item 2nd time relaxed Test, ESMF_ContainerUTest.F90, line 292
-Container::print() multipmap:item=0 key=testField1 value=0x5564d12ca730
-Container::print() multipmap:item=1 key=testField2 value=0x5564d12cace0
-Container::print() multipmap:item=2 key=testField4 value=0x5564d12cbb40
-Container::print() multipmap:item=3 key=testField5 value=0x5564d12cc350
-Container::print()      list:item=0 key=testField1 value=0x5564d12ca730
-Container::print()      list:item=1 key=testField2 value=0x5564d12cace0
-Container::print()      list:item=2 key=testField4 value=0x5564d12cbb40
-Container::print()      list:item=3 key=testField5 value=0x5564d12cc350
+Container::print() multipmap:item=0 key=testField1 value=0x555eb5550730
+Container::print() multipmap:item=1 key=testField2 value=0x555eb5550ce0
+Container::print() multipmap:item=2 key=testField4 value=0x555eb5551b40
+Container::print() multipmap:item=3 key=testField5 value=0x555eb5552350
+Container::print()      list:item=0 key=testField1 value=0x555eb5550730
+Container::print()      list:item=1 key=testField2 value=0x555eb5550ce0
+Container::print()      list:item=2 key=testField4 value=0x555eb5551b40
+Container::print()      list:item=3 key=testField5 value=0x555eb5552350
   PASS  Container Print Test, ESMF_ContainerUTest.F90, line 299
   PASS  Container Get isPresent Test, ESMF_ContainerUTest.F90, line 307
   PASS  Verify Container Get isPresent Test, ESMF_ContainerUTest.F90, line 313
@@ -285,16 +247,54 @@ Container::print()      list:item=3 key=testField5 value=0x5564d12cc350
   PASS  Container Replace Field with one not present relaxed Test, ESMF_ContainerUTest.F90, line 341
   PASS  Container AddReplace Field Test, ESMF_ContainerUTest.F90, line 348
   PASS  Container Replace Field with all present strict Test, ESMF_ContainerUTest.F90, line 355
-Container::print() multipmap:item=0 key=testField1 value=0x5564d12ca730
-Container::print() multipmap:item=1 key=testField2 value=0x5564d12cace0
-Container::print() multipmap:item=2 key=testField3 value=0x5564d12cb390
-Container::print() multipmap:item=3 key=testField4 value=0x5564d12cbb40
-Container::print() multipmap:item=4 key=testField5 value=0x5564d12cc350
-Container::print()      list:item=0 key=testField1 value=0x5564d12ca730
-Container::print()      list:item=1 key=testField2 value=0x5564d12cace0
-Container::print()      list:item=2 key=testField4 value=0x5564d12cbb40
-Container::print()      list:item=3 key=testField5 value=0x5564d12cc350
-Container::print()      list:item=4 key=testField3 value=0x5564d12cb390
+Container::print() multipmap:item=0 key=testField1 value=0x555eb5550730
+Container::print() multipmap:item=1 key=testField2 value=0x555eb5550ce0
+Container::print() multipmap:item=2 key=testField3 value=0x555eb5551390
+Container::print() multipmap:item=3 key=testField4 value=0x555eb5551b40
+Container::print() multipmap:item=4 key=testField5 value=0x555eb5552350
+Container::print()      list:item=0 key=testField1 value=0x555eb5550730
+Container::print()      list:item=1 key=testField2 value=0x555eb5550ce0
+Container::print()      list:item=2 key=testField4 value=0x555eb5551b40
+Container::print()      list:item=3 key=testField5 value=0x555eb5552350
+Container::print()      list:item=4 key=testField3 value=0x555eb5551390
+  PASS  Container Print Test, ESMF_ContainerUTest.F90, line 299
+  PASS  Container Get isPresent Test, ESMF_ContainerUTest.F90, line 307
+  PASS  Verify Container Get isPresent Test, ESMF_ContainerUTest.F90, line 313
+  PASS  Container Get count Test, ESMF_ContainerUTest.F90, line 320
+  PASS  Verify Container Get fieldCountOut Test, ESMF_ContainerUTest.F90, line 326
+  PASS  Container Replace Field with one not present strict Test, ESMF_ContainerUTest.F90, line 333
+  PASS  Container Replace Field with one not present relaxed Test, ESMF_ContainerUTest.F90, line 341
+  PASS  Container AddReplace Field Test, ESMF_ContainerUTest.F90, line 348
+  PASS  Container Replace Field with all present strict Test, ESMF_ContainerUTest.F90, line 355
+Container::print() multipmap:item=0 key=testField1 value=0x564afb6e80a0
+Container::print() multipmap:item=1 key=testField2 value=0x564afb6e8650
+Container::print() multipmap:item=2 key=testField3 value=0x564afb6e8d00
+Container::print() multipmap:item=3 key=testField4 value=0x564afb6e94b0
+Container::print() multipmap:item=4 key=testField5 value=0x564afb6e9cc0
+Container::print()      list:item=0 key=testField1 value=0x564afb6e80a0
+Container::print()      list:item=1 key=testField2 value=0x564afb6e8650
+Container::print()      list:item=2 key=testField4 value=0x564afb6e94b0
+Container::print()      list:item=3 key=testField5 value=0x564afb6e9cc0
+Container::print()      list:item=4 key=testField3 value=0x564afb6e8d00
+  PASS  Container Print Test, ESMF_ContainerUTest.F90, line 299
+  PASS  Container Get isPresent Test, ESMF_ContainerUTest.F90, line 307
+  PASS  Verify Container Get isPresent Test, ESMF_ContainerUTest.F90, line 313
+  PASS  Container Get count Test, ESMF_ContainerUTest.F90, line 320
+  PASS  Verify Container Get fieldCountOut Test, ESMF_ContainerUTest.F90, line 326
+  PASS  Container Replace Field with one not present strict Test, ESMF_ContainerUTest.F90, line 333
+  PASS  Container Replace Field with one not present relaxed Test, ESMF_ContainerUTest.F90, line 341
+  PASS  Container AddReplace Field Test, ESMF_ContainerUTest.F90, line 348
+  PASS  Container Replace Field with all present strict Test, ESMF_ContainerUTest.F90, line 355
+Container::print() multipmap:item=0 key=testField1 value=0x5608d0410730
+Container::print() multipmap:item=1 key=testField2 value=0x5608d0410ce0
+Container::print() multipmap:item=2 key=testField3 value=0x5608d0411390
+Container::print() multipmap:item=3 key=testField4 value=0x5608d0411b40
+Container::print() multipmap:item=4 key=testField5 value=0x5608d0412350
+Container::print()      list:item=0 key=testField1 value=0x5608d0410730
+Container::print()      list:item=1 key=testField2 value=0x5608d0410ce0
+Container::print()      list:item=2 key=testField4 value=0x5608d0411b40
+Container::print()      list:item=3 key=testField5 value=0x5608d0412350
+Container::print()      list:item=4 key=testField3 value=0x5608d0411390
   PASS  Container Print Test, ESMF_ContainerUTest.F90, line 362
   PASS  Container Get fieldList Test, ESMF_ContainerUTest.F90, line 370
   PASS  Verify Container Get fieldListOut (associated) Test, ESMF_ContainerUTest.F90, line 376
@@ -490,7 +490,7 @@ Container::print()      list:item=4 key=testField3 value=0x5564d12cb390
   PASS  Verify Container Get item - string - UDT 2nd Test, ESMF_ContainerUTest.F90, line 1028
   PASS  Verify Container Get item - index - UDT 2nd Test, ESMF_ContainerUTest.F90, line 1034
   PASS  Verify Container Get item - field - UDT 2nd Test, ESMF_ContainerUTest.F90, line 1040
-Container::print() multipmap:item=0 key=myUDT2 value=0x55e469a67810
+Container::print() multipmap:item=0 key=myUDT2 value=0x5608d04130a0
   PASS  Verify Container itemCount Test, ESMF_ContainerUTest.F90, line 634
   PASS  Verify Container itemCount with itemName Test, ESMF_ContainerUTest.F90, line 643
   PASS  Container Get fieldList for itemName Test, ESMF_ContainerUTest.F90, line 652
@@ -534,9 +534,8 @@ Container::print() multipmap:item=0 key=myUDT2 value=0x55e469a67810
   PASS  Verify Container Get item - string - UDT 2nd Test, ESMF_ContainerUTest.F90, line 1028
   PASS  Verify Container Get item - index - UDT 2nd Test, ESMF_ContainerUTest.F90, line 1034
   PASS  Verify Container Get item - field - UDT 2nd Test, ESMF_ContainerUTest.F90, line 1040
-Container::print() multipmap:item=0 key=myUDT2 value=0x557b665220a0
-Container::print()      list:item=0 key=myUDT2 value=0x55e469a67810
-Container::print()      list:item=0 key=myUDT2 value=0x557b665220a0
+Container::print() multipmap:item=0 key=myUDT2 value=0x564afb6eaa10
+Container::print()      list:item=0 key=myUDT2 value=0x5608d04130a0
   PASS  Verify Container itemCount Test, ESMF_ContainerUTest.F90, line 634
   PASS  Verify Container itemCount with itemName Test, ESMF_ContainerUTest.F90, line 643
   PASS  Container Get fieldList for itemName Test, ESMF_ContainerUTest.F90, line 652
@@ -580,7 +579,7 @@ Container::print()      list:item=0 key=myUDT2 value=0x557b665220a0
   PASS  Verify Container Get item - string - UDT 2nd Test, ESMF_ContainerUTest.F90, line 1028
   PASS  Verify Container Get item - index - UDT 2nd Test, ESMF_ContainerUTest.F90, line 1034
   PASS  Verify Container Get item - field - UDT 2nd Test, ESMF_ContainerUTest.F90, line 1040
-Container::print() multipmap:item=0 key=myUDT2 value=0x55a956d552b0
+Container::print() multipmap:item=0 key=myUDT2 value=0x55b226e5a2b0
   PASS  Verify Container itemCount Test, ESMF_ContainerUTest.F90, line 634
   PASS  Verify Container itemCount with itemName Test, ESMF_ContainerUTest.F90, line 643
   PASS  Container Get fieldList for itemName Test, ESMF_ContainerUTest.F90, line 652
@@ -624,9 +623,10 @@ Container::print() multipmap:item=0 key=myUDT2 value=0x55a956d552b0
   PASS  Verify Container Get item - string - UDT 2nd Test, ESMF_ContainerUTest.F90, line 1028
   PASS  Verify Container Get item - index - UDT 2nd Test, ESMF_ContainerUTest.F90, line 1034
   PASS  Verify Container Get item - field - UDT 2nd Test, ESMF_ContainerUTest.F90, line 1040
-Container::print() multipmap:item=0 key=myUDT2 value=0x5564d12cd0a0
-Container::print()      list:item=0 key=myUDT2 value=0x55a956d552b0
-Container::print()      list:item=0 key=myUDT2 value=0x5564d12cd0a0
+Container::print() multipmap:item=0 key=myUDT2 value=0x555eb55530a0
+Container::print()      list:item=0 key=myUDT2 value=0x564afb6eaa10
+Container::print()      list:item=0 key=myUDT2 value=0x55b226e5a2b0
+Container::print()      list:item=0 key=myUDT2 value=0x555eb55530a0
   PASS  Container Print UDT Test, ESMF_ContainerUTest.F90, line 1047
   PASS  Container garbage Get UDT before Clear() Test, ESMF_ContainerUTest.F90, line 1054
  before Clear() garbageCount=            2
@@ -640,7 +640,7 @@ Container::print()      list:item=0 key=myUDT2 value=0x5564d12cd0a0
   PASS  Container garbage collection UDT Test, ESMF_ContainerUTest.F90, line 1111
   PASS  Container Destroy UDT Test, ESMF_ContainerUTest.F90, line 1118
   Ending Test, file ESMF_ContainerUTest.F90, line 1121
-  PET            0  Test Elapsed Time     2.383349000000000       msec.
+  PET            1  Test Elapsed Time     2.291286000000000       msec.
   PASS  Container Print UDT Test, ESMF_ContainerUTest.F90, line 1047
   PASS  Container garbage Get UDT before Clear() Test, ESMF_ContainerUTest.F90, line 1054
  before Clear() garbageCount=            2
@@ -654,7 +654,7 @@ Container::print()      list:item=0 key=myUDT2 value=0x5564d12cd0a0
   PASS  Container garbage collection UDT Test, ESMF_ContainerUTest.F90, line 1111
   PASS  Container Destroy UDT Test, ESMF_ContainerUTest.F90, line 1118
   Ending Test, file ESMF_ContainerUTest.F90, line 1121
-  PET            1  Test Elapsed Time     2.339456000000000       msec.
+  PET            3  Test Elapsed Time     2.314359000000002       msec.
   PASS  Container Print UDT Test, ESMF_ContainerUTest.F90, line 1047
   PASS  Container garbage Get UDT before Clear() Test, ESMF_ContainerUTest.F90, line 1054
  before Clear() garbageCount=            2
@@ -668,7 +668,7 @@ Container::print()      list:item=0 key=myUDT2 value=0x5564d12cd0a0
   PASS  Container garbage collection UDT Test, ESMF_ContainerUTest.F90, line 1111
   PASS  Container Destroy UDT Test, ESMF_ContainerUTest.F90, line 1118
   Ending Test, file ESMF_ContainerUTest.F90, line 1121
-  PET            3  Test Elapsed Time     2.322725000000001       msec.
+  PET            0  Test Elapsed Time     2.325710999999998       msec.
   PASS  Container Print UDT Test, ESMF_ContainerUTest.F90, line 1047
   PASS  Container garbage Get UDT before Clear() Test, ESMF_ContainerUTest.F90, line 1054
  before Clear() garbageCount=            2
@@ -682,4 +682,4 @@ Container::print()      list:item=0 key=myUDT2 value=0x5564d12cd0a0
   PASS  Container garbage collection UDT Test, ESMF_ContainerUTest.F90, line 1111
   PASS  Container Destroy UDT Test, ESMF_ContainerUTest.F90, line 1118
   Ending Test, file ESMF_ContainerUTest.F90, line 1121
-  PET            2  Test Elapsed Time     2.648115000000003       msec.
+  PET            2  Test Elapsed Time     2.570349999999999       msec.

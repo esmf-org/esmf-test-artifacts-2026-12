@@ -1,9 +1,9 @@
-2026-12-20 03:36:05
+2026-12-21 03:42:21
   Beginning Test, file ESMF_LocalArrayDataUTest.F90, line 75
   NUMBER_OF_PROCESSORS            4
   PASS  Creating a LocalArray from an allocated F90 array pointer, ESMF_LocalArrayDataUTest.F90, line 91
-LocalArrayPrint: Array at address 0x55ead46a2b10:
-            rank = 1, typekind = 3, base_addr = 0x55ead45e2c70
+LocalArrayPrint: Array at address 0x55b77efbb900:
+            rank = 1, typekind = 3, base_addr = 0x55b77eefba60
             dim[0] = 7  
   Integer, *4, Dim 1, Data values:
 (-12) =  -12000
@@ -16,8 +16,8 @@ LocalArrayPrint: Array at address 0x55ead46a2b10:
   Beginning Test, file ESMF_LocalArrayDataUTest.F90, line 75
   NUMBER_OF_PROCESSORS            4
   PASS  Creating a LocalArray from an allocated F90 array pointer, ESMF_LocalArrayDataUTest.F90, line 91
-LocalArrayPrint: Array at address 0x55b0f383b190:
-            rank = 1, typekind = 3, base_addr = 0x55b0f3839960
+LocalArrayPrint: Array at address 0x55b971881190:
+            rank = 1, typekind = 3, base_addr = 0x55b97187f960
             dim[0] = 7  
   Integer, *4, Dim 1, Data values:
 (-12) =  -12000
@@ -30,8 +30,22 @@ LocalArrayPrint: Array at address 0x55b0f383b190:
   Beginning Test, file ESMF_LocalArrayDataUTest.F90, line 75
   NUMBER_OF_PROCESSORS            4
   PASS  Creating a LocalArray from an allocated F90 array pointer, ESMF_LocalArrayDataUTest.F90, line 91
-LocalArrayPrint: Array at address 0x5631580ca3a0:
-            rank = 1, typekind = 3, base_addr = 0x5631580c8b70
+LocalArrayPrint: Array at address 0x56468a47d3a0:
+            rank = 1, typekind = 3, base_addr = 0x56468a47bb70
+            dim[0] = 7  
+  Integer, *4, Dim 1, Data values:
+(-12) =  -12000
+(-11) =  -11000
+(-10) =  -10000
+(-9) =  -9000
+(-8) =  -8000
+(-7) =  -7000
+(-6) =  -6000
+  Beginning Test, file ESMF_LocalArrayDataUTest.F90, line 75
+  NUMBER_OF_PROCESSORS            4
+  PASS  Creating a LocalArray from an allocated F90 array pointer, ESMF_LocalArrayDataUTest.F90, line 91
+LocalArrayPrint: Array at address 0x563701d80190:
+            rank = 1, typekind = 3, base_addr = 0x563701d7e960
             dim[0] = 7  
   Integer, *4, Dim 1, Data values:
 (-12) =  -12000
@@ -49,30 +63,8 @@ LocalArrayPrint: Array at address 0x5631580ca3a0:
   PASS  Verifying data in LocalArray via F90 array pointer access, ESMF_LocalArrayDataUTest.F90, line 155
   PASS  Destroying LocalArray created from an allocated F90 array pointer, ESMF_LocalArrayDataUTest.F90, line 164
   PASS  Creating a LocalArray from an allocated F90 Pointer within derived type, ESMF_LocalArrayDataUTest.F90, line 187
-  Beginning Test, file ESMF_LocalArrayDataUTest.F90, line 75
-  NUMBER_OF_PROCESSORS            4
-  PASS  Creating a LocalArray from an allocated F90 array pointer, ESMF_LocalArrayDataUTest.F90, line 91
-LocalArrayPrint: Array at address 0x55e7826d8190:
-            rank = 1, typekind = 3, base_addr = 0x55e7826d6960
-            dim[0] = 7  
-  Integer, *4, Dim 1, Data values:
-(-12) =  -12000
-(-11) =  -11000
-(-10) =  -10000
-(-9) =  -9000
-(-8) =  -8000
-(-7) =  -7000
-(-6) =  -6000
-  PASS  Printing LocalArray created from allocated F90 array pointer, ESMF_LocalArrayDataUTest.F90, line 99
-  PASS  Obtaining access to data in LocalArray via F90 array pointer, ESMF_LocalArrayDataUTest.F90, line 107
-  PASS  Verifying data in LocalArray via F90 array pointer access, ESMF_LocalArrayDataUTest.F90, line 118
-  PASS  Obtaining access to data in LocalArray via F90 array pointer, ESMF_LocalArrayDataUTest.F90, line 133
-  PASS  Verifying that original data was not overridden by copy, ESMF_LocalArrayDataUTest.F90, line 144
-  PASS  Verifying data in LocalArray via F90 array pointer access, ESMF_LocalArrayDataUTest.F90, line 155
-  PASS  Destroying LocalArray created from an allocated F90 array pointer, ESMF_LocalArrayDataUTest.F90, line 164
-  PASS  Creating a LocalArray from an allocated F90 Pointer within derived type, ESMF_LocalArrayDataUTest.F90, line 187
-LocalArrayPrint: Array at address 0x55e7826d8190:
-            rank = 1, typekind = 3, base_addr = 0x55e7826d69b0
+LocalArrayPrint: Array at address 0x55b77efbb900:
+            rank = 1, typekind = 3, base_addr = 0x55b77efba120
             dim[0] = 7  
   Integer, *4, Dim 1, Data values:
 (-12) =  -12011
@@ -90,8 +82,8 @@ LocalArrayPrint: Array at address 0x55e7826d8190:
   PASS  Verifying data in LocalArray via F90 array pointer access, ESMF_LocalArrayDataUTest.F90, line 155
   PASS  Destroying LocalArray created from an allocated F90 array pointer, ESMF_LocalArrayDataUTest.F90, line 164
   PASS  Creating a LocalArray from an allocated F90 Pointer within derived type, ESMF_LocalArrayDataUTest.F90, line 187
-LocalArrayPrint: Array at address 0x55ead46a2b10:
-            rank = 1, typekind = 3, base_addr = 0x55ead46a1330
+LocalArrayPrint: Array at address 0x55b971881190:
+            rank = 1, typekind = 3, base_addr = 0x55b97187f9b0
             dim[0] = 7  
   Integer, *4, Dim 1, Data values:
 (-12) =  -12011
@@ -109,8 +101,8 @@ LocalArrayPrint: Array at address 0x55ead46a2b10:
   PASS  Verifying data in LocalArray via F90 array pointer access, ESMF_LocalArrayDataUTest.F90, line 155
   PASS  Destroying LocalArray created from an allocated F90 array pointer, ESMF_LocalArrayDataUTest.F90, line 164
   PASS  Creating a LocalArray from an allocated F90 Pointer within derived type, ESMF_LocalArrayDataUTest.F90, line 187
-LocalArrayPrint: Array at address 0x55b0f383b190:
-            rank = 1, typekind = 3, base_addr = 0x55b0f38399b0
+LocalArrayPrint: Array at address 0x56468a47d3a0:
+            rank = 1, typekind = 3, base_addr = 0x56468a47bbc0
             dim[0] = 7  
   Integer, *4, Dim 1, Data values:
 (-12) =  -12011
@@ -120,8 +112,16 @@ LocalArrayPrint: Array at address 0x55b0f383b190:
 (-8) =  -8011
 (-7) =  -7011
 (-6) =  -6011
-LocalArrayPrint: Array at address 0x5631580ca3a0:
-            rank = 1, typekind = 3, base_addr = 0x5631580c8bc0
+  PASS  Printing LocalArray created from allocated F90 array pointer, ESMF_LocalArrayDataUTest.F90, line 99
+  PASS  Obtaining access to data in LocalArray via F90 array pointer, ESMF_LocalArrayDataUTest.F90, line 107
+  PASS  Verifying data in LocalArray via F90 array pointer access, ESMF_LocalArrayDataUTest.F90, line 118
+  PASS  Obtaining access to data in LocalArray via F90 array pointer, ESMF_LocalArrayDataUTest.F90, line 133
+  PASS  Verifying that original data was not overridden by copy, ESMF_LocalArrayDataUTest.F90, line 144
+  PASS  Verifying data in LocalArray via F90 array pointer access, ESMF_LocalArrayDataUTest.F90, line 155
+  PASS  Destroying LocalArray created from an allocated F90 array pointer, ESMF_LocalArrayDataUTest.F90, line 164
+  PASS  Creating a LocalArray from an allocated F90 Pointer within derived type, ESMF_LocalArrayDataUTest.F90, line 187
+LocalArrayPrint: Array at address 0x563701d80190:
+            rank = 1, typekind = 3, base_addr = 0x563701d7e9b0
             dim[0] = 7  
   Integer, *4, Dim 1, Data values:
 (-12) =  -12011
@@ -139,8 +139,8 @@ LocalArrayPrint: Array at address 0x5631580ca3a0:
   PASS  Verifying that original data was overridden by reference, ESMF_LocalArrayDataUTest.F90, line 252
   PASS  Destroying LocalArray created from an allocated F90 Pointer within derived type, ESMF_LocalArrayDataUTest.F90, line 261
   PASS  Creating a LocalArray from an allocated F90 array pointer, ESMF_LocalArrayDataUTest.F90, line 285
-LocalArrayPrint: Array at address 0x55ead46a2b10:
-            rank = 2, typekind = 3, base_addr = 0x55ead46a3540
+LocalArrayPrint: Array at address 0x55b77efbb900:
+            rank = 2, typekind = 3, base_addr = 0x55b77efbc330
             dim[0] = 10  dim[1] = 6  
   Integer, *4, Dim 2, Data values:
 ( 1, 1) =  1001
@@ -172,8 +172,8 @@ LocalArrayPrint: Array at address 0x55ead46a2b10:
   PASS  Verifying that original data was overridden by reference, ESMF_LocalArrayDataUTest.F90, line 252
   PASS  Destroying LocalArray created from an allocated F90 Pointer within derived type, ESMF_LocalArrayDataUTest.F90, line 261
   PASS  Creating a LocalArray from an allocated F90 array pointer, ESMF_LocalArrayDataUTest.F90, line 285
-LocalArrayPrint: Array at address 0x55b0f383b190:
-            rank = 2, typekind = 3, base_addr = 0x55b0f383bbc0
+LocalArrayPrint: Array at address 0x55b971881190:
+            rank = 2, typekind = 3, base_addr = 0x55b971881bc0
             dim[0] = 10  dim[1] = 6  
   Integer, *4, Dim 2, Data values:
 ( 1, 1) =  1001
@@ -205,8 +205,8 @@ LocalArrayPrint: Array at address 0x55b0f383b190:
   PASS  Verifying that original data was overridden by reference, ESMF_LocalArrayDataUTest.F90, line 252
   PASS  Destroying LocalArray created from an allocated F90 Pointer within derived type, ESMF_LocalArrayDataUTest.F90, line 261
   PASS  Creating a LocalArray from an allocated F90 array pointer, ESMF_LocalArrayDataUTest.F90, line 285
-LocalArrayPrint: Array at address 0x5631580ca3a0:
-            rank = 2, typekind = 3, base_addr = 0x5631580cadd0
+LocalArrayPrint: Array at address 0x56468a47d3a0:
+            rank = 2, typekind = 3, base_addr = 0x56468a47ddd0
             dim[0] = 10  dim[1] = 6  
   Integer, *4, Dim 2, Data values:
 ( 1, 1) =  1001
@@ -238,8 +238,8 @@ LocalArrayPrint: Array at address 0x5631580ca3a0:
   PASS  Verifying that original data was overridden by reference, ESMF_LocalArrayDataUTest.F90, line 252
   PASS  Destroying LocalArray created from an allocated F90 Pointer within derived type, ESMF_LocalArrayDataUTest.F90, line 261
   PASS  Creating a LocalArray from an allocated F90 array pointer, ESMF_LocalArrayDataUTest.F90, line 285
-LocalArrayPrint: Array at address 0x55e7826d8190:
-            rank = 2, typekind = 3, base_addr = 0x55e7826d8bc0
+LocalArrayPrint: Array at address 0x563701d80190:
+            rank = 2, typekind = 3, base_addr = 0x563701d80bc0
             dim[0] = 10  dim[1] = 6  
   Integer, *4, Dim 2, Data values:
 ( 1, 1) =  1001
@@ -271,8 +271,16 @@ LocalArrayPrint: Array at address 0x55e7826d8190:
   PASS  Verifying that original data was overridden by reference, ESMF_LocalArrayDataUTest.F90, line 357
   PASS  Destroying LocalArray created from an allocated F90 array pointer, ESMF_LocalArrayDataUTest.F90, line 366
   PASS  Creating a LocalArray from an allocated F90 array pointer slice (:,:), ESMF_LocalArrayDataUTest.F90, line 396
-LocalArrayPrint: Array at address 0x55e7826d8190:
-            rank = 2, typekind = 3, base_addr = 0x55e7826d8ce0
+  PASS  Printing LocalArray created from allocated F90 array pointer, ESMF_LocalArrayDataUTest.F90, line 293
+  PASS  Obtaining access to data in LocalArray via F90 array pointer, ESMF_LocalArrayDataUTest.F90, line 301
+  PASS  Verifying data in LocalArray via F90 array pointer access, ESMF_LocalArrayDataUTest.F90, line 314
+  PASS  Obtaining access to data in LocalArray via F90 array pointer, ESMF_LocalArrayDataUTest.F90, line 331
+  PASS  Verifying data in LocalArray via F90 array pointer access, ESMF_LocalArrayDataUTest.F90, line 344
+  PASS  Verifying that original data was overridden by reference, ESMF_LocalArrayDataUTest.F90, line 357
+  PASS  Destroying LocalArray created from an allocated F90 array pointer, ESMF_LocalArrayDataUTest.F90, line 366
+  PASS  Creating a LocalArray from an allocated F90 array pointer slice (:,:), ESMF_LocalArrayDataUTest.F90, line 396
+LocalArrayPrint: Array at address 0x55b77efbb900:
+            rank = 2, typekind = 3, base_addr = 0x55b77efbc450
             dim[0] = 100  dim[1] = 60  
   Integer, *4, Dim 2, Data values:
 ( 1, 1) =  1001
@@ -304,8 +312,8 @@ LocalArrayPrint: Array at address 0x55e7826d8190:
   PASS  Verifying that original data was overridden by reference, ESMF_LocalArrayDataUTest.F90, line 357
   PASS  Destroying LocalArray created from an allocated F90 array pointer, ESMF_LocalArrayDataUTest.F90, line 366
   PASS  Creating a LocalArray from an allocated F90 array pointer slice (:,:), ESMF_LocalArrayDataUTest.F90, line 396
-LocalArrayPrint: Array at address 0x55ead46a2b10:
-            rank = 2, typekind = 3, base_addr = 0x55ead46a3660
+LocalArrayPrint: Array at address 0x55b971881190:
+            rank = 2, typekind = 3, base_addr = 0x55b971881ce0
             dim[0] = 100  dim[1] = 60  
   Integer, *4, Dim 2, Data values:
 ( 1, 1) =  1001
@@ -337,8 +345,8 @@ LocalArrayPrint: Array at address 0x55ead46a2b10:
   PASS  Verifying that original data was overridden by reference, ESMF_LocalArrayDataUTest.F90, line 357
   PASS  Destroying LocalArray created from an allocated F90 array pointer, ESMF_LocalArrayDataUTest.F90, line 366
   PASS  Creating a LocalArray from an allocated F90 array pointer slice (:,:), ESMF_LocalArrayDataUTest.F90, line 396
-LocalArrayPrint: Array at address 0x55b0f383b190:
-            rank = 2, typekind = 3, base_addr = 0x55b0f383bce0
+LocalArrayPrint: Array at address 0x56468a47d3a0:
+            rank = 2, typekind = 3, base_addr = 0x56468a47def0
             dim[0] = 100  dim[1] = 60  
   Integer, *4, Dim 2, Data values:
 ( 1, 1) =  1001
@@ -362,16 +370,8 @@ LocalArrayPrint: Array at address 0x55b0f383b190:
 (98,60) =  60098
 (99,60) =  60099
 (100,60) =  60100
-  PASS  Printing LocalArray created from allocated F90 array pointer, ESMF_LocalArrayDataUTest.F90, line 293
-  PASS  Obtaining access to data in LocalArray via F90 array pointer, ESMF_LocalArrayDataUTest.F90, line 301
-  PASS  Verifying data in LocalArray via F90 array pointer access, ESMF_LocalArrayDataUTest.F90, line 314
-  PASS  Obtaining access to data in LocalArray via F90 array pointer, ESMF_LocalArrayDataUTest.F90, line 331
-  PASS  Verifying data in LocalArray via F90 array pointer access, ESMF_LocalArrayDataUTest.F90, line 344
-  PASS  Verifying that original data was overridden by reference, ESMF_LocalArrayDataUTest.F90, line 357
-  PASS  Destroying LocalArray created from an allocated F90 array pointer, ESMF_LocalArrayDataUTest.F90, line 366
-  PASS  Creating a LocalArray from an allocated F90 array pointer slice (:,:), ESMF_LocalArrayDataUTest.F90, line 396
-LocalArrayPrint: Array at address 0x5631580ca3a0:
-            rank = 2, typekind = 3, base_addr = 0x5631580caef0
+LocalArrayPrint: Array at address 0x563701d80190:
+            rank = 2, typekind = 3, base_addr = 0x563701d80ce0
             dim[0] = 100  dim[1] = 60  
   Integer, *4, Dim 2, Data values:
 ( 1, 1) =  1001
@@ -403,8 +403,16 @@ LocalArrayPrint: Array at address 0x5631580ca3a0:
   PASS  Verifying that original data was overridden by reference, ESMF_LocalArrayDataUTest.F90, line 468
   PASS  Destroying LocalArray created from an allocated F90 array pointer, ESMF_LocalArrayDataUTest.F90, line 477
   PASS  Creating a LocalArray from an allocated F90 array pointer slice (:,:), ESMF_LocalArrayDataUTest.F90, line 491
-LocalArrayPrint: Array at address 0x55ead46a2b10:
-            rank = 2, typekind = 3, base_addr = 0x55ead46a5410
+  PASS  Printing LocalArray created from allocated F90 array pointer, ESMF_LocalArrayDataUTest.F90, line 404
+  PASS  Obtaining access to data in LocalArray via F90 array pointer, ESMF_LocalArrayDataUTest.F90, line 412
+  PASS  Verifying data in LocalArray via F90 array pointer access, ESMF_LocalArrayDataUTest.F90, line 425
+  PASS  Obtaining access to data in LocalArray via F90 array pointer, ESMF_LocalArrayDataUTest.F90, line 442
+  PASS  Verifying data in LocalArray via F90 array pointer access, ESMF_LocalArrayDataUTest.F90, line 455
+  PASS  Verifying that original data was overridden by reference, ESMF_LocalArrayDataUTest.F90, line 468
+  PASS  Destroying LocalArray created from an allocated F90 array pointer, ESMF_LocalArrayDataUTest.F90, line 477
+  PASS  Creating a LocalArray from an allocated F90 array pointer slice (:,:), ESMF_LocalArrayDataUTest.F90, line 491
+LocalArrayPrint: Array at address 0x55b77efbb900:
+            rank = 2, typekind = 3, base_addr = 0x55b77efbe200
             dim[0] = 100  dim[1] = 1  
   Integer, *4, Dim 2, Data values:
 ( 1, 1) =  20058
@@ -436,8 +444,8 @@ LocalArrayPrint: Array at address 0x55ead46a2b10:
   PASS  Verifying that original data was overridden by reference, ESMF_LocalArrayDataUTest.F90, line 468
   PASS  Destroying LocalArray created from an allocated F90 array pointer, ESMF_LocalArrayDataUTest.F90, line 477
   PASS  Creating a LocalArray from an allocated F90 array pointer slice (:,:), ESMF_LocalArrayDataUTest.F90, line 491
-LocalArrayPrint: Array at address 0x55b0f383b190:
-            rank = 2, typekind = 3, base_addr = 0x55b0f383da90
+LocalArrayPrint: Array at address 0x55b971881190:
+            rank = 2, typekind = 3, base_addr = 0x55b971883a90
             dim[0] = 100  dim[1] = 1  
   Integer, *4, Dim 2, Data values:
 ( 1, 1) =  20058
@@ -469,8 +477,8 @@ LocalArrayPrint: Array at address 0x55b0f383b190:
   PASS  Verifying that original data was overridden by reference, ESMF_LocalArrayDataUTest.F90, line 468
   PASS  Destroying LocalArray created from an allocated F90 array pointer, ESMF_LocalArrayDataUTest.F90, line 477
   PASS  Creating a LocalArray from an allocated F90 array pointer slice (:,:), ESMF_LocalArrayDataUTest.F90, line 491
-LocalArrayPrint: Array at address 0x5631580ca3a0:
-            rank = 2, typekind = 3, base_addr = 0x5631580ccca0
+LocalArrayPrint: Array at address 0x56468a47d3a0:
+            rank = 2, typekind = 3, base_addr = 0x56468a47fca0
             dim[0] = 100  dim[1] = 1  
   Integer, *4, Dim 2, Data values:
 ( 1, 1) =  20058
@@ -494,16 +502,8 @@ LocalArrayPrint: Array at address 0x5631580ca3a0:
 (98, 1) =  20155
 (99, 1) =  20156
 (100, 1) =  20157
-  PASS  Printing LocalArray created from allocated F90 array pointer, ESMF_LocalArrayDataUTest.F90, line 404
-  PASS  Obtaining access to data in LocalArray via F90 array pointer, ESMF_LocalArrayDataUTest.F90, line 412
-  PASS  Verifying data in LocalArray via F90 array pointer access, ESMF_LocalArrayDataUTest.F90, line 425
-  PASS  Obtaining access to data in LocalArray via F90 array pointer, ESMF_LocalArrayDataUTest.F90, line 442
-  PASS  Verifying data in LocalArray via F90 array pointer access, ESMF_LocalArrayDataUTest.F90, line 455
-  PASS  Verifying that original data was overridden by reference, ESMF_LocalArrayDataUTest.F90, line 468
-  PASS  Destroying LocalArray created from an allocated F90 array pointer, ESMF_LocalArrayDataUTest.F90, line 477
-  PASS  Creating a LocalArray from an allocated F90 array pointer slice (:,:), ESMF_LocalArrayDataUTest.F90, line 491
-LocalArrayPrint: Array at address 0x55e7826d8190:
-            rank = 2, typekind = 3, base_addr = 0x55e7826daa90
+LocalArrayPrint: Array at address 0x563701d80190:
+            rank = 2, typekind = 3, base_addr = 0x563701d82a90
             dim[0] = 100  dim[1] = 1  
   Integer, *4, Dim 2, Data values:
 ( 1, 1) =  20058
@@ -535,8 +535,16 @@ LocalArrayPrint: Array at address 0x55e7826d8190:
   PASS  Verifying that original data was overridden by reference, ESMF_LocalArrayDataUTest.F90, line 563
   PASS  Destroying LocalArray created from an allocated F90 array pointer, ESMF_LocalArrayDataUTest.F90, line 572
   PASS  Creating a LocalArray from an allocated F90 array pointer slice (:,:), ESMF_LocalArrayDataUTest.F90, line 585
-LocalArrayPrint: Array at address 0x55ead46a2b10:
-            rank = 2, typekind = 3, base_addr = 0x55ead46a4600
+  PASS  Printing LocalArray created from allocated F90 array pointer, ESMF_LocalArrayDataUTest.F90, line 499
+  PASS  Obtaining access to data in LocalArray via F90 array pointer, ESMF_LocalArrayDataUTest.F90, line 507
+  PASS  Verifying data in LocalArray via F90 array pointer access, ESMF_LocalArrayDataUTest.F90, line 520
+  PASS  Obtaining access to data in LocalArray via F90 array pointer, ESMF_LocalArrayDataUTest.F90, line 537
+  PASS  Verifying data in LocalArray via F90 array pointer access, ESMF_LocalArrayDataUTest.F90, line 550
+  PASS  Verifying that original data was overridden by reference, ESMF_LocalArrayDataUTest.F90, line 563
+  PASS  Destroying LocalArray created from an allocated F90 array pointer, ESMF_LocalArrayDataUTest.F90, line 572
+  PASS  Creating a LocalArray from an allocated F90 array pointer slice (:,:), ESMF_LocalArrayDataUTest.F90, line 585
+LocalArrayPrint: Array at address 0x55b77efbb900:
+            rank = 2, typekind = 3, base_addr = 0x55b77efbd3f0
             dim[0] = 100  dim[1] = 15  
   Integer, *4, Dim 2, Data values:
 ( 1, 1) =  11058
@@ -568,8 +576,8 @@ LocalArrayPrint: Array at address 0x55ead46a2b10:
   PASS  Verifying that original data was overridden by reference, ESMF_LocalArrayDataUTest.F90, line 563
   PASS  Destroying LocalArray created from an allocated F90 array pointer, ESMF_LocalArrayDataUTest.F90, line 572
   PASS  Creating a LocalArray from an allocated F90 array pointer slice (:,:), ESMF_LocalArrayDataUTest.F90, line 585
-LocalArrayPrint: Array at address 0x55b0f383b190:
-            rank = 2, typekind = 3, base_addr = 0x55b0f383cc80
+LocalArrayPrint: Array at address 0x55b971881190:
+            rank = 2, typekind = 3, base_addr = 0x55b971882c80
             dim[0] = 100  dim[1] = 15  
   Integer, *4, Dim 2, Data values:
 ( 1, 1) =  11058
@@ -601,8 +609,8 @@ LocalArrayPrint: Array at address 0x55b0f383b190:
   PASS  Verifying that original data was overridden by reference, ESMF_LocalArrayDataUTest.F90, line 563
   PASS  Destroying LocalArray created from an allocated F90 array pointer, ESMF_LocalArrayDataUTest.F90, line 572
   PASS  Creating a LocalArray from an allocated F90 array pointer slice (:,:), ESMF_LocalArrayDataUTest.F90, line 585
-LocalArrayPrint: Array at address 0x5631580ca3a0:
-            rank = 2, typekind = 3, base_addr = 0x5631580cbe90
+LocalArrayPrint: Array at address 0x56468a47d3a0:
+            rank = 2, typekind = 3, base_addr = 0x56468a47ee90
             dim[0] = 100  dim[1] = 15  
   Integer, *4, Dim 2, Data values:
 ( 1, 1) =  11058
@@ -626,16 +634,8 @@ LocalArrayPrint: Array at address 0x5631580ca3a0:
 (98,15) =  25155
 (99,15) =  25156
 (100,15) =  25157
-  PASS  Printing LocalArray created from allocated F90 array pointer, ESMF_LocalArrayDataUTest.F90, line 499
-  PASS  Obtaining access to data in LocalArray via F90 array pointer, ESMF_LocalArrayDataUTest.F90, line 507
-  PASS  Verifying data in LocalArray via F90 array pointer access, ESMF_LocalArrayDataUTest.F90, line 520
-  PASS  Obtaining access to data in LocalArray via F90 array pointer, ESMF_LocalArrayDataUTest.F90, line 537
-  PASS  Verifying data in LocalArray via F90 array pointer access, ESMF_LocalArrayDataUTest.F90, line 550
-  PASS  Verifying that original data was overridden by reference, ESMF_LocalArrayDataUTest.F90, line 563
-  PASS  Destroying LocalArray created from an allocated F90 array pointer, ESMF_LocalArrayDataUTest.F90, line 572
-  PASS  Creating a LocalArray from an allocated F90 array pointer slice (:,:), ESMF_LocalArrayDataUTest.F90, line 585
-LocalArrayPrint: Array at address 0x55e7826d8190:
-            rank = 2, typekind = 3, base_addr = 0x55e7826d9c80
+LocalArrayPrint: Array at address 0x563701d80190:
+            rank = 2, typekind = 3, base_addr = 0x563701d81c80
             dim[0] = 100  dim[1] = 15  
   Integer, *4, Dim 2, Data values:
 ( 1, 1) =  11058
@@ -667,7 +667,7 @@ LocalArrayPrint: Array at address 0x55e7826d8190:
   PASS  Verifying that original data was overridden by reference, ESMF_LocalArrayDataUTest.F90, line 657
   PASS  Destroying LocalArray created from an allocated F90 array pointer, ESMF_LocalArrayDataUTest.F90, line 666
   Ending Test, file ESMF_LocalArrayDataUTest.F90, line 673
-  PET            1  Test Elapsed Time     1.099961999999999       msec.
+  PET            0  Test Elapsed Time     1.164674000000001       msec.
   PASS  Printing LocalArray created from allocated F90 array pointer, ESMF_LocalArrayDataUTest.F90, line 593
   PASS  Obtaining access to data in LocalArray via F90 array pointer, ESMF_LocalArrayDataUTest.F90, line 601
   PASS  Verifying data in LocalArray via F90 array pointer access, ESMF_LocalArrayDataUTest.F90, line 614
@@ -676,7 +676,7 @@ LocalArrayPrint: Array at address 0x55e7826d8190:
   PASS  Verifying that original data was overridden by reference, ESMF_LocalArrayDataUTest.F90, line 657
   PASS  Destroying LocalArray created from an allocated F90 array pointer, ESMF_LocalArrayDataUTest.F90, line 666
   Ending Test, file ESMF_LocalArrayDataUTest.F90, line 673
-  PET            3  Test Elapsed Time     1.081917999999998       msec.
+  PET            2  Test Elapsed Time     1.164634000000001       msec.
   PASS  Printing LocalArray created from allocated F90 array pointer, ESMF_LocalArrayDataUTest.F90, line 593
   PASS  Obtaining access to data in LocalArray via F90 array pointer, ESMF_LocalArrayDataUTest.F90, line 601
   PASS  Verifying data in LocalArray via F90 array pointer access, ESMF_LocalArrayDataUTest.F90, line 614
@@ -685,7 +685,7 @@ LocalArrayPrint: Array at address 0x55e7826d8190:
   PASS  Verifying that original data was overridden by reference, ESMF_LocalArrayDataUTest.F90, line 657
   PASS  Destroying LocalArray created from an allocated F90 array pointer, ESMF_LocalArrayDataUTest.F90, line 666
   Ending Test, file ESMF_LocalArrayDataUTest.F90, line 673
-  PET            0  Test Elapsed Time     1.135890000000001       msec.
+  PET            3  Test Elapsed Time     1.131040999999999       msec.
   PASS  Printing LocalArray created from allocated F90 array pointer, ESMF_LocalArrayDataUTest.F90, line 593
   PASS  Obtaining access to data in LocalArray via F90 array pointer, ESMF_LocalArrayDataUTest.F90, line 601
   PASS  Verifying data in LocalArray via F90 array pointer access, ESMF_LocalArrayDataUTest.F90, line 614
@@ -694,4 +694,4 @@ LocalArrayPrint: Array at address 0x55e7826d8190:
   PASS  Verifying that original data was overridden by reference, ESMF_LocalArrayDataUTest.F90, line 657
   PASS  Destroying LocalArray created from an allocated F90 array pointer, ESMF_LocalArrayDataUTest.F90, line 666
   Ending Test, file ESMF_LocalArrayDataUTest.F90, line 673
-  PET            2  Test Elapsed Time     1.403331000000001       msec.
+  PET            1  Test Elapsed Time     1.401448000000000       msec.

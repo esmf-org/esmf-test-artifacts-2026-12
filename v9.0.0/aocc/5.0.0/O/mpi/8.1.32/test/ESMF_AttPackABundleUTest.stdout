@@ -1,4 +1,4 @@
-2026-12-20 03:36:05
+2026-12-21 03:42:21
   Beginning Test, file ESMF_AttPackABundleUTest.F90, line 89
   NUMBER_OF_PROCESSORS            4
   PASS  Creating a custom Attribute package on an ArrayBundle Test, ESMF_AttPackABundleUTest.F90, line 157
@@ -225,6 +225,8 @@
   PASS  Getting an unset char Attribute in an Attribute package with defaultValue on an ArrayBundle Test, ESMF_AttPackABundleUTest.F90, line 856
   PASS  Setting an Attribute in an Attribute package to empty string on an ArrayBundle Test, ESMF_AttPackABundleUTest.F90, line 865
   PASS  Setting an Attribute in an Attribute package on an ArrayBundle Test, ESMF_AttPackABundleUTest.F90, line 876
+  PASS  Setting an Attribute in an Attribute package on an ArrayBundle Test, ESMF_AttPackABundleUTest.F90, line 876
+  PASS  Setting an Attribute in an Attribute package on an ArrayBundle Test, ESMF_AttPackABundleUTest.F90, line 876
   PASS  Adding multiple Attributes to a nested Attribute package on an ArrayBundle Test, ESMF_AttPackABundleUTest.F90, line 499
   PASS  Add a duplicate attpack. Ensure mappig is identical after adding., ESMF_AttPackABundleUTest.F90, line 515
   PASS  Removing an Attribute in a nested Attribute package on an ArrayBundle Test, ESMF_AttPackABundleUTest.F90, line 526
@@ -257,8 +259,6 @@
   PASS  Getting an unset char Attribute in an Attribute package with defaultValue on an ArrayBundle Test, ESMF_AttPackABundleUTest.F90, line 856
   PASS  Setting an Attribute in an Attribute package to empty string on an ArrayBundle Test, ESMF_AttPackABundleUTest.F90, line 865
   PASS  Setting an Attribute in an Attribute package on an ArrayBundle Test, ESMF_AttPackABundleUTest.F90, line 876
-  PASS  Setting an Attribute in an Attribute package on an ArrayBundle Test, ESMF_AttPackABundleUTest.F90, line 876
-  PASS  Setting an Attribute in an Attribute package on an ArrayBundle Test, ESMF_AttPackABundleUTest.F90, line 876
   PASS  Setting a char list Attribute in an Attribute package on an ArrayBundle Test, ESMF_AttPackABundleUTest.F90, line 887
   PASS  Getting a char list Attribute in an Attribute package on an ArrayBundle Test, ESMF_AttPackABundleUTest.F90, line 897
   PASS  Removeing an Attribute in an Attribute package on an ArrayBundle Test, ESMF_AttPackABundleUTest.F90, line 905
@@ -267,7 +267,7 @@
   PASS  Removing the entire Attribute package from an ArrayBundle Test, ESMF_AttPackABundleUTest.F90, line 937
   PASS  Removing the entire Attribute package from an ArrayBundle Test, ESMF_AttPackABundleUTest.F90, line 945
   Ending Test, file ESMF_AttPackABundleUTest.F90, line 960
-  PET            1  Test Elapsed Time     4.698269000000002       msec.
+  PET            1  Test Elapsed Time     4.807974999999999       msec.
   PASS  Setting a char list Attribute in an Attribute package on an ArrayBundle Test, ESMF_AttPackABundleUTest.F90, line 887
   PASS  Getting a char list Attribute in an Attribute package on an ArrayBundle Test, ESMF_AttPackABundleUTest.F90, line 897
   PASS  Removeing an Attribute in an Attribute package on an ArrayBundle Test, ESMF_AttPackABundleUTest.F90, line 905
@@ -276,7 +276,7 @@
   PASS  Removing the entire Attribute package from an ArrayBundle Test, ESMF_AttPackABundleUTest.F90, line 937
   PASS  Removing the entire Attribute package from an ArrayBundle Test, ESMF_AttPackABundleUTest.F90, line 945
   Ending Test, file ESMF_AttPackABundleUTest.F90, line 960
-  PET            3  Test Elapsed Time     4.660147000000000       msec.
+  PET            3  Test Elapsed Time     4.798897999999999       msec.
   PASS  Setting a char list Attribute in an Attribute package on an ArrayBundle Test, ESMF_AttPackABundleUTest.F90, line 887
   PASS  Getting a char list Attribute in an Attribute package on an ArrayBundle Test, ESMF_AttPackABundleUTest.F90, line 897
   PASS  Removeing an Attribute in an Attribute package on an ArrayBundle Test, ESMF_AttPackABundleUTest.F90, line 905
@@ -285,7 +285,7 @@
   PASS  Removing the entire Attribute package from an ArrayBundle Test, ESMF_AttPackABundleUTest.F90, line 937
   PASS  Removing the entire Attribute package from an ArrayBundle Test, ESMF_AttPackABundleUTest.F90, line 945
   Ending Test, file ESMF_AttPackABundleUTest.F90, line 960
-  PET            0  Test Elapsed Time     4.710862999999999       msec.
+  PET            0  Test Elapsed Time     4.830126000000001       msec.
   PASS  Setting a char list Attribute in an Attribute package on an ArrayBundle Test, ESMF_AttPackABundleUTest.F90, line 887
   PASS  Getting a char list Attribute in an Attribute package on an ArrayBundle Test, ESMF_AttPackABundleUTest.F90, line 897
   PASS  Removeing an Attribute in an Attribute package on an ArrayBundle Test, ESMF_AttPackABundleUTest.F90, line 905
@@ -294,4 +294,4 @@
   PASS  Removing the entire Attribute package from an ArrayBundle Test, ESMF_AttPackABundleUTest.F90, line 937
   PASS  Removing the entire Attribute package from an ArrayBundle Test, ESMF_AttPackABundleUTest.F90, line 945
   Ending Test, file ESMF_AttPackABundleUTest.F90, line 960
-  PET            2  Test Elapsed Time     4.959669000000000       msec.
+  PET            2  Test Elapsed Time     5.079563999999999       msec.

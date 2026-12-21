@@ -1,4 +1,4 @@
-2026-12-20 03:36:05
+2026-12-21 03:42:21
   Beginning Test, file ESMF_InternalStateUTest.F90, line 71
   NUMBER_OF_PROCESSORS            4
   PASS  Dummy Test, ESMF_InternalStateUTest.F90, line 289
@@ -22,7 +22,7 @@
   PASS  Dummy Test, ESMF_InternalStateUTest.F90, line 289
   PASS  Dummy Test, ESMF_InternalStateUTest.F90, line 289
   Ending Test, file ESMF_InternalStateUTest.F90, line 293
-  PET            0  Test Elapsed Time    0.5633770000000003       msec.
+  PET            0  Test Elapsed Time    0.5817009999999969       msec.
   Beginning Test, file ESMF_InternalStateUTest.F90, line 71
   NUMBER_OF_PROCESSORS            4
   PASS  Dummy Test, ESMF_InternalStateUTest.F90, line 289
@@ -46,7 +46,7 @@
   PASS  Dummy Test, ESMF_InternalStateUTest.F90, line 289
   PASS  Dummy Test, ESMF_InternalStateUTest.F90, line 289
   Ending Test, file ESMF_InternalStateUTest.F90, line 293
-  PET            1  Test Elapsed Time    0.5397619999999992       msec.
+  PET            1  Test Elapsed Time    0.5621840000000002       msec.
   Beginning Test, file ESMF_InternalStateUTest.F90, line 71
   NUMBER_OF_PROCESSORS            4
   PASS  Dummy Test, ESMF_InternalStateUTest.F90, line 289
@@ -70,7 +70,7 @@
   PASS  Dummy Test, ESMF_InternalStateUTest.F90, line 289
   PASS  Dummy Test, ESMF_InternalStateUTest.F90, line 289
   Ending Test, file ESMF_InternalStateUTest.F90, line 293
-  PET            3  Test Elapsed Time    0.5396020000000001       msec.
+  PET            3  Test Elapsed Time    0.5301940000000012       msec.
   Beginning Test, file ESMF_InternalStateUTest.F90, line 71
   NUMBER_OF_PROCESSORS            4
   PASS  Dummy Test, ESMF_InternalStateUTest.F90, line 289
@@ -94,4 +94,4 @@
   PASS  Dummy Test, ESMF_InternalStateUTest.F90, line 289
   PASS  Dummy Test, ESMF_InternalStateUTest.F90, line 289
   Ending Test, file ESMF_InternalStateUTest.F90, line 293
-  PET            2  Test Elapsed Time    0.7823170000000012       msec.
+  PET            2  Test Elapsed Time    0.8040370000000006       msec.

@@ -1,4 +1,4 @@
-2026-12-20 03:36:05
+2026-12-21 03:42:21
   Beginning Test, file ESMF_MeshUTest.F90, line 110
   NUMBER_OF_PROCESSORS            4
   PASS  Testing Mesh IsCreated for uncreated object, ESMF_MeshUTest.F90, line 134
@@ -209,25 +209,25 @@
   PASS  Test ESMF_MeshWriteVTK() on Mesh with >4 elements., ESMF_MeshUTest.F90, line 3027
   PASS  Test creating a Mesh with edges in 3 steps, ESMF_MeshUTest.F90, line 3040
   Ending Test, file ESMF_MeshUTest.F90, line 3046
-  PET            1  Test Elapsed Time     56.85795800000000       msec.
+  PET            1  Test Elapsed Time     56.48127300000000       msec.
   PASS  MOAB Mesh Create with a pentagon and hexagon element, ESMF_MeshUTest.F90, line 2958
   PASS  Mesh Set/Get MOAB, ESMF_MeshUTest.F90, line 2998
   PASS  Optional nodeOwners, ESMF_MeshUTest.F90, line 3012
   PASS  Test ESMF_MeshWriteVTK() on Mesh with >4 elements., ESMF_MeshUTest.F90, line 3027
   PASS  Test creating a Mesh with edges in 3 steps, ESMF_MeshUTest.F90, line 3040
   Ending Test, file ESMF_MeshUTest.F90, line 3046
-  PET            0  Test Elapsed Time     56.94259800000000       msec.
+  PET            0  Test Elapsed Time     56.77285900000000       msec.
   PASS  MOAB Mesh Create with a pentagon and hexagon element, ESMF_MeshUTest.F90, line 2958
   PASS  Mesh Set/Get MOAB, ESMF_MeshUTest.F90, line 2998
   PASS  Optional nodeOwners, ESMF_MeshUTest.F90, line 3012
   PASS  Test ESMF_MeshWriteVTK() on Mesh with >4 elements., ESMF_MeshUTest.F90, line 3027
   PASS  Test creating a Mesh with edges in 3 steps, ESMF_MeshUTest.F90, line 3040
   Ending Test, file ESMF_MeshUTest.F90, line 3046
-  PET            2  Test Elapsed Time     56.94666599999999       msec.
+  PET            2  Test Elapsed Time     56.88850600000001       msec.
   PASS  MOAB Mesh Create with a pentagon and hexagon element, ESMF_MeshUTest.F90, line 2958
   PASS  Mesh Set/Get MOAB, ESMF_MeshUTest.F90, line 2998
   PASS  Optional nodeOwners, ESMF_MeshUTest.F90, line 3012
   PASS  Test ESMF_MeshWriteVTK() on Mesh with >4 elements., ESMF_MeshUTest.F90, line 3027
   PASS  Test creating a Mesh with edges in 3 steps, ESMF_MeshUTest.F90, line 3040
   Ending Test, file ESMF_MeshUTest.F90, line 3046
-  PET            3  Test Elapsed Time     57.23973399999999       msec.
+  PET            3  Test Elapsed Time     57.12257600000000       msec.

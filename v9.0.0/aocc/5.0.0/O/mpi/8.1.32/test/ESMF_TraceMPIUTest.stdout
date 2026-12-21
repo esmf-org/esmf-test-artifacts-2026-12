@@ -1,4 +1,4 @@
-2026-12-20 03:36:05
+2026-12-21 03:42:21
   Beginning Test, file ESMF_TraceMPIUTest.F90, line 75
   NUMBER_OF_PROCESSORS            4
   PASS  Test trace user region enter, ESMF_TraceMPIUTest.F90, line 97
@@ -9,7 +9,7 @@
   PASS  Test trace memory usage, ESMF_TraceMPIUTest.F90, line 159
   PASS  Close trace, ESMF_TraceMPIUTest.F90, line 170
   Ending Test, file ESMF_TraceMPIUTest.F90, line 182
-  PET            1  Test Elapsed Time     5000.250287000000       msec.
+  PET            1  Test Elapsed Time     5000.266555000000       msec.
   Beginning Test, file ESMF_TraceMPIUTest.F90, line 75
   NUMBER_OF_PROCESSORS            4
   PASS  Test trace user region enter, ESMF_TraceMPIUTest.F90, line 97
@@ -20,7 +20,7 @@
   PASS  Test trace memory usage, ESMF_TraceMPIUTest.F90, line 159
   PASS  Close trace, ESMF_TraceMPIUTest.F90, line 170
   Ending Test, file ESMF_TraceMPIUTest.F90, line 182
-  PET            3  Test Elapsed Time     5000.230869999999       msec.
+  PET            3  Test Elapsed Time     5000.269371000000       msec.
   Beginning Test, file ESMF_TraceMPIUTest.F90, line 75
   NUMBER_OF_PROCESSORS            4
   PASS  Test trace user region enter, ESMF_TraceMPIUTest.F90, line 97
@@ -31,7 +31,7 @@
   PASS  Test trace memory usage, ESMF_TraceMPIUTest.F90, line 159
   PASS  Close trace, ESMF_TraceMPIUTest.F90, line 170
   Ending Test, file ESMF_TraceMPIUTest.F90, line 182
-  PET            0  Test Elapsed Time     5000.103671000001       msec.
+  PET            0  Test Elapsed Time     5000.306652000000       msec.
   Beginning Test, file ESMF_TraceMPIUTest.F90, line 75
   NUMBER_OF_PROCESSORS            4
   PASS  Test trace user region enter, ESMF_TraceMPIUTest.F90, line 97
@@ -42,4 +42,4 @@
   PASS  Test trace memory usage, ESMF_TraceMPIUTest.F90, line 159
   PASS  Close trace, ESMF_TraceMPIUTest.F90, line 170
   Ending Test, file ESMF_TraceMPIUTest.F90, line 182
-  PET            2  Test Elapsed Time     5000.465220000000       msec.
+  PET            2  Test Elapsed Time     5000.522497999999       msec.

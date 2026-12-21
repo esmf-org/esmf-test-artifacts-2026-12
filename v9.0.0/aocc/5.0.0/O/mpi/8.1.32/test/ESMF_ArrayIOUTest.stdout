@@ -1,4 +1,4 @@
-2026-12-20 03:36:05
+2026-12-21 03:42:21
   Beginning Test, file ESMF_ArrayIOUTest.F90, line 103
   NUMBER_OF_PROCESSORS            6
   PASS  dstDistgrid Create Test, ESMF_ArrayIOUTest.F90, line 137
@@ -910,34 +910,34 @@
   PASS  Set numeric/double range values Test, ESMF_ArrayIOUTest.F90, line 1831
   PASS  Array with Attributes write to NetCDF Test, ESMF_ArrayIOUTest.F90, line 1842
   Ending Test, file ESMF_ArrayIOUTest.F90, line 1856
-  PET            4  Test Elapsed Time     25.60982100000000       msec.
+  PET            3  Test Elapsed Time     28.50995600000000       msec.
   PASS  Set numeric/float range values Test, ESMF_ArrayIOUTest.F90, line 1813
   PASS  Set numeric/double range name Test, ESMF_ArrayIOUTest.F90, line 1822
   PASS  Set numeric/double range values Test, ESMF_ArrayIOUTest.F90, line 1831
   PASS  Array with Attributes write to NetCDF Test, ESMF_ArrayIOUTest.F90, line 1842
   Ending Test, file ESMF_ArrayIOUTest.F90, line 1856
-  PET            2  Test Elapsed Time     26.13235700000000       msec.
+  PET            1  Test Elapsed Time     28.81848600000000       msec.
   PASS  Set numeric/float range values Test, ESMF_ArrayIOUTest.F90, line 1813
   PASS  Set numeric/double range name Test, ESMF_ArrayIOUTest.F90, line 1822
   PASS  Set numeric/double range values Test, ESMF_ArrayIOUTest.F90, line 1831
   PASS  Array with Attributes write to NetCDF Test, ESMF_ArrayIOUTest.F90, line 1842
   Ending Test, file ESMF_ArrayIOUTest.F90, line 1856
-  PET            1  Test Elapsed Time     27.90661000000000       msec.
+  PET            2  Test Elapsed Time     26.49378800000000       msec.
   PASS  Set numeric/float range values Test, ESMF_ArrayIOUTest.F90, line 1813
   PASS  Set numeric/double range name Test, ESMF_ArrayIOUTest.F90, line 1822
   PASS  Set numeric/double range values Test, ESMF_ArrayIOUTest.F90, line 1831
   PASS  Array with Attributes write to NetCDF Test, ESMF_ArrayIOUTest.F90, line 1842
   Ending Test, file ESMF_ArrayIOUTest.F90, line 1856
-  PET            3  Test Elapsed Time     28.14015200000000       msec.
+  PET            4  Test Elapsed Time     26.37180800000000       msec.
   PASS  Set numeric/float range values Test, ESMF_ArrayIOUTest.F90, line 1813
   PASS  Set numeric/double range name Test, ESMF_ArrayIOUTest.F90, line 1822
   PASS  Set numeric/double range values Test, ESMF_ArrayIOUTest.F90, line 1831
   PASS  Array with Attributes write to NetCDF Test, ESMF_ArrayIOUTest.F90, line 1842
   Ending Test, file ESMF_ArrayIOUTest.F90, line 1856
-  PET            0  Test Elapsed Time     28.89118100000000       msec.
+  PET            0  Test Elapsed Time     29.68708800000000       msec.
   PASS  Set numeric/float range values Test, ESMF_ArrayIOUTest.F90, line 1813
   PASS  Set numeric/double range name Test, ESMF_ArrayIOUTest.F90, line 1822
   PASS  Set numeric/double range values Test, ESMF_ArrayIOUTest.F90, line 1831
   PASS  Array with Attributes write to NetCDF Test, ESMF_ArrayIOUTest.F90, line 1842
   Ending Test, file ESMF_ArrayIOUTest.F90, line 1856
-  PET            5  Test Elapsed Time     28.44334400000000       msec.
+  PET            5  Test Elapsed Time     29.47824300000000       msec.

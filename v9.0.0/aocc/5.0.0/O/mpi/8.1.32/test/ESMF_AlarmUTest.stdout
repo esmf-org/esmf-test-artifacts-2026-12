@@ -1,4 +1,4 @@
-2026-12-20 03:36:05
+2026-12-21 03:42:21
   Beginning Test, file ESMF_AlarmUTest.F90, line 98
   NUMBER_OF_PROCESSORS            4
   PASS  Set Time Interval Initialization Test, ESMF_AlarmUTest.F90, line 138
@@ -669,25 +669,25 @@ end Alarm ------------------------------
   PASS  Test alarm after destroying its associated clock, ESMF_AlarmUTest.F90, line 4149
   PASS  Test arbitrary positive/negative timeStep runs with differing alarms, ESMF_AlarmUTest.F90, line 4311
   Ending Test, file ESMF_AlarmUTest.F90, line 4350
-  PET            1  Test Elapsed Time     8.688852000000001       msec.
+  PET            3  Test Elapsed Time     8.762700000000002       msec.
   PASS  Test ESMF_DIRECTION_FORWARD to an alarm point, ESMF_DIRECTION_REVERSE, ESMF_DIRECTION_FORWARD, ESMF_DIRECTION_REVERSE, ESMF_AlarmUTest.F90, line 3994
   PASS  Test forward to an alarm point, then step backward using a negative timeStep, ESMF_AlarmUTest.F90, line 4066
   PASS  Test forward to a non-ringing step, then step backward using a negative timeStep, ESMF_AlarmUTest.F90, line 4138
   PASS  Test alarm after destroying its associated clock, ESMF_AlarmUTest.F90, line 4149
   PASS  Test arbitrary positive/negative timeStep runs with differing alarms, ESMF_AlarmUTest.F90, line 4311
   Ending Test, file ESMF_AlarmUTest.F90, line 4350
-  PET            0  Test Elapsed Time     8.738324999999998       msec.
+  PET            1  Test Elapsed Time     8.827842000000002       msec.
   PASS  Test ESMF_DIRECTION_FORWARD to an alarm point, ESMF_DIRECTION_REVERSE, ESMF_DIRECTION_FORWARD, ESMF_DIRECTION_REVERSE, ESMF_AlarmUTest.F90, line 3994
   PASS  Test forward to an alarm point, then step backward using a negative timeStep, ESMF_AlarmUTest.F90, line 4066
   PASS  Test forward to a non-ringing step, then step backward using a negative timeStep, ESMF_AlarmUTest.F90, line 4138
   PASS  Test alarm after destroying its associated clock, ESMF_AlarmUTest.F90, line 4149
   PASS  Test arbitrary positive/negative timeStep runs with differing alarms, ESMF_AlarmUTest.F90, line 4311
   Ending Test, file ESMF_AlarmUTest.F90, line 4350
-  PET            2  Test Elapsed Time     8.750166999999999       msec.
+  PET            2  Test Elapsed Time     8.822663000000002       msec.
   PASS  Test ESMF_DIRECTION_FORWARD to an alarm point, ESMF_DIRECTION_REVERSE, ESMF_DIRECTION_FORWARD, ESMF_DIRECTION_REVERSE, ESMF_AlarmUTest.F90, line 3994
   PASS  Test forward to an alarm point, then step backward using a negative timeStep, ESMF_AlarmUTest.F90, line 4066
   PASS  Test forward to a non-ringing step, then step backward using a negative timeStep, ESMF_AlarmUTest.F90, line 4138
   PASS  Test alarm after destroying its associated clock, ESMF_AlarmUTest.F90, line 4149
   PASS  Test arbitrary positive/negative timeStep runs with differing alarms, ESMF_AlarmUTest.F90, line 4311
   Ending Test, file ESMF_AlarmUTest.F90, line 4350
-  PET            3  Test Elapsed Time     9.011175999999999       msec.
+  PET            0  Test Elapsed Time     9.123577000000001       msec.
