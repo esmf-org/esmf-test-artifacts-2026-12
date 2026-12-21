@@ -1,0 +1,36 @@
+2026-12-21 01:34:47
+20261221 015814.490 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261221 015814.490 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20261221 015814.490 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20261221 015814.490 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20261221 015814.490 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20261221 015814.490 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261221 015814.490 INFO             PET0 Running with ESMF Version   : v9.0.0
+20261221 015814.490 INFO             PET0 ESMF library build date/time: "Dec 21 2026" "01:31:57"
+20261221 015814.490 INFO             PET0 ESMF library build location : /project/esmf/ESMF-Nightly-Testing-Izumi/nag_7.0_mpiuni_O_v9.0.0/esmf
+20261221 015814.490 INFO             PET0 ESMF_COMM                   : mpiuni
+20261221 015814.490 INFO             PET0 ESMF_MOAB                   : enabled
+20261221 015814.490 INFO             PET0 ESMF_LAPACK                 : enabled
+20261221 015814.490 INFO             PET0 ESMF_NETCDF                 : enabled
+20261221 015814.490 INFO             PET0 ESMF_PNETCDF                : disabled
+20261221 015814.490 INFO             PET0 ESMF_PIO                    : enabled
+20261221 015814.490 INFO             PET0 ESMF_YAMLCPP                : enabled
+20261221 015814.490 INFO             PET0  Beginning Test, file ESMF_FieldRegridCSUTest.F90, line 60
+20261221 015814.490 INFO             PET0  NUMBER_OF_PROCESSORS 1
+20261221 015814.877 INFO             PET0  PASS  Bilinear regrid a cubed sphere Grid with regular decomposition, ESMF_FieldRegridCSUTest.F90, line 80
+20261221 015815.189 INFO             PET0  PASS  Bilinear regrid a cubed sphere Grid with irregular decomposition, ESMF_FieldRegridCSUTest.F90, line 96
+20261221 015815.565 INFO             PET0  PASS  Bilinear regrid a cubed sphere Grid with ESMF_COORDSYS_SPH_RAD, ESMF_FieldRegridCSUTest.F90, line 112
+20261221 015820.126 INFO             PET0  PASS  Patch regrid a cubed sphere Grid, ESMF_FieldRegridCSUTest.F90, line 129
+20261221 015820.271 INFO             PET0  PASS  Nearest neighbor regrid a cubed sphere Grid, ESMF_FieldRegridCSUTest.F90, line 148
+20261221 015821.038 INFO             PET0  PASS  Conservative regrid a cubed sphere Grid with regular decomposition, ESMF_FieldRegridCSUTest.F90, line 164
+20261221 015821.747 INFO             PET0  PASS  Conservative regrid a cubed sphere Grid with irregular decomposition, ESMF_FieldRegridCSUTest.F90, line 180
+20261221 015822.937 INFO             PET0  PASS  Bilinear regrid a cubed sphere Mesh, ESMF_FieldRegridCSUTest.F90, line 196
+20261221 015829.186 INFO             PET0  PASS  Patch regrid a cubed sphere Mesh, ESMF_FieldRegridCSUTest.F90, line 212
+20261221 015830.012 INFO             PET0  PASS  Nearest neighbor regrid a cubed sphere Mesh, ESMF_FieldRegridCSUTest.F90, line 231
+20261221 015831.611 INFO             PET0  PASS  Conservative regrid a cubed sphere Mesh, ESMF_FieldRegridCSUTest.F90, line 246
+20261221 015833.048 INFO             PET0  PASS  Bilinear regrid a regularly decomposed cubed sphere Grid defined in GRIDSPEC Mosaic file, ESMF_FieldRegridCSUTest.F90, line 262
+20261221 015833.818 INFO             PET0  PASS  Bilinear regrid an irregularly decomposed cubed sphere Grid defined in GRIDSPEC Mosaic file, ESMF_FieldRegridCSUTest.F90, line 282
+20261221 015836.579 INFO             PET0  PASS  Conservative regrid a regularly decomposed cubed sphere Grid defined in a GRIDSPEC Mosaic file, ESMF_FieldRegridCSUTest.F90, line 302
+20261221 015839.031 INFO             PET0  PASS  Conservative regrid a irregularly decomposed cubed sphere Grid defined in a GRIDSPEC Mosaic file, ESMF_FieldRegridCSUTest.F90, line 323
+20261221 015839.031 INFO             PET0  Ending Test, file ESMF_FieldRegridCSUTest.F90, line 332
+20261221 015839.031 INFO             PET0  Finalizing ESMF
