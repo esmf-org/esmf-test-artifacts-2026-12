@@ -1,4 +1,4 @@
-2026-12-20 03:31:54
+2026-12-21 03:38:38
   Beginning Test, file ESMF_NUOPC_UTest.F90, line 226
   NUMBER_OF_PROCESSORS           1
   PASS  NUOPC_NoOp() Test, ESMF_NUOPC_UTest.F90, line 281
@@ -215,4 +215,4 @@ Printing time to stdout:    0  1  1  0  0  0   0
   PASS  NUOPC_CompSetServices() for GridComp Test, ESMF_NUOPC_UTest.F90, line 13
  00
   Ending Test, file ESMF_NUOPC_UTest.F90, line 1327
-  PET           0  Test Elapsed Time    102.462000000000       msec.
+  PET           0  Test Elapsed Time    103.770000000000       msec.

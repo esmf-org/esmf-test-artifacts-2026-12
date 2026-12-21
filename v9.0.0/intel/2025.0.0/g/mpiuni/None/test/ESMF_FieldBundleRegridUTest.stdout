@@ -1,4 +1,4 @@
-2026-12-18 03:09:33
+2026-12-21 03:35:51
   Beginning Test, file ESMF_FieldBundleRegridUTest.F90, line 56
   NUMBER_OF_PROCESSORS           1
   PASS  FieldBundleRegrid between a 0 to 360 sphere and a -180 to 180 sphere, ES
@@ -34,4 +34,4 @@
   PASS  FieldBundleRegrid between a 0 to 360 sphere and a LocStream, ESMF_FieldB
  undleRegridUTest.F90, line 97
   Ending Test, file ESMF_FieldBundleRegridUTest.F90, line 102
-  PET           0  Test Elapsed Time    3493.21400000000       msec.
+  PET           0  Test Elapsed Time    3490.42800000000       msec.

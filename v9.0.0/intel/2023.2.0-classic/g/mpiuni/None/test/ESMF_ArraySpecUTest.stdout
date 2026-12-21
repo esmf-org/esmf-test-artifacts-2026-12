@@ -1,4 +1,4 @@
-2026-12-20 03:31:54
+2026-12-21 03:38:38
   Beginning Test, file ESMF_ArraySpecUTest.F90, line 64
   NUMBER_OF_PROCESSORS           1
   PASS  Test ESMF_ArraySpecPrint() before setting arrayspec, ESMF_ArraySpecUTest
@@ -37,4 +37,4 @@
   PASS  Test ESMF_ArraySpec (==) operator, ESMF_ArraySpecUTest.F90, line 188
   PASS  Test ESMF_ArraySpec (/=) operator, ESMF_ArraySpecUTest.F90, line 195
   Ending Test, file ESMF_ArraySpecUTest.F90, line 200
-  PET           0  Test Elapsed Time   0.472999999999998       msec.
+  PET           0  Test Elapsed Time   0.474000000000002       msec.

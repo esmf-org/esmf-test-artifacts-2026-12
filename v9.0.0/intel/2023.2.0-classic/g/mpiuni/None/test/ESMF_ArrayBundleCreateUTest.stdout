@@ -1,4 +1,4 @@
-2026-12-20 03:31:54
+2026-12-21 03:38:38
   Beginning Test, file ESMF_ArrayBundleCreateUTest.F90, line 81
   NUMBER_OF_PROCESSORS           1
   PASS  Testing ArrayBundle IsCreated for uncreated object, ESMF_ArrayBundleCrea
@@ -92,7 +92,7 @@ deCount = 4
 localDeCount = 4
 ~ local data in LocalArray for DE 0 ~
 LocalArrayPrint: Array at address 0x5f8330:
-            rank = 2, typekind = 6, base_addr = 0x7fd3b874eb00
+            rank = 2, typekind = 6, base_addr = 0x7f52d947ab00
             dim[0] = 8  dim[1] = 12  
   Real, *8, Dim 2, Data values:
 ( 1, 1) =  0
@@ -118,7 +118,7 @@ LocalArrayPrint: Array at address 0x5f8330:
 ( 8,12) =  0
 ~ local data in LocalArray for DE 1 ~
 LocalArrayPrint: Array at address 0x5f8660:
-            rank = 2, typekind = 6, base_addr = 0x7fd3b874e800
+            rank = 2, typekind = 6, base_addr = 0x7f52d947a800
             dim[0] = 7  dim[1] = 12  
   Real, *8, Dim 2, Data values:
 ( 1, 1) =  0
@@ -144,7 +144,7 @@ LocalArrayPrint: Array at address 0x5f8660:
 ( 7,12) =  0
 ~ local data in LocalArray for DE 2 ~
 LocalArrayPrint: Array at address 0x5f8990:
-            rank = 2, typekind = 6, base_addr = 0x7fd3b874e500
+            rank = 2, typekind = 6, base_addr = 0x7f52d947a500
             dim[0] = 8  dim[1] = 11  
   Real, *8, Dim 2, Data values:
 ( 1, 1) =  0
@@ -170,7 +170,7 @@ LocalArrayPrint: Array at address 0x5f8990:
 ( 8,11) =  0
 ~ local data in LocalArray for DE 3 ~
 LocalArrayPrint: Array at address 0x5f8cc0:
-            rank = 2, typekind = 6, base_addr = 0x7fd3b8753880
+            rank = 2, typekind = 6, base_addr = 0x7f52d947f880
             dim[0] = 7  dim[1] = 11  
   Real, *8, Dim 2, Data values:
 ( 1, 1) =  0
@@ -469,4 +469,4 @@ Container::print()      list:item=8 key=MyArray5 value=0x5fd6f0
  2
   PASS  ArrayBundleDestroy Test, ESMF_ArrayBundleCreateUTest.F90, line 724
   Ending Test, file ESMF_ArrayBundleCreateUTest.F90, line 748
-  PET           0  Test Elapsed Time    5.61100000000000       msec.
+  PET           0  Test Elapsed Time    5.77700000000000       msec.

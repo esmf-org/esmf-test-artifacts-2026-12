@@ -1,4 +1,4 @@
-2026-12-20 03:31:54
+2026-12-21 03:38:38
   Beginning Test, file ESMF_ArraySMMUTest.F90, line 707
   NUMBER_OF_PROCESSORS           1
   PASS  src 1 DE/PET -> dst default 4DEs ASMM Test, ESMF_ArraySMMUTest.F90, line
@@ -38,4 +38,4 @@
   PASS  ComponentizedSMMSuite: src 1 DE/PET -> dst default 4DEs ASMM Test, ESMF_
  ArraySMMUTest.F90, line 116
   Ending Test, file ESMF_ArraySMMUTest.F90, line 919
-  PET           0  Test Elapsed Time    35.8130000000000       msec.
+  PET           0  Test Elapsed Time    35.6350000000000       msec.

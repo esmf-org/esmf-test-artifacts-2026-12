@@ -1,4 +1,4 @@
-2026-12-20 03:31:54
+2026-12-21 03:38:38
   Beginning Test, file ESMF_FieldRegridDynMaskPredefDstUTest.F90, line 59
   NUMBER_OF_PROCESSORS           1
   PASS  Regrid between fields using predefined DstMask R8R8R8, ESMF_FieldRegridD
@@ -14,4 +14,4 @@
   PASS  Regrid between fields with ungridded dim using predefined DstMask R4R8R4
  V, ESMF_FieldRegridDynMaskPredefDstUTest.F90, line 140
   Ending Test, file ESMF_FieldRegridDynMaskPredefDstUTest.F90, line 144
-  PET           0  Test Elapsed Time    103.868000000000       msec.
+  PET           0  Test Elapsed Time    103.981000000000       msec.

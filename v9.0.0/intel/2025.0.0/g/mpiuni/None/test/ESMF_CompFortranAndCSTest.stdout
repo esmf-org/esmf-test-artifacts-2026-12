@@ -1,4 +1,4 @@
-2026-12-18 03:09:33
+2026-12-21 03:35:51
  --------------------------------------- 
  Start of  System Test ESMF_CompFortranAndC
  --------------------------------------- 
@@ -91,7 +91,7 @@ deCount = 1
 localDeCount = 1
 ~ local data in LocalArray for DE 0 ~
 LocalArrayPrint: Array at address 0x5bfb50:
-            rank = 3, typekind = 3, base_addr = 0x7f8132fa2380
+            rank = 3, typekind = 3, base_addr = 0x7f2e72245380
             dim[0] = 372  dim[1] = 2  dim[2] = 3  
   Integer, *4, Dim 3, Data values:
 ( 1, 1, 1) =  0
@@ -220,7 +220,7 @@ deCount = 1
 localDeCount = 1
 ~ local data in LocalArray for DE 0 ~
 LocalArrayPrint: Array at address 0x5bfb50:
-            rank = 3, typekind = 3, base_addr = 0x7f8132fa2380
+            rank = 3, typekind = 3, base_addr = 0x7f2e72245380
             dim[0] = 372  dim[1] = 2  dim[2] = 3  
   Integer, *4, Dim 3, Data values:
 ( 1, 1, 1) =  0

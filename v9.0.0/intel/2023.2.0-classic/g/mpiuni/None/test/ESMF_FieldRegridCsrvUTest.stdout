@@ -1,4 +1,4 @@
-2026-12-20 03:31:54
+2026-12-21 03:38:38
   Beginning Test, file ESMF_FieldRegridCsrvUTest.F90, line 53
   NUMBER_OF_PROCESSORS           1
  === Spherical grids ===
@@ -173,7 +173,7 @@
  rvation error, ESMF_FieldRegridCsrvUTest.F90, line 518
  === Spherical grids with frac normalization ===
  Conservation:
- Rel Error =   5.888028474885400E-015
+ Rel Error =   5.762751273292093E-015
  SRC mass =    7.08970513712034     
  DST mass =    7.08970513712039     
   
@@ -317,7 +317,7 @@
  Interpolation:
  Max Error =   8.482744771309475E-003
  Min Error =   1.283605382834087E-004
- Avg Error =   4.046793070965273E-003
+ Avg Error =   4.046793070965253E-003
   
   PASS  Conservative regridding on an easy elems Mesh, ESMF_FieldRegridCsrvUTest
  .F90, line 873
@@ -332,4 +332,4 @@
  st.F90, line 942
   PASS  Test overlap error checking, ESMF_FieldRegridCsrvUTest.F90, line 959
   Ending Test, file ESMF_FieldRegridCsrvUTest.F90, line 967
-  PET           0  Test Elapsed Time    6375.28200000000       msec.
+  PET           0  Test Elapsed Time    6310.63100000000       msec.

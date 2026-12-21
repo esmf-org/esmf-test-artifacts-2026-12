@@ -1,4 +1,4 @@
-2026-12-20 03:31:54
+2026-12-21 03:38:38
   Beginning Test, file ESMF_FieldRegridXGUTest.F90, line 51
   NUMBER_OF_PROCESSORS           1
  !------------------------------------
@@ -40,7 +40,7 @@ Total src flux:  0.2880001565E+01
    5.76000045776368     
   dst flux and area from direct Regrid:    2.88000156544909     
    5.76000045776368        9.00000000000000     
-  recomputed src flux and area from direct Regrid:    2.31315949464631     
+  recomputed src flux and area from direct Regrid:    2.31315949464630     
    5.76000045776368        5.76000045776368     
   xgrid flux and area:    2.88000156544909        5.76000045776368     
    5.76000045776368     
@@ -682,7 +682,7 @@ init_src_sph bounds:     0    1   90    1   90
    12.5663706143595     
   dst flux and area:    25.1327412287184        12.5663706143592     
    12.5663706143592     
-Verify:   0.2513274123E+02  0.2513274123E+02  0.1413579858E-15  0.2770616523E-13
+Verify:   0.2513274123E+02  0.2513274123E+02  0.0000000000E+00  0.2770616523E-13
   recomputed xgrid flux and area:    25.1327412287190     
    12.5663706143595        12.5663706143595     
   recomputed src flux and area:    25.1327412287183        12.5663706143592     
@@ -797,4 +797,4 @@ init_src_sph bounds:     0    1   90    1   90
   PASS  Regrid then create xgrid and regrid through xgrid, full spherical grids,
   ESMF_FieldRegridXGUTest.F90, line 233
   Ending Test, file ESMF_FieldRegridXGUTest.F90, line 235
-  PET           0  Test Elapsed Time    8266.88100000000       msec.
+  PET           0  Test Elapsed Time    8137.66900000000       msec.

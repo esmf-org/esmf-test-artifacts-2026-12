@@ -1,17 +1,17 @@
 ESMF hash: v9.0.0
-Collection timestamp: 2026-12-21 03:33:53
+Collection timestamp: 2026-12-21 04:07:50
 Build timestamp: 2026-12-21 03:32:58
 Clone timestamp: 2026-12-21 02:32:10
 Test dir: /gpfs/f5/nggps_emc/world-shared/Gerhard.Theurich/ESMF-Nightly-Testing-C5/gfortran_12.3.0_mpiuni_g_v9.0.0
 Machine: gaeaC5
-Job: 135899569
+Job: 135899570
 
 RESULTS:
 ================================
 build:			PASS
-unit tests:		NONE
-system tests:		NONE
-example tests:		NONE
+unit tests:		PASS 12698 FAIL 0
+system tests:		PASS 9 FAIL 0
+example tests:		PASS 43 FAIL 0
 nuopc tests:		NONE
 esmpy install:		NONE
 esmpy tests:		NONE

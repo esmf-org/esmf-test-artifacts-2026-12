@@ -1,4 +1,4 @@
-2026-12-18 03:09:33
+2026-12-21 03:35:51
   Beginning Test, file ESMF_TraceMPIUTest.F90, line 75
   NUMBER_OF_PROCESSORS           1
   PASS  Test trace user region enter, ESMF_TraceMPIUTest.F90, line 97
@@ -10,4 +10,4 @@
   PASS  Test trace memory usage, ESMF_TraceMPIUTest.F90, line 159
   PASS  Close trace, ESMF_TraceMPIUTest.F90, line 170
   Ending Test, file ESMF_TraceMPIUTest.F90, line 182
-  PET           0  Test Elapsed Time    5000.07700000000       msec.
+  PET           0  Test Elapsed Time    4999.96700000000       msec.

@@ -1,4 +1,4 @@
-2026-12-18 03:09:33
+2026-12-21 03:35:51
   Beginning Test, file src/Superstructure/InfoAPI/tests/ESMF_InfoDescribeUTest.F
  90, line 52
   NUMBER_OF_PROCESSORS           1
@@ -14,4 +14,4 @@
  InfoDescribeUTest.F90, line 175
   Ending Test, file src/Superstructure/InfoAPI/tests/ESMF_InfoDescribeUTest.F90,
   line 183
-  PET           0  Test Elapsed Time    1.46800000000000       msec.
+  PET           0  Test Elapsed Time    1.44100000000000       msec.

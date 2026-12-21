@@ -1,4 +1,4 @@
-2026-12-18 03:09:33
+2026-12-21 03:35:51
   Beginning Test, file ESMF_TimeUTest.F90, line 104
   NUMBER_OF_PROCESSORS           1
   PASS  Set Time Initialization Test, ESMF_TimeUTest.F90, line 134
@@ -121,4 +121,4 @@
   PASS  Setting just a calendar in an uninitialized Time object., ESMF_TimeUTest
  .F90, line 1227
   Ending Test, file ESMF_TimeUTest.F90, line 1247
-  PET           0  Test Elapsed Time    1.52900000000000       msec.
+  PET           0  Test Elapsed Time    1.58800000000000       msec.

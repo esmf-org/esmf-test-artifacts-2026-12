@@ -1,4 +1,4 @@
-2026-12-20 03:31:54
+2026-12-21 03:38:38
   Beginning Test, file ESMF_VMSendRecvNbUTest.F90, line 85
   NUMBER_OF_PROCESSORS           1
   PASS  SendRecvNb local I4 data Test, ESMF_VMSendRecvNbUTest.F90, line 170
@@ -54,4 +54,4 @@
   PASS  Verify local LOGICAL data after receive Test, ESMF_VMSendRecvNbUTest.F90
  , line 452
   Ending Test, file ESMF_VMSendRecvNbUTest.F90, line 469
-  PET           0  Test Elapsed Time   0.538999999999998       msec.
+  PET           0  Test Elapsed Time   0.525000000000001       msec.
