@@ -1,0 +1,309 @@
+2026-12-20 19:37:18
+20261220 195034.631 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261220 195034.633 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20261220 195034.633 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20261220 195034.633 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20261220 195034.633 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20261220 195034.633 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261220 195034.633 INFO             PET0 Running with ESMF Version   : v9.0.0
+20261220 195034.633 INFO             PET0 ESMF library build date/time: "Dec 20 2026" "19:34:29"
+20261220 195034.633 INFO             PET0 ESMF library build location : /Users/sacks/projects/scratch/esmf-testing/gfortranclang_12.2.0_14.0.0_openmpi_g_v9.0.0/esmf
+20261220 195034.633 INFO             PET0 ESMF_COMM                   : openmpi
+20261220 195034.633 INFO             PET0 ESMF_MOAB                   : enabled
+20261220 195034.633 INFO             PET0 ESMF_LAPACK                 : enabled
+20261220 195034.633 INFO             PET0 ESMF_NETCDF                 : enabled
+20261220 195034.633 INFO             PET0 ESMF_PNETCDF                : disabled
+20261220 195034.633 INFO             PET0 ESMF_PIO                    : enabled
+20261220 195034.633 INFO             PET0 ESMF_YAMLCPP                : enabled
+20261220 195034.634 INFO             PET0  Beginning Test, file ESMF_VMSendNbVMRecvNbUTest.F90, line 80
+20261220 195034.634 INFO             PET0  NUMBER_OF_PROCESSORS           4
+20261220 195034.634 INFO             PET0  src=           3  dst=           1
+20261220 195034.651 INFO             PET0  PASS  Sending local data I4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 117
+20261220 195034.651 INFO             PET0  PASS  Receiving local data I4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 126
+20261220 195034.659 INFO             PET0  PASS  Waiting for received local data I4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 134
+20261220 195034.671 INFO             PET0  PASS  Verify local data after receive I4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 146
+20261220 195034.684 INFO             PET0  PASS  Sending local data I8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 167
+20261220 195034.684 INFO             PET0  PASS  Receiving local data I8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 176
+20261220 195034.752 INFO             PET0  PASS  Waiting for received local data I8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 184
+20261220 195034.767 INFO             PET0  PASS  Verify local data after receive I8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 196
+20261220 195034.781 INFO             PET0  PASS  Sending local data R4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 217
+20261220 195034.781 INFO             PET0  PASS  Receiving local data R4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 226
+20261220 195034.808 INFO             PET0  PASS  Waiting for received local data R4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 233
+20261220 195034.843 INFO             PET0  PASS  Verify local data after receive R4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 245
+20261220 195034.882 INFO             PET0  PASS  Sending local data R8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 266
+20261220 195034.883 INFO             PET0  PASS  Receiving local data R8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 275
+20261220 195034.916 INFO             PET0  PASS  Waiting for received local data R8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 283
+20261220 195034.945 INFO             PET0  PASS  Verify local data after receive R8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 295
+20261220 195035.004 INFO             PET0  PASS  Sending local data Logical Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 316
+20261220 195035.004 INFO             PET0  PASS  Receiving local data Logical Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 325
+20261220 195035.033 INFO             PET0  PASS  Waiting for received local data Logical Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 333
+20261220 195035.057 INFO             PET0  PASS  Verify local data after receive Logical Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 346
+20261220 195035.058 INFO             PET0  PASS  Sending local data Character String Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 363
+20261220 195035.058 INFO             PET0  PASS  Receiving local data Character String Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 373
+20261220 195035.058 INFO             PET0  PASS  Waiting for received local data Character String Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 381
+20261220 195035.058 INFO             PET0  PASS  Verify local data after receive Character String Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 392
+20261220 195035.059 INFO             PET0  PASS  Sending local data Character String array Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 409
+20261220 195035.059 INFO             PET0  PASS  Receiving local data Character String array Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 419
+20261220 195035.059 INFO             PET0  PASS  Waiting for received local data Character String array Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 427
+20261220 195035.061 INFO             PET0  PASS  Verify local data after receive Character String array Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 440
+20261220 195035.074 INFO             PET0  PASS  Sending local data I4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 466
+20261220 195035.074 INFO             PET0  PASS  Receiving local data I4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 475
+20261220 195035.078 INFO             PET0  PASS  Waiting for all outstanding comms for I4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 483
+20261220 195035.091 INFO             PET0  PASS  Verify local data after receive I4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 495
+20261220 195035.120 INFO             PET0  PASS  Sending local data I8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 514
+20261220 195035.120 INFO             PET0  PASS  Receiving local data I8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 523
+20261220 195035.205 INFO             PET0  PASS  Waiting for all outstanding comms for I8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 531
+20261220 195035.221 INFO             PET0  PASS  Verify local data after receive I8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 543
+20261220 195035.234 INFO             PET0  PASS  Sending local data R4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 562
+20261220 195035.235 INFO             PET0  PASS  Receiving local data R4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 571
+20261220 195035.238 INFO             PET0  PASS  Waiting for all outstanding comms for  R4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 578
+20261220 195035.280 INFO             PET0  PASS  Verify local data after receive R4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 590
+20261220 195035.302 INFO             PET0  PASS  Sending local data R8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 609
+20261220 195035.302 INFO             PET0  PASS  Receiving local data R8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 618
+20261220 195035.314 INFO             PET0  PASS  Waiting for all outstanding comms for R8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 626
+20261220 195035.343 INFO             PET0  PASS  Verify local data after receive R8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 638
+20261220 195035.372 INFO             PET0  PASS  Sending local data Logical Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 657
+20261220 195035.373 INFO             PET0  PASS  Receiving local data Logical Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 666
+20261220 195035.377 INFO             PET0  PASS  Waiting for all outstanding comms for Logical Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 674
+20261220 195035.414 INFO             PET0  PASS  Verify local data after receive Logical Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 687
+20261220 195035.415 INFO             PET0  PASS  Sending local data Character String Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 702
+20261220 195035.415 INFO             PET0  PASS  Receiving local data Character String Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 711
+20261220 195035.416 INFO             PET0  PASS  Waiting for all outstanding comms for Character String Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 719
+20261220 195035.417 INFO             PET0  PASS  Verify local data after receive Character String Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 730
+20261220 195035.424 INFO             PET0  PASS  Sending local data Character String array Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 747
+20261220 195035.424 INFO             PET0  PASS  Receiving local data Character String array Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 756
+20261220 195035.436 INFO             PET0  PASS  Waiting for all outstanding comms for Character String array Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 764
+20261220 195035.439 INFO             PET0  PASS  Verify local data after receive Character String array Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 777
+20261220 195035.439 INFO             PET0  Ending Test, file ESMF_VMSendNbVMRecvNbUTest.F90, line 782
+20261220 195035.439 INFO             PET0  Finalizing ESMF
+20261220 195034.631 INFO             PET1 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261220 195034.633 INFO             PET1 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20261220 195034.633 INFO             PET1 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20261220 195034.633 INFO             PET1 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20261220 195034.633 INFO             PET1 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20261220 195034.633 INFO             PET1 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261220 195034.633 INFO             PET1 Running with ESMF Version   : v9.0.0
+20261220 195034.633 INFO             PET1 ESMF library build date/time: "Dec 20 2026" "19:34:29"
+20261220 195034.633 INFO             PET1 ESMF library build location : /Users/sacks/projects/scratch/esmf-testing/gfortranclang_12.2.0_14.0.0_openmpi_g_v9.0.0/esmf
+20261220 195034.633 INFO             PET1 ESMF_COMM                   : openmpi
+20261220 195034.633 INFO             PET1 ESMF_MOAB                   : enabled
+20261220 195034.633 INFO             PET1 ESMF_LAPACK                 : enabled
+20261220 195034.633 INFO             PET1 ESMF_NETCDF                 : enabled
+20261220 195034.633 INFO             PET1 ESMF_PNETCDF                : disabled
+20261220 195034.633 INFO             PET1 ESMF_PIO                    : enabled
+20261220 195034.633 INFO             PET1 ESMF_YAMLCPP                : enabled
+20261220 195034.634 INFO             PET1  Beginning Test, file ESMF_VMSendNbVMRecvNbUTest.F90, line 80
+20261220 195034.634 INFO             PET1  NUMBER_OF_PROCESSORS           4
+20261220 195034.634 INFO             PET1  src=           0  dst=           2
+20261220 195034.651 INFO             PET1  PASS  Sending local data I4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 117
+20261220 195034.651 INFO             PET1  PASS  Receiving local data I4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 126
+20261220 195034.672 INFO             PET1  PASS  Waiting for received local data I4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 134
+20261220 195034.682 INFO             PET1  PASS  Verify local data after receive I4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 146
+20261220 195034.693 INFO             PET1  PASS  Sending local data I8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 167
+20261220 195034.693 INFO             PET1  PASS  Receiving local data I8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 176
+20261220 195034.726 INFO             PET1  PASS  Waiting for received local data I8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 184
+20261220 195034.739 INFO             PET1  PASS  Verify local data after receive I8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 196
+20261220 195034.750 INFO             PET1  PASS  Sending local data R4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 217
+20261220 195034.750 INFO             PET1  PASS  Receiving local data R4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 226
+20261220 195034.783 INFO             PET1  PASS  Waiting for received local data R4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 233
+20261220 195034.812 INFO             PET1  PASS  Verify local data after receive R4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 245
+20261220 195034.847 INFO             PET1  PASS  Sending local data R8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 266
+20261220 195034.847 INFO             PET1  PASS  Receiving local data R8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 275
+20261220 195034.946 INFO             PET1  PASS  Waiting for received local data R8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 283
+20261220 195034.992 INFO             PET1  PASS  Verify local data after receive R8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 295
+20261220 195035.029 INFO             PET1  PASS  Sending local data Logical Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 316
+20261220 195035.029 INFO             PET1  PASS  Receiving local data Logical Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 325
+20261220 195035.032 INFO             PET1  PASS  Waiting for received local data Logical Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 333
+20261220 195035.056 INFO             PET1  PASS  Verify local data after receive Logical Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 346
+20261220 195035.056 INFO             PET1  PASS  Sending local data Character String Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 363
+20261220 195035.056 INFO             PET1  PASS  Receiving local data Character String Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 373
+20261220 195035.058 INFO             PET1  PASS  Waiting for received local data Character String Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 381
+20261220 195035.058 INFO             PET1  PASS  Verify local data after receive Character String Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 392
+20261220 195035.059 INFO             PET1  PASS  Sending local data Character String array Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 409
+20261220 195035.059 INFO             PET1  PASS  Receiving local data Character String array Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 419
+20261220 195035.059 INFO             PET1  PASS  Waiting for received local data Character String array Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 427
+20261220 195035.061 INFO             PET1  PASS  Verify local data after receive Character String array Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 440
+20261220 195035.074 INFO             PET1  PASS  Sending local data I4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 466
+20261220 195035.074 INFO             PET1  PASS  Receiving local data I4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 475
+20261220 195035.078 INFO             PET1  PASS  Waiting for all outstanding comms for I4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 483
+20261220 195035.091 INFO             PET1  PASS  Verify local data after receive I4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 495
+20261220 195035.115 INFO             PET1  PASS  Sending local data I8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 514
+20261220 195035.115 INFO             PET1  PASS  Receiving local data I8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 523
+20261220 195035.205 INFO             PET1  PASS  Waiting for all outstanding comms for I8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 531
+20261220 195035.221 INFO             PET1  PASS  Verify local data after receive I8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 543
+20261220 195035.234 INFO             PET1  PASS  Sending local data R4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 562
+20261220 195035.235 INFO             PET1  PASS  Receiving local data R4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 571
+20261220 195035.239 INFO             PET1  PASS  Waiting for all outstanding comms for  R4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 578
+20261220 195035.283 INFO             PET1  PASS  Verify local data after receive R4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 590
+20261220 195035.307 INFO             PET1  PASS  Sending local data R8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 609
+20261220 195035.307 INFO             PET1  PASS  Receiving local data R8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 618
+20261220 195035.314 INFO             PET1  PASS  Waiting for all outstanding comms for R8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 626
+20261220 195035.343 INFO             PET1  PASS  Verify local data after receive R8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 638
+20261220 195035.372 INFO             PET1  PASS  Sending local data Logical Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 657
+20261220 195035.372 INFO             PET1  PASS  Receiving local data Logical Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 666
+20261220 195035.377 INFO             PET1  PASS  Waiting for all outstanding comms for Logical Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 674
+20261220 195035.418 INFO             PET1  PASS  Verify local data after receive Logical Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 687
+20261220 195035.418 INFO             PET1  PASS  Sending local data Character String Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 702
+20261220 195035.418 INFO             PET1  PASS  Receiving local data Character String Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 711
+20261220 195035.418 INFO             PET1  PASS  Waiting for all outstanding comms for Character String Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 719
+20261220 195035.418 INFO             PET1  PASS  Verify local data after receive Character String Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 730
+20261220 195035.420 INFO             PET1  PASS  Sending local data Character String array Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 747
+20261220 195035.420 INFO             PET1  PASS  Receiving local data Character String array Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 756
+20261220 195035.434 INFO             PET1  PASS  Waiting for all outstanding comms for Character String array Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 764
+20261220 195035.435 INFO             PET1  PASS  Verify local data after receive Character String array Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 777
+20261220 195035.435 INFO             PET1  Ending Test, file ESMF_VMSendNbVMRecvNbUTest.F90, line 782
+20261220 195035.435 INFO             PET1  Finalizing ESMF
+20261220 195034.631 INFO             PET2 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261220 195034.633 INFO             PET2 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20261220 195034.633 INFO             PET2 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20261220 195034.633 INFO             PET2 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20261220 195034.633 INFO             PET2 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20261220 195034.633 INFO             PET2 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261220 195034.633 INFO             PET2 Running with ESMF Version   : v9.0.0
+20261220 195034.633 INFO             PET2 ESMF library build date/time: "Dec 20 2026" "19:34:29"
+20261220 195034.633 INFO             PET2 ESMF library build location : /Users/sacks/projects/scratch/esmf-testing/gfortranclang_12.2.0_14.0.0_openmpi_g_v9.0.0/esmf
+20261220 195034.633 INFO             PET2 ESMF_COMM                   : openmpi
+20261220 195034.633 INFO             PET2 ESMF_MOAB                   : enabled
+20261220 195034.633 INFO             PET2 ESMF_LAPACK                 : enabled
+20261220 195034.634 INFO             PET2 ESMF_NETCDF                 : enabled
+20261220 195034.634 INFO             PET2 ESMF_PNETCDF                : disabled
+20261220 195034.634 INFO             PET2 ESMF_PIO                    : enabled
+20261220 195034.634 INFO             PET2 ESMF_YAMLCPP                : enabled
+20261220 195034.634 INFO             PET2  Beginning Test, file ESMF_VMSendNbVMRecvNbUTest.F90, line 80
+20261220 195034.634 INFO             PET2  NUMBER_OF_PROCESSORS           4
+20261220 195034.634 INFO             PET2  src=           1  dst=           3
+20261220 195034.651 INFO             PET2  PASS  Sending local data I4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 117
+20261220 195034.651 INFO             PET2  PASS  Receiving local data I4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 126
+20261220 195034.659 INFO             PET2  PASS  Waiting for received local data I4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 134
+20261220 195034.670 INFO             PET2  PASS  Verify local data after receive I4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 146
+20261220 195034.684 INFO             PET2  PASS  Sending local data I8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 167
+20261220 195034.684 INFO             PET2  PASS  Receiving local data I8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 176
+20261220 195034.724 INFO             PET2  PASS  Waiting for received local data I8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 184
+20261220 195034.735 INFO             PET2  PASS  Verify local data after receive I8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 196
+20261220 195034.746 INFO             PET2  PASS  Sending local data R4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 217
+20261220 195034.746 INFO             PET2  PASS  Receiving local data R4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 226
+20261220 195034.752 INFO             PET2  PASS  Waiting for received local data R4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 233
+20261220 195034.775 INFO             PET2  PASS  Verify local data after receive R4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 245
+20261220 195034.791 INFO             PET2  PASS  Sending local data R8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 266
+20261220 195034.791 INFO             PET2  PASS  Receiving local data R8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 275
+20261220 195034.913 INFO             PET2  PASS  Waiting for received local data R8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 283
+20261220 195034.943 INFO             PET2  PASS  Verify local data after receive R8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 295
+20261220 195035.004 INFO             PET2  PASS  Sending local data Logical Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 316
+20261220 195035.004 INFO             PET2  PASS  Receiving local data Logical Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 325
+20261220 195035.031 INFO             PET2  PASS  Waiting for received local data Logical Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 333
+20261220 195035.055 INFO             PET2  PASS  Verify local data after receive Logical Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 346
+20261220 195035.055 INFO             PET2  PASS  Sending local data Character String Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 363
+20261220 195035.055 INFO             PET2  PASS  Receiving local data Character String Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 373
+20261220 195035.056 INFO             PET2  PASS  Waiting for received local data Character String Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 381
+20261220 195035.056 INFO             PET2  PASS  Verify local data after receive Character String Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 392
+20261220 195035.058 INFO             PET2  PASS  Sending local data Character String array Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 409
+20261220 195035.058 INFO             PET2  PASS  Receiving local data Character String array Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 419
+20261220 195035.059 INFO             PET2  PASS  Waiting for received local data Character String array Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 427
+20261220 195035.060 INFO             PET2  PASS  Verify local data after receive Character String array Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 440
+20261220 195035.074 INFO             PET2  PASS  Sending local data I4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 466
+20261220 195035.074 INFO             PET2  PASS  Receiving local data I4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 475
+20261220 195035.078 INFO             PET2  PASS  Waiting for all outstanding comms for I4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 483
+20261220 195035.091 INFO             PET2  PASS  Verify local data after receive I4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 495
+20261220 195035.115 INFO             PET2  PASS  Sending local data I8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 514
+20261220 195035.115 INFO             PET2  PASS  Receiving local data I8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 523
+20261220 195035.205 INFO             PET2  PASS  Waiting for all outstanding comms for I8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 531
+20261220 195035.221 INFO             PET2  PASS  Verify local data after receive I8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 543
+20261220 195035.234 INFO             PET2  PASS  Sending local data R4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 562
+20261220 195035.235 INFO             PET2  PASS  Receiving local data R4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 571
+20261220 195035.239 INFO             PET2  PASS  Waiting for all outstanding comms for  R4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 578
+20261220 195035.285 INFO             PET2  PASS  Verify local data after receive R4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 590
+20261220 195035.306 INFO             PET2  PASS  Sending local data R8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 609
+20261220 195035.306 INFO             PET2  PASS  Receiving local data R8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 618
+20261220 195035.313 INFO             PET2  PASS  Waiting for all outstanding comms for R8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 626
+20261220 195035.342 INFO             PET2  PASS  Verify local data after receive R8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 638
+20261220 195035.372 INFO             PET2  PASS  Sending local data Logical Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 657
+20261220 195035.372 INFO             PET2  PASS  Receiving local data Logical Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 666
+20261220 195035.376 INFO             PET2  PASS  Waiting for all outstanding comms for Logical Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 674
+20261220 195035.415 INFO             PET2  PASS  Verify local data after receive Logical Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 687
+20261220 195035.416 INFO             PET2  PASS  Sending local data Character String Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 702
+20261220 195035.416 INFO             PET2  PASS  Receiving local data Character String Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 711
+20261220 195035.421 INFO             PET2  PASS  Waiting for all outstanding comms for Character String Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 719
+20261220 195035.421 INFO             PET2  PASS  Verify local data after receive Character String Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 730
+20261220 195035.424 INFO             PET2  PASS  Sending local data Character String array Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 747
+20261220 195035.424 INFO             PET2  PASS  Receiving local data Character String array Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 756
+20261220 195035.431 INFO             PET2  PASS  Waiting for all outstanding comms for Character String array Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 764
+20261220 195035.433 INFO             PET2  PASS  Verify local data after receive Character String array Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 777
+20261220 195035.433 INFO             PET2  Ending Test, file ESMF_VMSendNbVMRecvNbUTest.F90, line 782
+20261220 195035.433 INFO             PET2  Finalizing ESMF
+20261220 195034.631 INFO             PET3 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261220 195034.633 INFO             PET3 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20261220 195034.633 INFO             PET3 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20261220 195034.633 INFO             PET3 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20261220 195034.633 INFO             PET3 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20261220 195034.633 INFO             PET3 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261220 195034.633 INFO             PET3 Running with ESMF Version   : v9.0.0
+20261220 195034.633 INFO             PET3 ESMF library build date/time: "Dec 20 2026" "19:34:29"
+20261220 195034.633 INFO             PET3 ESMF library build location : /Users/sacks/projects/scratch/esmf-testing/gfortranclang_12.2.0_14.0.0_openmpi_g_v9.0.0/esmf
+20261220 195034.633 INFO             PET3 ESMF_COMM                   : openmpi
+20261220 195034.633 INFO             PET3 ESMF_MOAB                   : enabled
+20261220 195034.633 INFO             PET3 ESMF_LAPACK                 : enabled
+20261220 195034.633 INFO             PET3 ESMF_NETCDF                 : enabled
+20261220 195034.633 INFO             PET3 ESMF_PNETCDF                : disabled
+20261220 195034.633 INFO             PET3 ESMF_PIO                    : enabled
+20261220 195034.633 INFO             PET3 ESMF_YAMLCPP                : enabled
+20261220 195034.634 INFO             PET3  Beginning Test, file ESMF_VMSendNbVMRecvNbUTest.F90, line 80
+20261220 195034.634 INFO             PET3  NUMBER_OF_PROCESSORS           4
+20261220 195034.634 INFO             PET3  src=           2  dst=           0
+20261220 195034.651 INFO             PET3  PASS  Sending local data I4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 117
+20261220 195034.651 INFO             PET3  PASS  Receiving local data I4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 126
+20261220 195034.671 INFO             PET3  PASS  Waiting for received local data I4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 134
+20261220 195034.681 INFO             PET3  PASS  Verify local data after receive I4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 146
+20261220 195034.692 INFO             PET3  PASS  Sending local data I8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 167
+20261220 195034.692 INFO             PET3  PASS  Receiving local data I8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 176
+20261220 195034.737 INFO             PET3  PASS  Waiting for received local data I8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 184
+20261220 195034.751 INFO             PET3  PASS  Verify local data after receive I8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 196
+20261220 195034.763 INFO             PET3  PASS  Sending local data R4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 217
+20261220 195034.763 INFO             PET3  PASS  Receiving local data R4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 226
+20261220 195034.777 INFO             PET3  PASS  Waiting for received local data R4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 233
+20261220 195034.806 INFO             PET3  PASS  Verify local data after receive R4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 245
+20261220 195034.847 INFO             PET3  PASS  Sending local data R8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 266
+20261220 195034.847 INFO             PET3  PASS  Receiving local data R8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 275
+20261220 195034.868 INFO             PET3  PASS  Waiting for received local data R8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 283
+20261220 195034.911 INFO             PET3  PASS  Verify local data after receive R8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 295
+20261220 195034.945 INFO             PET3  PASS  Sending local data Logical Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 316
+20261220 195034.945 INFO             PET3  PASS  Receiving local data Logical Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 325
+20261220 195035.007 INFO             PET3  PASS  Waiting for received local data Logical Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 333
+20261220 195035.031 INFO             PET3  PASS  Verify local data after receive Logical Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 346
+20261220 195035.033 INFO             PET3  PASS  Sending local data Character String Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 363
+20261220 195035.033 INFO             PET3  PASS  Receiving local data Character String Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 373
+20261220 195035.055 INFO             PET3  PASS  Waiting for received local data Character String Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 381
+20261220 195035.055 INFO             PET3  PASS  Verify local data after receive Character String Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 392
+20261220 195035.057 INFO             PET3  PASS  Sending local data Character String array Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 409
+20261220 195035.057 INFO             PET3  PASS  Receiving local data Character String array Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 419
+20261220 195035.058 INFO             PET3  PASS  Waiting for received local data Character String array Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 427
+20261220 195035.059 INFO             PET3  PASS  Verify local data after receive Character String array Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 440
+20261220 195035.073 INFO             PET3  PASS  Sending local data I4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 466
+20261220 195035.073 INFO             PET3  PASS  Receiving local data I4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 475
+20261220 195035.078 INFO             PET3  PASS  Waiting for all outstanding comms for I4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 483
+20261220 195035.092 INFO             PET3  PASS  Verify local data after receive I4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 495
+20261220 195035.119 INFO             PET3  PASS  Sending local data I8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 514
+20261220 195035.119 INFO             PET3  PASS  Receiving local data I8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 523
+20261220 195035.205 INFO             PET3  PASS  Waiting for all outstanding comms for I8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 531
+20261220 195035.221 INFO             PET3  PASS  Verify local data after receive I8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 543
+20261220 195035.234 INFO             PET3  PASS  Sending local data R4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 562
+20261220 195035.235 INFO             PET3  PASS  Receiving local data R4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 571
+20261220 195035.239 INFO             PET3  PASS  Waiting for all outstanding comms for  R4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 578
+20261220 195035.278 INFO             PET3  PASS  Verify local data after receive R4 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 590
+20261220 195035.303 INFO             PET3  PASS  Sending local data R8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 609
+20261220 195035.303 INFO             PET3  PASS  Receiving local data R8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 618
+20261220 195035.310 INFO             PET3  PASS  Waiting for all outstanding comms for R8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 626
+20261220 195035.340 INFO             PET3  PASS  Verify local data after receive R8 Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 638
+20261220 195035.369 INFO             PET3  PASS  Sending local data Logical Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 657
+20261220 195035.369 INFO             PET3  PASS  Receiving local data Logical Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 666
+20261220 195035.377 INFO             PET3  PASS  Waiting for all outstanding comms for Logical Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 674
+20261220 195035.416 INFO             PET3  PASS  Verify local data after receive Logical Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 687
+20261220 195035.416 INFO             PET3  PASS  Sending local data Character String Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 702
+20261220 195035.416 INFO             PET3  PASS  Receiving local data Character String Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 711
+20261220 195035.417 INFO             PET3  PASS  Waiting for all outstanding comms for Character String Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 719
+20261220 195035.417 INFO             PET3  PASS  Verify local data after receive Character String Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 730
+20261220 195035.418 INFO             PET3  PASS  Sending local data Character String array Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 747
+20261220 195035.418 INFO             PET3  PASS  Receiving local data Character String array Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 756
+20261220 195035.436 INFO             PET3  PASS  Waiting for all outstanding comms for Character String array Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 764
+20261220 195035.437 INFO             PET3  PASS  Verify local data after receive Character String array Test, ESMF_VMSendNbVMRecvNbUTest.F90, line 777
+20261220 195035.437 INFO             PET3  Ending Test, file ESMF_VMSendNbVMRecvNbUTest.F90, line 782
+20261220 195035.437 INFO             PET3  Finalizing ESMF
