@@ -1,4 +1,4 @@
-2026-12-20 03:33:52
+2026-12-21 03:39:16
   Beginning Test, file ESMF_ConfigUTest.F90, line 1976
   NUMBER_OF_PROCESSORS 1
   PASS  Testing Config IsCreated for uncreated object, ESMF_ConfigUTest.F90, line 1985
@@ -117,4 +117,4 @@
   PASS  Config Unit Test, ESMF_ConfigUTest.F90, line 2160
  ESMF_Config: All tests were successful
   Ending Test, file ESMF_ConfigUTest.F90, line 2172
-  PET 0  Test Elapsed Time  35.583000000000006  msec.
+  PET 0  Test Elapsed Time  38.971000000000004  msec.

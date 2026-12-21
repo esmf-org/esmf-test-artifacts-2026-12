@@ -211,8 +211,8 @@ ESMF_F90ESMFPRELOADLINKLIBS=-lesmf -lesmftrace_preload -lpioc -lnetcdff -lnetcdf
 
 
 --------------------------------------------------------------
-Compiling on Sun Dec 20 03:37:07 AM EST 2026 on c5n0126
-Machine characteristics: Linux c5n0126 6.4.0-150600.23.135_15.0.28-cray_shasta_c #1 SMP Tue Sep 29 23:51:12 UTC 2026 (edd99fc) x86_64 x86_64 x86_64 GNU/Linux
+Compiling on Mon Dec 21 03:42:32 AM EST 2026 on c5n0715
+Machine characteristics: Linux c5n0715 6.4.0-150600.23.135_15.0.28-cray_shasta_c #1 SMP Tue Sep 29 23:51:12 UTC 2026 (edd99fc) x86_64 x86_64 x86_64 GNU/Linux
 ==============================================================
  
 make[1]: Entering directory '/tmp/cce_20.0.2_mpiuni_g_v9.0.0/esmf'
@@ -19448,7 +19448,7 @@ The log and stdout files for the unit tests can be found at:
 /tmp/cce_20.0.2_mpiuni_g_v9.0.0/esmf/test/testg/Unicos.cce.64.mpiuni.default
 
 
-Found 12698 exhaustive single processor unit tests, 8940 passed and 3758 failed.
+Found 12698 exhaustive single processor unit tests, 8938 passed and 3760 failed.
 
 make[2]: Leaving directory '/tmp/cce_20.0.2_mpiuni_g_v9.0.0/esmf'
 make[2]: Entering directory '/tmp/cce_20.0.2_mpiuni_g_v9.0.0/esmf/src/system_tests'
@@ -29601,6 +29601,6 @@ Found 43 single processor examples, 42 passed and 1 failed.
 
 
 UNIT TESTS SUMMARY
-Found 12698 exhaustive single processor unit tests, 8940 passed and 3758 failed.
+Found 12698 exhaustive single processor unit tests, 8938 passed and 3760 failed.
 
 make[1]: Leaving directory '/tmp/cce_20.0.2_mpiuni_g_v9.0.0/esmf'

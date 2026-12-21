@@ -1,4 +1,4 @@
-2026-12-20 03:33:52
+2026-12-21 03:39:16
   Beginning Test, file ESMF_FieldRegridCsrv2ndUTest.F90, line 53
   NUMBER_OF_PROCESSORS 1
  
@@ -61,13 +61,13 @@
  
  === Spherical grids with masks and user area ===
  Conservation:
- Rel Error =  1.78375920721561778E-15
+ Rel Error =  1.67227425676464149E-15
  SRC mass =  0.99585013056391058
- DST mass =  0.99585013056391236
+ DST mass =  0.99585013056391225
   
  Interpolation:
- Max Error =  5.04271111112073525E-2
- Min Error =  4.90102161906724428E-4
+ Max Error =  5.0427111111207519E-2
+ Min Error =  4.90102161906511491E-4
   
   PASS  Second-order conservative regridding on a sphere with user areas, ESMF_FieldRegridCsrv2ndUTest.F90, line 242
   PASS  Second-order conservative regridding on a sphere with user areas: interpolation error, ESMF_FieldRegridCsrv2ndUTest.F90, line 253
@@ -94,7 +94,7 @@
   
  Interpolation:
  Max Error =  9.32074197893773861E-3
- Min Error =  2.1621623188888233E-7
+ Min Error =  2.16216231667202823E-7
   
   PASS  Second-order conservative regridding Cubed Sphere Grid to Grid., ESMF_FieldRegridCsrv2ndUTest.F90, line 324
   PASS  Second-order conservative regridding Cubed Sphere Grid to Grid. interpolation error, ESMF_FieldRegridCsrv2ndUTest.F90, line 336
@@ -147,13 +147,13 @@
  DST mass =  2298.0485162638083
   
  Interpolation:
- Max Error =  7.75474331799037744E-4
+ Max Error =  7.75474331798890943E-4
  Min Error =  0.
- Avg Error =  3.87737165899518872E-4
+ Avg Error =  3.87737165899445472E-4
   
   PASS  Second-order conservative regridding Cart. Grid to Grid., ESMF_FieldRegridCsrv2ndUTest.F90, line 488
   PASS  Second-order conservative regridding Cart. Grid to Grid. interpolation error, ESMF_FieldRegridCsrv2ndUTest.F90, line 500
   PASS  Second-order conservative regridding Cart. Grid to Grid. conservation error, ESMF_FieldRegridCsrv2ndUTest.F90, line 512
   PASS  Test per location regrid status output, ESMF_FieldRegridCsrv2ndUTest.F90, line 528
   Ending Test, file ESMF_FieldRegridCsrv2ndUTest.F90, line 535
-  PET 0  Test Elapsed Time  11398.875  msec.
+  PET 0  Test Elapsed Time  11529.871999999999  msec.

@@ -1,4 +1,4 @@
-2026-12-20 03:33:52
+2026-12-21 03:39:16
   Beginning Test, file ESMF_IO_FileTypeCheckUTest.F90, line 49
   NUMBER_OF_PROCESSORS 1
   PASS  Detection of SCRIP grid file succeeds, ESMF_IO_FileTypeCheckUTest.F90, line 61
@@ -16,4 +16,4 @@
   PASS  Detection of SCRIP grid file (with units like GRIDSPEC) succeeds, ESMF_IO_FileTypeCheckUTest.F90, line 193
   PASS  Detection of SCRIP grid file (with units like GRIDSPEC) returns correct value, ESMF_IO_FileTypeCheckUTest.F90, line 202
   Ending Test, file ESMF_IO_FileTypeCheckUTest.F90, line 213
-  PET 0  Test Elapsed Time  2.5719999999999996  msec.
+  PET 0  Test Elapsed Time  1.6469999999999991  msec.
