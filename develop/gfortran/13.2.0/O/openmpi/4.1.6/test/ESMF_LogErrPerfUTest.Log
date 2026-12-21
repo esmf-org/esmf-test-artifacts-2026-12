@@ -1,0 +1,117 @@
+2026-12-21 07:46:14
+20261221 075839.969 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261221 075839.969 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20261221 075839.969 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20261221 075839.969 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20261221 075839.969 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20261221 075839.969 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261221 075839.969 INFO             PET0 Running with ESMF Version   : v9.1.0b00
+20261221 075839.969 INFO             PET0 ESMF library build date/time: "Dec 21 2026" "07:43:43"
+20261221 075839.969 INFO             PET0 ESMF library build location : /scratch3/NCEPDEV/stmp/Gerhard.Theurich/ESMF-Nightly-Testing-Hera/gfortran_13.2.0_openmpi_O_develop/esmf
+20261221 075839.969 INFO             PET0 ESMF_COMM                   : openmpi
+20261221 075839.969 INFO             PET0 ESMF_MOAB                   : enabled
+20261221 075839.969 INFO             PET0 ESMF_LAPACK                 : enabled
+20261221 075839.969 INFO             PET0 ESMF_NETCDF                 : disabled
+20261221 075839.969 INFO             PET0 ESMF_PNETCDF                : disabled
+20261221 075839.969 INFO             PET0 ESMF_PIO                    : disabled
+20261221 075839.969 INFO             PET0 ESMF_YAMLCPP                : enabled
+20261221 075839.970 INFO             PET0  Beginning Test, file ESMF_LogErrPerfUTest.F90, line 55
+20261221 075839.970 INFO             PET0  NUMBER_OF_PROCESSORS           4
+20261221 075839.970 INFO             PET0  perfLogFoundError:         1000  iterations took   2.1499999999999818E-005  seconds. =>    2.1499999999999819E-008  per iteration.
+20261221 075839.970 INFO             PET0  PASS  Performance of ESMF_LogFoundError() 1000x Test, ESMF_LogErrPerfUTest.F90, line 64
+20261221 075839.971 INFO             PET0  perfLogFoundError:        10000  iterations took   2.0836500000000029E-004  seconds. =>    2.0836500000000029E-008  per iteration.
+20261221 075839.971 INFO             PET0  PASS  Performance of ESMF_LogFoundError() 10000x Test, ESMF_LogErrPerfUTest.F90, line 72
+20261221 075839.973 INFO             PET0  perfLogFoundError:       100000  iterations took   1.8919199999999996E-003  seconds. =>    1.8919199999999996E-008  per iteration.
+20261221 075839.973 INFO             PET0  PASS  Performance of ESMF_LogFoundError() 100000x Test, ESMF_LogErrPerfUTest.F90, line 80
+20261221 075839.990 INFO             PET0  perfLogFoundError:      1000000  iterations took   1.7672706999999999E-002  seconds. =>    1.7672706999999998E-008  per iteration.
+20261221 075839.990 INFO             PET0  PASS  Performance of ESMF_LogFoundError() 1000000x Test, ESMF_LogErrPerfUTest.F90, line 88
+20261221 075839.990 INFO             PET0  PASS  Threshold check for ESMF_LogFoundError() 1000000x Test, ESMF_LogErrPerfUTest.F90, line 100
+20261221 075839.990 INFO             PET0  Ending Test, file ESMF_LogErrPerfUTest.F90, line 107
+20261221 075839.990 INFO             PET0  Finalizing ESMF
+20261221 075839.969 INFO             PET1 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261221 075839.970 INFO             PET1 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20261221 075839.970 INFO             PET1 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20261221 075839.970 INFO             PET1 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20261221 075839.970 INFO             PET1 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20261221 075839.970 INFO             PET1 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261221 075839.970 INFO             PET1 Running with ESMF Version   : v9.1.0b00
+20261221 075839.970 INFO             PET1 ESMF library build date/time: "Dec 21 2026" "07:43:43"
+20261221 075839.970 INFO             PET1 ESMF library build location : /scratch3/NCEPDEV/stmp/Gerhard.Theurich/ESMF-Nightly-Testing-Hera/gfortran_13.2.0_openmpi_O_develop/esmf
+20261221 075839.970 INFO             PET1 ESMF_COMM                   : openmpi
+20261221 075839.970 INFO             PET1 ESMF_MOAB                   : enabled
+20261221 075839.970 INFO             PET1 ESMF_LAPACK                 : enabled
+20261221 075839.970 INFO             PET1 ESMF_NETCDF                 : disabled
+20261221 075839.970 INFO             PET1 ESMF_PNETCDF                : disabled
+20261221 075839.970 INFO             PET1 ESMF_PIO                    : disabled
+20261221 075839.970 INFO             PET1 ESMF_YAMLCPP                : enabled
+20261221 075839.970 INFO             PET1  Beginning Test, file ESMF_LogErrPerfUTest.F90, line 55
+20261221 075839.970 INFO             PET1  NUMBER_OF_PROCESSORS           4
+20261221 075839.970 INFO             PET1  perfLogFoundError:         1000  iterations took   2.1528999999999732E-005  seconds. =>    2.1528999999999732E-008  per iteration.
+20261221 075839.970 INFO             PET1  PASS  Performance of ESMF_LogFoundError() 1000x Test, ESMF_LogErrPerfUTest.F90, line 64
+20261221 075839.971 INFO             PET1  perfLogFoundError:        10000  iterations took   2.0838599999999964E-004  seconds. =>    2.0838599999999964E-008  per iteration.
+20261221 075839.971 INFO             PET1  PASS  Performance of ESMF_LogFoundError() 10000x Test, ESMF_LogErrPerfUTest.F90, line 72
+20261221 075839.973 INFO             PET1  perfLogFoundError:       100000  iterations took   1.8786600000000003E-003  seconds. =>    1.8786600000000003E-008  per iteration.
+20261221 075839.973 INFO             PET1  PASS  Performance of ESMF_LogFoundError() 100000x Test, ESMF_LogErrPerfUTest.F90, line 80
+20261221 075839.990 INFO             PET1  perfLogFoundError:      1000000  iterations took   1.7648441000000001E-002  seconds. =>    1.7648441000000002E-008  per iteration.
+20261221 075839.990 INFO             PET1  PASS  Performance of ESMF_LogFoundError() 1000000x Test, ESMF_LogErrPerfUTest.F90, line 88
+20261221 075839.990 INFO             PET1  PASS  Threshold check for ESMF_LogFoundError() 1000000x Test, ESMF_LogErrPerfUTest.F90, line 100
+20261221 075839.990 INFO             PET1  Ending Test, file ESMF_LogErrPerfUTest.F90, line 107
+20261221 075839.990 INFO             PET1  Finalizing ESMF
+20261221 075839.969 INFO             PET2 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261221 075839.969 INFO             PET2 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20261221 075839.969 INFO             PET2 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20261221 075839.969 INFO             PET2 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20261221 075839.969 INFO             PET2 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20261221 075839.969 INFO             PET2 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261221 075839.969 INFO             PET2 Running with ESMF Version   : v9.1.0b00
+20261221 075839.969 INFO             PET2 ESMF library build date/time: "Dec 21 2026" "07:43:43"
+20261221 075839.969 INFO             PET2 ESMF library build location : /scratch3/NCEPDEV/stmp/Gerhard.Theurich/ESMF-Nightly-Testing-Hera/gfortran_13.2.0_openmpi_O_develop/esmf
+20261221 075839.969 INFO             PET2 ESMF_COMM                   : openmpi
+20261221 075839.970 INFO             PET2 ESMF_MOAB                   : enabled
+20261221 075839.970 INFO             PET2 ESMF_LAPACK                 : enabled
+20261221 075839.970 INFO             PET2 ESMF_NETCDF                 : disabled
+20261221 075839.970 INFO             PET2 ESMF_PNETCDF                : disabled
+20261221 075839.970 INFO             PET2 ESMF_PIO                    : disabled
+20261221 075839.970 INFO             PET2 ESMF_YAMLCPP                : enabled
+20261221 075839.970 INFO             PET2  Beginning Test, file ESMF_LogErrPerfUTest.F90, line 55
+20261221 075839.970 INFO             PET2  NUMBER_OF_PROCESSORS           4
+20261221 075839.970 INFO             PET2  perfLogFoundError:         1000  iterations took   2.1466999999999840E-005  seconds. =>    2.1466999999999841E-008  per iteration.
+20261221 075839.970 INFO             PET2  PASS  Performance of ESMF_LogFoundError() 1000x Test, ESMF_LogErrPerfUTest.F90, line 64
+20261221 075839.971 INFO             PET2  perfLogFoundError:        10000  iterations took   2.1025899999999997E-004  seconds. =>    2.1025899999999997E-008  per iteration.
+20261221 075839.971 INFO             PET2  PASS  Performance of ESMF_LogFoundError() 10000x Test, ESMF_LogErrPerfUTest.F90, line 72
+20261221 075839.973 INFO             PET2  perfLogFoundError:       100000  iterations took   1.8884770000000000E-003  seconds. =>    1.8884770000000000E-008  per iteration.
+20261221 075839.973 INFO             PET2  PASS  Performance of ESMF_LogFoundError() 100000x Test, ESMF_LogErrPerfUTest.F90, line 80
+20261221 075839.990 INFO             PET2  perfLogFoundError:      1000000  iterations took   1.7697899999999999E-002  seconds. =>    1.7697899999999999E-008  per iteration.
+20261221 075839.990 INFO             PET2  PASS  Performance of ESMF_LogFoundError() 1000000x Test, ESMF_LogErrPerfUTest.F90, line 88
+20261221 075839.990 INFO             PET2  PASS  Threshold check for ESMF_LogFoundError() 1000000x Test, ESMF_LogErrPerfUTest.F90, line 100
+20261221 075839.990 INFO             PET2  Ending Test, file ESMF_LogErrPerfUTest.F90, line 107
+20261221 075839.990 INFO             PET2  Finalizing ESMF
+20261221 075839.970 INFO             PET3 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261221 075839.970 INFO             PET3 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20261221 075839.970 INFO             PET3 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20261221 075839.970 INFO             PET3 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20261221 075839.970 INFO             PET3 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20261221 075839.970 INFO             PET3 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261221 075839.970 INFO             PET3 Running with ESMF Version   : v9.1.0b00
+20261221 075839.970 INFO             PET3 ESMF library build date/time: "Dec 21 2026" "07:43:43"
+20261221 075839.970 INFO             PET3 ESMF library build location : /scratch3/NCEPDEV/stmp/Gerhard.Theurich/ESMF-Nightly-Testing-Hera/gfortran_13.2.0_openmpi_O_develop/esmf
+20261221 075839.970 INFO             PET3 ESMF_COMM                   : openmpi
+20261221 075839.970 INFO             PET3 ESMF_MOAB                   : enabled
+20261221 075839.970 INFO             PET3 ESMF_LAPACK                 : enabled
+20261221 075839.970 INFO             PET3 ESMF_NETCDF                 : disabled
+20261221 075839.970 INFO             PET3 ESMF_PNETCDF                : disabled
+20261221 075839.970 INFO             PET3 ESMF_PIO                    : disabled
+20261221 075839.970 INFO             PET3 ESMF_YAMLCPP                : enabled
+20261221 075839.970 INFO             PET3  Beginning Test, file ESMF_LogErrPerfUTest.F90, line 55
+20261221 075839.970 INFO             PET3  NUMBER_OF_PROCESSORS           4
+20261221 075839.970 INFO             PET3  perfLogFoundError:         1000  iterations took   1.8165000000000108E-005  seconds. =>    1.8165000000000107E-008  per iteration.
+20261221 075839.970 INFO             PET3  PASS  Performance of ESMF_LogFoundError() 1000x Test, ESMF_LogErrPerfUTest.F90, line 64
+20261221 075839.971 INFO             PET3  perfLogFoundError:        10000  iterations took   1.7636599999999985E-004  seconds. =>    1.7636599999999986E-008  per iteration.
+20261221 075839.971 INFO             PET3  PASS  Performance of ESMF_LogFoundError() 10000x Test, ESMF_LogErrPerfUTest.F90, line 72
+20261221 075839.972 INFO             PET3  perfLogFoundError:       100000  iterations took   1.7690390000000000E-003  seconds. =>    1.7690390000000000E-008  per iteration.
+20261221 075839.972 INFO             PET3  PASS  Performance of ESMF_LogFoundError() 100000x Test, ESMF_LogErrPerfUTest.F90, line 80
+20261221 075839.990 INFO             PET3  perfLogFoundError:      1000000  iterations took   1.7654856999999999E-002  seconds. =>    1.7654856999999999E-008  per iteration.
+20261221 075839.990 INFO             PET3  PASS  Performance of ESMF_LogFoundError() 1000000x Test, ESMF_LogErrPerfUTest.F90, line 88
+20261221 075839.990 INFO             PET3  PASS  Threshold check for ESMF_LogFoundError() 1000000x Test, ESMF_LogErrPerfUTest.F90, line 100
+20261221 075839.990 INFO             PET3  Ending Test, file ESMF_LogErrPerfUTest.F90, line 107
+20261221 075839.990 INFO             PET3  Finalizing ESMF
