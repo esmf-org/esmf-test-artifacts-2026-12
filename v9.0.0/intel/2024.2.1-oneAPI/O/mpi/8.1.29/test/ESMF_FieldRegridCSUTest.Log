@@ -1,0 +1,141 @@
+2026-12-22 01:36:29
+20261222 015701.184 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261222 015701.184 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20261222 015701.184 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20261222 015701.184 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20261222 015701.184 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20261222 015701.184 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261222 015701.184 INFO             PET0 Running with ESMF Version   : v9.0.0
+20261222 015701.184 INFO             PET0 ESMF library build date/time: "Dec 22 2026" "01:34:39"
+20261222 015701.184 INFO             PET0 ESMF library build location : /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/intel_2024.2.1-oneAPI_mpi_O_v9.0.0/esmf
+20261222 015701.184 INFO             PET0 ESMF_COMM                   : mpi
+20261222 015701.185 INFO             PET0 ESMF_MOAB                   : enabled
+20261222 015701.185 INFO             PET0 ESMF_LAPACK                 : enabled
+20261222 015701.185 INFO             PET0 ESMF_NETCDF                 : enabled
+20261222 015701.185 INFO             PET0 ESMF_PNETCDF                : disabled
+20261222 015701.185 INFO             PET0 ESMF_PIO                    : enabled
+20261222 015701.185 INFO             PET0 ESMF_YAMLCPP                : enabled
+20261222 015701.185 INFO             PET0  Beginning Test, file ESMF_FieldRegridCSUTest.F90, line 60
+20261222 015701.185 INFO             PET0  NUMBER_OF_PROCESSORS           4
+20261222 015701.214 INFO             PET0  PASS  Bilinear regrid a cubed sphere Grid with regular decomposition, ESMF_FieldRegridCSUTest.F90, line 80
+20261222 015701.234 INFO             PET0  PASS  Bilinear regrid a cubed sphere Grid with irregular decomposition, ESMF_FieldRegridCSUTest.F90, line 96
+20261222 015701.257 INFO             PET0  PASS  Bilinear regrid a cubed sphere Grid with ESMF_COORDSYS_SPH_RAD, ESMF_FieldRegridCSUTest.F90, line 112
+20261222 015701.395 INFO             PET0  PASS  Patch regrid a cubed sphere Grid, ESMF_FieldRegridCSUTest.F90, line 129
+20261222 015701.407 INFO             PET0  PASS  Nearest neighbor regrid a cubed sphere Grid, ESMF_FieldRegridCSUTest.F90, line 148
+20261222 015701.453 INFO             PET0  PASS  Conservative regrid a cubed sphere Grid with regular decomposition, ESMF_FieldRegridCSUTest.F90, line 164
+20261222 015701.497 INFO             PET0  PASS  Conservative regrid a cubed sphere Grid with irregular decomposition, ESMF_FieldRegridCSUTest.F90, line 180
+20261222 015701.589 INFO             PET0  PASS  Bilinear regrid a cubed sphere Mesh, ESMF_FieldRegridCSUTest.F90, line 196
+20261222 015701.819 INFO             PET0  PASS  Patch regrid a cubed sphere Mesh, ESMF_FieldRegridCSUTest.F90, line 212
+20261222 015701.877 INFO             PET0  PASS  Nearest neighbor regrid a cubed sphere Mesh, ESMF_FieldRegridCSUTest.F90, line 231
+20261222 015701.992 INFO             PET0  PASS  Conservative regrid a cubed sphere Mesh, ESMF_FieldRegridCSUTest.F90, line 246
+20261222 015702.063 INFO             PET0  PASS  Bilinear regrid a regularly decomposed cubed sphere Grid defined in GRIDSPEC Mosaic file, ESMF_FieldRegridCSUTest.F90, line 262
+20261222 015702.117 INFO             PET0  PASS  Bilinear regrid an irregularly decomposed cubed sphere Grid defined in GRIDSPEC Mosaic file, ESMF_FieldRegridCSUTest.F90, line 282
+20261222 015702.263 INFO             PET0  PASS  Conservative regrid a regularly decomposed cubed sphere Grid defined in a GRIDSPEC Mosaic file, ESMF_FieldRegridCSUTest.F90, line 302
+20261222 015702.409 INFO             PET0  PASS  Conservative regrid a irregularly decomposed cubed sphere Grid defined in a GRIDSPEC Mosaic file, ESMF_FieldRegridCSUTest.F90, line 323
+20261222 015702.409 INFO             PET0  Ending Test, file ESMF_FieldRegridCSUTest.F90, line 332
+20261222 015702.409 INFO             PET0  Finalizing ESMF
+20261222 015701.184 INFO             PET1 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261222 015701.184 INFO             PET1 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20261222 015701.184 INFO             PET1 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20261222 015701.184 INFO             PET1 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20261222 015701.184 INFO             PET1 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20261222 015701.184 INFO             PET1 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261222 015701.184 INFO             PET1 Running with ESMF Version   : v9.0.0
+20261222 015701.184 INFO             PET1 ESMF library build date/time: "Dec 22 2026" "01:34:39"
+20261222 015701.184 INFO             PET1 ESMF library build location : /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/intel_2024.2.1-oneAPI_mpi_O_v9.0.0/esmf
+20261222 015701.184 INFO             PET1 ESMF_COMM                   : mpi
+20261222 015701.184 INFO             PET1 ESMF_MOAB                   : enabled
+20261222 015701.184 INFO             PET1 ESMF_LAPACK                 : enabled
+20261222 015701.184 INFO             PET1 ESMF_NETCDF                 : enabled
+20261222 015701.184 INFO             PET1 ESMF_PNETCDF                : disabled
+20261222 015701.184 INFO             PET1 ESMF_PIO                    : enabled
+20261222 015701.184 INFO             PET1 ESMF_YAMLCPP                : enabled
+20261222 015701.185 INFO             PET1  Beginning Test, file ESMF_FieldRegridCSUTest.F90, line 60
+20261222 015701.185 INFO             PET1  NUMBER_OF_PROCESSORS           4
+20261222 015701.214 INFO             PET1  PASS  Bilinear regrid a cubed sphere Grid with regular decomposition, ESMF_FieldRegridCSUTest.F90, line 80
+20261222 015701.234 INFO             PET1  PASS  Bilinear regrid a cubed sphere Grid with irregular decomposition, ESMF_FieldRegridCSUTest.F90, line 96
+20261222 015701.257 INFO             PET1  PASS  Bilinear regrid a cubed sphere Grid with ESMF_COORDSYS_SPH_RAD, ESMF_FieldRegridCSUTest.F90, line 112
+20261222 015701.395 INFO             PET1  PASS  Patch regrid a cubed sphere Grid, ESMF_FieldRegridCSUTest.F90, line 129
+20261222 015701.407 INFO             PET1  PASS  Nearest neighbor regrid a cubed sphere Grid, ESMF_FieldRegridCSUTest.F90, line 148
+20261222 015701.453 INFO             PET1  PASS  Conservative regrid a cubed sphere Grid with regular decomposition, ESMF_FieldRegridCSUTest.F90, line 164
+20261222 015701.497 INFO             PET1  PASS  Conservative regrid a cubed sphere Grid with irregular decomposition, ESMF_FieldRegridCSUTest.F90, line 180
+20261222 015701.589 INFO             PET1  PASS  Bilinear regrid a cubed sphere Mesh, ESMF_FieldRegridCSUTest.F90, line 196
+20261222 015701.820 INFO             PET1  PASS  Patch regrid a cubed sphere Mesh, ESMF_FieldRegridCSUTest.F90, line 212
+20261222 015701.877 INFO             PET1  PASS  Nearest neighbor regrid a cubed sphere Mesh, ESMF_FieldRegridCSUTest.F90, line 231
+20261222 015701.992 INFO             PET1  PASS  Conservative regrid a cubed sphere Mesh, ESMF_FieldRegridCSUTest.F90, line 246
+20261222 015702.063 INFO             PET1  PASS  Bilinear regrid a regularly decomposed cubed sphere Grid defined in GRIDSPEC Mosaic file, ESMF_FieldRegridCSUTest.F90, line 262
+20261222 015702.117 INFO             PET1  PASS  Bilinear regrid an irregularly decomposed cubed sphere Grid defined in GRIDSPEC Mosaic file, ESMF_FieldRegridCSUTest.F90, line 282
+20261222 015702.263 INFO             PET1  PASS  Conservative regrid a regularly decomposed cubed sphere Grid defined in a GRIDSPEC Mosaic file, ESMF_FieldRegridCSUTest.F90, line 302
+20261222 015702.409 INFO             PET1  PASS  Conservative regrid a irregularly decomposed cubed sphere Grid defined in a GRIDSPEC Mosaic file, ESMF_FieldRegridCSUTest.F90, line 323
+20261222 015702.409 INFO             PET1  Ending Test, file ESMF_FieldRegridCSUTest.F90, line 332
+20261222 015702.409 INFO             PET1  Finalizing ESMF
+20261222 015701.184 INFO             PET2 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261222 015701.184 INFO             PET2 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20261222 015701.184 INFO             PET2 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20261222 015701.184 INFO             PET2 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20261222 015701.184 INFO             PET2 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20261222 015701.184 INFO             PET2 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261222 015701.184 INFO             PET2 Running with ESMF Version   : v9.0.0
+20261222 015701.184 INFO             PET2 ESMF library build date/time: "Dec 22 2026" "01:34:39"
+20261222 015701.184 INFO             PET2 ESMF library build location : /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/intel_2024.2.1-oneAPI_mpi_O_v9.0.0/esmf
+20261222 015701.184 INFO             PET2 ESMF_COMM                   : mpi
+20261222 015701.184 INFO             PET2 ESMF_MOAB                   : enabled
+20261222 015701.184 INFO             PET2 ESMF_LAPACK                 : enabled
+20261222 015701.184 INFO             PET2 ESMF_NETCDF                 : enabled
+20261222 015701.184 INFO             PET2 ESMF_PNETCDF                : disabled
+20261222 015701.184 INFO             PET2 ESMF_PIO                    : enabled
+20261222 015701.184 INFO             PET2 ESMF_YAMLCPP                : enabled
+20261222 015701.185 INFO             PET2  Beginning Test, file ESMF_FieldRegridCSUTest.F90, line 60
+20261222 015701.185 INFO             PET2  NUMBER_OF_PROCESSORS           4
+20261222 015701.214 INFO             PET2  PASS  Bilinear regrid a cubed sphere Grid with regular decomposition, ESMF_FieldRegridCSUTest.F90, line 80
+20261222 015701.234 INFO             PET2  PASS  Bilinear regrid a cubed sphere Grid with irregular decomposition, ESMF_FieldRegridCSUTest.F90, line 96
+20261222 015701.257 INFO             PET2  PASS  Bilinear regrid a cubed sphere Grid with ESMF_COORDSYS_SPH_RAD, ESMF_FieldRegridCSUTest.F90, line 112
+20261222 015701.395 INFO             PET2  PASS  Patch regrid a cubed sphere Grid, ESMF_FieldRegridCSUTest.F90, line 129
+20261222 015701.407 INFO             PET2  PASS  Nearest neighbor regrid a cubed sphere Grid, ESMF_FieldRegridCSUTest.F90, line 148
+20261222 015701.453 INFO             PET2  PASS  Conservative regrid a cubed sphere Grid with regular decomposition, ESMF_FieldRegridCSUTest.F90, line 164
+20261222 015701.497 INFO             PET2  PASS  Conservative regrid a cubed sphere Grid with irregular decomposition, ESMF_FieldRegridCSUTest.F90, line 180
+20261222 015701.588 INFO             PET2  PASS  Bilinear regrid a cubed sphere Mesh, ESMF_FieldRegridCSUTest.F90, line 196
+20261222 015701.819 INFO             PET2  PASS  Patch regrid a cubed sphere Mesh, ESMF_FieldRegridCSUTest.F90, line 212
+20261222 015701.877 INFO             PET2  PASS  Nearest neighbor regrid a cubed sphere Mesh, ESMF_FieldRegridCSUTest.F90, line 231
+20261222 015701.991 INFO             PET2  PASS  Conservative regrid a cubed sphere Mesh, ESMF_FieldRegridCSUTest.F90, line 246
+20261222 015702.063 INFO             PET2  PASS  Bilinear regrid a regularly decomposed cubed sphere Grid defined in GRIDSPEC Mosaic file, ESMF_FieldRegridCSUTest.F90, line 262
+20261222 015702.117 INFO             PET2  PASS  Bilinear regrid an irregularly decomposed cubed sphere Grid defined in GRIDSPEC Mosaic file, ESMF_FieldRegridCSUTest.F90, line 282
+20261222 015702.263 INFO             PET2  PASS  Conservative regrid a regularly decomposed cubed sphere Grid defined in a GRIDSPEC Mosaic file, ESMF_FieldRegridCSUTest.F90, line 302
+20261222 015702.409 INFO             PET2  PASS  Conservative regrid a irregularly decomposed cubed sphere Grid defined in a GRIDSPEC Mosaic file, ESMF_FieldRegridCSUTest.F90, line 323
+20261222 015702.409 INFO             PET2  Ending Test, file ESMF_FieldRegridCSUTest.F90, line 332
+20261222 015702.409 INFO             PET2  Finalizing ESMF
+20261222 015701.184 INFO             PET3 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261222 015701.184 INFO             PET3 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20261222 015701.184 INFO             PET3 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20261222 015701.184 INFO             PET3 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20261222 015701.184 INFO             PET3 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20261222 015701.184 INFO             PET3 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261222 015701.184 INFO             PET3 Running with ESMF Version   : v9.0.0
+20261222 015701.184 INFO             PET3 ESMF library build date/time: "Dec 22 2026" "01:34:39"
+20261222 015701.184 INFO             PET3 ESMF library build location : /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/intel_2024.2.1-oneAPI_mpi_O_v9.0.0/esmf
+20261222 015701.184 INFO             PET3 ESMF_COMM                   : mpi
+20261222 015701.185 INFO             PET3 ESMF_MOAB                   : enabled
+20261222 015701.185 INFO             PET3 ESMF_LAPACK                 : enabled
+20261222 015701.185 INFO             PET3 ESMF_NETCDF                 : enabled
+20261222 015701.185 INFO             PET3 ESMF_PNETCDF                : disabled
+20261222 015701.185 INFO             PET3 ESMF_PIO                    : enabled
+20261222 015701.185 INFO             PET3 ESMF_YAMLCPP                : enabled
+20261222 015701.185 INFO             PET3  Beginning Test, file ESMF_FieldRegridCSUTest.F90, line 60
+20261222 015701.185 INFO             PET3  NUMBER_OF_PROCESSORS           4
+20261222 015701.214 INFO             PET3  PASS  Bilinear regrid a cubed sphere Grid with regular decomposition, ESMF_FieldRegridCSUTest.F90, line 80
+20261222 015701.234 INFO             PET3  PASS  Bilinear regrid a cubed sphere Grid with irregular decomposition, ESMF_FieldRegridCSUTest.F90, line 96
+20261222 015701.257 INFO             PET3  PASS  Bilinear regrid a cubed sphere Grid with ESMF_COORDSYS_SPH_RAD, ESMF_FieldRegridCSUTest.F90, line 112
+20261222 015701.395 INFO             PET3  PASS  Patch regrid a cubed sphere Grid, ESMF_FieldRegridCSUTest.F90, line 129
+20261222 015701.407 INFO             PET3  PASS  Nearest neighbor regrid a cubed sphere Grid, ESMF_FieldRegridCSUTest.F90, line 148
+20261222 015701.453 INFO             PET3  PASS  Conservative regrid a cubed sphere Grid with regular decomposition, ESMF_FieldRegridCSUTest.F90, line 164
+20261222 015701.497 INFO             PET3  PASS  Conservative regrid a cubed sphere Grid with irregular decomposition, ESMF_FieldRegridCSUTest.F90, line 180
+20261222 015701.588 INFO             PET3  PASS  Bilinear regrid a cubed sphere Mesh, ESMF_FieldRegridCSUTest.F90, line 196
+20261222 015701.819 INFO             PET3  PASS  Patch regrid a cubed sphere Mesh, ESMF_FieldRegridCSUTest.F90, line 212
+20261222 015701.877 INFO             PET3  PASS  Nearest neighbor regrid a cubed sphere Mesh, ESMF_FieldRegridCSUTest.F90, line 231
+20261222 015701.991 INFO             PET3  PASS  Conservative regrid a cubed sphere Mesh, ESMF_FieldRegridCSUTest.F90, line 246
+20261222 015702.063 INFO             PET3  PASS  Bilinear regrid a regularly decomposed cubed sphere Grid defined in GRIDSPEC Mosaic file, ESMF_FieldRegridCSUTest.F90, line 262
+20261222 015702.117 INFO             PET3  PASS  Bilinear regrid an irregularly decomposed cubed sphere Grid defined in GRIDSPEC Mosaic file, ESMF_FieldRegridCSUTest.F90, line 282
+20261222 015702.263 INFO             PET3  PASS  Conservative regrid a regularly decomposed cubed sphere Grid defined in a GRIDSPEC Mosaic file, ESMF_FieldRegridCSUTest.F90, line 302
+20261222 015702.409 INFO             PET3  PASS  Conservative regrid a irregularly decomposed cubed sphere Grid defined in a GRIDSPEC Mosaic file, ESMF_FieldRegridCSUTest.F90, line 323
+20261222 015702.409 INFO             PET3  Ending Test, file ESMF_FieldRegridCSUTest.F90, line 332
+20261222 015702.409 INFO             PET3  Finalizing ESMF
