@@ -1,0 +1,655 @@
+2026-12-21 20:17:18
+20261221 204446.012 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261221 204446.012 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20261221 204446.012 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20261221 204446.012 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20261221 204446.012 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20261221 204446.012 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261221 204446.012 INFO             PET0 Running with ESMF Version   : v9.0.0
+20261221 204446.012 INFO             PET0 ESMF library build date/time: "Dec 21 2026" "20:16:01"
+20261221 204446.012 INFO             PET0 ESMF library build location : /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf
+20261221 204446.012 INFO             PET0 ESMF_COMM                   : openmpi
+20261221 204446.012 INFO             PET0 ESMF_MOAB                   : enabled
+20261221 204446.012 INFO             PET0 ESMF_LAPACK                 : enabled
+20261221 204446.012 INFO             PET0 ESMF_NETCDF                 : enabled
+20261221 204446.012 INFO             PET0 ESMF_PNETCDF                : disabled
+20261221 204446.012 INFO             PET0 ESMF_PIO                    : enabled
+20261221 204446.012 INFO             PET0 ESMF_YAMLCPP                : enabled
+20261221 204446.497 ERROR            PET0 ESMF_Grid.F90:29697 ESMF_GridCreateDistgridReg Input argument out of range  - - decompFlag isn't allowed to be ESMF_DECOMP_CYCLIC when creating a Grid.
+20261221 204446.498 ERROR            PET0 ESMF_Grid.F90:9350 ESMF_GridCreate1PeriDimR Input argument out of range  - Internal subroutine call returned Error
+20261221 204446.498 ERROR            PET0 ESMF_Grid.F90:6794 ESMF_GridCreateFrmScrip Input argument out of range  - Internal subroutine call returned Error
+20261221 204446.498 ERROR            PET0 ESMF_Grid.F90:6520 ESMF_GridCreateFrmNCFile Input argument out of range  - Internal subroutine call returned Error
+20261221 204446.498 ERROR            PET0 ESMF_Grid_C.F90:319 f_esmf_gridcreatefromfile Input argument out of range  - Internal subroutine call returned Error
+20261221 204446.498 ERROR            PET0 ESMCI_Grid.C:658 ESMCI::Grid::createfromfile() Input argument out of range  - Internal subroutine call returned Error
+20261221 204446.498 ERROR            PET0 ESMC_Grid.C:180 ESMC_GridCreateFromFile() Input argument out of range  - Internal subroutine call returned Error
+20261221 204446.534 ERROR            PET0 ESMF_Grid.F90:29697 ESMF_GridCreateDistgridReg Input argument out of range  - - decompFlag isn't allowed to be ESMF_DECOMP_CYCLIC when creating a Grid.
+20261221 204446.534 ERROR            PET0 ESMF_Grid.F90:9350 ESMF_GridCreate1PeriDimR Input argument out of range  - Internal subroutine call returned Error
+20261221 204446.534 ERROR            PET0 ESMF_Grid.F90:6794 ESMF_GridCreateFrmScrip Input argument out of range  - Internal subroutine call returned Error
+20261221 204446.534 ERROR            PET0 ESMF_Grid.F90:6520 ESMF_GridCreateFrmNCFile Input argument out of range  - Internal subroutine call returned Error
+20261221 204446.534 ERROR            PET0 ESMF_Grid_C.F90:319 f_esmf_gridcreatefromfile Input argument out of range  - Internal subroutine call returned Error
+20261221 204446.534 ERROR            PET0 ESMCI_Grid.C:658 ESMCI::Grid::createfromfile() Input argument out of range  - Internal subroutine call returned Error
+20261221 204446.534 ERROR            PET0 ESMC_Grid.C:180 ESMC_GridCreateFromFile() Input argument out of range  - Internal subroutine call returned Error
+20261221 204446.575 ERROR            PET0 ESMF_Grid.F90:29697 ESMF_GridCreateDistgridReg Input argument out of range  - - decompFlag isn't allowed to be ESMF_DECOMP_CYCLIC when creating a Grid.
+20261221 204446.575 ERROR            PET0 ESMF_Grid.F90:9350 ESMF_GridCreate1PeriDimR Input argument out of range  - Internal subroutine call returned Error
+20261221 204446.575 ERROR            PET0 ESMF_Grid.F90:6794 ESMF_GridCreateFrmScrip Input argument out of range  - Internal subroutine call returned Error
+20261221 204446.575 ERROR            PET0 ESMF_Grid.F90:6520 ESMF_GridCreateFrmNCFile Input argument out of range  - Internal subroutine call returned Error
+20261221 204446.575 ERROR            PET0 ESMF_Grid_C.F90:319 f_esmf_gridcreatefromfile Input argument out of range  - Internal subroutine call returned Error
+20261221 204446.575 ERROR            PET0 ESMCI_Grid.C:658 ESMCI::Grid::createfromfile() Input argument out of range  - Internal subroutine call returned Error
+20261221 204446.575 ERROR            PET0 ESMC_Grid.C:180 ESMC_GridCreateFromFile() Input argument out of range  - Internal subroutine call returned Error
+20261221 204446.607 ERROR            PET0 ESMF_Grid.F90:29697 ESMF_GridCreateDistgridReg Input argument out of range  - - decompFlag isn't allowed to be ESMF_DECOMP_CYCLIC when creating a Grid.
+20261221 204446.607 ERROR            PET0 ESMF_Grid.F90:9350 ESMF_GridCreate1PeriDimR Input argument out of range  - Internal subroutine call returned Error
+20261221 204446.607 ERROR            PET0 ESMF_Grid.F90:6794 ESMF_GridCreateFrmScrip Input argument out of range  - Internal subroutine call returned Error
+20261221 204446.607 ERROR            PET0 ESMF_Grid.F90:6520 ESMF_GridCreateFrmNCFile Input argument out of range  - Internal subroutine call returned Error
+20261221 204446.607 ERROR            PET0 ESMF_Grid_C.F90:319 f_esmf_gridcreatefromfile Input argument out of range  - Internal subroutine call returned Error
+20261221 204446.607 ERROR            PET0 ESMCI_Grid.C:658 ESMCI::Grid::createfromfile() Input argument out of range  - Internal subroutine call returned Error
+20261221 204446.607 ERROR            PET0 ESMC_Grid.C:180 ESMC_GridCreateFromFile() Input argument out of range  - Internal subroutine call returned Error
+20261221 204446.639 ERROR            PET0 ESMF_Grid.F90:29697 ESMF_GridCreateDistgridReg Input argument out of range  - - decompFlag isn't allowed to be ESMF_DECOMP_CYCLIC when creating a Grid.
+20261221 204446.639 ERROR            PET0 ESMF_Grid.F90:9350 ESMF_GridCreate1PeriDimR Input argument out of range  - Internal subroutine call returned Error
+20261221 204446.639 ERROR            PET0 ESMF_Grid.F90:6794 ESMF_GridCreateFrmScrip Input argument out of range  - Internal subroutine call returned Error
+20261221 204446.639 ERROR            PET0 ESMF_Grid.F90:6520 ESMF_GridCreateFrmNCFile Input argument out of range  - Internal subroutine call returned Error
+20261221 204446.640 ERROR            PET0 ESMF_Grid_C.F90:319 f_esmf_gridcreatefromfile Input argument out of range  - Internal subroutine call returned Error
+20261221 204446.640 ERROR            PET0 ESMCI_Grid.C:658 ESMCI::Grid::createfromfile() Input argument out of range  - Internal subroutine call returned Error
+20261221 204446.640 ERROR            PET0 ESMC_Grid.C:180 ESMC_GridCreateFromFile() Input argument out of range  - Internal subroutine call returned Error
+20261221 204446.680 ERROR            PET0 ESMF_Grid.F90:29697 ESMF_GridCreateDistgridReg Input argument out of range  - - decompFlag isn't allowed to be ESMF_DECOMP_CYCLIC when creating a Grid.
+20261221 204446.680 ERROR            PET0 ESMF_Grid.F90:9350 ESMF_GridCreate1PeriDimR Input argument out of range  - Internal subroutine call returned Error
+20261221 204446.680 ERROR            PET0 ESMF_Grid.F90:6794 ESMF_GridCreateFrmScrip Input argument out of range  - Internal subroutine call returned Error
+20261221 204446.680 ERROR            PET0 ESMF_Grid.F90:6520 ESMF_GridCreateFrmNCFile Input argument out of range  - Internal subroutine call returned Error
+20261221 204446.680 ERROR            PET0 ESMF_Grid_C.F90:319 f_esmf_gridcreatefromfile Input argument out of range  - Internal subroutine call returned Error
+20261221 204446.680 ERROR            PET0 ESMCI_Grid.C:658 ESMCI::Grid::createfromfile() Input argument out of range  - Internal subroutine call returned Error
+20261221 204446.680 ERROR            PET0 ESMC_Grid.C:180 ESMC_GridCreateFromFile() Input argument out of range  - Internal subroutine call returned Error
+20261221 204446.717 ERROR            PET0 ESMF_Grid.F90:29697 ESMF_GridCreateDistgridReg Input argument out of range  - - decompFlag isn't allowed to be ESMF_DECOMP_CYCLIC when creating a Grid.
+20261221 204446.717 ERROR            PET0 ESMF_Grid.F90:9350 ESMF_GridCreate1PeriDimR Input argument out of range  - Internal subroutine call returned Error
+20261221 204446.717 ERROR            PET0 ESMF_Grid.F90:6794 ESMF_GridCreateFrmScrip Input argument out of range  - Internal subroutine call returned Error
+20261221 204446.717 ERROR            PET0 ESMF_Grid.F90:6520 ESMF_GridCreateFrmNCFile Input argument out of range  - Internal subroutine call returned Error
+20261221 204446.717 ERROR            PET0 ESMF_Grid_C.F90:319 f_esmf_gridcreatefromfile Input argument out of range  - Internal subroutine call returned Error
+20261221 204446.717 ERROR            PET0 ESMCI_Grid.C:658 ESMCI::Grid::createfromfile() Input argument out of range  - Internal subroutine call returned Error
+20261221 204446.717 ERROR            PET0 ESMC_Grid.C:180 ESMC_GridCreateFromFile() Input argument out of range  - Internal subroutine call returned Error
+20261221 204446.930 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204446.930 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204446.930 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204446.931 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204446.931 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204446.931 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204446.944 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204446.944 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204446.944 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204446.969 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204446.969 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204446.969 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204447.968 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204447.968 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204447.968 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.015 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.015 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.015 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.016 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.016 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.016 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.018 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.018 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.018 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.018 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.018 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.018 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.020 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.020 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.020 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.021 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.021 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.021 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.022 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.022 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.022 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.022 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.023 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.023 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.024 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.024 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.024 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.024 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.024 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.024 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.026 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.026 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.026 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.026 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.026 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.026 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.028 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.028 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.028 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.028 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.028 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.028 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.030 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.030 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.030 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.030 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.030 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.030 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.031 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.031 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.031 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.032 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.032 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.032 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.033 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.033 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.033 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.034 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.034 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.034 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.035 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.035 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.035 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.035 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.035 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.035 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.037 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.037 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.037 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.037 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.037 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.037 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.039 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.039 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.039 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.039 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.039 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.039 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.040 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.040 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.040 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.041 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.041 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.041 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.042 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.042 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.042 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.042 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.043 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.043 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.044 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.044 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.044 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.044 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.044 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.044 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.051 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.051 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.051 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.051 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.051 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.051 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.058 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.058 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.058 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.058 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.058 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.058 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.059 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.059 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.059 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.060 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.060 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.060 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.061 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.061 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.061 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.061 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.061 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.061 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.068 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.068 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.068 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.068 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.068 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.068 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.070 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.070 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.070 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.071 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.071 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.071 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.072 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.072 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.072 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.073 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.073 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.073 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.074 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.074 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.074 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.075 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.075 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.075 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.076 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.076 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.076 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.077 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.077 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.077 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.079 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.079 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.079 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.079 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.079 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.079 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.080 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.080 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.080 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.081 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.081 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.081 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.082 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.082 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.082 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.083 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.083 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.083 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.084 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.084 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.084 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.085 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.085 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.085 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.086 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.086 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.086 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.087 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.087 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.087 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.088 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.088 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.088 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.089 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.089 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.089 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.090 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.090 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.090 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.091 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.091 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.091 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.092 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.092 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.092 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.093 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.093 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.093 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.094 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.094 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.094 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.095 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.095 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.095 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.096 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.096 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.096 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.097 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.097 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.097 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.098 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.098 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.098 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.099 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.099 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.099 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.103 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.103 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.103 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.103 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.103 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.103 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.107 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.107 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.107 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.108 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.108 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.108 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.112 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.112 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.112 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.113 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.113 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.113 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.116 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.116 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.116 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.117 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.117 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.117 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.121 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.121 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.121 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.122 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.122 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.122 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.123 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.123 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.123 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.124 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.124 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.124 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.125 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.125 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.125 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.126 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.126 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.126 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.127 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.127 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.127 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.128 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204448.128 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204448.128 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204458.854 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204458.854 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204458.854 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204518.883 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204518.885 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204518.885 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204631.704 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204631.705 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204631.705 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204631.718 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204631.718 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204631.718 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204631.946 INFO             PET0  Finalizing ESMF
+20261221 204632.599 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261221 204632.599 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20261221 204632.599 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20261221 204632.599 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20261221 204632.599 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20261221 204632.599 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261221 204632.599 INFO             PET0 Running with ESMF Version   : v9.0.0
+20261221 204632.599 INFO             PET0 ESMF library build date/time: "Dec 21 2026" "20:16:01"
+20261221 204632.599 INFO             PET0 ESMF library build location : /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf
+20261221 204632.599 INFO             PET0 ESMF_COMM                   : openmpi
+20261221 204632.599 INFO             PET0 ESMF_MOAB                   : enabled
+20261221 204632.599 INFO             PET0 ESMF_LAPACK                 : enabled
+20261221 204632.599 INFO             PET0 ESMF_NETCDF                 : enabled
+20261221 204632.599 INFO             PET0 ESMF_PNETCDF                : disabled
+20261221 204632.599 INFO             PET0 ESMF_PIO                    : enabled
+20261221 204632.599 INFO             PET0 ESMF_YAMLCPP                : enabled
+20261221 204632.783 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204632.783 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204632.783 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204632.788 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204632.788 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204632.788 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204632.860 ERROR            PET0 ESMF_Grid.F90:29697 ESMF_GridCreateDistgridReg Input argument out of range  - - decompFlag isn't allowed to be ESMF_DECOMP_CYCLIC when creating a Grid.
+20261221 204632.860 ERROR            PET0 ESMF_Grid.F90:9350 ESMF_GridCreate1PeriDimR Input argument out of range  - Internal subroutine call returned Error
+20261221 204632.860 ERROR            PET0 ESMF_Grid.F90:6794 ESMF_GridCreateFrmScrip Input argument out of range  - Internal subroutine call returned Error
+20261221 204632.860 ERROR            PET0 ESMF_Grid.F90:6520 ESMF_GridCreateFrmNCFile Input argument out of range  - Internal subroutine call returned Error
+20261221 204632.860 ERROR            PET0 ESMF_Grid_C.F90:319 f_esmf_gridcreatefromfile Input argument out of range  - Internal subroutine call returned Error
+20261221 204632.860 ERROR            PET0 ESMCI_Grid.C:658 ESMCI::Grid::createfromfile() Input argument out of range  - Internal subroutine call returned Error
+20261221 204632.860 ERROR            PET0 ESMC_Grid.C:180 ESMC_GridCreateFromFile() Input argument out of range  - Internal subroutine call returned Error
+20261221 204632.904 ERROR            PET0 ESMF_Grid.F90:29697 ESMF_GridCreateDistgridReg Input argument out of range  - - decompFlag isn't allowed to be ESMF_DECOMP_CYCLIC when creating a Grid.
+20261221 204632.904 ERROR            PET0 ESMF_Grid.F90:9350 ESMF_GridCreate1PeriDimR Input argument out of range  - Internal subroutine call returned Error
+20261221 204632.904 ERROR            PET0 ESMF_Grid.F90:6794 ESMF_GridCreateFrmScrip Input argument out of range  - Internal subroutine call returned Error
+20261221 204632.904 ERROR            PET0 ESMF_Grid.F90:6520 ESMF_GridCreateFrmNCFile Input argument out of range  - Internal subroutine call returned Error
+20261221 204632.904 ERROR            PET0 ESMF_Grid_C.F90:319 f_esmf_gridcreatefromfile Input argument out of range  - Internal subroutine call returned Error
+20261221 204632.904 ERROR            PET0 ESMCI_Grid.C:658 ESMCI::Grid::createfromfile() Input argument out of range  - Internal subroutine call returned Error
+20261221 204632.905 ERROR            PET0 ESMC_Grid.C:180 ESMC_GridCreateFromFile() Input argument out of range  - Internal subroutine call returned Error
+20261221 204632.957 ERROR            PET0 ESMF_Grid.F90:29697 ESMF_GridCreateDistgridReg Input argument out of range  - - decompFlag isn't allowed to be ESMF_DECOMP_CYCLIC when creating a Grid.
+20261221 204632.957 ERROR            PET0 ESMF_Grid.F90:9350 ESMF_GridCreate1PeriDimR Input argument out of range  - Internal subroutine call returned Error
+20261221 204632.957 ERROR            PET0 ESMF_Grid.F90:6794 ESMF_GridCreateFrmScrip Input argument out of range  - Internal subroutine call returned Error
+20261221 204632.957 ERROR            PET0 ESMF_Grid.F90:6520 ESMF_GridCreateFrmNCFile Input argument out of range  - Internal subroutine call returned Error
+20261221 204632.957 ERROR            PET0 ESMF_Grid_C.F90:319 f_esmf_gridcreatefromfile Input argument out of range  - Internal subroutine call returned Error
+20261221 204632.957 ERROR            PET0 ESMCI_Grid.C:658 ESMCI::Grid::createfromfile() Input argument out of range  - Internal subroutine call returned Error
+20261221 204632.958 ERROR            PET0 ESMC_Grid.C:180 ESMC_GridCreateFromFile() Input argument out of range  - Internal subroutine call returned Error
+20261221 204632.994 ERROR            PET0 ESMF_Grid.F90:29697 ESMF_GridCreateDistgridReg Input argument out of range  - - decompFlag isn't allowed to be ESMF_DECOMP_CYCLIC when creating a Grid.
+20261221 204632.994 ERROR            PET0 ESMF_Grid.F90:9350 ESMF_GridCreate1PeriDimR Input argument out of range  - Internal subroutine call returned Error
+20261221 204632.994 ERROR            PET0 ESMF_Grid.F90:6794 ESMF_GridCreateFrmScrip Input argument out of range  - Internal subroutine call returned Error
+20261221 204632.994 ERROR            PET0 ESMF_Grid.F90:6520 ESMF_GridCreateFrmNCFile Input argument out of range  - Internal subroutine call returned Error
+20261221 204632.994 ERROR            PET0 ESMF_Grid_C.F90:319 f_esmf_gridcreatefromfile Input argument out of range  - Internal subroutine call returned Error
+20261221 204632.994 ERROR            PET0 ESMCI_Grid.C:658 ESMCI::Grid::createfromfile() Input argument out of range  - Internal subroutine call returned Error
+20261221 204632.994 ERROR            PET0 ESMC_Grid.C:180 ESMC_GridCreateFromFile() Input argument out of range  - Internal subroutine call returned Error
+20261221 204633.031 ERROR            PET0 ESMF_Grid.F90:29697 ESMF_GridCreateDistgridReg Input argument out of range  - - decompFlag isn't allowed to be ESMF_DECOMP_CYCLIC when creating a Grid.
+20261221 204633.031 ERROR            PET0 ESMF_Grid.F90:9350 ESMF_GridCreate1PeriDimR Input argument out of range  - Internal subroutine call returned Error
+20261221 204633.031 ERROR            PET0 ESMF_Grid.F90:6794 ESMF_GridCreateFrmScrip Input argument out of range  - Internal subroutine call returned Error
+20261221 204633.031 ERROR            PET0 ESMF_Grid.F90:6520 ESMF_GridCreateFrmNCFile Input argument out of range  - Internal subroutine call returned Error
+20261221 204633.031 ERROR            PET0 ESMF_Grid_C.F90:319 f_esmf_gridcreatefromfile Input argument out of range  - Internal subroutine call returned Error
+20261221 204633.031 ERROR            PET0 ESMCI_Grid.C:658 ESMCI::Grid::createfromfile() Input argument out of range  - Internal subroutine call returned Error
+20261221 204633.031 ERROR            PET0 ESMC_Grid.C:180 ESMC_GridCreateFromFile() Input argument out of range  - Internal subroutine call returned Error
+20261221 204633.083 ERROR            PET0 ESMF_Grid.F90:29697 ESMF_GridCreateDistgridReg Input argument out of range  - - decompFlag isn't allowed to be ESMF_DECOMP_CYCLIC when creating a Grid.
+20261221 204633.084 ERROR            PET0 ESMF_Grid.F90:9350 ESMF_GridCreate1PeriDimR Input argument out of range  - Internal subroutine call returned Error
+20261221 204633.084 ERROR            PET0 ESMF_Grid.F90:6794 ESMF_GridCreateFrmScrip Input argument out of range  - Internal subroutine call returned Error
+20261221 204633.084 ERROR            PET0 ESMF_Grid.F90:6520 ESMF_GridCreateFrmNCFile Input argument out of range  - Internal subroutine call returned Error
+20261221 204633.084 ERROR            PET0 ESMF_Grid_C.F90:319 f_esmf_gridcreatefromfile Input argument out of range  - Internal subroutine call returned Error
+20261221 204633.084 ERROR            PET0 ESMCI_Grid.C:658 ESMCI::Grid::createfromfile() Input argument out of range  - Internal subroutine call returned Error
+20261221 204633.084 ERROR            PET0 ESMC_Grid.C:180 ESMC_GridCreateFromFile() Input argument out of range  - Internal subroutine call returned Error
+20261221 204633.128 ERROR            PET0 ESMF_Grid.F90:29697 ESMF_GridCreateDistgridReg Input argument out of range  - - decompFlag isn't allowed to be ESMF_DECOMP_CYCLIC when creating a Grid.
+20261221 204633.129 ERROR            PET0 ESMF_Grid.F90:9350 ESMF_GridCreate1PeriDimR Input argument out of range  - Internal subroutine call returned Error
+20261221 204633.129 ERROR            PET0 ESMF_Grid.F90:6794 ESMF_GridCreateFrmScrip Input argument out of range  - Internal subroutine call returned Error
+20261221 204633.129 ERROR            PET0 ESMF_Grid.F90:6520 ESMF_GridCreateFrmNCFile Input argument out of range  - Internal subroutine call returned Error
+20261221 204633.129 ERROR            PET0 ESMF_Grid_C.F90:319 f_esmf_gridcreatefromfile Input argument out of range  - Internal subroutine call returned Error
+20261221 204633.129 ERROR            PET0 ESMCI_Grid.C:658 ESMCI::Grid::createfromfile() Input argument out of range  - Internal subroutine call returned Error
+20261221 204633.129 ERROR            PET0 ESMC_Grid.C:180 ESMC_GridCreateFromFile() Input argument out of range  - Internal subroutine call returned Error
+20261221 204633.199 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204633.199 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204633.199 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204633.200 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204633.200 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204633.200 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204633.201 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204633.201 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204633.201 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204633.202 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204633.202 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204633.202 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204633.202 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_MBMesh_Glue.C:1183 MBMesh_getlocalelemcoords() Wrong argument specified  - - this mesh doesn't contain element coordinates.
+20261221 204633.203 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_MBMesh_Glue.C:1221 MBMesh_getlocalelemcoords() Wrong argument specified  - Internal subroutine call returned Error
+20261221 204633.203 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Wrong argument specified  - Internal subroutine call returned Error
+20261221 204633.203 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204633.203 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204633.203 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204633.204 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204633.204 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204633.204 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204633.209 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204633.209 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204633.209 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204633.246 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204633.246 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204633.246 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204633.249 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204633.249 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204633.249 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204633.423 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204633.423 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204633.424 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204633.652 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204633.652 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204633.652 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204637.774 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204637.774 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204637.774 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204637.780 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204637.780 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204637.780 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204637.785 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204637.785 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204637.785 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204637.793 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204637.793 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204637.793 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204637.802 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204637.802 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204637.802 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204637.806 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204637.806 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204637.806 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204637.807 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204637.807 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204637.807 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204642.420 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204642.420 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204642.420 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204645.273 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204645.273 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204645.273 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204727.385 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204727.386 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204727.386 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204727.391 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204727.391 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204727.391 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204727.464 INFO             PET0  Finalizing ESMF
+20261221 204728.178 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261221 204728.178 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20261221 204728.178 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20261221 204728.178 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20261221 204728.178 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20261221 204728.178 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261221 204728.178 INFO             PET0 Running with ESMF Version   : v9.0.0
+20261221 204728.178 INFO             PET0 ESMF library build date/time: "Dec 21 2026" "20:16:01"
+20261221 204728.178 INFO             PET0 ESMF library build location : /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf
+20261221 204728.178 INFO             PET0 ESMF_COMM                   : openmpi
+20261221 204728.178 INFO             PET0 ESMF_MOAB                   : enabled
+20261221 204728.178 INFO             PET0 ESMF_LAPACK                 : enabled
+20261221 204728.178 INFO             PET0 ESMF_NETCDF                 : enabled
+20261221 204728.178 INFO             PET0 ESMF_PNETCDF                : disabled
+20261221 204728.178 INFO             PET0 ESMF_PIO                    : enabled
+20261221 204728.178 INFO             PET0 ESMF_YAMLCPP                : enabled
+20261221 204728.508 ERROR            PET0 ESMF_Grid.F90:29697 ESMF_GridCreateDistgridReg Input argument out of range  - - decompFlag isn't allowed to be ESMF_DECOMP_CYCLIC when creating a Grid.
+20261221 204728.508 ERROR            PET0 ESMF_Grid.F90:9350 ESMF_GridCreate1PeriDimR Input argument out of range  - Internal subroutine call returned Error
+20261221 204728.509 ERROR            PET0 ESMF_Grid.F90:6794 ESMF_GridCreateFrmScrip Input argument out of range  - Internal subroutine call returned Error
+20261221 204728.509 ERROR            PET0 ESMF_Grid.F90:6520 ESMF_GridCreateFrmNCFile Input argument out of range  - Internal subroutine call returned Error
+20261221 204728.509 ERROR            PET0 ESMF_Grid_C.F90:319 f_esmf_gridcreatefromfile Input argument out of range  - Internal subroutine call returned Error
+20261221 204728.509 ERROR            PET0 ESMCI_Grid.C:658 ESMCI::Grid::createfromfile() Input argument out of range  - Internal subroutine call returned Error
+20261221 204728.509 ERROR            PET0 ESMC_Grid.C:180 ESMC_GridCreateFromFile() Input argument out of range  - Internal subroutine call returned Error
+20261221 204728.568 ERROR            PET0 ESMF_Grid.F90:29697 ESMF_GridCreateDistgridReg Input argument out of range  - - decompFlag isn't allowed to be ESMF_DECOMP_CYCLIC when creating a Grid.
+20261221 204728.568 ERROR            PET0 ESMF_Grid.F90:9350 ESMF_GridCreate1PeriDimR Input argument out of range  - Internal subroutine call returned Error
+20261221 204728.568 ERROR            PET0 ESMF_Grid.F90:6794 ESMF_GridCreateFrmScrip Input argument out of range  - Internal subroutine call returned Error
+20261221 204728.568 ERROR            PET0 ESMF_Grid.F90:6520 ESMF_GridCreateFrmNCFile Input argument out of range  - Internal subroutine call returned Error
+20261221 204728.568 ERROR            PET0 ESMF_Grid_C.F90:319 f_esmf_gridcreatefromfile Input argument out of range  - Internal subroutine call returned Error
+20261221 204728.568 ERROR            PET0 ESMCI_Grid.C:658 ESMCI::Grid::createfromfile() Input argument out of range  - Internal subroutine call returned Error
+20261221 204728.568 ERROR            PET0 ESMC_Grid.C:180 ESMC_GridCreateFromFile() Input argument out of range  - Internal subroutine call returned Error
+20261221 204728.635 ERROR            PET0 ESMF_Grid.F90:29697 ESMF_GridCreateDistgridReg Input argument out of range  - - decompFlag isn't allowed to be ESMF_DECOMP_CYCLIC when creating a Grid.
+20261221 204728.636 ERROR            PET0 ESMF_Grid.F90:9350 ESMF_GridCreate1PeriDimR Input argument out of range  - Internal subroutine call returned Error
+20261221 204728.636 ERROR            PET0 ESMF_Grid.F90:6794 ESMF_GridCreateFrmScrip Input argument out of range  - Internal subroutine call returned Error
+20261221 204728.636 ERROR            PET0 ESMF_Grid.F90:6520 ESMF_GridCreateFrmNCFile Input argument out of range  - Internal subroutine call returned Error
+20261221 204728.636 ERROR            PET0 ESMF_Grid_C.F90:319 f_esmf_gridcreatefromfile Input argument out of range  - Internal subroutine call returned Error
+20261221 204728.636 ERROR            PET0 ESMCI_Grid.C:658 ESMCI::Grid::createfromfile() Input argument out of range  - Internal subroutine call returned Error
+20261221 204728.636 ERROR            PET0 ESMC_Grid.C:180 ESMC_GridCreateFromFile() Input argument out of range  - Internal subroutine call returned Error
+20261221 204728.681 ERROR            PET0 ESMF_Grid.F90:29697 ESMF_GridCreateDistgridReg Input argument out of range  - - decompFlag isn't allowed to be ESMF_DECOMP_CYCLIC when creating a Grid.
+20261221 204728.682 ERROR            PET0 ESMF_Grid.F90:9350 ESMF_GridCreate1PeriDimR Input argument out of range  - Internal subroutine call returned Error
+20261221 204728.682 ERROR            PET0 ESMF_Grid.F90:6794 ESMF_GridCreateFrmScrip Input argument out of range  - Internal subroutine call returned Error
+20261221 204728.682 ERROR            PET0 ESMF_Grid.F90:6520 ESMF_GridCreateFrmNCFile Input argument out of range  - Internal subroutine call returned Error
+20261221 204728.682 ERROR            PET0 ESMF_Grid_C.F90:319 f_esmf_gridcreatefromfile Input argument out of range  - Internal subroutine call returned Error
+20261221 204728.682 ERROR            PET0 ESMCI_Grid.C:658 ESMCI::Grid::createfromfile() Input argument out of range  - Internal subroutine call returned Error
+20261221 204728.682 ERROR            PET0 ESMC_Grid.C:180 ESMC_GridCreateFromFile() Input argument out of range  - Internal subroutine call returned Error
+20261221 204728.727 ERROR            PET0 ESMF_Grid.F90:29697 ESMF_GridCreateDistgridReg Input argument out of range  - - decompFlag isn't allowed to be ESMF_DECOMP_CYCLIC when creating a Grid.
+20261221 204728.727 ERROR            PET0 ESMF_Grid.F90:9350 ESMF_GridCreate1PeriDimR Input argument out of range  - Internal subroutine call returned Error
+20261221 204728.727 ERROR            PET0 ESMF_Grid.F90:6794 ESMF_GridCreateFrmScrip Input argument out of range  - Internal subroutine call returned Error
+20261221 204728.727 ERROR            PET0 ESMF_Grid.F90:6520 ESMF_GridCreateFrmNCFile Input argument out of range  - Internal subroutine call returned Error
+20261221 204728.728 ERROR            PET0 ESMF_Grid_C.F90:319 f_esmf_gridcreatefromfile Input argument out of range  - Internal subroutine call returned Error
+20261221 204728.728 ERROR            PET0 ESMCI_Grid.C:658 ESMCI::Grid::createfromfile() Input argument out of range  - Internal subroutine call returned Error
+20261221 204728.728 ERROR            PET0 ESMC_Grid.C:180 ESMC_GridCreateFromFile() Input argument out of range  - Internal subroutine call returned Error
+20261221 204728.797 ERROR            PET0 ESMF_Grid.F90:29697 ESMF_GridCreateDistgridReg Input argument out of range  - - decompFlag isn't allowed to be ESMF_DECOMP_CYCLIC when creating a Grid.
+20261221 204728.797 ERROR            PET0 ESMF_Grid.F90:9350 ESMF_GridCreate1PeriDimR Input argument out of range  - Internal subroutine call returned Error
+20261221 204728.797 ERROR            PET0 ESMF_Grid.F90:6794 ESMF_GridCreateFrmScrip Input argument out of range  - Internal subroutine call returned Error
+20261221 204728.797 ERROR            PET0 ESMF_Grid.F90:6520 ESMF_GridCreateFrmNCFile Input argument out of range  - Internal subroutine call returned Error
+20261221 204728.797 ERROR            PET0 ESMF_Grid_C.F90:319 f_esmf_gridcreatefromfile Input argument out of range  - Internal subroutine call returned Error
+20261221 204728.797 ERROR            PET0 ESMCI_Grid.C:658 ESMCI::Grid::createfromfile() Input argument out of range  - Internal subroutine call returned Error
+20261221 204728.797 ERROR            PET0 ESMC_Grid.C:180 ESMC_GridCreateFromFile() Input argument out of range  - Internal subroutine call returned Error
+20261221 204728.858 ERROR            PET0 ESMF_Grid.F90:29697 ESMF_GridCreateDistgridReg Input argument out of range  - - decompFlag isn't allowed to be ESMF_DECOMP_CYCLIC when creating a Grid.
+20261221 204728.858 ERROR            PET0 ESMF_Grid.F90:9350 ESMF_GridCreate1PeriDimR Input argument out of range  - Internal subroutine call returned Error
+20261221 204728.858 ERROR            PET0 ESMF_Grid.F90:6794 ESMF_GridCreateFrmScrip Input argument out of range  - Internal subroutine call returned Error
+20261221 204728.858 ERROR            PET0 ESMF_Grid.F90:6520 ESMF_GridCreateFrmNCFile Input argument out of range  - Internal subroutine call returned Error
+20261221 204728.858 ERROR            PET0 ESMF_Grid_C.F90:319 f_esmf_gridcreatefromfile Input argument out of range  - Internal subroutine call returned Error
+20261221 204728.858 ERROR            PET0 ESMCI_Grid.C:658 ESMCI::Grid::createfromfile() Input argument out of range  - Internal subroutine call returned Error
+20261221 204728.858 ERROR            PET0 ESMC_Grid.C:180 ESMC_GridCreateFromFile() Input argument out of range  - Internal subroutine call returned Error
+20261221 204728.973 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204728.973 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204728.973 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204741.155 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204741.155 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204741.155 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204821.493 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204821.493 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204821.493 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204821.504 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204821.504 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204821.504 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204821.599 INFO             PET0  Finalizing ESMF
+20261221 204822.515 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261221 204822.515 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20261221 204822.515 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20261221 204822.515 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20261221 204822.515 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20261221 204822.515 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261221 204822.515 INFO             PET0 Running with ESMF Version   : v9.0.0
+20261221 204822.515 INFO             PET0 ESMF library build date/time: "Dec 21 2026" "20:16:01"
+20261221 204822.515 INFO             PET0 ESMF library build location : /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf
+20261221 204822.515 INFO             PET0 ESMF_COMM                   : openmpi
+20261221 204822.515 INFO             PET0 ESMF_MOAB                   : enabled
+20261221 204822.515 INFO             PET0 ESMF_LAPACK                 : enabled
+20261221 204822.515 INFO             PET0 ESMF_NETCDF                 : enabled
+20261221 204822.515 INFO             PET0 ESMF_PNETCDF                : disabled
+20261221 204822.515 INFO             PET0 ESMF_PIO                    : enabled
+20261221 204822.515 INFO             PET0 ESMF_YAMLCPP                : enabled
+20261221 204822.927 ERROR            PET0 ESMF_Grid.F90:29697 ESMF_GridCreateDistgridReg Input argument out of range  - - decompFlag isn't allowed to be ESMF_DECOMP_CYCLIC when creating a Grid.
+20261221 204822.927 ERROR            PET0 ESMF_Grid.F90:9350 ESMF_GridCreate1PeriDimR Input argument out of range  - Internal subroutine call returned Error
+20261221 204822.927 ERROR            PET0 ESMF_Grid.F90:6794 ESMF_GridCreateFrmScrip Input argument out of range  - Internal subroutine call returned Error
+20261221 204822.927 ERROR            PET0 ESMF_Grid.F90:6520 ESMF_GridCreateFrmNCFile Input argument out of range  - Internal subroutine call returned Error
+20261221 204822.927 ERROR            PET0 ESMF_Grid_C.F90:319 f_esmf_gridcreatefromfile Input argument out of range  - Internal subroutine call returned Error
+20261221 204822.927 ERROR            PET0 ESMCI_Grid.C:658 ESMCI::Grid::createfromfile() Input argument out of range  - Internal subroutine call returned Error
+20261221 204822.927 ERROR            PET0 ESMC_Grid.C:180 ESMC_GridCreateFromFile() Input argument out of range  - Internal subroutine call returned Error
+20261221 204823.001 ERROR            PET0 ESMF_Grid.F90:29697 ESMF_GridCreateDistgridReg Input argument out of range  - - decompFlag isn't allowed to be ESMF_DECOMP_CYCLIC when creating a Grid.
+20261221 204823.001 ERROR            PET0 ESMF_Grid.F90:9350 ESMF_GridCreate1PeriDimR Input argument out of range  - Internal subroutine call returned Error
+20261221 204823.001 ERROR            PET0 ESMF_Grid.F90:6794 ESMF_GridCreateFrmScrip Input argument out of range  - Internal subroutine call returned Error
+20261221 204823.001 ERROR            PET0 ESMF_Grid.F90:6520 ESMF_GridCreateFrmNCFile Input argument out of range  - Internal subroutine call returned Error
+20261221 204823.001 ERROR            PET0 ESMF_Grid_C.F90:319 f_esmf_gridcreatefromfile Input argument out of range  - Internal subroutine call returned Error
+20261221 204823.001 ERROR            PET0 ESMCI_Grid.C:658 ESMCI::Grid::createfromfile() Input argument out of range  - Internal subroutine call returned Error
+20261221 204823.001 ERROR            PET0 ESMC_Grid.C:180 ESMC_GridCreateFromFile() Input argument out of range  - Internal subroutine call returned Error
+20261221 204823.079 ERROR            PET0 ESMF_Grid.F90:29697 ESMF_GridCreateDistgridReg Input argument out of range  - - decompFlag isn't allowed to be ESMF_DECOMP_CYCLIC when creating a Grid.
+20261221 204823.080 ERROR            PET0 ESMF_Grid.F90:9350 ESMF_GridCreate1PeriDimR Input argument out of range  - Internal subroutine call returned Error
+20261221 204823.080 ERROR            PET0 ESMF_Grid.F90:6794 ESMF_GridCreateFrmScrip Input argument out of range  - Internal subroutine call returned Error
+20261221 204823.080 ERROR            PET0 ESMF_Grid.F90:6520 ESMF_GridCreateFrmNCFile Input argument out of range  - Internal subroutine call returned Error
+20261221 204823.080 ERROR            PET0 ESMF_Grid_C.F90:319 f_esmf_gridcreatefromfile Input argument out of range  - Internal subroutine call returned Error
+20261221 204823.080 ERROR            PET0 ESMCI_Grid.C:658 ESMCI::Grid::createfromfile() Input argument out of range  - Internal subroutine call returned Error
+20261221 204823.080 ERROR            PET0 ESMC_Grid.C:180 ESMC_GridCreateFromFile() Input argument out of range  - Internal subroutine call returned Error
+20261221 204823.137 ERROR            PET0 ESMF_Grid.F90:29697 ESMF_GridCreateDistgridReg Input argument out of range  - - decompFlag isn't allowed to be ESMF_DECOMP_CYCLIC when creating a Grid.
+20261221 204823.137 ERROR            PET0 ESMF_Grid.F90:9350 ESMF_GridCreate1PeriDimR Input argument out of range  - Internal subroutine call returned Error
+20261221 204823.137 ERROR            PET0 ESMF_Grid.F90:6794 ESMF_GridCreateFrmScrip Input argument out of range  - Internal subroutine call returned Error
+20261221 204823.137 ERROR            PET0 ESMF_Grid.F90:6520 ESMF_GridCreateFrmNCFile Input argument out of range  - Internal subroutine call returned Error
+20261221 204823.137 ERROR            PET0 ESMF_Grid_C.F90:319 f_esmf_gridcreatefromfile Input argument out of range  - Internal subroutine call returned Error
+20261221 204823.137 ERROR            PET0 ESMCI_Grid.C:658 ESMCI::Grid::createfromfile() Input argument out of range  - Internal subroutine call returned Error
+20261221 204823.137 ERROR            PET0 ESMC_Grid.C:180 ESMC_GridCreateFromFile() Input argument out of range  - Internal subroutine call returned Error
+20261221 204823.193 ERROR            PET0 ESMF_Grid.F90:29697 ESMF_GridCreateDistgridReg Input argument out of range  - - decompFlag isn't allowed to be ESMF_DECOMP_CYCLIC when creating a Grid.
+20261221 204823.193 ERROR            PET0 ESMF_Grid.F90:9350 ESMF_GridCreate1PeriDimR Input argument out of range  - Internal subroutine call returned Error
+20261221 204823.194 ERROR            PET0 ESMF_Grid.F90:6794 ESMF_GridCreateFrmScrip Input argument out of range  - Internal subroutine call returned Error
+20261221 204823.194 ERROR            PET0 ESMF_Grid.F90:6520 ESMF_GridCreateFrmNCFile Input argument out of range  - Internal subroutine call returned Error
+20261221 204823.194 ERROR            PET0 ESMF_Grid_C.F90:319 f_esmf_gridcreatefromfile Input argument out of range  - Internal subroutine call returned Error
+20261221 204823.194 ERROR            PET0 ESMCI_Grid.C:658 ESMCI::Grid::createfromfile() Input argument out of range  - Internal subroutine call returned Error
+20261221 204823.194 ERROR            PET0 ESMC_Grid.C:180 ESMC_GridCreateFromFile() Input argument out of range  - Internal subroutine call returned Error
+20261221 204823.282 ERROR            PET0 ESMF_Grid.F90:29697 ESMF_GridCreateDistgridReg Input argument out of range  - - decompFlag isn't allowed to be ESMF_DECOMP_CYCLIC when creating a Grid.
+20261221 204823.282 ERROR            PET0 ESMF_Grid.F90:9350 ESMF_GridCreate1PeriDimR Input argument out of range  - Internal subroutine call returned Error
+20261221 204823.282 ERROR            PET0 ESMF_Grid.F90:6794 ESMF_GridCreateFrmScrip Input argument out of range  - Internal subroutine call returned Error
+20261221 204823.282 ERROR            PET0 ESMF_Grid.F90:6520 ESMF_GridCreateFrmNCFile Input argument out of range  - Internal subroutine call returned Error
+20261221 204823.282 ERROR            PET0 ESMF_Grid_C.F90:319 f_esmf_gridcreatefromfile Input argument out of range  - Internal subroutine call returned Error
+20261221 204823.282 ERROR            PET0 ESMCI_Grid.C:658 ESMCI::Grid::createfromfile() Input argument out of range  - Internal subroutine call returned Error
+20261221 204823.282 ERROR            PET0 ESMC_Grid.C:180 ESMC_GridCreateFromFile() Input argument out of range  - Internal subroutine call returned Error
+20261221 204823.359 ERROR            PET0 ESMF_Grid.F90:29697 ESMF_GridCreateDistgridReg Input argument out of range  - - decompFlag isn't allowed to be ESMF_DECOMP_CYCLIC when creating a Grid.
+20261221 204823.359 ERROR            PET0 ESMF_Grid.F90:9350 ESMF_GridCreate1PeriDimR Input argument out of range  - Internal subroutine call returned Error
+20261221 204823.359 ERROR            PET0 ESMF_Grid.F90:6794 ESMF_GridCreateFrmScrip Input argument out of range  - Internal subroutine call returned Error
+20261221 204823.359 ERROR            PET0 ESMF_Grid.F90:6520 ESMF_GridCreateFrmNCFile Input argument out of range  - Internal subroutine call returned Error
+20261221 204823.359 ERROR            PET0 ESMF_Grid_C.F90:319 f_esmf_gridcreatefromfile Input argument out of range  - Internal subroutine call returned Error
+20261221 204823.359 ERROR            PET0 ESMCI_Grid.C:658 ESMCI::Grid::createfromfile() Input argument out of range  - Internal subroutine call returned Error
+20261221 204823.359 ERROR            PET0 ESMC_Grid.C:180 ESMC_GridCreateFromFile() Input argument out of range  - Internal subroutine call returned Error
+20261221 204823.495 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204823.495 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204823.495 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204851.366 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204851.366 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204851.366 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204934.523 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204934.524 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204934.524 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204934.533 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4108 ESMCI_getlocalelemcoords() Arguments are incompatible  -  - elem_coordinates not found in Mesh
+20261221 204934.533 ERROR            PET0 /usr/local/esmf/esmf-testing/nagclang_7.2.44_17.0.0_openmpi_O_v9.0.0/esmf/src/Infrastructure/Mesh/src/ESMCI_Mesh_Glue.C:4123 ESMCI_getlocalelemcoords() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204934.533 ERROR            PET0 ESMC_Mesh.C:345 ESMC_MeshGetElemCoord() Arguments are incompatible  - Internal subroutine call returned Error
+20261221 204934.622 INFO             PET0  Finalizing ESMF

@@ -1,0 +1,25 @@
+2026-12-21 20:17:18
+  Beginning Test, file ESMF_InfoGetInterfaceArrayUTest.F90, line 61
+  NUMBER_OF_PROCESSORS 4
+  Beginning Test, file ESMF_InfoGetInterfaceArrayUTest.F90, line 61
+  NUMBER_OF_PROCESSORS 4
+  Beginning Test, file ESMF_InfoGetInterfaceArrayUTest.F90, line 61
+  NUMBER_OF_PROCESSORS 4
+  Beginning Test, file ESMF_InfoGetInterfaceArrayUTest.F90, line 61
+  NUMBER_OF_PROCESSORS 4
+  PASS  Get and manipulate an Array attribute, ESMF_InfoGetInterfaceArrayUTest.F90, line 117
+  PASS  Deleting a host object and using a handle/view, ESMF_InfoGetInterfaceArrayUTest.F90, line 142
+  Ending Test, file ESMF_InfoGetInterfaceArrayUTest.F90, line 149
+  PASS  Get and manipulate an Array attribute, ESMF_InfoGetInterfaceArrayUTest.F90, line 117
+  PASS  Deleting a host object and using a handle/view, ESMF_InfoGetInterfaceArrayUTest.F90, line 142
+  Ending Test, file ESMF_InfoGetInterfaceArrayUTest.F90, line 149
+  PASS  Get and manipulate an Array attribute, ESMF_InfoGetInterfaceArrayUTest.F90, line 117
+  PASS  Get and manipulate an Array attribute, ESMF_InfoGetInterfaceArrayUTest.F90, line 117
+  PASS  Deleting a host object and using a handle/view, ESMF_InfoGetInterfaceArrayUTest.F90, line 142
+  Ending Test, file ESMF_InfoGetInterfaceArrayUTest.F90, line 149
+  PASS  Deleting a host object and using a handle/view, ESMF_InfoGetInterfaceArrayUTest.F90, line 142
+  Ending Test, file ESMF_InfoGetInterfaceArrayUTest.F90, line 149
+  PET 3  Test Elapsed Time   15.1029999999999767  msec.
+  PET 0  Test Elapsed Time   14.4039999999999999  msec.
+  PET 2  Test Elapsed Time   16.2790000000000141  msec.
+  PET 1  Test Elapsed Time   16.3109999999999928  msec.
