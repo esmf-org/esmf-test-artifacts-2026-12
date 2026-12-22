@@ -1,0 +1,105 @@
+2026-12-22 01:34:56
+20261222 015828.649 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261222 015828.649 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20261222 015828.649 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20261222 015828.649 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20261222 015828.649 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20261222 015828.649 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261222 015828.649 INFO             PET0 Running with ESMF Version   : v9.0.0
+20261222 015828.649 INFO             PET0 ESMF library build date/time: "Dec 22 2026" "01:33:07"
+20261222 015828.649 INFO             PET0 ESMF library build location : /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/intel_2024.2.1-oneAPI_mpi_g_v9.0.0/esmf
+20261222 015828.649 INFO             PET0 ESMF_COMM                   : mpi
+20261222 015828.650 INFO             PET0 ESMF_MOAB                   : enabled
+20261222 015828.650 INFO             PET0 ESMF_LAPACK                 : enabled
+20261222 015828.650 INFO             PET0 ESMF_NETCDF                 : enabled
+20261222 015828.650 INFO             PET0 ESMF_PNETCDF                : disabled
+20261222 015828.650 INFO             PET0 ESMF_PIO                    : enabled
+20261222 015828.650 INFO             PET0 ESMF_YAMLCPP                : enabled
+20261222 015828.650 INFO             PET0  Beginning Test, file ESMF_FileRegridUTest.F90, line 63
+20261222 015828.650 INFO             PET0  NUMBER_OF_PROCESSORS           4
+20261222 015828.984 INFO             PET0  PASS  FileRegrid bilinear Test using UGRID, ESMF_FileRegridUTest.F90, line 92
+20261222 015828.986 INFO             PET0  PASS  FileRegridCheck bilinear Test using UGRID, ESMF_FileRegridUTest.F90, line 109
+20261222 015829.081 INFO             PET0  PASS  FileRegrid neareststod Test using UGRID files with data on node, ESMF_FileRegridUTest.F90, line 129
+20261222 015829.083 INFO             PET0  PASS  FileRegridCheck neareststod Test using UGRID with data no node, ESMF_FileRegridUTest.F90, line 145
+20261222 015829.435 INFO             PET0  PASS  FileRegrid conserve using UGRID files with data on element, ESMF_FileRegridUTest.F90, line 167
+20261222 015829.437 INFO             PET0  PASS  FileRegridCheck conserve Test using UGRID with data on element, ESMF_FileRegridUTest.F90, line 183
+20261222 015829.437 INFO             PET0  Ending Test, file ESMF_FileRegridUTest.F90, line 192
+20261222 015829.437 INFO             PET0  Finalizing ESMF
+20261222 015828.650 INFO             PET1 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261222 015828.650 INFO             PET1 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20261222 015828.650 INFO             PET1 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20261222 015828.650 INFO             PET1 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20261222 015828.650 INFO             PET1 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20261222 015828.650 INFO             PET1 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261222 015828.650 INFO             PET1 Running with ESMF Version   : v9.0.0
+20261222 015828.650 INFO             PET1 ESMF library build date/time: "Dec 22 2026" "01:33:07"
+20261222 015828.650 INFO             PET1 ESMF library build location : /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/intel_2024.2.1-oneAPI_mpi_g_v9.0.0/esmf
+20261222 015828.650 INFO             PET1 ESMF_COMM                   : mpi
+20261222 015828.650 INFO             PET1 ESMF_MOAB                   : enabled
+20261222 015828.650 INFO             PET1 ESMF_LAPACK                 : enabled
+20261222 015828.650 INFO             PET1 ESMF_NETCDF                 : enabled
+20261222 015828.650 INFO             PET1 ESMF_PNETCDF                : disabled
+20261222 015828.650 INFO             PET1 ESMF_PIO                    : enabled
+20261222 015828.650 INFO             PET1 ESMF_YAMLCPP                : enabled
+20261222 015828.650 INFO             PET1  Beginning Test, file ESMF_FileRegridUTest.F90, line 63
+20261222 015828.650 INFO             PET1  NUMBER_OF_PROCESSORS           4
+20261222 015828.983 INFO             PET1  PASS  FileRegrid bilinear Test using UGRID, ESMF_FileRegridUTest.F90, line 92
+20261222 015828.983 INFO             PET1  PASS  FileRegridCheck bilinear Test using UGRID, ESMF_FileRegridUTest.F90, line 109
+20261222 015829.081 INFO             PET1  PASS  FileRegrid neareststod Test using UGRID files with data on node, ESMF_FileRegridUTest.F90, line 129
+20261222 015829.081 INFO             PET1  PASS  FileRegridCheck neareststod Test using UGRID with data no node, ESMF_FileRegridUTest.F90, line 145
+20261222 015829.434 INFO             PET1  PASS  FileRegrid conserve using UGRID files with data on element, ESMF_FileRegridUTest.F90, line 167
+20261222 015829.434 INFO             PET1  PASS  FileRegridCheck conserve Test using UGRID with data on element, ESMF_FileRegridUTest.F90, line 183
+20261222 015829.434 INFO             PET1  Ending Test, file ESMF_FileRegridUTest.F90, line 192
+20261222 015829.434 INFO             PET1  Finalizing ESMF
+20261222 015828.649 INFO             PET2 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261222 015828.649 INFO             PET2 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20261222 015828.649 INFO             PET2 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20261222 015828.649 INFO             PET2 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20261222 015828.649 INFO             PET2 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20261222 015828.649 INFO             PET2 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261222 015828.649 INFO             PET2 Running with ESMF Version   : v9.0.0
+20261222 015828.649 INFO             PET2 ESMF library build date/time: "Dec 22 2026" "01:33:07"
+20261222 015828.649 INFO             PET2 ESMF library build location : /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/intel_2024.2.1-oneAPI_mpi_g_v9.0.0/esmf
+20261222 015828.649 INFO             PET2 ESMF_COMM                   : mpi
+20261222 015828.650 INFO             PET2 ESMF_MOAB                   : enabled
+20261222 015828.650 INFO             PET2 ESMF_LAPACK                 : enabled
+20261222 015828.650 INFO             PET2 ESMF_NETCDF                 : enabled
+20261222 015828.650 INFO             PET2 ESMF_PNETCDF                : disabled
+20261222 015828.650 INFO             PET2 ESMF_PIO                    : enabled
+20261222 015828.650 INFO             PET2 ESMF_YAMLCPP                : enabled
+20261222 015828.650 INFO             PET2  Beginning Test, file ESMF_FileRegridUTest.F90, line 63
+20261222 015828.650 INFO             PET2  NUMBER_OF_PROCESSORS           4
+20261222 015828.983 INFO             PET2  PASS  FileRegrid bilinear Test using UGRID, ESMF_FileRegridUTest.F90, line 92
+20261222 015828.983 INFO             PET2  PASS  FileRegridCheck bilinear Test using UGRID, ESMF_FileRegridUTest.F90, line 109
+20261222 015829.081 INFO             PET2  PASS  FileRegrid neareststod Test using UGRID files with data on node, ESMF_FileRegridUTest.F90, line 129
+20261222 015829.081 INFO             PET2  PASS  FileRegridCheck neareststod Test using UGRID with data no node, ESMF_FileRegridUTest.F90, line 145
+20261222 015829.434 INFO             PET2  PASS  FileRegrid conserve using UGRID files with data on element, ESMF_FileRegridUTest.F90, line 167
+20261222 015829.434 INFO             PET2  PASS  FileRegridCheck conserve Test using UGRID with data on element, ESMF_FileRegridUTest.F90, line 183
+20261222 015829.434 INFO             PET2  Ending Test, file ESMF_FileRegridUTest.F90, line 192
+20261222 015829.434 INFO             PET2  Finalizing ESMF
+20261222 015828.649 INFO             PET3 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261222 015828.649 INFO             PET3 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20261222 015828.649 INFO             PET3 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20261222 015828.649 INFO             PET3 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20261222 015828.649 INFO             PET3 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20261222 015828.649 INFO             PET3 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261222 015828.649 INFO             PET3 Running with ESMF Version   : v9.0.0
+20261222 015828.649 INFO             PET3 ESMF library build date/time: "Dec 22 2026" "01:33:07"
+20261222 015828.649 INFO             PET3 ESMF library build location : /glade/derecho/scratch/oehmke/ESMF_TEST_RUN/intel_2024.2.1-oneAPI_mpi_g_v9.0.0/esmf
+20261222 015828.649 INFO             PET3 ESMF_COMM                   : mpi
+20261222 015828.650 INFO             PET3 ESMF_MOAB                   : enabled
+20261222 015828.650 INFO             PET3 ESMF_LAPACK                 : enabled
+20261222 015828.650 INFO             PET3 ESMF_NETCDF                 : enabled
+20261222 015828.650 INFO             PET3 ESMF_PNETCDF                : disabled
+20261222 015828.650 INFO             PET3 ESMF_PIO                    : enabled
+20261222 015828.650 INFO             PET3 ESMF_YAMLCPP                : enabled
+20261222 015828.650 INFO             PET3  Beginning Test, file ESMF_FileRegridUTest.F90, line 63
+20261222 015828.650 INFO             PET3  NUMBER_OF_PROCESSORS           4
+20261222 015828.984 INFO             PET3  PASS  FileRegrid bilinear Test using UGRID, ESMF_FileRegridUTest.F90, line 92
+20261222 015828.984 INFO             PET3  PASS  FileRegridCheck bilinear Test using UGRID, ESMF_FileRegridUTest.F90, line 109
+20261222 015829.081 INFO             PET3  PASS  FileRegrid neareststod Test using UGRID files with data on node, ESMF_FileRegridUTest.F90, line 129
+20261222 015829.081 INFO             PET3  PASS  FileRegridCheck neareststod Test using UGRID with data no node, ESMF_FileRegridUTest.F90, line 145
+20261222 015829.435 INFO             PET3  PASS  FileRegrid conserve using UGRID files with data on element, ESMF_FileRegridUTest.F90, line 167
+20261222 015829.435 INFO             PET3  PASS  FileRegridCheck conserve Test using UGRID with data on element, ESMF_FileRegridUTest.F90, line 183
+20261222 015829.435 INFO             PET3  Ending Test, file ESMF_FileRegridUTest.F90, line 192
+20261222 015829.435 INFO             PET3  Finalizing ESMF
