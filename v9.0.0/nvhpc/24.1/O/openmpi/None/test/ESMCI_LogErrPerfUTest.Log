@@ -1,0 +1,153 @@
+2026-12-22 08:28:03
+20261222 085811.765 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261222 085811.765 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20261222 085811.765 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20261222 085811.765 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20261222 085811.765 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20261222 085811.765 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261222 085811.765 INFO             PET0 Running with ESMF Version   : v9.0.0
+20261222 085811.765 INFO             PET0 ESMF library build date/time: "Dec 22 2026" "08:23:32"
+20261222 085811.765 INFO             PET0 ESMF library build location : /scratch3/NCEPDEV/stmp/Gerhard.Theurich/ESMF-Nightly-Testing-Hera/nvhpc_24.1_openmpi_O_v9.0.0/esmf
+20261222 085811.765 INFO             PET0 ESMF_COMM                   : openmpi
+20261222 085811.766 INFO             PET0 ESMF_MOAB                   : enabled
+20261222 085811.766 INFO             PET0 ESMF_LAPACK                 : enabled
+20261222 085811.766 INFO             PET0 ESMF_NETCDF                 : disabled
+20261222 085811.766 INFO             PET0 ESMF_PNETCDF                : disabled
+20261222 085811.766 INFO             PET0 ESMF_PIO                    : disabled
+20261222 085811.766 INFO             PET0 ESMF_YAMLCPP                : enabled
+20261222 085811.766 INFO             PET0 Beginning Test, file ESMCI_LogErrPerfUTest.C, line 88
+20261222 085811.766 INFO             PET0 Beginning Test, file ESMCI_LogErrPerfUTest.C, line 88NUMBER_OF_PROCESSORS 4
+20261222 085811.766 INFO             PET0 perfFoundError: 1000	 iterations took 1.6436e-05	 seconds. => 1.6436e-08	 per iteration.
+20261222 085811.766 INFO             PET0 PASS Performance of ESMCI::LogErr::FoundError() 1000x Test, ESMCI_LogErrPerfUTest.C, line 96
+20261222 085811.766 INFO             PET0 perfFoundError: 10000	 iterations took 0.000156418	 seconds. => 1.56418e-08	 per iteration.
+20261222 085811.766 INFO             PET0 PASS Performance of ESMCI::LogErr::FoundError() 10000x Test, ESMCI_LogErrPerfUTest.C, line 104
+20261222 085811.768 INFO             PET0 perfFoundError: 100000	 iterations took 0.00155806	 seconds. => 1.55806e-08	 per iteration.
+20261222 085811.768 INFO             PET0 PASS Performance of ESMCI::LogErr::FoundError() 100000x Test, ESMCI_LogErrPerfUTest.C, line 112
+20261222 085811.783 INFO             PET0 perfFoundError: 1000000	 iterations took 0.0156223	 seconds. => 1.56223e-08	 per iteration.
+20261222 085811.783 INFO             PET0 PASS Performance of ESMCI::LogErr::FoundError() 1000000x Test, ESMCI_LogErrPerfUTest.C, line 120
+20261222 085811.783 INFO             PET0 PASS Threshold check for ESMCI::LogErr::FoundError() 1000000x Test, ESMCI_LogErrPerfUTest.C, line 131
+20261222 085811.783 INFO             PET0 perfMsgFoundError: 1000	 iterations took 1.6526e-05	 seconds. => 1.6526e-08	 per iteration.
+20261222 085811.784 INFO             PET0 PASS Performance of ESMCI::LogErr::MsgFoundError() 1000x Test, ESMCI_LogErrPerfUTest.C, line 142
+20261222 085811.784 INFO             PET0 perfMsgFoundError: 10000	 iterations took 0.000158534	 seconds. => 1.58534e-08	 per iteration.
+20261222 085811.784 INFO             PET0 PASS Performance of ESMCI::LogErr::MsgFoundError() 10000x Test, ESMCI_LogErrPerfUTest.C, line 150
+20261222 085811.785 INFO             PET0 perfMsgFoundError: 100000	 iterations took 0.00159368	 seconds. => 1.59368e-08	 per iteration.
+20261222 085811.785 INFO             PET0 PASS Performance of ESMCI::LogErr::MsgFoundError() 100000x Test, ESMCI_LogErrPerfUTest.C, line 158
+20261222 085811.801 INFO             PET0 perfMsgFoundError: 1000000	 iterations took 0.0158977	 seconds. => 1.58977e-08	 per iteration.
+20261222 085811.801 INFO             PET0 PASS Performance of ESMCI::LogErr::MsgFoundError() 1000000x Test, ESMCI_LogErrPerfUTest.C, line 166
+20261222 085811.801 INFO             PET0 PASS Threshold check for ESMCI::LogErr::MsgFoundError() 1000000x Test, ESMCI_LogErrPerfUTest.C, line 177
+20261222 085811.801 INFO             PET0 Ending Test, file ESMCI_LogErrPerfUTest.C, line 184
+20261222 085811.801 INFO             PET0  Finalizing ESMF
+20261222 085811.765 INFO             PET1 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261222 085811.765 INFO             PET1 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20261222 085811.765 INFO             PET1 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20261222 085811.765 INFO             PET1 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20261222 085811.765 INFO             PET1 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20261222 085811.765 INFO             PET1 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261222 085811.765 INFO             PET1 Running with ESMF Version   : v9.0.0
+20261222 085811.765 INFO             PET1 ESMF library build date/time: "Dec 22 2026" "08:23:32"
+20261222 085811.765 INFO             PET1 ESMF library build location : /scratch3/NCEPDEV/stmp/Gerhard.Theurich/ESMF-Nightly-Testing-Hera/nvhpc_24.1_openmpi_O_v9.0.0/esmf
+20261222 085811.765 INFO             PET1 ESMF_COMM                   : openmpi
+20261222 085811.765 INFO             PET1 ESMF_MOAB                   : enabled
+20261222 085811.765 INFO             PET1 ESMF_LAPACK                 : enabled
+20261222 085811.765 INFO             PET1 ESMF_NETCDF                 : disabled
+20261222 085811.765 INFO             PET1 ESMF_PNETCDF                : disabled
+20261222 085811.765 INFO             PET1 ESMF_PIO                    : disabled
+20261222 085811.765 INFO             PET1 ESMF_YAMLCPP                : enabled
+20261222 085811.766 INFO             PET1 Beginning Test, file ESMCI_LogErrPerfUTest.C, line 88
+20261222 085811.766 INFO             PET1 Beginning Test, file ESMCI_LogErrPerfUTest.C, line 88NUMBER_OF_PROCESSORS 4
+20261222 085811.766 INFO             PET1 perfFoundError: 1000	 iterations took 1.7199e-05	 seconds. => 1.7199e-08	 per iteration.
+20261222 085811.766 INFO             PET1 PASS Performance of ESMCI::LogErr::FoundError() 1000x Test, ESMCI_LogErrPerfUTest.C, line 96
+20261222 085811.766 INFO             PET1 perfFoundError: 10000	 iterations took 0.000155314	 seconds. => 1.55314e-08	 per iteration.
+20261222 085811.766 INFO             PET1 PASS Performance of ESMCI::LogErr::FoundError() 10000x Test, ESMCI_LogErrPerfUTest.C, line 104
+20261222 085811.767 INFO             PET1 perfFoundError: 100000	 iterations took 0.00157742	 seconds. => 1.57742e-08	 per iteration.
+20261222 085811.768 INFO             PET1 PASS Performance of ESMCI::LogErr::FoundError() 100000x Test, ESMCI_LogErrPerfUTest.C, line 112
+20261222 085811.783 INFO             PET1 perfFoundError: 1000000	 iterations took 0.0156168	 seconds. => 1.56168e-08	 per iteration.
+20261222 085811.783 INFO             PET1 PASS Performance of ESMCI::LogErr::FoundError() 1000000x Test, ESMCI_LogErrPerfUTest.C, line 120
+20261222 085811.783 INFO             PET1 PASS Threshold check for ESMCI::LogErr::FoundError() 1000000x Test, ESMCI_LogErrPerfUTest.C, line 131
+20261222 085811.783 INFO             PET1 perfMsgFoundError: 1000	 iterations took 1.6805e-05	 seconds. => 1.6805e-08	 per iteration.
+20261222 085811.783 INFO             PET1 PASS Performance of ESMCI::LogErr::MsgFoundError() 1000x Test, ESMCI_LogErrPerfUTest.C, line 142
+20261222 085811.783 INFO             PET1 perfMsgFoundError: 10000	 iterations took 0.000158536	 seconds. => 1.58536e-08	 per iteration.
+20261222 085811.784 INFO             PET1 PASS Performance of ESMCI::LogErr::MsgFoundError() 10000x Test, ESMCI_LogErrPerfUTest.C, line 150
+20261222 085811.785 INFO             PET1 perfMsgFoundError: 100000	 iterations took 0.00157178	 seconds. => 1.57178e-08	 per iteration.
+20261222 085811.785 INFO             PET1 PASS Performance of ESMCI::LogErr::MsgFoundError() 100000x Test, ESMCI_LogErrPerfUTest.C, line 158
+20261222 085811.801 INFO             PET1 perfMsgFoundError: 1000000	 iterations took 0.0159124	 seconds. => 1.59124e-08	 per iteration.
+20261222 085811.801 INFO             PET1 PASS Performance of ESMCI::LogErr::MsgFoundError() 1000000x Test, ESMCI_LogErrPerfUTest.C, line 166
+20261222 085811.801 INFO             PET1 PASS Threshold check for ESMCI::LogErr::MsgFoundError() 1000000x Test, ESMCI_LogErrPerfUTest.C, line 177
+20261222 085811.801 INFO             PET1 Ending Test, file ESMCI_LogErrPerfUTest.C, line 184
+20261222 085811.801 INFO             PET1  Finalizing ESMF
+20261222 085811.764 INFO             PET2 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261222 085811.765 INFO             PET2 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20261222 085811.765 INFO             PET2 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20261222 085811.765 INFO             PET2 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20261222 085811.765 INFO             PET2 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20261222 085811.765 INFO             PET2 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261222 085811.765 INFO             PET2 Running with ESMF Version   : v9.0.0
+20261222 085811.765 INFO             PET2 ESMF library build date/time: "Dec 22 2026" "08:23:32"
+20261222 085811.765 INFO             PET2 ESMF library build location : /scratch3/NCEPDEV/stmp/Gerhard.Theurich/ESMF-Nightly-Testing-Hera/nvhpc_24.1_openmpi_O_v9.0.0/esmf
+20261222 085811.765 INFO             PET2 ESMF_COMM                   : openmpi
+20261222 085811.765 INFO             PET2 ESMF_MOAB                   : enabled
+20261222 085811.765 INFO             PET2 ESMF_LAPACK                 : enabled
+20261222 085811.765 INFO             PET2 ESMF_NETCDF                 : disabled
+20261222 085811.765 INFO             PET2 ESMF_PNETCDF                : disabled
+20261222 085811.765 INFO             PET2 ESMF_PIO                    : disabled
+20261222 085811.765 INFO             PET2 ESMF_YAMLCPP                : enabled
+20261222 085811.765 INFO             PET2 Beginning Test, file ESMCI_LogErrPerfUTest.C, line 88
+20261222 085811.765 INFO             PET2 Beginning Test, file ESMCI_LogErrPerfUTest.C, line 88NUMBER_OF_PROCESSORS 4
+20261222 085811.765 INFO             PET2 perfFoundError: 1000	 iterations took 1.6881e-05	 seconds. => 1.6881e-08	 per iteration.
+20261222 085811.765 INFO             PET2 PASS Performance of ESMCI::LogErr::FoundError() 1000x Test, ESMCI_LogErrPerfUTest.C, line 96
+20261222 085811.766 INFO             PET2 perfFoundError: 10000	 iterations took 0.000157053	 seconds. => 1.57053e-08	 per iteration.
+20261222 085811.766 INFO             PET2 PASS Performance of ESMCI::LogErr::FoundError() 10000x Test, ESMCI_LogErrPerfUTest.C, line 104
+20261222 085811.767 INFO             PET2 perfFoundError: 100000	 iterations took 0.00157929	 seconds. => 1.57929e-08	 per iteration.
+20261222 085811.767 INFO             PET2 PASS Performance of ESMCI::LogErr::FoundError() 100000x Test, ESMCI_LogErrPerfUTest.C, line 112
+20261222 085811.783 INFO             PET2 perfFoundError: 1000000	 iterations took 0.0156011	 seconds. => 1.56011e-08	 per iteration.
+20261222 085811.783 INFO             PET2 PASS Performance of ESMCI::LogErr::FoundError() 1000000x Test, ESMCI_LogErrPerfUTest.C, line 120
+20261222 085811.783 INFO             PET2 PASS Threshold check for ESMCI::LogErr::FoundError() 1000000x Test, ESMCI_LogErrPerfUTest.C, line 131
+20261222 085811.783 INFO             PET2 perfMsgFoundError: 1000	 iterations took 1.6542e-05	 seconds. => 1.6542e-08	 per iteration.
+20261222 085811.783 INFO             PET2 PASS Performance of ESMCI::LogErr::MsgFoundError() 1000x Test, ESMCI_LogErrPerfUTest.C, line 142
+20261222 085811.783 INFO             PET2 perfMsgFoundError: 10000	 iterations took 0.000158609	 seconds. => 1.58609e-08	 per iteration.
+20261222 085811.783 INFO             PET2 PASS Performance of ESMCI::LogErr::MsgFoundError() 10000x Test, ESMCI_LogErrPerfUTest.C, line 150
+20261222 085811.785 INFO             PET2 perfMsgFoundError: 100000	 iterations took 0.00158844	 seconds. => 1.58844e-08	 per iteration.
+20261222 085811.785 INFO             PET2 PASS Performance of ESMCI::LogErr::MsgFoundError() 100000x Test, ESMCI_LogErrPerfUTest.C, line 158
+20261222 085811.801 INFO             PET2 perfMsgFoundError: 1000000	 iterations took 0.0159003	 seconds. => 1.59003e-08	 per iteration.
+20261222 085811.801 INFO             PET2 PASS Performance of ESMCI::LogErr::MsgFoundError() 1000000x Test, ESMCI_LogErrPerfUTest.C, line 166
+20261222 085811.801 INFO             PET2 PASS Threshold check for ESMCI::LogErr::MsgFoundError() 1000000x Test, ESMCI_LogErrPerfUTest.C, line 177
+20261222 085811.801 INFO             PET2 Ending Test, file ESMCI_LogErrPerfUTest.C, line 184
+20261222 085811.801 INFO             PET2  Finalizing ESMF
+20261222 085811.765 INFO             PET3 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261222 085811.765 INFO             PET3 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20261222 085811.765 INFO             PET3 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20261222 085811.765 INFO             PET3 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20261222 085811.765 INFO             PET3 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20261222 085811.765 INFO             PET3 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261222 085811.765 INFO             PET3 Running with ESMF Version   : v9.0.0
+20261222 085811.765 INFO             PET3 ESMF library build date/time: "Dec 22 2026" "08:23:32"
+20261222 085811.765 INFO             PET3 ESMF library build location : /scratch3/NCEPDEV/stmp/Gerhard.Theurich/ESMF-Nightly-Testing-Hera/nvhpc_24.1_openmpi_O_v9.0.0/esmf
+20261222 085811.765 INFO             PET3 ESMF_COMM                   : openmpi
+20261222 085811.766 INFO             PET3 ESMF_MOAB                   : enabled
+20261222 085811.766 INFO             PET3 ESMF_LAPACK                 : enabled
+20261222 085811.766 INFO             PET3 ESMF_NETCDF                 : disabled
+20261222 085811.766 INFO             PET3 ESMF_PNETCDF                : disabled
+20261222 085811.766 INFO             PET3 ESMF_PIO                    : disabled
+20261222 085811.766 INFO             PET3 ESMF_YAMLCPP                : enabled
+20261222 085811.766 INFO             PET3 Beginning Test, file ESMCI_LogErrPerfUTest.C, line 88
+20261222 085811.766 INFO             PET3 Beginning Test, file ESMCI_LogErrPerfUTest.C, line 88NUMBER_OF_PROCESSORS 4
+20261222 085811.766 INFO             PET3 perfFoundError: 1000	 iterations took 1.6782e-05	 seconds. => 1.6782e-08	 per iteration.
+20261222 085811.766 INFO             PET3 PASS Performance of ESMCI::LogErr::FoundError() 1000x Test, ESMCI_LogErrPerfUTest.C, line 96
+20261222 085811.766 INFO             PET3 perfFoundError: 10000	 iterations took 0.000155301	 seconds. => 1.55301e-08	 per iteration.
+20261222 085811.766 INFO             PET3 PASS Performance of ESMCI::LogErr::FoundError() 10000x Test, ESMCI_LogErrPerfUTest.C, line 104
+20261222 085811.768 INFO             PET3 perfFoundError: 100000	 iterations took 0.00156809	 seconds. => 1.56809e-08	 per iteration.
+20261222 085811.768 INFO             PET3 PASS Performance of ESMCI::LogErr::FoundError() 100000x Test, ESMCI_LogErrPerfUTest.C, line 112
+20261222 085811.784 INFO             PET3 perfFoundError: 1000000	 iterations took 0.0156367	 seconds. => 1.56367e-08	 per iteration.
+20261222 085811.784 INFO             PET3 PASS Performance of ESMCI::LogErr::FoundError() 1000000x Test, ESMCI_LogErrPerfUTest.C, line 120
+20261222 085811.784 INFO             PET3 PASS Threshold check for ESMCI::LogErr::FoundError() 1000000x Test, ESMCI_LogErrPerfUTest.C, line 131
+20261222 085811.784 INFO             PET3 perfMsgFoundError: 1000	 iterations took 1.6476e-05	 seconds. => 1.6476e-08	 per iteration.
+20261222 085811.784 INFO             PET3 PASS Performance of ESMCI::LogErr::MsgFoundError() 1000x Test, ESMCI_LogErrPerfUTest.C, line 142
+20261222 085811.784 INFO             PET3 perfMsgFoundError: 10000	 iterations took 0.000164214	 seconds. => 1.64214e-08	 per iteration.
+20261222 085811.784 INFO             PET3 PASS Performance of ESMCI::LogErr::MsgFoundError() 10000x Test, ESMCI_LogErrPerfUTest.C, line 150
+20261222 085811.786 INFO             PET3 perfMsgFoundError: 100000	 iterations took 0.00159015	 seconds. => 1.59015e-08	 per iteration.
+20261222 085811.786 INFO             PET3 PASS Performance of ESMCI::LogErr::MsgFoundError() 100000x Test, ESMCI_LogErrPerfUTest.C, line 158
+20261222 085811.802 INFO             PET3 perfMsgFoundError: 1000000	 iterations took 0.0159273	 seconds. => 1.59273e-08	 per iteration.
+20261222 085811.802 INFO             PET3 PASS Performance of ESMCI::LogErr::MsgFoundError() 1000000x Test, ESMCI_LogErrPerfUTest.C, line 166
+20261222 085811.802 INFO             PET3 PASS Threshold check for ESMCI::LogErr::MsgFoundError() 1000000x Test, ESMCI_LogErrPerfUTest.C, line 177
+20261222 085811.802 INFO             PET3 Ending Test, file ESMCI_LogErrPerfUTest.C, line 184
+20261222 085811.802 INFO             PET3  Finalizing ESMF
