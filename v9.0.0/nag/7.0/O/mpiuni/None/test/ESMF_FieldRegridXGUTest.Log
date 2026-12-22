@@ -1,0 +1,43 @@
+2026-12-22 01:25:59
+20261222 014532.689 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261222 014532.689 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20261222 014532.689 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20261222 014532.689 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20261222 014532.689 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20261222 014532.689 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261222 014532.689 INFO             PET0 Running with ESMF Version   : v9.0.0
+20261222 014532.689 INFO             PET0 ESMF library build date/time: "Dec 22 2026" "01:24:22"
+20261222 014532.689 INFO             PET0 ESMF library build location : /project/esmf/ESMF-Nightly-Testing-Izumi/nag_7.0_mpiuni_O_v9.0.0/esmf
+20261222 014532.689 INFO             PET0 ESMF_COMM                   : mpiuni
+20261222 014532.689 INFO             PET0 ESMF_MOAB                   : enabled
+20261222 014532.689 INFO             PET0 ESMF_LAPACK                 : enabled
+20261222 014532.689 INFO             PET0 ESMF_NETCDF                 : enabled
+20261222 014532.689 INFO             PET0 ESMF_PNETCDF                : disabled
+20261222 014532.689 INFO             PET0 ESMF_PIO                    : enabled
+20261222 014532.689 INFO             PET0 ESMF_YAMLCPP                : enabled
+20261222 014532.689 INFO             PET0  Beginning Test, file ESMF_FieldRegridXGUTest.F90, line 51
+20261222 014532.689 INFO             PET0  NUMBER_OF_PROCESSORS 1
+20261222 014532.721 INFO             PET0  PASS  Regrid then create xgrid online and regrid through xgrid, overlapping cut, ESMF_FieldRegridXGUTest.F90, line 62
+20261222 014532.745 INFO             PET0  PASS  Regrid then create xgrid online and regrid through xgrid, overlapping cut, ESMF_FieldRegridXGUTest.F90, line 70
+20261222 014532.866 INFO             PET0  PASS  Regrid then create xgrid online and regrid through xgrid, overlapping cut, ESMF_FieldRegridXGUTest.F90, line 78
+20261222 014532.941 INFO             PET0  PASS  Regrid then create xgrid online and regrid through xgrid, overlapping cut, ESMF_FieldRegridXGUTest.F90, line 86
+20261222 014533.002 INFO             PET0  PASS  Regrid then create xgrid online and regrid through xgrid, overlapping cut, ESMF_FieldRegridXGUTest.F90, line 94
+20261222 014533.123 INFO             PET0  PASS  Regrid then create xgrid online and regrid through xgrid, overlapping cut, ESMF_FieldRegridXGUTest.F90, line 102
+20261222 014533.151 INFO             PET0  PASS  Regrid then create xgrid online and regrid through xgrid, overlapping cut, ESMF_FieldRegridXGUTest.F90, line 110
+20261222 014533.178 INFO             PET0  PASS  Regrid then create xgrid online and regrid through xgrid, overlapping cut, ESMF_FieldRegridXGUTest.F90, line 118
+20261222 014535.377 INFO             PET0  PASS  Regrid then create xgrid online and regrid through xgrid, overlapping cut, ESMF_FieldRegridXGUTest.F90, line 126
+20261222 014537.541 INFO             PET0  PASS  Regrid then create xgrid online and regrid through xgrid, overlapping cut, ESMF_FieldRegridXGUTest.F90, line 134
+20261222 014537.575 INFO             PET0  PASS  Regrid then create xgrid and regrid through xgrid, spherical grids, ESMF_FieldRegridXGUTest.F90, line 142
+20261222 014537.608 INFO             PET0  PASS  Regrid then create xgrid and regrid through xgrid, spherical grids, ESMF_FieldRegridXGUTest.F90, line 150
+20261222 014537.646 INFO             PET0  PASS  Regrid then create xgrid and regrid through xgrid, spherical grids, ESMF_FieldRegridXGUTest.F90, line 158
+20261222 014537.918 INFO             PET0  PASS  Regrid then create xgrid and regrid through xgrid, spherical grids, ESMF_FieldRegridXGUTest.F90, line 166
+20261222 014538.323 INFO             PET0  PASS  Regrid then create xgrid and regrid through xgrid, spherical grids, ESMF_FieldRegridXGUTest.F90, line 174
+20261222 014538.745 INFO             PET0  PASS  Regrid then create xgrid and regrid through xgrid, spherical grids, ESMF_FieldRegridXGUTest.F90, line 182
+20261222 014542.775 INFO             PET0  PASS  Regrid then create xgrid and regrid through xgrid, spherical grids, ESMF_FieldRegridXGUTest.F90, line 190
+20261222 014546.834 INFO             PET0  PASS  Regrid then create xgrid and regrid through xgrid, spherical grids, ESMF_FieldRegridXGUTest.F90, line 198
+20261222 014551.512 INFO             PET0  PASS  Regrid then create xgrid and regrid through xgrid, full spherical grids, ESMF_FieldRegridXGUTest.F90, line 207
+20261222 014556.193 INFO             PET0  PASS  Regrid then create xgrid and regrid through xgrid, full spherical grids, ESMF_FieldRegridXGUTest.F90, line 216
+20261222 014603.294 INFO             PET0  PASS  Regrid then create xgrid and regrid through xgrid, full spherical grids, ESMF_FieldRegridXGUTest.F90, line 224
+20261222 014610.390 INFO             PET0  PASS  Regrid then create xgrid and regrid through xgrid, full spherical grids, ESMF_FieldRegridXGUTest.F90, line 233
+20261222 014610.390 INFO             PET0  Ending Test, file ESMF_FieldRegridXGUTest.F90, line 235
+20261222 014610.390 INFO             PET0  Finalizing ESMF
