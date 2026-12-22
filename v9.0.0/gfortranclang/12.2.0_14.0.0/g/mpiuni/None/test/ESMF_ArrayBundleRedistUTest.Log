@@ -1,0 +1,131 @@
+2026-12-21 22:02:53
+20261221 221909.298 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261221 221909.300 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20261221 221909.300 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20261221 221909.300 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20261221 221909.300 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20261221 221909.300 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261221 221909.300 INFO             PET0 Running with ESMF Version   : v9.0.0
+20261221 221909.300 INFO             PET0 ESMF library build date/time: "Dec 21 2026" "21:43:02"
+20261221 221909.300 INFO             PET0 ESMF library build location : /Users/sacks/projects/scratch/esmf-testing/gfortranclang_12.2.0_14.0.0_mpiuni_g_v9.0.0/esmf
+20261221 221909.300 INFO             PET0 ESMF_COMM                   : mpiuni
+20261221 221909.300 INFO             PET0 ESMF_MOAB                   : enabled
+20261221 221909.300 INFO             PET0 ESMF_LAPACK                 : enabled
+20261221 221909.300 INFO             PET0 ESMF_NETCDF                 : enabled
+20261221 221909.300 INFO             PET0 ESMF_PNETCDF                : disabled
+20261221 221909.300 INFO             PET0 ESMF_PIO                    : enabled
+20261221 221909.300 INFO             PET0 ESMF_YAMLCPP                : enabled
+20261221 221909.300 INFO             PET0  Beginning Test, file ESMF_ArrayBundleRedistUTest.F90, line 71
+20261221 221909.300 INFO             PET0  NUMBER_OF_PROCESSORS           1
+20261221 221909.421 INFO             PET0  PASS  Create src ArrayBundle Test, ESMF_ArrayBundleRedistUTest.F90, line 311
+20261221 221909.422 INFO             PET0  PASS  Create dst ArrayBundle Test, ESMF_ArrayBundleRedistUTest.F90, line 319
+20261221 221909.422 INFO             PET0  Checking array pair #           1
+20261221 221909.422 INFO             PET0  Checking array pair #           2
+20261221 221909.423 INFO             PET0  Checking array pair #           3
+20261221 221909.423 INFO             PET0  Checking array pair #           4
+20261221 221909.431 INFO             PET0  Checking array pair #           5
+20261221 221909.437 INFO             PET0  Checking array pair #           6
+20261221 221909.443 INFO             PET0  Checking array pair #           7
+20261221 221909.453 INFO             PET0  Checking array pair #           8
+20261221 221909.454 INFO             PET0  Checking array pair #           9
+20261221 221909.454 INFO             PET0  Checking array pair #          10
+20261221 221909.455 INFO             PET0  Checking array pair #          11
+20261221 221909.456 INFO             PET0  Checking array pair #          12
+20261221 221909.456 INFO             PET0  Checking array pair #          13
+20261221 221909.456 INFO             PET0  Checking array pair #          14
+20261221 221909.457 INFO             PET0  Checking array pair #          15
+20261221 221909.457 INFO             PET0  PASS  Check for data match between src and check Arrays Test, ESMF_ArrayBundleRedistUTest.F90, line 329
+20261221 221912.687 INFO             PET0  PASS  ArrayBundleRedistStore src->dst Test, ESMF_ArrayBundleRedistUTest.F90, line 337
+20261221 221912.688 INFO             PET0  Checking array pair #           1
+20261221 221912.688 INFO             PET0  Checking array pair #           2
+20261221 221912.689 INFO             PET0  Checking array pair #           3
+20261221 221912.690 INFO             PET0  Checking array pair #           4
+20261221 221912.696 INFO             PET0  Checking array pair #           5
+20261221 221912.701 INFO             PET0  Checking array pair #           6
+20261221 221912.705 INFO             PET0  Checking array pair #           7
+20261221 221912.712 INFO             PET0  Checking array pair #           8
+20261221 221912.712 INFO             PET0  Checking array pair #           9
+20261221 221912.713 INFO             PET0  Checking array pair #          10
+20261221 221912.714 INFO             PET0  Checking array pair #          11
+20261221 221912.715 INFO             PET0  Checking array pair #          12
+20261221 221912.715 INFO             PET0  Checking array pair #          13
+20261221 221912.715 INFO             PET0  Checking array pair #          14
+20261221 221912.715 INFO             PET0  Checking array pair #          15
+20261221 221912.715 INFO             PET0  PASS  Check for data match between src and check Arrays Test, ESMF_ArrayBundleRedistUTest.F90, line 347
+20261221 221912.766 INFO             PET0  PASS  ArrayBundleRedist src->dst Test, ESMF_ArrayBundleRedistUTest.F90, line 355
+20261221 221912.767 INFO             PET0  Checking array pair #           1
+20261221 221912.767 INFO             PET0  Checking array pair #           2
+20261221 221912.768 INFO             PET0  Checking array pair #           3
+20261221 221912.769 INFO             PET0  Checking array pair #           4
+20261221 221912.776 INFO             PET0  Checking array pair #           5
+20261221 221912.782 INFO             PET0  Checking array pair #           6
+20261221 221912.788 INFO             PET0  Checking array pair #           7
+20261221 221912.798 INFO             PET0  Checking array pair #           8
+20261221 221912.799 INFO             PET0  Checking array pair #           9
+20261221 221912.799 INFO             PET0  Checking array pair #          10
+20261221 221912.800 INFO             PET0  Checking array pair #          11
+20261221 221912.801 INFO             PET0  Checking array pair #          12
+20261221 221912.801 INFO             PET0  Checking array pair #          13
+20261221 221912.801 INFO             PET0  Checking array pair #          14
+20261221 221912.802 INFO             PET0  Checking array pair #          15
+20261221 221912.802 INFO             PET0  PASS  Check for data match between src and check Arrays Test, ESMF_ArrayBundleRedistUTest.F90, line 365
+20261221 221915.880 INFO             PET0  PASS  ArrayBundleRedistStore dst->src Test, ESMF_ArrayBundleRedistUTest.F90, line 373
+20261221 221915.880 INFO             PET0  Checking array pair #           1
+20261221 221915.881 INFO             PET0  Checking array pair #           2
+20261221 221915.882 INFO             PET0  Checking array pair #           3
+20261221 221915.882 INFO             PET0  Checking array pair #           4
+20261221 221915.889 INFO             PET0  Checking array pair #           5
+20261221 221915.896 INFO             PET0  Checking array pair #           6
+20261221 221915.902 INFO             PET0  Checking array pair #           7
+20261221 221915.912 INFO             PET0  Checking array pair #           8
+20261221 221915.912 INFO             PET0  Checking array pair #           9
+20261221 221915.913 INFO             PET0  Checking array pair #          10
+20261221 221915.914 INFO             PET0  Checking array pair #          11
+20261221 221915.915 INFO             PET0  Checking array pair #          12
+20261221 221915.915 INFO             PET0  Checking array pair #          13
+20261221 221915.915 INFO             PET0  Checking array pair #          14
+20261221 221915.915 INFO             PET0  Checking array pair #          15
+20261221 221915.915 INFO             PET0  PASS  Check for data match between src and check Arrays Test, ESMF_ArrayBundleRedistUTest.F90, line 383
+20261221 221916.038 INFO             PET0  PASS  ArrayBundleRedist dst->src Test, ESMF_ArrayBundleRedistUTest.F90, line 400
+20261221 221916.038 INFO             PET0  Checking array pair #           1
+20261221 221916.039 INFO             PET0  Checking array pair #           2
+20261221 221916.040 INFO             PET0  Checking array pair #           3
+20261221 221916.040 INFO             PET0  Checking array pair #           4
+20261221 221916.047 INFO             PET0  Checking array pair #           5
+20261221 221916.053 INFO             PET0  Checking array pair #           6
+20261221 221916.060 INFO             PET0  Checking array pair #           7
+20261221 221916.069 INFO             PET0  Checking array pair #           8
+20261221 221916.070 INFO             PET0  Checking array pair #           9
+20261221 221916.071 INFO             PET0  Checking array pair #          10
+20261221 221916.072 INFO             PET0  Checking array pair #          11
+20261221 221916.073 INFO             PET0  Checking array pair #          12
+20261221 221916.073 INFO             PET0  Checking array pair #          13
+20261221 221916.073 INFO             PET0  Checking array pair #          14
+20261221 221916.073 INFO             PET0  Checking array pair #          15
+20261221 221916.073 INFO             PET0  PASS  Check for data match between src and check Arrays Test, ESMF_ArrayBundleRedistUTest.F90, line 410
+20261221 221916.089 INFO             PET0  PASS  RouteHandleWrite Test, ESMF_ArrayBundleRedistUTest.F90, line 418
+20261221 221916.090 INFO             PET0  PASS  ArrayBundleRedistRelease Test, ESMF_ArrayBundleRedistUTest.F90, line 426
+20261221 221916.097 INFO             PET0  PASS  RouteHandleCreate(from file) Test, ESMF_ArrayBundleRedistUTest.F90, line 434
+20261221 221916.208 INFO             PET0  PASS  ArrayBundleRedist src->dst after reading Test, ESMF_ArrayBundleRedistUTest.F90, line 451
+20261221 221916.257 INFO             PET0  PASS  ArrayBundleRedist dst->src Test, ESMF_ArrayBundleRedistUTest.F90, line 459
+20261221 221916.257 INFO             PET0  Checking array pair #           1
+20261221 221916.258 INFO             PET0  Checking array pair #           2
+20261221 221916.259 INFO             PET0  Checking array pair #           3
+20261221 221916.259 INFO             PET0  Checking array pair #           4
+20261221 221916.266 INFO             PET0  Checking array pair #           5
+20261221 221916.273 INFO             PET0  Checking array pair #           6
+20261221 221916.279 INFO             PET0  Checking array pair #           7
+20261221 221916.289 INFO             PET0  Checking array pair #           8
+20261221 221916.289 INFO             PET0  Checking array pair #           9
+20261221 221916.290 INFO             PET0  Checking array pair #          10
+20261221 221916.291 INFO             PET0  Checking array pair #          11
+20261221 221916.292 INFO             PET0  Checking array pair #          12
+20261221 221916.292 INFO             PET0  Checking array pair #          13
+20261221 221916.292 INFO             PET0  Checking array pair #          14
+20261221 221916.292 INFO             PET0  Checking array pair #          15
+20261221 221916.292 INFO             PET0  PASS  Check for data match between src and check Arrays Test, ESMF_ArrayBundleRedistUTest.F90, line 469
+20261221 221916.292 INFO             PET0  PASS  ArrayBundleRedistRelease after reading Test, ESMF_ArrayBundleRedistUTest.F90, line 477
+20261221 221916.293 INFO             PET0  PASS  Destroy src ArrayBundle Test, ESMF_ArrayBundleRedistUTest.F90, line 485
+20261221 221916.293 INFO             PET0  PASS  Destroy dst ArrayBundle Test, ESMF_ArrayBundleRedistUTest.F90, line 493
+20261221 221916.293 INFO             PET0  Ending Test, file ESMF_ArrayBundleRedistUTest.F90, line 514
+20261221 221916.293 INFO             PET0  Finalizing ESMF
