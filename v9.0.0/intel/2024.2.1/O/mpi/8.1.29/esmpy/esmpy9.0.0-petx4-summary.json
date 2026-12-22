@@ -1,2 +1,0 @@
-2026-12-21 01:34:49
-{"created": 1797844868.8379962, "duration": 19.63663625717163, "exitcode": 0, "root": "/glade/derecho/scratch/oehmke/ESMF_TEST_RUN/intel_2024.2.1_mpi_O_v9.0.0/esmf/src/addon/esmpy", "environment": {}, "summary": {"passed": 124, "xfailed": 10, "skipped": 67, "total": 201, "collected": 201}}}
