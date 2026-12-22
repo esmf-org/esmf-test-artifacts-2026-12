@@ -1,0 +1,25 @@
+2026-12-22 02:45:17
+  Beginning Test, file ESMF_MeshOpUTest.F90, line 50
+  NUMBER_OF_PROCESSORS            4
+ Starting test3
+  PASS  exercise difference operation, ESMF_MeshOpUTest.F90, line 60
+  Ending Test, file ESMF_MeshOpUTest.F90, line 62
+  PET            0  Test Elapsed Time     45.32408714294434       msec.
+  Beginning Test, file ESMF_MeshOpUTest.F90, line 50
+  NUMBER_OF_PROCESSORS            4
+ Starting test3
+  PASS  exercise difference operation, ESMF_MeshOpUTest.F90, line 60
+  Ending Test, file ESMF_MeshOpUTest.F90, line 62
+  PET            1  Test Elapsed Time     45.31502723693848       msec.
+  Beginning Test, file ESMF_MeshOpUTest.F90, line 50
+  NUMBER_OF_PROCESSORS            4
+ Starting test3
+  PASS  exercise difference operation, ESMF_MeshOpUTest.F90, line 60
+  Ending Test, file ESMF_MeshOpUTest.F90, line 62
+  PET            2  Test Elapsed Time     45.30382156372070       msec.
+  Beginning Test, file ESMF_MeshOpUTest.F90, line 50
+  NUMBER_OF_PROCESSORS            4
+ Starting test3
+  PASS  exercise difference operation, ESMF_MeshOpUTest.F90, line 60
+  Ending Test, file ESMF_MeshOpUTest.F90, line 62
+  PET            3  Test Elapsed Time     45.44997215270996       msec.
