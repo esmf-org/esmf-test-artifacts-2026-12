@@ -1,0 +1,65 @@
+2026-12-22 02:44:26
+  Beginning Test, file ESMF_VMBarrierUTest.F90, line 66
+  NUMBER_OF_PROCESSORS            4
+ timing precision is:    2.3000001192485797E-007
+ max timing precision is:    2.4000001985768904E-007
+  PASS  Timer Precision test, ESMF_VMBarrierUTest.F90, line 87
+ slow Pet=            0 Pet=            0 time delay =  
+    1.000022387999991      [  -- should be >=     1.000000000000000      --  ]
+ slow Pet=            1 Pet=            0 time delay =  
+    1.000017607999951      [  -- should be >=     1.000000000000000      --  ]
+ slow Pet=            2 Pet=            0 time delay =  
+    1.000006827999982      [  -- should be >=     1.000000000000000      --  ]
+ slow Pet=            3 Pet=            0 time delay =  
+    1.000012737999953      [  -- should be >=     1.000000000000000      --  ]
+  PASS  Barrier Test, ESMF_VMBarrierUTest.F90, line 122
+  Ending Test, file ESMF_VMBarrierUTest.F90, line 124
+  PET            0  Test Elapsed Time     4001.106023788452       msec.
+  Beginning Test, file ESMF_VMBarrierUTest.F90, line 66
+  NUMBER_OF_PROCESSORS            4
+ timing precision is:    2.4000001985768904E-007
+ max timing precision is:    2.4000001985768904E-007
+  PASS  Timer Precision test, ESMF_VMBarrierUTest.F90, line 87
+ slow Pet=            0 Pet=            1 time delay =  
+    1.000013400000000      [  -- should be >=     1.000000000000000      --  ]
+ slow Pet=            1 Pet=            1 time delay =  
+    1.000007939000000      [  -- should be >=     1.000000000000000      --  ]
+ slow Pet=            2 Pet=            1 time delay =  
+    1.000007428999993      [  -- should be >=     1.000000000000000      --  ]
+ slow Pet=            3 Pet=            1 time delay =  
+    1.000012787999992      [  -- should be >=     1.000000000000000      --  ]
+  PASS  Barrier Test, ESMF_VMBarrierUTest.F90, line 122
+  Ending Test, file ESMF_VMBarrierUTest.F90, line 124
+  PET            1  Test Elapsed Time     4001.113891601563       msec.
+  Beginning Test, file ESMF_VMBarrierUTest.F90, line 66
+  NUMBER_OF_PROCESSORS            4
+ timing precision is:    2.4000001985768904E-007
+ max timing precision is:    2.4000001985768904E-007
+  PASS  Timer Precision test, ESMF_VMBarrierUTest.F90, line 87
+ slow Pet=            0 Pet=            2 time delay =  
+    1.000019882999993      [  -- should be >=     1.000000000000000      --  ]
+ slow Pet=            1 Pet=            2 time delay =  
+    1.000013298999988      [  -- should be >=     1.000000000000000      --  ]
+ slow Pet=            2 Pet=            2 time delay =  
+    1.000007920000030      [  -- should be >=     1.000000000000000      --  ]
+ slow Pet=            3 Pet=            2 time delay =  
+    1.000012907999974      [  -- should be >=     1.000000000000000      --  ]
+  PASS  Barrier Test, ESMF_VMBarrierUTest.F90, line 122
+  Ending Test, file ESMF_VMBarrierUTest.F90, line 124
+  PET            2  Test Elapsed Time     4001.125097274780       msec.
+  Beginning Test, file ESMF_VMBarrierUTest.F90, line 66
+  NUMBER_OF_PROCESSORS            4
+ timing precision is:    1.9100002646155190E-007
+ max timing precision is:    2.4000001985768904E-007
+  PASS  Timer Precision test, ESMF_VMBarrierUTest.F90, line 87
+ slow Pet=            0 Pet=            3 time delay =  
+    1.000008379999997      [  -- should be >=     1.000000000000000      --  ]
+ slow Pet=            1 Pet=            3 time delay =  
+    1.000021935999996      [  -- should be >=     1.000000000000000      --  ]
+ slow Pet=            2 Pet=            3 time delay =  
+    1.000008331000004      [  -- should be >=     1.000000000000000      --  ]
+ slow Pet=            3 Pet=            3 time delay =  
+    1.000012728000002      [  -- should be >=     1.000000000000000      --  ]
+  PASS  Barrier Test, ESMF_VMBarrierUTest.F90, line 122
+  Ending Test, file ESMF_VMBarrierUTest.F90, line 124
+  PET            3  Test Elapsed Time     4001.107931137085       msec.

@@ -1,0 +1,25 @@
+2026-12-22 02:44:26
+  Beginning Test, file ESMF_FieldBundleRedistUTest.F90, line 61
+  NUMBER_OF_PROCESSORS            4
+  PASS  FieldRedist basic test, ESMF_FieldBundleRedistUTest.F90, line 74
+  PASS  FieldRedist basic test with compatible Fields, ESMF_FieldBundleRedistUTest.F90, line 81
+  Ending Test, file ESMF_FieldBundleRedistUTest.F90, line 83
+  PET            3  Test Elapsed Time     7.261037826538086       msec.
+  Beginning Test, file ESMF_FieldBundleRedistUTest.F90, line 61
+  NUMBER_OF_PROCESSORS            4
+  PASS  FieldRedist basic test, ESMF_FieldBundleRedistUTest.F90, line 74
+  PASS  FieldRedist basic test with compatible Fields, ESMF_FieldBundleRedistUTest.F90, line 81
+  Ending Test, file ESMF_FieldBundleRedistUTest.F90, line 83
+  PET            0  Test Elapsed Time     7.338047027587891       msec.
+  Beginning Test, file ESMF_FieldBundleRedistUTest.F90, line 61
+  NUMBER_OF_PROCESSORS            4
+  PASS  FieldRedist basic test, ESMF_FieldBundleRedistUTest.F90, line 74
+  PASS  FieldRedist basic test with compatible Fields, ESMF_FieldBundleRedistUTest.F90, line 81
+  Ending Test, file ESMF_FieldBundleRedistUTest.F90, line 83
+  PET            1  Test Elapsed Time     7.320880889892578       msec.
+  Beginning Test, file ESMF_FieldBundleRedistUTest.F90, line 61
+  NUMBER_OF_PROCESSORS            4
+  PASS  FieldRedist basic test, ESMF_FieldBundleRedistUTest.F90, line 74
+  PASS  FieldRedist basic test with compatible Fields, ESMF_FieldBundleRedistUTest.F90, line 81
+  Ending Test, file ESMF_FieldBundleRedistUTest.F90, line 83
+  PET            2  Test Elapsed Time     7.459163665771484       msec.
