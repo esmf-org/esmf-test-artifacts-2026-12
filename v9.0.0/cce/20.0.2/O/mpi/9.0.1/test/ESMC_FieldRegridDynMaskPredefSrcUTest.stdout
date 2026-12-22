@@ -1,0 +1,14 @@
+2026-12-22 03:56:40
+Beginning Test, file ESMC_FieldRegridDynMaskPredefSrcUTest.c, line 78
+Beginning Test, file ESMC_FieldRegridDynMaskPredefSrcUTest.c, line 78NUMBER_OF_PROCESSORS 4
+Beginning Test, file ESMC_FieldRegridDynMaskPredefSrcUTest.c, line 78
+Beginning Test, file ESMC_FieldRegridDynMaskPredefSrcUTest.c, line 78NUMBER_OF_PROCESSORS 4
+Beginning Test, file ESMC_FieldRegridDynMaskPredefSrcUTest.c, line 78
+Beginning Test, file ESMC_FieldRegridDynMaskPredefSrcUTest.c, line 78NUMBER_OF_PROCESSORS 4
+Beginning Test, file ESMC_FieldRegridDynMaskPredefSrcUTest.c, line 78
+Beginning Test, file ESMC_FieldRegridDynMaskPredefSrcUTest.c, line 78NUMBER_OF_PROCESSORS 4
+srun: error: c5n0044: tasks 0,2: Segmentation fault
+srun: Terminating StepId=135900531.136
+[2026-12-22T04:24:36.526] error: *** STEP 135900531.136 ON c5n0044 CANCELLED AT 2026-12-22T04:24:36 DUE TO TASK FAILURE ***
+srun: error: c5n0044: tasks 1,3: Terminated
+srun: Force Terminated StepId=135900531.136

@@ -1,4 +1,4 @@
-2026-12-21 03:39:16
+2026-12-22 03:55:32
   Beginning Test, file ESMF_LocalArrayUTest.F90, line 59
   NUMBER_OF_PROCESSORS 1
   PASS  Testing LocalArray IsCreated for uncreated object, ESMF_LocalArrayUTest.F90, line 72
@@ -376,4 +376,4 @@ LocalArrayPrint: Array at address 0x5f52c0:
  array 1f create returned
  array 1f destroy returned
   Ending Test, file ESMF_LocalArrayUTest.F90, line 1060
-  PET 0  Test Elapsed Time  2.5020000000000007  msec.
+  PET 0  Test Elapsed Time  2.4419999999999997  msec.

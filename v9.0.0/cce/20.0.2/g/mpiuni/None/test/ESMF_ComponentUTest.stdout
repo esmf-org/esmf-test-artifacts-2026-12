@@ -1,4 +1,4 @@
-2026-12-21 03:39:16
+2026-12-22 03:55:32
   Beginning Test, file ESMF_ComponentUTest.F90, line 48
   NUMBER_OF_PROCESSORS 1
   PASS  Creating a Gridded Component, ESMF_ComponentUTest.F90, line 58
@@ -25,4 +25,4 @@
   PASS  Printing a Gridded Component, ESMF_ComponentUTest.F90, line 192
   PASS  Destroying a Gridded Component, ESMF_ComponentUTest.F90, line 200
   Ending Test, file ESMF_ComponentUTest.F90, line 204
-  PET 0  Test Elapsed Time  4.1040000000000001  msec.
+  PET 0  Test Elapsed Time  3.8120000000000003  msec.

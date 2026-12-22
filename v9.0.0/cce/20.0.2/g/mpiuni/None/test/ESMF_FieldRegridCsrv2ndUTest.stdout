@@ -1,4 +1,4 @@
-2026-12-21 03:39:16
+2026-12-22 03:55:32
   Beginning Test, file ESMF_FieldRegridCsrv2ndUTest.F90, line 53
   NUMBER_OF_PROCESSORS 1
  
@@ -9,7 +9,7 @@
  DST mass =  2.88134248168306958E-3
   
  Interpolation:
- Max Error =  2.73002064242804056E-3
+ Max Error =  2.73002064242782198E-3
  Min Error =  1.69209206602316898E-5
   
   PASS  Second-order conservative regridding Mesh to Mesh., ESMF_FieldRegridCsrv2ndUTest.F90, line 76
@@ -23,7 +23,7 @@
  DST mass =  2.17214659088302764E-3
   
  Interpolation:
- Max Error =  3.22428125533887099E-3
+ Max Error =  3.22428125533866673E-3
  Min Error =  0.
   
   PASS  Second-order conservative Mesh to Mesh with masks., ESMF_FieldRegridCsrv2ndUTest.F90, line 117
@@ -61,12 +61,12 @@
  
  === Spherical grids with masks and user area ===
  Conservation:
- Rel Error =  1.67227425676464149E-15
+ Rel Error =  1.56078930631366541E-15
  SRC mass =  0.99585013056391058
- DST mass =  0.99585013056391225
+ DST mass =  0.99585013056391214
   
  Interpolation:
- Max Error =  5.0427111111207519E-2
+ Max Error =  5.04271111112073525E-2
  Min Error =  4.90102161906511491E-4
   
   PASS  Second-order conservative regridding on a sphere with user areas, ESMF_FieldRegridCsrv2ndUTest.F90, line 242
@@ -142,18 +142,18 @@
   PASS  Second-order conservative regridding with Cart. concave element. conservation error, ESMF_FieldRegridCsrv2ndUTest.F90, line 472
  === Cartesian Grid to Grid  with masks ===
  Conservation:
- Rel Error =  0.
+ Rel Error =  1.97884138506264948E-16
  SRC mass =  2298.0485162638083
- DST mass =  2298.0485162638083
+ DST mass =  2298.0485162638088
   
  Interpolation:
- Max Error =  7.75474331798890943E-4
+ Max Error =  7.75474331799037744E-4
  Min Error =  0.
- Avg Error =  3.87737165899445472E-4
+ Avg Error =  3.87737165899518872E-4
   
   PASS  Second-order conservative regridding Cart. Grid to Grid., ESMF_FieldRegridCsrv2ndUTest.F90, line 488
   PASS  Second-order conservative regridding Cart. Grid to Grid. interpolation error, ESMF_FieldRegridCsrv2ndUTest.F90, line 500
   PASS  Second-order conservative regridding Cart. Grid to Grid. conservation error, ESMF_FieldRegridCsrv2ndUTest.F90, line 512
   PASS  Test per location regrid status output, ESMF_FieldRegridCsrv2ndUTest.F90, line 528
   Ending Test, file ESMF_FieldRegridCsrv2ndUTest.F90, line 535
-  PET 0  Test Elapsed Time  11529.871999999999  msec.
+  PET 0  Test Elapsed Time  11727.24  msec.
