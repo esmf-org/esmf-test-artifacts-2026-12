@@ -1,0 +1,2 @@
+2026-12-21 19:50:39
+{"created": 1797913453.53905, "duration": 323.5548870563507, "exitcode": 0, "root": "/Users/sacks/projects/scratch/esmf-testing/gfortranclang_12.2.0_14.0.0_openmpi_g_v9.0.0/esmf/src/addon/esmpy", "environment": {}, "summary": {"passed": 100, "xfailed": 11, "skipped": 90, "total": 201, "collected": 201}}}}}
