@@ -1,0 +1,25 @@
+2026-12-23 07:53:08
+  Beginning Test, file ESMF_FieldBundleRedistUTest.F90, line 61
+  NUMBER_OF_PROCESSORS            4
+  Beginning Test, file ESMF_FieldBundleRedistUTest.F90, line 61
+  NUMBER_OF_PROCESSORS            4
+  Beginning Test, file ESMF_FieldBundleRedistUTest.F90, line 61
+  NUMBER_OF_PROCESSORS            4
+  Beginning Test, file ESMF_FieldBundleRedistUTest.F90, line 61
+  NUMBER_OF_PROCESSORS            4
+  PASS  FieldRedist basic test, ESMF_FieldBundleRedistUTest.F90, line 74
+  PASS  FieldRedist basic test, ESMF_FieldBundleRedistUTest.F90, line 74
+  PASS  FieldRedist basic test, ESMF_FieldBundleRedistUTest.F90, line 74
+  PASS  FieldRedist basic test, ESMF_FieldBundleRedistUTest.F90, line 74
+  PASS  FieldRedist basic test with compatible Fields, ESMF_FieldBundleRedistUTest.F90, line 81
+  PASS  FieldRedist basic test with compatible Fields, ESMF_FieldBundleRedistUTest.F90, line 81
+  PASS  FieldRedist basic test with compatible Fields, ESMF_FieldBundleRedistUTest.F90, line 81
+  PASS  FieldRedist basic test with compatible Fields, ESMF_FieldBundleRedistUTest.F90, line 81
+  Ending Test, file ESMF_FieldBundleRedistUTest.F90, line 83
+  Ending Test, file ESMF_FieldBundleRedistUTest.F90, line 83
+  Ending Test, file ESMF_FieldBundleRedistUTest.F90, line 83
+  Ending Test, file ESMF_FieldBundleRedistUTest.F90, line 83
+  PET            3  Test Elapsed Time     93.66297721862793       msec.
+  PET            1  Test Elapsed Time     93.82414817810059       msec.
+  PET            2  Test Elapsed Time     93.89495849609375       msec.
+  PET            0  Test Elapsed Time     93.91283988952637       msec.
