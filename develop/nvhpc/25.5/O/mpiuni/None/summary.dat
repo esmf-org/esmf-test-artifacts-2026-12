@@ -1,17 +1,17 @@
-ESMF hash: v9.0.0b20
-Collection timestamp: 2026-12-15 04:19:54
-Build timestamp: 2026-12-15 03:34:55
-Clone timestamp: 2026-12-15 03:00:07
+ESMF hash: v9.1.0b00
+Collection timestamp: 2026-12-23 04:02:29
+Build timestamp: 2026-12-23 03:59:45
+Clone timestamp: 2026-12-23 03:20:17
 Test dir: /gpfs/f5/nggps_emc/world-shared/Gerhard.Theurich/ESMF-Nightly-Testing-C5/nvhpc_25.5_mpiuni_O_develop
 Machine: gaeaC5
-Job: 135893919
+Job: 135901521
 
 RESULTS:
 ================================
 build:			PASS
-unit tests:		PASS 12698 FAIL 0
-system tests:		PASS 9 FAIL 0
-example tests:		PASS 43 FAIL 0
+unit tests:		NONE
+system tests:		NONE
+example tests:		NONE
 nuopc tests:		NONE
 esmpy install:		NONE
 esmpy tests:		NONE
@@ -48,8 +48,8 @@ Shell debugging restarted
 info.log
 ================================
 --------------------------------------------------------------
-ESMF_VERSION_STRING:      9.0.0 beta snapshot
-ESMF_VERSION_STRING_GIT: v9.0.0b20
+ESMF_VERSION_STRING:      9.1.0 beta snapshot
+ESMF_VERSION_STRING_GIT: v9.1.0b00
 --------------------------------------------------------------
 On branch develop
 Your branch is up to date with 'origin/develop'.
@@ -207,7 +207,7 @@ Fortran compiler flags:
 ESMF_F90COMPILER: ftn
 ESMF_F90COMPILEOPTS: -O  -fpic -mcmodel=small -Mallocatable=03 -pthread  -mp
 ESMF_F90COMPILEPATHS: -I/tmp/nvhpc_25.5_mpiuni_O_develop/esmf/mod/modO/Unicos.nvhpc.64.mpiuni.default -I/tmp/nvhpc_25.5_mpiuni_O_develop/esmf/src/include -I/opt/cray/pe/netcdf/4.9.0.11/nvidia/23.3/include -I/opt/cray/pe/netcdf/4.9.0.11/nvidia/23.3/include
-ESMF_F90COMPILECPPFLAGS: -DESMF_NO_INTEGER_1_BYTE -DESMF_NO_INTEGER_2_BYTE -DESMF_VERSION_STRING_GIT='v9.0.0b20' -DESMF_MPIUNI -I/tmp/nvhpc_25.5_mpiuni_O_develop/esmf/src/Infrastructure/stubs/mpiuni -DESMF_MOAB=1 -DESMF_LAPACK=1 -DESMF_LAPACK_INTERNAL=1 -DESMF_NO_ACC_SOFTWARE_STACK=1 -DESMF_PIO=1 -DESMF_NETCDF=1 -DYAML=ESMF_YAML -DESMF_YAMLCPP=1 -DESMF_NO_OPENACC -DESMF_TESTEXHAUSTIVE -DESMF_BOPT_O -DESMF_TESTPERFORMANCE -DESMF_TESTCOMPTUNNEL -DESMF_TESTWITHTHREADS -DSx86_64_small=1 -DESMF_OS_Unicos=1 -DESMF_COMM=mpiuni -DESMF_DIR=/tmp/nvhpc_25.5_mpiuni_O_develop/esmf -DESMF_NO_F2018ASSUMEDTYPE
+ESMF_F90COMPILECPPFLAGS: -DESMF_NO_INTEGER_1_BYTE -DESMF_NO_INTEGER_2_BYTE -DESMF_VERSION_STRING_GIT='v9.1.0b00' -DESMF_MPIUNI -I/tmp/nvhpc_25.5_mpiuni_O_develop/esmf/src/Infrastructure/stubs/mpiuni -DESMF_MOAB=1 -DESMF_LAPACK=1 -DESMF_LAPACK_INTERNAL=1 -DESMF_NO_ACC_SOFTWARE_STACK=1 -DESMF_PIO=1 -DESMF_NETCDF=1 -DYAML=ESMF_YAML -DESMF_YAMLCPP=1 -DESMF_NO_OPENACC -DESMF_TESTEXHAUSTIVE -DESMF_BOPT_O -DESMF_TESTPERFORMANCE -DESMF_TESTCOMPTUNNEL -DESMF_TESTWITHTHREADS -DSx86_64_small=1 -DESMF_OS_Unicos=1 -DESMF_COMM=mpiuni -DESMF_DIR=/tmp/nvhpc_25.5_mpiuni_O_develop/esmf -DESMF_NO_F2018ASSUMEDTYPE
 ESMF_F90COMPILEFREECPP: 
 ESMF_F90COMPILEFREENOCPP: -Mfreeform
 ESMF_F90COMPILEFIXCPP: -Mpreprocess -Mnofreeform
@@ -224,7 +224,7 @@ C++ compiler flags:
 ESMF_CXXCOMPILER: CC
 ESMF_CXXCOMPILEOPTS: -std=c++11 -O -DNDEBUG  -fpic -mcmodel=small -pthread  -mp
 ESMF_CXXCOMPILEPATHS:  -I/tmp/nvhpc_25.5_mpiuni_O_develop/esmf/src/include  -I/opt/cray/pe/netcdf/4.9.0.11/nvidia/23.3/include -I/tmp/nvhpc_25.5_mpiuni_O_develop/esmf/src/prologue/yaml-cpp/include
-ESMF_CXXCOMPILECPPFLAGS: -DESMF_NO_INTEGER_1_BYTE -DESMF_NO_INTEGER_2_BYTE -DESMF_VERSION_STRING_GIT='v9.0.0b20' -DESMF_MPIUNI -I/tmp/nvhpc_25.5_mpiuni_O_develop/esmf/src/Infrastructure/stubs/mpiuni -DESMF_MOAB=1 -DESMF_LAPACK=1 -DESMF_LAPACK_INTERNAL=1 -DESMF_NO_ACC_SOFTWARE_STACK=1 -DESMF_PIO=1 -DESMF_NETCDF=1 -DYAML=ESMF_YAML -DESMF_YAMLCPP=1 -DESMF_NO_OPENACC -DESMF_TESTEXHAUSTIVE -DESMF_BOPT_O -DESMF_TESTPERFORMANCE -DESMF_TESTCOMPTUNNEL -DESMF_TESTWITHTHREADS -DSx86_64_small=1 -DESMF_OS_Unicos=1 -DESMF_COMM=mpiuni -DESMF_DIR=/tmp/nvhpc_25.5_mpiuni_O_develop/esmf -D__SDIR__='' -DESMF_CXXSTD=11 -DESMF_NO_F2018ASSUMEDTYPE
+ESMF_CXXCOMPILECPPFLAGS: -DESMF_NO_INTEGER_1_BYTE -DESMF_NO_INTEGER_2_BYTE -DESMF_VERSION_STRING_GIT='v9.1.0b00' -DESMF_MPIUNI -I/tmp/nvhpc_25.5_mpiuni_O_develop/esmf/src/Infrastructure/stubs/mpiuni -DESMF_MOAB=1 -DESMF_LAPACK=1 -DESMF_LAPACK_INTERNAL=1 -DESMF_NO_ACC_SOFTWARE_STACK=1 -DESMF_PIO=1 -DESMF_NETCDF=1 -DYAML=ESMF_YAML -DESMF_YAMLCPP=1 -DESMF_NO_OPENACC -DESMF_TESTEXHAUSTIVE -DESMF_BOPT_O -DESMF_TESTPERFORMANCE -DESMF_TESTCOMPTUNNEL -DESMF_TESTWITHTHREADS -DSx86_64_small=1 -DESMF_OS_Unicos=1 -DESMF_COMM=mpiuni -DESMF_DIR=/tmp/nvhpc_25.5_mpiuni_O_develop/esmf -D__SDIR__='' -DESMF_CXXSTD=11 -DESMF_NO_F2018ASSUMEDTYPE
 
 C++ linker flags:
 ESMF_CXXLINKOPTS:   -mcmodel=small -pthread -Wl,--no-as-needed  -mp
@@ -237,7 +237,7 @@ C compiler flags:
 ESMF_CCOMPILER: cc
 ESMF_CCOMPILEOPTS:  -O -DNDEBUG  -fpic  -mp
 ESMF_CCOMPILEPATHS:  -I/tmp/nvhpc_25.5_mpiuni_O_develop/esmf/src/include  
-ESMF_CCOMPILECPPFLAGS: -DESMF_NO_INTEGER_1_BYTE -DESMF_NO_INTEGER_2_BYTE -DESMF_VERSION_STRING_GIT='v9.0.0b20' -DESMF_MPIUNI -I/tmp/nvhpc_25.5_mpiuni_O_develop/esmf/src/Infrastructure/stubs/mpiuni -DESMF_MOAB=1 -DESMF_LAPACK=1 -DESMF_LAPACK_INTERNAL=1 -DESMF_NO_ACC_SOFTWARE_STACK=1 -DESMF_PIO=1 -DESMF_NETCDF=1 -DYAML=ESMF_YAML -DESMF_YAMLCPP=1 -DESMF_NO_OPENACC -DESMF_TESTEXHAUSTIVE -DESMF_BOPT_O -DESMF_TESTPERFORMANCE -DESMF_TESTCOMPTUNNEL -DESMF_TESTWITHTHREADS -DSx86_64_small=1 -DESMF_OS_Unicos=1 -DESMF_COMM=mpiuni -DESMF_DIR=/tmp/nvhpc_25.5_mpiuni_O_develop/esmf -D__SDIR__='' -DESMF_CSTD=sysdefault
+ESMF_CCOMPILECPPFLAGS: -DESMF_NO_INTEGER_1_BYTE -DESMF_NO_INTEGER_2_BYTE -DESMF_VERSION_STRING_GIT='v9.1.0b00' -DESMF_MPIUNI -I/tmp/nvhpc_25.5_mpiuni_O_develop/esmf/src/Infrastructure/stubs/mpiuni -DESMF_MOAB=1 -DESMF_LAPACK=1 -DESMF_LAPACK_INTERNAL=1 -DESMF_NO_ACC_SOFTWARE_STACK=1 -DESMF_PIO=1 -DESMF_NETCDF=1 -DYAML=ESMF_YAML -DESMF_YAMLCPP=1 -DESMF_NO_OPENACC -DESMF_TESTEXHAUSTIVE -DESMF_BOPT_O -DESMF_TESTPERFORMANCE -DESMF_TESTCOMPTUNNEL -DESMF_TESTWITHTHREADS -DSx86_64_small=1 -DESMF_OS_Unicos=1 -DESMF_COMM=mpiuni -DESMF_DIR=/tmp/nvhpc_25.5_mpiuni_O_develop/esmf -D__SDIR__='' -DESMF_CSTD=sysdefault
 
 C linker flags:
 ESMF_CLINKOPTS:    -mp
@@ -262,6 +262,6 @@ ESMF_F90ESMFPRELOADLINKLIBS=-lesmf -lesmftrace_preload -lpioc -lnetcdff -lnetcdf
 
 
 --------------------------------------------------------------
-Compiling on Tue Dec 15 03:15:20 AM EST 2026 on c5n0099
-Machine characteristics: Linux c5n0099 6.4.0-150600.23.135_15.0.28-cray_shasta_c #1 SMP Tue Sep 29 23:51:12 UTC 2026 (edd99fc) x86_64 x86_64 x86_64 GNU/Linux
+Compiling on Wed Dec 23 03:40:27 AM EST 2026 on c5n0460
+Machine characteristics: Linux c5n0460 6.4.0-150600.23.135_15.0.28-cray_shasta_c #1 SMP Tue Sep 29 23:51:12 UTC 2026 (edd99fc) x86_64 x86_64 x86_64 GNU/Linux
 ==============================================================
