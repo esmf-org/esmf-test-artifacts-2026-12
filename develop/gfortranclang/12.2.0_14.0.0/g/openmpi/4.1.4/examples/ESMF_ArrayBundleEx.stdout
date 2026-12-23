@@ -1,0 +1,418 @@
+2026-12-22 19:40:03
+--- ESMCI::ArrayBundle::print start ---
+ArrayBundle: MyArrayBundle
+arrayCount = 3
+--- ESMCI::ArrayBundle::print start ---
+ArrayBundle: MyArrayBundle
+arrayCount = 3
+--- ESMCI::ArrayBundle::print start ---
+ArrayBundle: MyArrayBundle
+arrayCount = 3
+--- ESMCI::ArrayBundle::print start ---
+ArrayBundle: MyArrayBundle
+arrayCount = 3
+Container::print() multipmap:item=0 key=AonFly value=0xbbb452d00
+Container::print() multipmap:item=1 key=Array002 value=0xbbb451900
+Container::print() multipmap:item=2 key=Array003 value=0xbbb451e00
+Container::print() multipmap:item=0 key=AonFly value=0x7eb0f0a00
+Container::print() multipmap:item=1 key=Array002 value=0x105b84450
+Container::print() multipmap:item=2 key=Array003 value=0x105b84950
+Container::print() multipmap:item=0 key=AonFly value=0x991138a00
+Container::print() multipmap:item=1 key=Array002 value=0x10227edf0
+Container::print() multipmap:item=0 key=AonFly value=0xb1f450f00
+Container::print() multipmap:item=1 key=Array002 value=0x101acc990
+Container::print() multipmap:item=2 key=Array003 value=0xb1f450000
+Container::print()      list:item=0 key=Array002 value=0xbbb451900
+Container::print()      list:item=0 key=Array002 value=0x105b84450
+Container::print()      list:item=1 key=Array003 value=0x105b84950
+Container::print() multipmap:item=2 key=Array003 value=0x10227fae0
+Container::print()      list:item=0 key=Array002 value=0x10227edf0
+Container::print()      list:item=0 key=Array002 value=0x101acc990
+Container::print()      list:item=1 key=Array003 value=0xb1f450000
+Container::print()      list:item=1 key=Array003 value=0x10227fae0
+Container::print()      list:item=2 key=AonFly value=0x991138a00
+Container::print()      list:item=2 key=AonFly value=0x7eb0f0a00
+Container::print()      list:item=2 key=AonFly value=0xb1f450f00
+--- ESMCI::ArrayBundle::print end ---
+Container::print()      list:item=1 key=Array003 value=0xbbb451e00
+Container::print()      list:item=2 key=AonFly value=0xbbb452d00
+--- ESMCI::ArrayBundle::print end ---
+--- ESMCI::ArrayBundle::print end ---
+--- ESMCI::ArrayBundle::print end ---
+--- ESMCI::Array::print start ---
+--- ESMCI::Array::print start ---
+--- ESMCI::Array::print start ---
+ Base name    = AonFly
+ Base name    = AonFly
+--- ESMCI::Array::print start ---
+ Base name    = AonFly
+ Status: Base = Ready,  object = Ready
+ Status: Base = Ready,  object = Ready
+ Base name    = AonFly
+ Status: Base = Ready,  object = Ready
+ Proxy        = no
+ Proxy        = no
+ Status: Base = Ready,  object = Ready
+ Proxy        = no
+ Root Info (Attributes):
+ Root Info (Attributes):
+ Proxy        = no
+ Root Info (Attributes):
+ Root Info (Attributes):
+{
+  "ESMF": {
+    "Instance": {
+      "NamedAliasCount": 0
+{
+  "ESMF": {
+    "Instance": {
+      "NamedAliasCount": 0
+    }
+{
+  "ESMF": {
+    "Instance": {
+      "NamedAliasCount": 0
+    }
+  }
+{
+  "ESMF": {
+    "Instance": {
+      "NamedAliasCount": 0
+    }
+  }
+    }
+  }
+}  }
+}}Array typekind/rank: Real*4 / 2 
+}Array typekind/rank: Real*4 / 2 
+Array typekind/rank: Real*4 / 2 
+Array typekind/rank: Real*4 / 2 
+~ lower class' values ~
+~ lower class' values ~
+DistGrid dimCount = 2
+~ lower class' values ~
+DistGrid dimCount = 2
+~ lower class' values ~
+deCount = 6
+deCount = 6
+localDeCount = 1
+DistGrid dimCount = 2
+deCount = 6
+localDeCount = 1
+DistGrid dimCount = 2
+deCount = 6
+localDeCount = 2
+~ local data in LocalArray for DE 0 ~
+localDeCount = 2
+~ local data in LocalArray for DE 1 ~
+~ local data in LocalArray for DE 2 ~
+LocalArrayPrint: Array at address 0x101acd910:
+~ local data in LocalArray for DE 3 ~
+LocalArrayPrint: Array at address 0x101d72780:
+            rank = 2, typekind = 5, base_addr = 0xb1ed7a1c0
+LocalArrayPrint: Array at address 0x7ead68a80:
+            rank = 2, typekind = 5, base_addr = 0xbba402860
+LocalArrayPrint: Array at address 0x1022813c0:
+            rank = 2, typekind = 5, base_addr = 0x990480060
+            dim[0] = 2  dim[1] = 2  
+            dim[0] = 3  dim[1] = 2  
+            rank = 2, typekind = 5, base_addr = 0x7ea4f0070
+            dim[0] = 3  dim[1] = 2  
+  Real, *4, Dim 2, Data values:
+            dim[0] = 2  dim[1] = 2  
+  Real, *4, Dim 2, Data values:
+  Real, *4, Dim 2, Data values:
+  Real, *4, Dim 2, Data values:
+( 1, 1) =  0
+( 2, 1) =  0
+( 1, 1) =  0
+( 2, 1) =  0
+( 3, 1) =  0
+( 1, 2) =  0
+( 1, 1) =  0
+( 2, 1) =  0
+( 3, 1) =  0
+( 1, 2) =  0
+( 1, 1) =  0
+( 2, 1) =  0
+( 1, 2) =  0
+( 2, 2) =  0
+( 1, 2) =  0
+( 2, 2) =  0
+( 2, 2) =  0
+( 3, 2) =  0
+( 2, 2) =  0
+( 3, 2) =  0
+~ local data in LocalArray for DE 5 ~
+LocalArrayPrint: Array at address 0x99144c000:
+--- ESMCI::Array::print end ---
+~ local data in LocalArray for DE 4 ~
+LocalArrayPrint: Array at address 0xbbb45c000:
+            rank = 2, typekind = 5, base_addr = 0x990480050
+            dim[0] = 2  dim[1] = 1  
+--- ESMCI::Array::print end ---
+--- ESMCI::Array::print start ---
+--- ESMCI::Array::print start ---
+ Base name    = Array002
+            rank = 2, typekind = 5, base_addr = 0xbbaca5f30
+  Real, *4, Dim 2, Data values:
+ Base name    = Array002
+ Status: Base = Ready,  object = Ready
+ Status: Base = Ready,  object = Ready
+ Proxy        = no
+            dim[0] = 3  dim[1] = 1  
+( 1, 1) =  0
+ Proxy        = no
+  Real, *4, Dim 2, Data values:
+( 2, 1) =  0
+ Root Info (Attributes):
+{
+ Root Info (Attributes):
+( 1, 1) =  0
+--- ESMCI::Array::print end ---
+  "ESMF": {
+    "Instance": {
+( 2, 1) =  0
+( 3, 1) =  0
+--- ESMCI::Array::print start ---
+ Base name    = Array002
+{
+  "ESMF": {
+      "NamedAliasCount": 0
+--- ESMCI::Array::print end ---
+ Status: Base = Ready,  object = Ready
+    "Instance": {
+      "NamedAliasCount": 0
+    }
+--- ESMCI::Array::print start ---
+ Proxy        = no
+  }
+} Base name    = Array002
+ Status: Base = Ready,  object = Ready
+ Root Info (Attributes):
+{
+    }
+  }
+}Array typekind/rank: Real*8 / 2 
+ Proxy        = no
+ Root Info (Attributes):
+  "ESMF": {
+~ lower class' values ~
+    "Instance": {
+Array typekind/rank: Real*8 / 2 
+~ lower class' values ~
+DistGrid dimCount = 2
+      "NamedAliasCount": 0
+{
+  "ESMF": {
+    "Instance": {
+      "NamedAliasCount": 0
+    }
+  }
+deCount = 6
+localDeCount = 1
+~ local data in LocalArray for DE 3 ~
+LocalArrayPrint: Array at address 0x105b840d0:
+            rank = 2, typekind = 6, base_addr = 0x7ead23060
+            dim[0] = 2  dim[1] = 2  
+    }
+  }
+}Array typekind/rank: Real*8 / 2 
+~ lower class' values ~
+DistGrid dimCount = 2
+DistGrid dimCount = 2
+deCount = 6
+localDeCount = 1
+~ local data in LocalArray for DE 2 ~
+LocalArrayPrint: Array at address 0x101acc610:
+            rank = 2, typekind = 6, base_addr = 0xb1f071bc0
+            dim[0] = 3  dim[1] = 2  
+  Real, *8, Dim 2, Data values:
+  Real, *8, Dim 2, Data values:
+( 1, 1) =  0
+deCount = 6
+localDeCount = 2
+}Array typekind/rank: Real*8 / 2 
+( 2, 1) =  0
+( 1, 2) =  0
+~ lower class' values ~
+DistGrid dimCount = 2
+( 1, 1) =  0
+( 2, 1) =  0
+~ local data in LocalArray for DE 1 ~
+LocalArrayPrint: Array at address 0x10227e6f0:
+( 3, 1) =  0
+( 1, 2) =  0
+deCount = 6
+localDeCount = 2
+~ local data in LocalArray for DE 0 ~
+            rank = 2, typekind = 6, base_addr = 0x990d4cd80
+            dim[0] = 2  dim[1] = 2  
+  Real, *8, Dim 2, Data values:
+( 2, 2) =  0
+--- ESMCI::Array::print end ---
+--- ESMCI::Array::print start ---
+( 2, 2) =  0
+( 3, 2) =  0
+LocalArrayPrint: Array at address 0x101d70780:
+( 1, 1) =  0
+ Base name    = Array003
+--- ESMCI::Array::print end ---
+            rank = 2, typekind = 6, base_addr = 0xbbb0d8ae0
+( 2, 1) =  0
+( 1, 2) =  0
+ Status: Base = Ready,  object = Ready
+ Proxy        = no
+--- ESMCI::Array::print start ---
+            dim[0] = 3  dim[1] = 2  
+( 2, 2) =  0
+~ local data in LocalArray for DE 5 ~
+LocalArrayPrint: Array at address 0x10227ea70:
+            rank = 2, typekind = 6, base_addr = 0x99042da30
+ Base name    = Array003
+ Status: Base = Ready,  object = Ready
+ Proxy        = no
+ Root Info (Attributes):
+{
+  "ESMF": {
+    "Instance": {
+  Real, *8, Dim 2, Data values:
+( 1, 1) =  0
+( 2, 1) =  0
+( 3, 1) =  0
+            dim[0] = 2  dim[1] = 1  
+  Real, *8, Dim 2, Data values:
+ Root Info (Attributes):
+{
+      "NamedAliasCount": 0
+( 1, 2) =  0
+( 2, 2) =  0
+( 3, 2) =  0
+~ local data in LocalArray for DE 4 ~
+  "ESMF": {
+    "Instance": {
+      "NamedAliasCount": 0
+( 1, 1) =  0
+( 2, 1) =  0
+--- ESMCI::Array::print end ---
+    }
+  }
+}LocalArrayPrint: Array at address 0x101d70b00:
+    }
+--- ESMCI::Array::print start ---
+ Base name    = Array003
+            rank = 2, typekind = 6, base_addr = 0xbbad90280
+  }
+Array typekind/rank: Real*8 / 2 
+~ lower class' values ~
+}Array typekind/rank: Real*8 / 2 
+~ lower class' values ~
+DistGrid dimCount = 2
+            dim[0] = 3  dim[1] = 1  
+  Real, *8, Dim 2, Data values:
+( 1, 1) =  0
+( 2, 1) =  0
+ Status: Base = Ready,  object = Ready
+ Proxy        = no
+ Root Info (Attributes):
+{
+DistGrid dimCount = 2
+deCount = 6
+localDeCount = 1
+deCount = 6
+( 3, 1) =  0
+  "ESMF": {
+~ local data in LocalArray for DE 3 ~
+localDeCount = 1
+--- ESMCI::Array::print end ---
+    "Instance": {
+LocalArrayPrint: Array at address 0x7ead68000:
+            rank = 2, typekind = 6, base_addr = 0x7ead23140
+~ local data in LocalArray for DE 2 ~
+--- ESMCI::Array::print start ---
+      "NamedAliasCount": 0
+LocalArrayPrint: Array at address 0x101acce90:
+ Base name    = Array003
+ Status: Base = Ready,  object = Ready
+    }
+  }
+            dim[0] = 2  dim[1] = 2  
+  Real, *8, Dim 2, Data values:
+            rank = 2, typekind = 6, base_addr = 0xb1f071bf0
+            dim[0] = 3  dim[1] = 2  
+}( 1, 1) =  0
+ Proxy        = no
+  Real, *8, Dim 2, Data values:
+Array typekind/rank: Real*8 / 2 
+( 2, 1) =  0
+ Root Info (Attributes):
+( 1, 1) =  0
+~ lower class' values ~
+DistGrid dimCount = 2
+( 1, 2) =  0
+( 2, 2) =  0
+{
+  "ESMF": {
+( 2, 1) =  0
+( 3, 1) =  0
+deCount = 6
+--- ESMCI::Array::print end ---
+    "Instance": {
+      "NamedAliasCount": 0
+( 1, 2) =  0
+localDeCount = 2
+~ local data in LocalArray for DE 1 ~
+( 2, 2) =  0
+    }
+( 3, 2) =  0
+LocalArrayPrint: Array at address 0x10227f3e0:
+            rank = 2, typekind = 6, base_addr = 0x990d4ce20
+--- ESMCI::Array::print end ---
+            dim[0] = 2  dim[1] = 2  
+  Real, *8, Dim 2, Data values:
+( 1, 1) =  0
+  PASS  Example ESMF_ArrayBundleEx, ESMF_ArrayBundleEx.F90, line 267
+  PASS  Example ESMF_ArrayBundleEx, ESMF_ArrayBundleEx.F90, line 267
+( 2, 1) =  0
+  }
+( 1, 2) =  0
+}( 2, 2) =  0
+~ local data in LocalArray for DE 5 ~
+LocalArrayPrint: Array at address 0x10227f760:
+Array typekind/rank: Real*8 / 2 
+            rank = 2, typekind = 6, base_addr = 0x99042db00
+            dim[0] = 2  dim[1] = 1  
+~ lower class' values ~
+  Real, *8, Dim 2, Data values:
+( 1, 1) =  0
+DistGrid dimCount = 2
+( 2, 1) =  0
+deCount = 6
+localDeCount = 2
+--- ESMCI::Array::print end ---
+~ local data in LocalArray for DE 0 ~
+LocalArrayPrint: Array at address 0x101d70e80:
+            rank = 2, typekind = 6, base_addr = 0xbbb0d8e10
+            dim[0] = 3  dim[1] = 2  
+  PASS  Example ESMF_ArrayBundleEx, ESMF_ArrayBundleEx.F90, line 267
+  Real, *8, Dim 2, Data values:
+( 1, 1) =  0
+( 2, 1) =  0
+( 3, 1) =  0
+( 1, 2) =  0
+( 2, 2) =  0
+( 3, 2) =  0
+~ local data in LocalArray for DE 4 ~
+LocalArrayPrint: Array at address 0x101d71200:
+            rank = 2, typekind = 6, base_addr = 0xbbad902a0
+            dim[0] = 3  dim[1] = 1  
+  Real, *8, Dim 2, Data values:
+( 1, 1) =  0
+( 2, 1) =  0
+( 3, 1) =  0
+--- ESMCI::Array::print end ---
+  PASS  Example ESMF_ArrayBundleEx, ESMF_ArrayBundleEx.F90, line 267
+ PASS: ESMF_ArrayBundleEx.F90
+ PASS: ESMF_ArrayBundleEx.F90
+ PASS: ESMF_ArrayBundleEx.F90
+ PASS: ESMF_ArrayBundleEx.F90
