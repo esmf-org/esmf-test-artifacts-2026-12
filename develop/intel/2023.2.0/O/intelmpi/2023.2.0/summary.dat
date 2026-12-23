@@ -1,18 +1,18 @@
 ESMF hash: v9.1.0b00
-Collection timestamp: 2026-12-22 09:15:19
-Build timestamp: 2026-12-22 08:14:36
-Clone timestamp: 2026-12-22 07:21:40
+Collection timestamp: 2026-12-23 07:42:30
+Build timestamp: 2026-12-23 07:39:44
+Clone timestamp: 2026-12-23 07:08:34
 Test dir: /scratch3/NCEPDEV/stmp/Gerhard.Theurich/ESMF-Nightly-Testing-Hera/intel_2023.2.0_intelmpi_O_develop
 Machine: hera
-Job: 35821666
+Job: 35843657
 
 RESULTS:
 ================================
 build:			PASS
-unit tests:		PASS 14377 FAIL 0
-system tests:		PASS 51 FAIL 0
-example tests:		PASS 81 FAIL 0
-nuopc tests:		PASS 65 FAIL 0
+unit tests:		NONE
+system tests:		NONE
+example tests:		NONE
+nuopc tests:		NONE
 esmpy install:		NONE
 esmpy tests:		NONE
 
@@ -258,6 +258,6 @@ ESMF_F90ESMFPRELOADLINKLIBS=-lesmf -lesmftrace_preload -lpioc -lnetcdf -lnetcdff
 
 
 --------------------------------------------------------------
-Compiling on Tue Dec 22 07:54:29 UTC 2026 on h17c44
-Machine characteristics: Linux h17c44 4.18.0-553.200.1.el8_10.0.1.x86_64 #1 SMP Thu Dec 17 13:31:33 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+Compiling on Wed Dec 23 07:19:32 UTC 2026 on h22c47
+Machine characteristics: Linux h22c47 4.18.0-553.200.1.el8_10.0.1.x86_64 #1 SMP Thu Dec 17 13:31:33 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
 ==============================================================
