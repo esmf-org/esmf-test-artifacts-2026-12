@@ -1,0 +1,21 @@
+2026-12-23 02:49:35
+  Beginning Test, file ESMF_FieldLSSMMUTest.F90, line 58
+  NUMBER_OF_PROCESSORS            4
+  PASS  FieldLSSMM test using lpe for both src and dst, with halos, ESMF_FieldLSSMMUTest.F90, line 72
+  Ending Test, file ESMF_FieldLSSMMUTest.F90, line 75
+  PET            2  Test Elapsed Time     6.481885910034180       msec.
+  Beginning Test, file ESMF_FieldLSSMMUTest.F90, line 58
+  NUMBER_OF_PROCESSORS            4
+  PASS  FieldLSSMM test using lpe for both src and dst, with halos, ESMF_FieldLSSMMUTest.F90, line 72
+  Ending Test, file ESMF_FieldLSSMMUTest.F90, line 75
+  PET            3  Test Elapsed Time     6.531953811645508       msec.
+  Beginning Test, file ESMF_FieldLSSMMUTest.F90, line 58
+  NUMBER_OF_PROCESSORS            4
+  PASS  FieldLSSMM test using lpe for both src and dst, with halos, ESMF_FieldLSSMMUTest.F90, line 72
+  Ending Test, file ESMF_FieldLSSMMUTest.F90, line 75
+  PET            0  Test Elapsed Time     6.572961807250977       msec.
+  Beginning Test, file ESMF_FieldLSSMMUTest.F90, line 58
+  NUMBER_OF_PROCESSORS            4
+  PASS  FieldLSSMM test using lpe for both src and dst, with halos, ESMF_FieldLSSMMUTest.F90, line 72
+  Ending Test, file ESMF_FieldLSSMMUTest.F90, line 75
+  PET            1  Test Elapsed Time     6.725072860717773       msec.
