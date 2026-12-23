@@ -1,0 +1,25 @@
+2026-12-23 02:46:51
+  Beginning Test, file ESMF_FieldRegridBinnUTest.F90, line 60
+  NUMBER_OF_PROCESSORS            4
+  PASS  Binning regridding between spherical Grids., ESMF_FieldRegridBinnUTest.F90, line 80
+  PASS  Binning regridding between a LocStream and a Mesh with >1 point per cell., ESMF_FieldRegridBinnUTest.F90, line 96
+  Ending Test, file ESMF_FieldRegridBinnUTest.F90, line 101
+  PET            0  Test Elapsed Time     83.07003974914551       msec.
+  Beginning Test, file ESMF_FieldRegridBinnUTest.F90, line 60
+  NUMBER_OF_PROCESSORS            4
+  PASS  Binning regridding between spherical Grids., ESMF_FieldRegridBinnUTest.F90, line 80
+  PASS  Binning regridding between a LocStream and a Mesh with >1 point per cell., ESMF_FieldRegridBinnUTest.F90, line 96
+  Ending Test, file ESMF_FieldRegridBinnUTest.F90, line 101
+  PET            3  Test Elapsed Time     83.06813240051270       msec.
+  Beginning Test, file ESMF_FieldRegridBinnUTest.F90, line 60
+  NUMBER_OF_PROCESSORS            4
+  PASS  Binning regridding between spherical Grids., ESMF_FieldRegridBinnUTest.F90, line 80
+  PASS  Binning regridding between a LocStream and a Mesh with >1 point per cell., ESMF_FieldRegridBinnUTest.F90, line 96
+  Ending Test, file ESMF_FieldRegridBinnUTest.F90, line 101
+  PET            1  Test Elapsed Time     83.08100700378418       msec.
+  Beginning Test, file ESMF_FieldRegridBinnUTest.F90, line 60
+  NUMBER_OF_PROCESSORS            4
+  PASS  Binning regridding between spherical Grids., ESMF_FieldRegridBinnUTest.F90, line 80
+  PASS  Binning regridding between a LocStream and a Mesh with >1 point per cell., ESMF_FieldRegridBinnUTest.F90, line 96
+  Ending Test, file ESMF_FieldRegridBinnUTest.F90, line 101
+  PET            2  Test Elapsed Time     84.48696136474609       msec.
