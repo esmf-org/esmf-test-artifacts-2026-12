@@ -1,4 +1,4 @@
-2026-12-16 03:21:41
+2026-12-23 03:50:48
  --------------------------------------- 
  Start of  System Test ESMF_CompFortranAndC
  --------------------------------------- 
@@ -107,12 +107,6 @@ In mySetServicesInC()
  Status: Base = Ready,  object = Ready
  Proxy        = no
  Root Info (Attributes):
-{
-  "ESMF": {
-    "Instance": {
-      "NamedAliasCount": 0
-    }
-  }
  --------------------------------------- 
  Start of  System Test ESMF_CompFortranAndC
  --------------------------------------- 
@@ -146,33 +140,6 @@ In mySetServicesInC()
       "NamedAliasCount": 0
     }
   }
- --------------------------------------- 
- Start of  System Test ESMF_CompFortranAndC
- --------------------------------------- 
- Comp Create (Fortran) finished, name = Fortran Component
- Comp Create (C) finished, name = C Component
- In mySetVMInFortran routine
- CompInFortran SetVM finished, rc=  2*0
- In mySetServicesInFortran routine
- CompInFortran SetServices finished, rc=  2*0
-In mySetServicesInC()
- Gridded Component:
-  Component name = C Component
- CompInC SetServices finished, rc=  2*0
- Time Interval set
- Start Time set
- Stop Time set
- Clock created
- In myInitInFortran routine
- Gridded Component:
-  Component name = Fortran Component
- ESMF_StatePrint: (pet 2):
-  State name: igrid export state
-     status: Export State, object count: 0
- Base name    = igrid export state
- Status: Base = Ready,  object = Ready
- Proxy        = no
- Root Info (Attributes):
 {
   "ESMF": {
     "Instance": {
@@ -205,19 +172,6 @@ In mySetServicesInC()
  Proxy        = no
  Root Info (Attributes):
 } ESMF_StatePrint: (pet 1):
-  State name: igrid export state
-     status: Export State, object count: 1
- Base name    = igrid export state
- Status: Base = Ready,  object = Ready
- Proxy        = no
- Root Info (Attributes):
-{
-  "ESMF": {
-    "Instance": {
-      "NamedAliasCount": 0
-    }
-  }
-} ESMF_StatePrint: (pet 2):
   State name: igrid export state
      status: Export State, object count: 1
  Base name    = igrid export state
@@ -275,6 +229,67 @@ In mySetServicesInC()
       "NamedAliasCount": 0
     }
   }
+ --------------------------------------- 
+ Start of  System Test ESMF_CompFortranAndC
+ --------------------------------------- 
+ Comp Create (Fortran) finished, name = Fortran Component
+ Comp Create (C) finished, name = C Component
+ In mySetVMInFortran routine
+ CompInFortran SetVM finished, rc=  2*0
+ In mySetServicesInFortran routine
+ CompInFortran SetServices finished, rc=  2*0
+In mySetServicesInC()
+ Gridded Component:
+  Component name = C Component
+ CompInC SetServices finished, rc=  2*0
+ Time Interval set
+ Start Time set
+ Stop Time set
+ Clock created
+ In myInitInFortran routine
+ Gridded Component:
+  Component name = Fortran Component
+ ESMF_StatePrint: (pet 2):
+  State name: igrid export state
+     status: Export State, object count: 0
+ Base name    = igrid export state
+ Status: Base = Ready,  object = Ready
+ Proxy        = no
+ Root Info (Attributes):
+{
+  "ESMF": {
+    "Instance": {
+      "NamedAliasCount": 0
+    }
+  }
+} ESMF_StatePrint: (pet 2):
+  State name: igrid export state
+     status: Export State, object count: 1
+ Base name    = igrid export state
+ Status: Base = Ready,  object = Ready
+ Proxy        = no
+ Root Info (Attributes):
+{
+  "ESMF": {
+    "Instance": {
+      "NamedAliasCount": 0
+    }
+  }
+}     object: 1,name: array1
+            type: Array
+ CompInFortran Initialize returned, rc= 2*0
+In myInitInC()
+local ptr[0] = 1
+local ptr[1] = 2
+local ptr[0] = 0
+ CompInC Initialize returned, rc= 2*0
+ In myRunInFortran routine
+ In Fortran Component Run, farray=  5*0.,  5*1.
+ Field Print Starts ====>
+ Field base status = Ready
+   Name = 'Field from C'
+ Base name    = Field from C
+ Status: Base = Ready,  object = Ready
 }     object: 1,name: array1
             type: Array
  CompInFortran Initialize returned, rc= 2*0
@@ -328,12 +343,19 @@ local ptr[0] = 0
  Status: Base = Ready,  object = Ready
  Proxy        = no
  Root Info (Attributes):
+ Proxy        = no
+ Root Info (Attributes):
 {
   "ESMF": {
     "Instance": {
       "NamedAliasCount": 0
     }
   }
+} Field status =  4
+ gridrank =  1
+--- ESMCI::Array::print start ---
+ Base name    = Field from C
+ Status: Base = Ready,  object = Ready
 }     object: 1,name: array1
             type: Array
  CompInFortran Initialize returned, rc= 2*0
@@ -357,6 +379,11 @@ local ptr[0] = 0
       "NamedAliasCount": 0
     }
   }
+} Field status =  4
+ gridrank =  1
+--- ESMCI::Array::print start ---
+ Base name    = Field from C
+ Status: Base = Ready,  object = Ready
 } Field status =  4
  gridrank =  1
 --- ESMCI::Array::print start ---
@@ -377,129 +404,31 @@ deCount = 6
 localDeCount = 1
 ~ local data in LocalArray for DE 3 ~
 LocalArrayPrint: Array at address 0x9f2aa0:
-            rank = 3, typekind = 3, base_addr = 0x9f76c0
+            rank = 3, typekind = 3, base_addr = 0x9f7540
             dim[0] = 307  dim[1] = 2  dim[2] = 3  
   Integer, *4, Dim 3, Data values:
-( 1, 1, 1) =  -216268192
-( 2, 1, 1) =  32571
-( 3, 1, 1) =  -216268192
-( 4, 1, 1) =  32571
-( 5, 1, 1) =  10450608
+( 1, 1, 1) =  1798526145
+( 2, 1, 1) =  -1076682711
+( 3, 1, 1) =  1602263320
+( 4, 1, 1) =  1069697315
+( 5, 1, 1) =  0
 ( 6, 1, 1) =  0
-( 7, 1, 1) =  10450608
-( 8, 1, 1) =  0
-( 9, 1, 1) =  -711933779
-(10, 1, 1) =  1070636717
+( 7, 1, 1) =  -1952182895
+( 8, 1, 1) =  -1076810931
+( 9, 1, 1) =  -103903849
+(10, 1, 1) =  1069518377
   skipping to end ...
-(298, 2, 3) =  78
-(299, 2, 3) =  25
-(300, 2, 3) =  26
-(301, 2, 3) =  79
-(302, 2, 3) =  26
-(303, 2, 3) =  27
-(304, 2, 3) =  80
-(305, 2, 3) =  27
-(306, 2, 3) =  28
-(307, 2, 3) =  81
+(298, 2, 3) =  3
+(299, 2, 3) =  3
+(300, 2, 3) =  3
+(301, 2, 3) =  3
+(302, 2, 3) =  3
+(303, 2, 3) =  3
+(304, 2, 3) =  3
+(305, 2, 3) =  3
+(306, 2, 3) =  3
+(307, 2, 3) =  3
 --- ESMCI::Array::print end ---
-}     object: 1,name: array1
-            type: Array
- CompInFortran Initialize returned, rc= 2*0
-In myInitInC()
-local ptr[0] = 1
-local ptr[1] = 2
-local ptr[0] = 0
- CompInC Initialize returned, rc= 2*0
- In myRunInFortran routine
- In Fortran Component Run, farray=  5*0.,  5*1.
- Field Print Starts ====>
- Field base status = Ready
-   Name = 'Field from C'
- Base name    = Field from C
- Status: Base = Ready,  object = Ready
- Proxy        = no
- Root Info (Attributes):
-{
-  "ESMF": {
-    "Instance": {
-      "NamedAliasCount": 0
-    }
-  }
-} Field status =  4
- gridrank =  1
---- ESMCI::Array::print start ---
- Base name    = Field from C
- Status: Base = Ready,  object = Ready
- Proxy        = no
- Root Info (Attributes):
-{
-  "ESMF": {
-    "Instance": {
-      "NamedAliasCount": 0
-    }
-  }
-}Array typekind/rank: Integer*4 / 3 
-~ lower class' values ~
-DistGrid dimCount = 1
-deCount = 6
-localDeCount = 1
-~ local data in LocalArray for DE 4 ~
-LocalArrayPrint: Array at address 0x9f2ca0:
-            rank = 3, typekind = 3, base_addr = 0x9f6540
-            dim[0] = 602  dim[1] = 2  dim[2] = 3  
-  Integer, *4, Dim 3, Data values:
-( 1, 1, 1) =  907563664
-( 2, 1, 1) =  32716
-( 3, 1, 1) =  907563664
-( 4, 1, 1) =  32716
-( 5, 1, 1) =  10446128
-( 6, 1, 1) =  0
-( 7, 1, 1) =  10446128
-( 8, 1, 1) =  0
-( 9, 1, 1) =  0
-(10, 1, 1) =  0
-  skipping to end ...
-(593, 2, 3) =  4
-(594, 2, 3) =  4
-(595, 2, 3) =  4
-(596, 2, 3) =  4
-(597, 2, 3) =  4
-(598, 2, 3) =  4
-(599, 2, 3) =  4
-(600, 2, 3) =  4
-(601, 2, 3) =  4
-(602, 2, 3) =  4
---- ESMCI::Array::print end ---
-}     object: 1,name: array1
-            type: Array
- CompInFortran Initialize returned, rc= 2*0
-In myInitInC()
-local ptr[0] = 1
-local ptr[1] = 2
-local ptr[0] = 0
- CompInC Initialize returned, rc= 2*0
- In myRunInFortran routine
- In Fortran Component Run, farray=  5*0.,  5*1.
- Field Print Starts ====>
- Field base status = Ready
-   Name = 'Field from C'
- Base name    = Field from C
- Status: Base = Ready,  object = Ready
- Proxy        = no
- Root Info (Attributes):
-{
-  "ESMF": {
-    "Instance": {
-      "NamedAliasCount": 0
-    }
-  }
-} Field status =  4
- gridrank =  1
---- ESMCI::Array::print start ---
- Base name    = Field from C
- Status: Base = Ready,  object = Ready
- Proxy        = no
- Root Info (Attributes):
 {
   "ESMF": {
     "Instance": {
@@ -512,20 +441,20 @@ DistGrid dimCount = 1
 deCount = 6
 localDeCount = 1
 ~ local data in LocalArray for DE 5 ~
-LocalArrayPrint: Array at address 0x9f2a60:
-            rank = 3, typekind = 3, base_addr = 0x9f6340
+LocalArrayPrint: Array at address 0x9f2a20:
+            rank = 3, typekind = 3, base_addr = 0x9f6240
             dim[0] = 570  dim[1] = 2  dim[2] = 3  
   Integer, *4, Dim 3, Data values:
-( 1, 1, 1) =  -429084413
-( 2, 1, 1) =  1069733008
-( 3, 1, 1) =  -33809983
-( 4, 1, 1) =  -1075923358
+( 1, 1, 1) =  -92358977
+( 2, 1, 1) =  1069259471
+( 3, 1, 1) =  708085488
+( 4, 1, 1) =  -1075924368
 ( 5, 1, 1) =  0
 ( 6, 1, 1) =  0
-( 7, 1, 1) =  1448056814
-( 8, 1, 1) =  1069897484
-( 9, 1, 1) =  469216587
-(10, 1, 1) =  -1075922707
+( 7, 1, 1) =  1053607017
+( 8, 1, 1) =  1069568399
+( 9, 1, 1) =  520618756
+(10, 1, 1) =  -1075923894
   skipping to end ...
 (561, 2, 3) =  5
 (562, 2, 3) =  5
@@ -538,26 +467,60 @@ LocalArrayPrint: Array at address 0x9f2a60:
 (569, 2, 3) =  5
 (570, 2, 3) =  5
 --- ESMCI::Array::print end ---
- arrayrank =  3
- gridToFieldMap ungriddedLBound ungriddedUBound totalLWidth totalUWidth
- 2*1,  2      2*0
- -1,  1,  3      2*-1
- 3*-1      2*-1
- 3*-1      2*-1
- 3*-1      2*-1
- 3*-1      2*-1
- 3*-1      2*-1
- Field Print Ends   ====>
- CompInFortran Run returned, rc= 2*0
-In myRunInC()
- CompInC Run returned, rc= 2*0
- In myFinalInFortran routine
- CompInFortran Finalize returned, rc= 2*0
-In myFinalInC()
- ESMF_StatePrint: (pet 5):
-  State name: igrid export state
-     status: Export State, object count: 1
- Base name    = igrid export state
+ Proxy        = no
+ Root Info (Attributes):
+{
+  "ESMF": {
+    "Instance": {
+      "NamedAliasCount": 0
+    }
+  }
+}Array typekind/rank: Integer*4 / 3 
+~ lower class' values ~
+DistGrid dimCount = 1
+deCount = 6
+localDeCount = 1
+~ local data in LocalArray for DE 0 ~
+LocalArrayPrint: Array at address 0x9f5260:
+            rank = 3, typekind = 3, base_addr = 0x9fa700
+            dim[0] = 372  dim[1] = 2  dim[2] = 3  
+  Integer, *4, Dim 3, Data values:
+( 1, 1, 1) =  0
+( 2, 1, 1) =  0
+( 3, 1, 1) =  0
+( 4, 1, 1) =  0
+( 5, 1, 1) =  0
+( 6, 1, 1) =  0
+( 7, 1, 1) =  0
+( 8, 1, 1) =  0
+( 9, 1, 1) =  0
+(10, 1, 1) =  0
+  skipping to end ...
+(363, 2, 3) =  197
+(364, 2, 3) =  181
+(365, 2, 3) =  198
+(366, 2, 3) =  197
+(367, 2, 3) =  198
+(368, 2, 3) =  213
+(369, 2, 3) =  198
+(370, 2, 3) =  182
+(371, 2, 3) =  214
+(372, 2, 3) =  198
+--- ESMCI::Array::print end ---
+}     object: 1,name: array1
+            type: Array
+ CompInFortran Initialize returned, rc= 2*0
+In myInitInC()
+local ptr[0] = 1
+local ptr[1] = 2
+local ptr[0] = 0
+ CompInC Initialize returned, rc= 2*0
+ In myRunInFortran routine
+ In Fortran Component Run, farray=  5*0.,  5*1.
+ Field Print Starts ====>
+ Field base status = Ready
+   Name = 'Field from C'
+ Base name    = Field from C
  Status: Base = Ready,  object = Ready
  Proxy        = no
  Root Info (Attributes):
@@ -580,6 +543,46 @@ In myFinalInC()
       "NamedAliasCount": 0
     }
   }
+ Proxy        = no
+ Root Info (Attributes):
+{
+  "ESMF": {
+    "Instance": {
+      "NamedAliasCount": 0
+    }
+  }
+}Array typekind/rank: Integer*4 / 3 
+~ lower class' values ~
+DistGrid dimCount = 1
+deCount = 6
+localDeCount = 1
+~ local data in LocalArray for DE 2 ~
+LocalArrayPrint: Array at address 0x9f2b60:
+            rank = 3, typekind = 3, base_addr = 0x9f7680
+            dim[0] = 275  dim[1] = 2  dim[2] = 3  
+  Integer, *4, Dim 3, Data values:
+( 1, 1, 1) =  32047712
+( 2, 1, 1) =  32643
+( 3, 1, 1) =  32047712
+( 4, 1, 1) =  32643
+( 5, 1, 1) =  10450544
+( 6, 1, 1) =  0
+( 7, 1, 1) =  10450544
+( 8, 1, 1) =  0
+( 9, 1, 1) =  -387028093
+(10, 1, 1) =  -1079068289
+  skipping to end ...
+(266, 2, 3) =  3
+(267, 2, 3) =  3
+(268, 2, 3) =  3
+(269, 2, 3) =  3
+(270, 2, 3) =  3
+(271, 2, 3) =  3
+(272, 2, 3) =  3
+(273, 2, 3) =  3
+(274, 2, 3) =  3
+(275, 2, 3) =  3
+--- ESMCI::Array::print end ---
 }Array typekind/rank: Integer*4 / 3 
 ~ lower class' values ~
 DistGrid dimCount = 1
@@ -612,38 +615,23 @@ LocalArrayPrint: Array at address 0x9f2ae0:
 (348, 2, 3) =  176
 (349, 2, 3) =  151
 --- ESMCI::Array::print end ---
-}Array typekind/rank: Integer*4 / 3 
-~ lower class' values ~
-DistGrid dimCount = 1
-deCount = 6
-localDeCount = 1
-~ local data in LocalArray for DE 2 ~
-LocalArrayPrint: Array at address 0x9f2b60:
-            rank = 3, typekind = 3, base_addr = 0x9f7680
-            dim[0] = 275  dim[1] = 2  dim[2] = 3  
-  Integer, *4, Dim 3, Data values:
-( 1, 1, 1) =  1600057952
-( 2, 1, 1) =  32591
-( 3, 1, 1) =  1600057952
-( 4, 1, 1) =  32591
-( 5, 1, 1) =  10450544
-( 6, 1, 1) =  0
-( 7, 1, 1) =  10450544
-( 8, 1, 1) =  0
-( 9, 1, 1) =  -387028093
-(10, 1, 1) =  -1079068289
-  skipping to end ...
-(266, 2, 3) =  3
-(267, 2, 3) =  3
-(268, 2, 3) =  3
-(269, 2, 3) =  3
-(270, 2, 3) =  3
-(271, 2, 3) =  3
-(272, 2, 3) =  3
-(273, 2, 3) =  3
-(274, 2, 3) =  3
-(275, 2, 3) =  3
---- ESMCI::Array::print end ---
+}     object: 1,name: array1
+            type: Array
+ CompInFortran Initialize returned, rc= 2*0
+In myInitInC()
+local ptr[0] = 1
+local ptr[1] = 2
+local ptr[0] = 0
+ CompInC Initialize returned, rc= 2*0
+ In myRunInFortran routine
+ In Fortran Component Run, farray=  5*0.,  5*1.
+ Field Print Starts ====>
+ Field base status = Ready
+   Name = 'Field from C'
+ Base name    = Field from C
+ Status: Base = Ready,  object = Ready
+ Proxy        = no
+ Root Info (Attributes):
  arrayrank =  3
  gridToFieldMap ungriddedLBound ungriddedUBound totalLWidth totalUWidth
  2*1,  2      2*0
@@ -673,6 +661,83 @@ In myFinalInC()
       "NamedAliasCount": 0
     }
   }
+{
+  "ESMF": {
+    "Instance": {
+      "NamedAliasCount": 0
+    }
+  }
+ arrayrank =  3
+ gridToFieldMap ungriddedLBound ungriddedUBound totalLWidth totalUWidth
+ 2*1,  2      2*0
+ -1,  1,  3      2*-1
+ 3*-1      2*-1
+ 3*-1      2*-1
+ 3*-1      2*-1
+ 3*-1      2*-1
+ 3*-1      2*-1
+ Field Print Ends   ====>
+ CompInFortran Run returned, rc= 2*0
+In myRunInC()
+ CompInC Run returned, rc= 2*0
+ In myFinalInFortran routine
+ CompInFortran Finalize returned, rc= 2*0
+In myFinalInC()
+ ESMF_StatePrint: (pet 5):
+  State name: igrid export state
+     status: Export State, object count: 1
+ Base name    = igrid export state
+ Status: Base = Ready,  object = Ready
+ Proxy        = no
+ Root Info (Attributes):
+{
+  "ESMF": {
+    "Instance": {
+      "NamedAliasCount": 0
+    }
+  }
+ arrayrank =  3
+ gridToFieldMap ungriddedLBound ungriddedUBound totalLWidth totalUWidth
+ 2*1,  2      2*0
+ -1,  1,  3      2*-1
+ 3*-1      2*-1
+ 3*-1      2*-1
+ 3*-1      2*-1
+ 3*-1      2*-1
+ 3*-1      2*-1
+ Field Print Ends   ====>
+ CompInFortran Run returned, rc= 2*0
+In myRunInC()
+ CompInC Run returned, rc= 2*0
+ In myFinalInFortran routine
+ CompInFortran Finalize returned, rc= 2*0
+In myFinalInC()
+ ESMF_StatePrint: (pet 0):
+  State name: igrid export state
+     status: Export State, object count: 1
+ Base name    = igrid export state
+ Status: Base = Ready,  object = Ready
+ Proxy        = no
+ Root Info (Attributes):
+{
+  "ESMF": {
+    "Instance": {
+      "NamedAliasCount": 0
+    }
+  }
+} Field status =  4
+ gridrank =  1
+--- ESMCI::Array::print start ---
+ Base name    = Field from C
+ Status: Base = Ready,  object = Ready
+ Proxy        = no
+ Root Info (Attributes):
+{
+  "ESMF": {
+    "Instance": {
+      "NamedAliasCount": 0
+    }
+  }
 }     object: 1,name: array1
             type: Array
 Clock ----------------------------------
@@ -719,18 +784,83 @@ end Clock ------------------------------
  Field base status = Ready
    Name = 'Field from C'
  Base name    = Field from C
- Status: Base = Ready,  object = Ready
- Proxy        = no
- Root Info (Attributes):
-{
-  "ESMF": {
-    "Instance": {
-      "NamedAliasCount": 0
-    }
-  }
-} Field status =  4
- gridrank =  1
---- ESMCI::Array::print start ---
+}Array typekind/rank: Integer*4 / 3 
+~ lower class' values ~
+DistGrid dimCount = 1
+deCount = 6
+localDeCount = 1
+~ local data in LocalArray for DE 4 ~
+LocalArrayPrint: Array at address 0x9f2ce0:
+            rank = 3, typekind = 3, base_addr = 0x9f6600
+            dim[0] = 602  dim[1] = 2  dim[2] = 3  
+  Integer, *4, Dim 3, Data values:
+( 1, 1, 1) =  447501233
+( 2, 1, 1) =  -1075922556
+( 3, 1, 1) =  0
+( 4, 1, 1) =  0
+( 5, 1, 1) =  -409293203
+( 6, 1, 1) =  -1076003704
+( 7, 1, 1) =  771032529
+( 8, 1, 1) =  -1075922317
+( 9, 1, 1) =  0
+(10, 1, 1) =  0
+  skipping to end ...
+(593, 2, 3) =  4
+(594, 2, 3) =  4
+(595, 2, 3) =  4
+(596, 2, 3) =  4
+(597, 2, 3) =  4
+(598, 2, 3) =  4
+(599, 2, 3) =  4
+(600, 2, 3) =  4
+(601, 2, 3) =  4
+(602, 2, 3) =  4
+--- ESMCI::Array::print end ---
+}     object: 1,name: array1
+            type: Array
+Clock ----------------------------------
+name = Application Clock
+timeStep = 
+TimeInterval ---------------------------
+P0Y0M0DT0H0M2S
+end TimeInterval -----------------------
+
+startTime = 
+Time -----------------------------------
+2004-09-25T00:00:00
+end Time -------------------------------
+
+stopTime = 
+Time -----------------------------------
+2004-09-26T00:00:00
+end Time -------------------------------
+
+stopTimeEnabled = true
+refTime = 
+Time -----------------------------------
+2004-09-25T00:00:00
+end Time -------------------------------
+
+currTime = 
+Time -----------------------------------
+2004-09-25T00:00:00
+end Time -------------------------------
+
+prevTime = 
+Time -----------------------------------
+2004-09-25T00:00:00
+end Time -------------------------------
+
+advanceCount = 0
+direction = 1
+userChangedDirection = false
+alarmCount = 0
+alarmList = 
+end Clock ------------------------------
+
+ Field Print Starts ====>
+ Field base status = Ready
+   Name = 'Field from C'
  Base name    = Field from C
  Status: Base = Ready,  object = Ready
  Proxy        = no
@@ -814,21 +944,66 @@ end Clock ------------------------------
 DistGrid dimCount = 1
 deCount = 6
 localDeCount = 1
-~ local data in LocalArray for DE 5 ~
-LocalArrayPrint: Array at address 0x9f2a60:
-            rank = 3, typekind = 3, base_addr = 0x9f6340
-            dim[0] = 570  dim[1] = 2  dim[2] = 3  
+~ local data in LocalArray for DE 3 ~
+LocalArrayPrint: Array at address 0x9f2aa0:
+            rank = 3, typekind = 3, base_addr = 0x9f7540
+            dim[0] = 307  dim[1] = 2  dim[2] = 3  
   Integer, *4, Dim 3, Data values:
-( 1, 1, 1) =  -429084413
-( 2, 1, 1) =  1069733008
-( 3, 1, 1) =  -33809983
-( 4, 1, 1) =  -1075923358
+( 1, 1, 1) =  1798526145
+( 2, 1, 1) =  -1076682711
+( 3, 1, 1) =  1602263320
+( 4, 1, 1) =  1069697315
 ( 5, 1, 1) =  0
 ( 6, 1, 1) =  0
-( 7, 1, 1) =  1448056814
-( 8, 1, 1) =  1069897484
-( 9, 1, 1) =  469216587
-(10, 1, 1) =  -1075922707
+( 7, 1, 1) =  -1952182895
+( 8, 1, 1) =  -1076810931
+( 9, 1, 1) =  -103903849
+(10, 1, 1) =  1069518377
+  skipping to end ...
+(298, 2, 3) =  3
+(299, 2, 3) =  3
+(300, 2, 3) =  3
+(301, 2, 3) =  3
+(302, 2, 3) =  3
+(303, 2, 3) =  3
+(304, 2, 3) =  3
+(305, 2, 3) =  3
+(306, 2, 3) =  3
+(307, 2, 3) =  3
+--- ESMCI::Array::print end ---
+} Field status =  4
+ gridrank =  1
+--- ESMCI::Array::print start ---
+ Base name    = Field from C
+ Status: Base = Ready,  object = Ready
+ Proxy        = no
+ Root Info (Attributes):
+{
+  "ESMF": {
+    "Instance": {
+      "NamedAliasCount": 0
+    }
+  }
+}Array typekind/rank: Integer*4 / 3 
+~ lower class' values ~
+DistGrid dimCount = 1
+deCount = 6
+localDeCount = 1
+~ local data in LocalArray for DE 5 ~
+LocalArrayPrint: Array at address 0x9f2a20:
+            rank = 3, typekind = 3, base_addr = 0x9f6240
+            dim[0] = 570  dim[1] = 2  dim[2] = 3  
+  Integer, *4, Dim 3, Data values:
+( 1, 1, 1) =  -92358977
+( 2, 1, 1) =  1069259471
+( 3, 1, 1) =  708085488
+( 4, 1, 1) =  -1075924368
+( 5, 1, 1) =  0
+( 6, 1, 1) =  0
+( 7, 1, 1) =  1053607017
+( 8, 1, 1) =  1069568399
+( 9, 1, 1) =  520618756
+(10, 1, 1) =  -1075923894
   skipping to end ...
 (561, 2, 3) =  5
 (562, 2, 3) =  5
@@ -841,20 +1016,6 @@ LocalArrayPrint: Array at address 0x9f2a60:
 (569, 2, 3) =  5
 (570, 2, 3) =  5
 --- ESMCI::Array::print end ---
-}     object: 1,name: array1
-            type: Array
- CompInFortran Initialize returned, rc= 2*0
-In myInitInC()
-local ptr[0] = 1
-local ptr[1] = 2
-local ptr[0] = 0
- CompInC Initialize returned, rc= 2*0
- In myRunInFortran routine
- In Fortran Component Run, farray=  5*0.,  5*1.
- Field Print Starts ====>
- Field base status = Ready
-   Name = 'Field from C'
- Base name    = Field from C
  Status: Base = Ready,  object = Ready
  Proxy        = no
  Root Info (Attributes):
@@ -883,8 +1044,8 @@ DistGrid dimCount = 1
 deCount = 6
 localDeCount = 1
 ~ local data in LocalArray for DE 0 ~
-LocalArrayPrint: Array at address 0x9f4ee0:
-            rank = 3, typekind = 3, base_addr = 0x9fa380
+LocalArrayPrint: Array at address 0x9f5260:
+            rank = 3, typekind = 3, base_addr = 0x9fa700
             dim[0] = 372  dim[1] = 2  dim[2] = 3  
   Integer, *4, Dim 3, Data values:
 ( 1, 1, 1) =  0
@@ -898,48 +1059,16 @@ LocalArrayPrint: Array at address 0x9f4ee0:
 ( 9, 1, 1) =  0
 (10, 1, 1) =  0
   skipping to end ...
-(363, 2, 3) =  195
-(364, 2, 3) =  179
-(365, 2, 3) =  196
-(366, 2, 3) =  195
-(367, 2, 3) =  196
-(368, 2, 3) =  211
-(369, 2, 3) =  196
-(370, 2, 3) =  180
-(371, 2, 3) =  197
-(372, 2, 3) =  196
---- ESMCI::Array::print end ---
-}Array typekind/rank: Integer*4 / 3 
-~ lower class' values ~
-DistGrid dimCount = 1
-deCount = 6
-localDeCount = 1
-~ local data in LocalArray for DE 3 ~
-LocalArrayPrint: Array at address 0x9f2aa0:
-            rank = 3, typekind = 3, base_addr = 0x9f76c0
-            dim[0] = 307  dim[1] = 2  dim[2] = 3  
-  Integer, *4, Dim 3, Data values:
-( 1, 1, 1) =  -216268192
-( 2, 1, 1) =  32571
-( 3, 1, 1) =  -216268192
-( 4, 1, 1) =  32571
-( 5, 1, 1) =  10450608
-( 6, 1, 1) =  0
-( 7, 1, 1) =  10450608
-( 8, 1, 1) =  0
-( 9, 1, 1) =  -711933779
-(10, 1, 1) =  1070636717
-  skipping to end ...
-(298, 2, 3) =  78
-(299, 2, 3) =  25
-(300, 2, 3) =  26
-(301, 2, 3) =  79
-(302, 2, 3) =  26
-(303, 2, 3) =  27
-(304, 2, 3) =  80
-(305, 2, 3) =  27
-(306, 2, 3) =  28
-(307, 2, 3) =  81
+(363, 2, 3) =  197
+(364, 2, 3) =  181
+(365, 2, 3) =  198
+(366, 2, 3) =  197
+(367, 2, 3) =  198
+(368, 2, 3) =  213
+(369, 2, 3) =  198
+(370, 2, 3) =  182
+(371, 2, 3) =  214
+(372, 2, 3) =  198
 --- ESMCI::Array::print end ---
  arrayrank =  3
  gridToFieldMap ungriddedLBound ungriddedUBound totalLWidth totalUWidth
@@ -1038,82 +1167,24 @@ end Clock ------------------------------
       "NamedAliasCount": 0
     }
   }
- arrayrank =  3
- gridToFieldMap ungriddedLBound ungriddedUBound totalLWidth totalUWidth
- 2*1,  2      2*0
- -1,  1,  3      2*-1
- 3*-1      2*-1
- 3*-1      2*-1
- 3*-1      2*-1
- 3*-1      2*-1
- 3*-1      2*-1
- Field Print Ends   ====>
- CompInFortran Run returned, rc= 2*0
-In myRunInC()
- CompInC Run returned, rc= 2*0
- In myFinalInFortran routine
- CompInFortran Finalize returned, rc= 2*0
-In myFinalInC()
- ESMF_StatePrint: (pet 1):
-  State name: igrid export state
-     status: Export State, object count: 1
- Base name    = igrid export state
- Status: Base = Ready,  object = Ready
- Proxy        = no
- Root Info (Attributes):
-{
-  "ESMF": {
-    "Instance": {
-      "NamedAliasCount": 0
-    }
-  }
- arrayrank =  3
- gridToFieldMap ungriddedLBound ungriddedUBound totalLWidth totalUWidth
- 2*1,  2      2*0
- -1,  1,  3      2*-1
- 3*-1      2*-1
- 3*-1      2*-1
- 3*-1      2*-1
- 3*-1      2*-1
- 3*-1      2*-1
- Field Print Ends   ====>
- CompInFortran Run returned, rc= 2*0
-In myRunInC()
- CompInC Run returned, rc= 2*0
- In myFinalInFortran routine
- CompInFortran Finalize returned, rc= 2*0
-In myFinalInC()
- ESMF_StatePrint: (pet 2):
-  State name: igrid export state
-     status: Export State, object count: 1
- Base name    = igrid export state
- Status: Base = Ready,  object = Ready
- Proxy        = no
- Root Info (Attributes):
-{
-  "ESMF": {
-    "Instance": {
-      "NamedAliasCount": 0
-    }
-  }
 }Array typekind/rank: Integer*4 / 3 
 ~ lower class' values ~
 DistGrid dimCount = 1
 deCount = 6
 localDeCount = 1
 ~ local data in LocalArray for DE 4 ~
-LocalArrayPrint: Array at address 0x9f2ca0:
-            rank = 3, typekind = 3, base_addr = 0x9f6540
+LocalArrayPrint: Array at address 0x9f2ce0:
+            rank = 3, typekind = 3, base_addr = 0x9f6600
             dim[0] = 602  dim[1] = 2  dim[2] = 3  
   Integer, *4, Dim 3, Data values:
-( 1, 1, 1) =  907563664
-( 2, 1, 1) =  32716
-( 3, 1, 1) =  907563664
-( 4, 1, 1) =  32716
-( 5, 1, 1) =  10446128
-( 6, 1, 1) =  0
-( 7, 1, 1) =  10446128
-( 8, 1, 1) =  0
+( 1, 1, 1) =  447501233
+( 2, 1, 1) =  -1075922556
+( 3, 1, 1) =  0
+( 4, 1, 1) =  0
+( 5, 1, 1) =  -409293203
+( 6, 1, 1) =  -1076003704
+( 7, 1, 1) =  771032529
+( 8, 1, 1) =  -1075922317
 ( 9, 1, 1) =  0
 (10, 1, 1) =  0
   skipping to end ...
@@ -1144,7 +1215,7 @@ In myRunInC()
  In myFinalInFortran routine
  CompInFortran Finalize returned, rc= 2*0
 In myFinalInC()
- ESMF_StatePrint: (pet 0):
+ ESMF_StatePrint: (pet 1):
   State name: igrid export state
      status: Export State, object count: 1
  Base name    = igrid export state
@@ -1157,206 +1228,6 @@ In myFinalInC()
       "NamedAliasCount": 0
     }
   }
-}     object: 1,name: array1
-            type: Array
-Clock ----------------------------------
-name = Application Clock
-timeStep = 
-TimeInterval ---------------------------
-P0Y0M0DT0H0M2S
-end TimeInterval -----------------------
-
-startTime = 
-Time -----------------------------------
-2004-09-25T00:00:00
-end Time -------------------------------
-
-stopTime = 
-Time -----------------------------------
-2004-09-26T00:00:00
-end Time -------------------------------
-
-stopTimeEnabled = true
-refTime = 
-Time -----------------------------------
-2004-09-25T00:00:00
-end Time -------------------------------
-
-currTime = 
-Time -----------------------------------
-2004-09-25T00:00:00
-end Time -------------------------------
-
-prevTime = 
-Time -----------------------------------
-2004-09-25T00:00:00
-end Time -------------------------------
-
-advanceCount = 0
-direction = 1
-userChangedDirection = false
-alarmCount = 0
-alarmList = 
-end Clock ------------------------------
-
- Field Print Starts ====>
- Field base status = Ready
-   Name = 'Field from C'
- Base name    = Field from C
- Status: Base = Ready,  object = Ready
- Proxy        = no
- Root Info (Attributes):
-{
-  "ESMF": {
-    "Instance": {
-      "NamedAliasCount": 0
-    }
-  }
-}     object: 1,name: array1
-            type: Array
-Clock ----------------------------------
-name = Application Clock
-timeStep = 
-TimeInterval ---------------------------
-P0Y0M0DT0H0M2S
-end TimeInterval -----------------------
-
-startTime = 
-Time -----------------------------------
-2004-09-25T00:00:00
-end Time -------------------------------
-
-stopTime = 
-Time -----------------------------------
-2004-09-26T00:00:00
-end Time -------------------------------
-
-stopTimeEnabled = true
-refTime = 
-Time -----------------------------------
-2004-09-25T00:00:00
-end Time -------------------------------
-
-currTime = 
-Time -----------------------------------
-2004-09-25T00:00:00
-end Time -------------------------------
-
-prevTime = 
-Time -----------------------------------
-2004-09-25T00:00:00
-end Time -------------------------------
-
-advanceCount = 0
-direction = 1
-userChangedDirection = false
-alarmCount = 0
-alarmList = 
-end Clock ------------------------------
-
- Field Print Starts ====>
- Field base status = Ready
-   Name = 'Field from C'
- Base name    = Field from C
- Status: Base = Ready,  object = Ready
- Proxy        = no
- Root Info (Attributes):
-{
-  "ESMF": {
-    "Instance": {
-      "NamedAliasCount": 0
-    }
-  }
-} Field status =  4
- gridrank =  1
---- ESMCI::Array::print start ---
- Base name    = Field from C
- Status: Base = Ready,  object = Ready
- Proxy        = no
- Root Info (Attributes):
-{
-  "ESMF": {
-    "Instance": {
-      "NamedAliasCount": 0
-    }
-  }
-}Array typekind/rank: Integer*4 / 3 
-~ lower class' values ~
-DistGrid dimCount = 1
-deCount = 6
-localDeCount = 1
-~ local data in LocalArray for DE 2 ~
-LocalArrayPrint: Array at address 0x9f2b60:
-            rank = 3, typekind = 3, base_addr = 0x9f7680
-            dim[0] = 275  dim[1] = 2  dim[2] = 3  
-  Integer, *4, Dim 3, Data values:
-( 1, 1, 1) =  1600057952
-( 2, 1, 1) =  32591
-( 3, 1, 1) =  1600057952
-( 4, 1, 1) =  32591
-( 5, 1, 1) =  10450544
-( 6, 1, 1) =  0
-( 7, 1, 1) =  10450544
-( 8, 1, 1) =  0
-( 9, 1, 1) =  -387028093
-(10, 1, 1) =  -1079068289
-  skipping to end ...
-(266, 2, 3) =  3
-(267, 2, 3) =  3
-(268, 2, 3) =  3
-(269, 2, 3) =  3
-(270, 2, 3) =  3
-(271, 2, 3) =  3
-(272, 2, 3) =  3
-(273, 2, 3) =  3
-(274, 2, 3) =  3
-(275, 2, 3) =  3
---- ESMCI::Array::print end ---
-} Field status =  4
- gridrank =  1
---- ESMCI::Array::print start ---
- Base name    = Field from C
- Status: Base = Ready,  object = Ready
- Proxy        = no
- Root Info (Attributes):
-{
-  "ESMF": {
-    "Instance": {
-      "NamedAliasCount": 0
-    }
-  }
-}Array typekind/rank: Integer*4 / 3 
-~ lower class' values ~
-DistGrid dimCount = 1
-deCount = 6
-localDeCount = 1
-~ local data in LocalArray for DE 0 ~
-LocalArrayPrint: Array at address 0x9f4ee0:
-            rank = 3, typekind = 3, base_addr = 0x9fa380
-            dim[0] = 372  dim[1] = 2  dim[2] = 3  
-  Integer, *4, Dim 3, Data values:
-( 1, 1, 1) =  0
-( 2, 1, 1) =  0
-( 3, 1, 1) =  0
-( 4, 1, 1) =  0
-( 5, 1, 1) =  0
-( 6, 1, 1) =  0
-( 7, 1, 1) =  0
-( 8, 1, 1) =  0
-( 9, 1, 1) =  0
-(10, 1, 1) =  0
-  skipping to end ...
-(363, 2, 3) =  195
-(364, 2, 3) =  179
-(365, 2, 3) =  196
-(366, 2, 3) =  195
-(367, 2, 3) =  196
-(368, 2, 3) =  211
-(369, 2, 3) =  196
-(370, 2, 3) =  180
-(371, 2, 3) =  197
-(372, 2, 3) =  196
---- ESMCI::Array::print end ---
 }     object: 1,name: array1
             type: Array
 Clock ----------------------------------
@@ -1473,8 +1344,137 @@ LocalArrayPrint: Array at address 0x9f2ae0:
   System Test ESMF_CompFortranAndC
   SUCCESS:  System Test ESMF_CompFortranAndC finished correctly.
  
+ arrayrank =  3
+ gridToFieldMap ungriddedLBound ungriddedUBound totalLWidth totalUWidth
+ 2*1,  2      2*0
+ -1,  1,  3      2*-1
+ 3*-1      2*-1
+ 3*-1      2*-1
+ 3*-1      2*-1
+ 3*-1      2*-1
+ 3*-1      2*-1
+ Field Print Ends   ====>
+ CompInFortran Run returned, rc= 2*0
+In myRunInC()
+ CompInC Run returned, rc= 2*0
+ In myFinalInFortran routine
+ CompInFortran Finalize returned, rc= 2*0
+In myFinalInC()
+ ESMF_StatePrint: (pet 2):
+  State name: igrid export state
+     status: Export State, object count: 1
+ Base name    = igrid export state
+ Status: Base = Ready,  object = Ready
+ Proxy        = no
+ Root Info (Attributes):
+{
+  "ESMF": {
+    "Instance": {
+      "NamedAliasCount": 0
+    }
+  }
  
   System Test ESMF_CompFortranAndC
+}     object: 1,name: array1
+            type: Array
+Clock ----------------------------------
+name = Application Clock
+timeStep = 
+TimeInterval ---------------------------
+P0Y0M0DT0H0M2S
+end TimeInterval -----------------------
+
+startTime = 
+Time -----------------------------------
+2004-09-25T00:00:00
+end Time -------------------------------
+
+stopTime = 
+Time -----------------------------------
+2004-09-26T00:00:00
+end Time -------------------------------
+
+stopTimeEnabled = true
+refTime = 
+Time -----------------------------------
+2004-09-25T00:00:00
+end Time -------------------------------
+
+currTime = 
+Time -----------------------------------
+2004-09-25T00:00:00
+end Time -------------------------------
+
+prevTime = 
+Time -----------------------------------
+2004-09-25T00:00:00
+end Time -------------------------------
+
+advanceCount = 0
+direction = 1
+userChangedDirection = false
+alarmCount = 0
+alarmList = 
+end Clock ------------------------------
+
+ Field Print Starts ====>
+ Field base status = Ready
+   Name = 'Field from C'
+ Base name    = Field from C
+ Status: Base = Ready,  object = Ready
+ Proxy        = no
+ Root Info (Attributes):
+{
+  "ESMF": {
+    "Instance": {
+      "NamedAliasCount": 0
+    }
+  }
+} Field status =  4
+ gridrank =  1
+--- ESMCI::Array::print start ---
+ Base name    = Field from C
+ Status: Base = Ready,  object = Ready
+ Proxy        = no
+ Root Info (Attributes):
+{
+  "ESMF": {
+    "Instance": {
+      "NamedAliasCount": 0
+    }
+  }
+}Array typekind/rank: Integer*4 / 3 
+~ lower class' values ~
+DistGrid dimCount = 1
+deCount = 6
+localDeCount = 1
+~ local data in LocalArray for DE 2 ~
+LocalArrayPrint: Array at address 0x9f2b60:
+            rank = 3, typekind = 3, base_addr = 0x9f7680
+            dim[0] = 275  dim[1] = 2  dim[2] = 3  
+  Integer, *4, Dim 3, Data values:
+( 1, 1, 1) =  32047712
+( 2, 1, 1) =  32643
+( 3, 1, 1) =  32047712
+( 4, 1, 1) =  32643
+( 5, 1, 1) =  10450544
+( 6, 1, 1) =  0
+( 7, 1, 1) =  10450544
+( 8, 1, 1) =  0
+( 9, 1, 1) =  -387028093
+(10, 1, 1) =  -1079068289
+  skipping to end ...
+(266, 2, 3) =  3
+(267, 2, 3) =  3
+(268, 2, 3) =  3
+(269, 2, 3) =  3
+(270, 2, 3) =  3
+(271, 2, 3) =  3
+(272, 2, 3) =  3
+(273, 2, 3) =  3
+(274, 2, 3) =  3
+(275, 2, 3) =  3
+--- ESMCI::Array::print end ---
   SUCCESS:  System Test ESMF_CompFortranAndC finished correctly.
  
  
@@ -1496,7 +1496,7 @@ LocalArrayPrint: Array at address 0x9f2ae0:
   System Test ESMF_CompFortranAndC                                                                                                                                                                                                                                complete.
  ------------------------------------------------------------
  ------------------------------------------------------------
- Test finished, localPet =  4
+ Test finished, localPet =  3
  ------------------------------------------------------------
  ------------------------------------------------------------
   PASS  System Test ESMF_CompFortranAndC, ESMF_CompFortranAndCSTest.F90, line 359
@@ -1534,6 +1534,25 @@ LocalArrayPrint: Array at address 0x9f2ae0:
   System Test ESMF_CompFortranAndC                                                                                                                                                                                                                                complete.
  ------------------------------------------------------------
  ------------------------------------------------------------
+ Test finished, localPet =  1
+ ------------------------------------------------------------
+ ------------------------------------------------------------
+  PASS  System Test ESMF_CompFortranAndC, ESMF_CompFortranAndCSTest.F90, line 359
+ arrayrank =  3
+ gridToFieldMap ungriddedLBound ungriddedUBound totalLWidth totalUWidth
+ 2*1,  2      2*0
+ -1,  1,  3      2*-1
+ 3*-1      2*-1
+ 3*-1      2*-1
+ 3*-1      2*-1
+ 3*-1      2*-1
+ 3*-1      2*-1
+ Field Print Ends   ====>
+ CompInC Finalize returned, rc= 2*0
+ All Destroy routines done
+  System Test ESMF_CompFortranAndC                                                                                                                                                                                                                                complete.
+ ------------------------------------------------------------
+ ------------------------------------------------------------
  Test finished, localPet =  2
  ------------------------------------------------------------
  ------------------------------------------------------------
@@ -1553,7 +1572,7 @@ LocalArrayPrint: Array at address 0x9f2ae0:
   System Test ESMF_CompFortranAndC                                                                                                                                                                                                                                complete.
  ------------------------------------------------------------
  ------------------------------------------------------------
- Test finished, localPet =  3
+ Test finished, localPet =  4
  ------------------------------------------------------------
  ------------------------------------------------------------
   PASS  System Test ESMF_CompFortranAndC, ESMF_CompFortranAndCSTest.F90, line 359
@@ -1573,25 +1592,6 @@ LocalArrayPrint: Array at address 0x9f2ae0:
  ------------------------------------------------------------
  ------------------------------------------------------------
  Test finished, localPet =  5
- ------------------------------------------------------------
- ------------------------------------------------------------
-  PASS  System Test ESMF_CompFortranAndC, ESMF_CompFortranAndCSTest.F90, line 359
- arrayrank =  3
- gridToFieldMap ungriddedLBound ungriddedUBound totalLWidth totalUWidth
- 2*1,  2      2*0
- -1,  1,  3      2*-1
- 3*-1      2*-1
- 3*-1      2*-1
- 3*-1      2*-1
- 3*-1      2*-1
- 3*-1      2*-1
- Field Print Ends   ====>
- CompInC Finalize returned, rc= 2*0
- All Destroy routines done
-  System Test ESMF_CompFortranAndC                                                                                                                                                                                                                                complete.
- ------------------------------------------------------------
- ------------------------------------------------------------
- Test finished, localPet =  1
  ------------------------------------------------------------
  ------------------------------------------------------------
   PASS  System Test ESMF_CompFortranAndC, ESMF_CompFortranAndCSTest.F90, line 359

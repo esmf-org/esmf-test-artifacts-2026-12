@@ -1,4 +1,4 @@
-2026-12-16 03:16:33
+2026-12-23 03:46:01
   Beginning Test, file ESMF_ArrayGatherUTest.F90, line 54
   NUMBER_OF_PROCESSORS           4
   Beginning Test, file ESMF_ArrayGatherUTest.F90, line 54
@@ -75,7 +75,7 @@
   PASS  ArrayGather 3d test, non-contiguous Array, ESMF_ArrayGatherUTest.F90, li
  ne 127
   Ending Test, file ESMF_ArrayGatherUTest.F90, line 129
-  PET           1  Test Elapsed Time    57.2870000000000       msec.
-  PET           3  Test Elapsed Time    57.2540000000000       msec.
-  PET           2  Test Elapsed Time    57.3440000000000       msec.
-  PET           0  Test Elapsed Time    57.5680000000000       msec.
+  PET           1  Test Elapsed Time    56.7470000000000       msec.
+  PET           3  Test Elapsed Time    56.7390000000000       msec.
+  PET           0  Test Elapsed Time    56.5680000000000       msec.
+  PET           2  Test Elapsed Time    57.0110000000000       msec.

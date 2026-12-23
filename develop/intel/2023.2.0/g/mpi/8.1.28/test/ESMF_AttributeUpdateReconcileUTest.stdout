@@ -1,4 +1,4 @@
-2026-12-16 03:16:33
+2026-12-23 03:46:01
   Beginning Test, file ESMF_AttributeUpdateReconcileUTest.F90, line 383
   NUMBER_OF_PROCESSORS           2
   Beginning Test, file ESMF_AttributeUpdateReconcileUTest.F90, line 383
@@ -13,5 +13,5 @@
  est: value = doodle, ESMF_AttributeUpdateReconcileUTest.F90, line 491
   Ending Test, file ESMF_AttributeUpdateReconcileUTest.F90, line 515
   Ending Test, file ESMF_AttributeUpdateReconcileUTest.F90, line 515
-  PET           1  Test Elapsed Time    4.49100000000000       msec.
-  PET           0  Test Elapsed Time    4.68400000000000       msec.
+  PET           1  Test Elapsed Time    4.52000000000000       msec.
+  PET           0  Test Elapsed Time    4.63900000000000       msec.

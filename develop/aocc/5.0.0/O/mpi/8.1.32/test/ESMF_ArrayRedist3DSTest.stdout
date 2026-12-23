@@ -1,4 +1,4 @@
-2026-12-16 03:24:02
+2026-12-23 03:53:30
  
   System Test ESMF_ArrayRedistSTest
   SUCCESS:  System Test ESMF_ArrayRedistSTest finished correctly.
@@ -17,10 +17,10 @@
  
  
   System Test ESMF_ArrayRedistSTest
-  SUCCESS:  System Test ESMF_ArrayRedistSTest finished correctly.
- 
  
   System Test ESMF_ArrayRedistSTest
+  SUCCESS:  System Test ESMF_ArrayRedistSTest finished correctly.
+ 
   SUCCESS:  System Test ESMF_ArrayRedistSTest finished correctly.
  
  
@@ -336,7 +336,7 @@
   complete.
  ------------------------------------------------------------
  ------------------------------------------------------------
- Test finished, localPet =             1
+ Test finished, localPet =             2
  ------------------------------------------------------------
  ------------------------------------------------------------
   PASS  System Test ESMF_ArrayRedistSTest, ESMF_ArrayRedist3DSTest.F90, line 384
@@ -386,7 +386,7 @@
   complete.
  ------------------------------------------------------------
  ------------------------------------------------------------
- Test finished, localPet =             2
+ Test finished, localPet =             1
  ------------------------------------------------------------
  ------------------------------------------------------------
   PASS  System Test ESMF_ArrayRedistSTest, ESMF_ArrayRedist3DSTest.F90, line 384

@@ -1,4 +1,4 @@
-2026-12-16 03:16:33
+2026-12-23 03:46:01
   Beginning Test, file ESMF_CalRangeUTest.F90, line 95
   NUMBER_OF_PROCESSORS           4
   Beginning Test, file ESMF_CalRangeUTest.F90, line 95
@@ -67,7 +67,7 @@
   PASS  Modified Julian Day Low Range Test, ESMF_CalRangeUTest.F90, line 486
   PASS  Modified Julian Day High Range Test, ESMF_CalRangeUTest.F90, line 538
   Ending Test, file ESMF_CalRangeUTest.F90, line 550
-  PET           1  Test Elapsed Time    3255.82500000000       msec.
-  PET           3  Test Elapsed Time    3255.93700000000       msec.
-  PET           2  Test Elapsed Time    3255.92800000000       msec.
-  PET           0  Test Elapsed Time    3256.08100000000       msec.
+  PET           0  Test Elapsed Time    3253.25700000000       msec.
+  PET           1  Test Elapsed Time    3253.11800000000       msec.
+  PET           3  Test Elapsed Time    3253.12400000000       msec.
+  PET           2  Test Elapsed Time    3253.50400000000       msec.

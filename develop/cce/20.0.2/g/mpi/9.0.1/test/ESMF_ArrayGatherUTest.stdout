@@ -1,4 +1,4 @@
-2026-12-16 03:21:41
+2026-12-23 03:50:48
   Beginning Test, file ESMF_ArrayGatherUTest.F90, line 54
   NUMBER_OF_PROCESSORS 4
   PASS  ArrayGather 1d test, contiguous Array, ESMF_ArrayGatherUTest.F90, line 68
@@ -10,7 +10,7 @@
   PASS  ArrayGather 3d test, contiguous Array, ESMF_ArrayGatherUTest.F90, line 119
   PASS  ArrayGather 3d test, non-contiguous Array, ESMF_ArrayGatherUTest.F90, line 127
   Ending Test, file ESMF_ArrayGatherUTest.F90, line 129
-  PET 1  Test Elapsed Time  43.337999999999994  msec.
+  PET 1  Test Elapsed Time  43.198999999999991  msec.
   Beginning Test, file ESMF_ArrayGatherUTest.F90, line 54
   NUMBER_OF_PROCESSORS 4
   PASS  ArrayGather 1d test, contiguous Array, ESMF_ArrayGatherUTest.F90, line 68
@@ -22,7 +22,7 @@
   PASS  ArrayGather 3d test, contiguous Array, ESMF_ArrayGatherUTest.F90, line 119
   PASS  ArrayGather 3d test, non-contiguous Array, ESMF_ArrayGatherUTest.F90, line 127
   Ending Test, file ESMF_ArrayGatherUTest.F90, line 129
-  PET 3  Test Elapsed Time  43.282000000000004  msec.
+  PET 3  Test Elapsed Time  43.291999999999994  msec.
   Beginning Test, file ESMF_ArrayGatherUTest.F90, line 54
   NUMBER_OF_PROCESSORS 4
   PASS  ArrayGather 1d test, contiguous Array, ESMF_ArrayGatherUTest.F90, line 68
@@ -34,7 +34,7 @@
   PASS  ArrayGather 3d test, contiguous Array, ESMF_ArrayGatherUTest.F90, line 119
   PASS  ArrayGather 3d test, non-contiguous Array, ESMF_ArrayGatherUTest.F90, line 127
   Ending Test, file ESMF_ArrayGatherUTest.F90, line 129
-  PET 0  Test Elapsed Time  44.406999999999996  msec.
+  PET 0  Test Elapsed Time  43.250999999999998  msec.
   Beginning Test, file ESMF_ArrayGatherUTest.F90, line 54
   NUMBER_OF_PROCESSORS 4
   PASS  ArrayGather 1d test, contiguous Array, ESMF_ArrayGatherUTest.F90, line 68
@@ -46,4 +46,4 @@
   PASS  ArrayGather 3d test, contiguous Array, ESMF_ArrayGatherUTest.F90, line 119
   PASS  ArrayGather 3d test, non-contiguous Array, ESMF_ArrayGatherUTest.F90, line 127
   Ending Test, file ESMF_ArrayGatherUTest.F90, line 129
-  PET 2  Test Elapsed Time  43.150999999999996  msec.
+  PET 2  Test Elapsed Time  43.527999999999999  msec.

@@ -1,4 +1,4 @@
-2026-12-16 03:20:55
+2026-12-23 03:50:01
   Beginning Test, file ESMF_FieldRegridCsrv2ndUTest.F90, line 53
   NUMBER_OF_PROCESSORS 1
  
@@ -38,8 +38,8 @@
   
  Interpolation:
  Max Error =  6.78927369574012889E-3
- Min Error =  6.98506353773479021E-10
- Avg Error =  1.74564618646434332E-3
+ Min Error =  6.98506149175184104E-10
+ Avg Error =  1.74564618646431404E-3
   
   PASS  Second-order conservative with small number of neighbors., ESMF_FieldRegridCsrv2ndUTest.F90, line 158
   PASS  Second-order conservative with small number of neighbors interpolation error, ESMF_FieldRegridCsrv2ndUTest.F90, line 170
@@ -94,7 +94,7 @@
   
  Interpolation:
  Max Error =  9.32074197893773861E-3
- Min Error =  2.16216231667202823E-7
+ Min Error =  2.1621623188888233E-7
   
   PASS  Second-order conservative regridding Cubed Sphere Grid to Grid., ESMF_FieldRegridCsrv2ndUTest.F90, line 324
   PASS  Second-order conservative regridding Cubed Sphere Grid to Grid. interpolation error, ESMF_FieldRegridCsrv2ndUTest.F90, line 336
@@ -108,7 +108,7 @@
   
  Interpolation:
  Max Error =  9.32074197893773861E-3
- Min Error =  2.16216231667202823E-7
+ Min Error =  2.1621623188888233E-7
   
   PASS  Second-order conservative regridding Cubed Sphere Grid to Grid with with masks., ESMF_FieldRegridCsrv2ndUTest.F90, line 368
   PASS  Second-order conservative regridding Cubed Sphere Grid to Grid with masks interpolation error, ESMF_FieldRegridCsrv2ndUTest.F90, line 380
@@ -142,9 +142,9 @@
   PASS  Second-order conservative regridding with Cart. concave element. conservation error, ESMF_FieldRegridCsrv2ndUTest.F90, line 472
  === Cartesian Grid to Grid  with masks ===
  Conservation:
- Rel Error =  1.97884138506264948E-16
+ Rel Error =  0.
  SRC mass =  2298.0485162638083
- DST mass =  2298.0485162638088
+ DST mass =  2298.0485162638083
   
  Interpolation:
  Max Error =  7.75474331799037744E-4
@@ -156,4 +156,4 @@
   PASS  Second-order conservative regridding Cart. Grid to Grid. conservation error, ESMF_FieldRegridCsrv2ndUTest.F90, line 512
   PASS  Test per location regrid status output, ESMF_FieldRegridCsrv2ndUTest.F90, line 528
   Ending Test, file ESMF_FieldRegridCsrv2ndUTest.F90, line 535
-  PET 0  Test Elapsed Time  11538.678000000002  msec.
+  PET 0  Test Elapsed Time  11169.076000000001  msec.

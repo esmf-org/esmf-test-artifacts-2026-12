@@ -1,4 +1,4 @@
-2026-12-16 03:16:33
+2026-12-23 03:46:01
   Beginning Test, file ESMF_IO_MultitileUTest.F90, line 116
   NUMBER_OF_PROCESSORS           8
   Beginning Test, file ESMF_IO_MultitileUTest.F90, line 116
@@ -49,6 +49,16 @@
  line 138
   PASS  Read a FieldBundle with multi-tile fields, ESMF_IO_MultitileUTest.F90, l
  ine 151
+  PASS  Confirm that simple FieldBundle-read fields match originals, ESMF_IO_Mul
+ titileUTest.F90, line 167
+  PASS  Read a FieldBundle with multi-tile fields, ESMF_IO_MultitileUTest.F90, l
+ ine 151
+  PASS  Confirm that simple FieldBundle-read fields match originals, ESMF_IO_Mul
+ titileUTest.F90, line 167
+  PASS  Read a FieldBundle with multi-tile fields, ESMF_IO_MultitileUTest.F90, l
+ ine 151
+  PASS  Confirm that simple FieldBundle-read fields match originals, ESMF_IO_Mul
+ titileUTest.F90, line 167
   PASS  Read a FieldBundle with multi-tile fields, ESMF_IO_MultitileUTest.F90, l
  ine 151
   PASS  Confirm that simple FieldBundle-read fields match originals, ESMF_IO_Mul
@@ -79,20 +89,10 @@
  titileUTest.F90, line 167
   PASS  Confirm that FieldBundle-read field with ungridded dim matches original,
   ESMF_IO_MultitileUTest.F90, line 180
-  PASS  Read a FieldBundle with multi-tile fields, ESMF_IO_MultitileUTest.F90, l
- ine 151
-  PASS  Confirm that simple FieldBundle-read fields match originals, ESMF_IO_Mul
- titileUTest.F90, line 167
   PASS  Confirm that FieldBundle-read field with ungridded dim matches original,
   ESMF_IO_MultitileUTest.F90, line 180
-  PASS  Confirm that simple FieldBundle-read fields match originals, ESMF_IO_Mul
- titileUTest.F90, line 167
   PASS  Confirm that FieldBundle-read field with ungridded dim matches original,
   ESMF_IO_MultitileUTest.F90, line 180
-  PASS  Read a FieldBundle with multi-tile fields, ESMF_IO_MultitileUTest.F90, l
- ine 151
-  PASS  Confirm that simple FieldBundle-read fields match originals, ESMF_IO_Mul
- titileUTest.F90, line 167
   PASS  Confirm that FieldBundle-read field with ungridded dim matches original,
   ESMF_IO_MultitileUTest.F90, line 180
   PASS  Write a multi-tile Field to existing files, ESMF_IO_MultitileUTest.F90, 
@@ -127,6 +127,7 @@
  eUTest.F90, line 213
   PASS  Rewrite an existing multi-tile Field to existing files, ESMF_IO_Multitil
  eUTest.F90, line 213
+  PASS  Read a multi-tile Field, ESMF_IO_MultitileUTest.F90, line 226
   PASS  Read a multi-tile Field, ESMF_IO_MultitileUTest.F90, line 226
   PASS  Confirm that Field-read field matches original, ESMF_IO_MultitileUTest.F
  90, line 239
@@ -142,7 +143,6 @@
   PASS  Read a multi-tile Field, ESMF_IO_MultitileUTest.F90, line 226
   PASS  Confirm that Field-read field matches original, ESMF_IO_MultitileUTest.F
  90, line 239
-  PASS  Read a multi-tile Field, ESMF_IO_MultitileUTest.F90, line 226
   PASS  Confirm that Field-read field matches original, ESMF_IO_MultitileUTest.F
  90, line 239
   PASS  Read a multi-tile Field, ESMF_IO_MultitileUTest.F90, line 226
@@ -161,18 +161,18 @@
  , line 251
   PASS  Create single-tile field for failure testing, ESMF_IO_MultitileUTest.F90
  , line 251
-  PASS  Failure test: try to write fields with different tile counts, ESMF_IO_Mu
- ltitileUTest.F90, line 260
-  PASS  Create single-tile field for failure testing, ESMF_IO_MultitileUTest.F90
- , line 251
-  PASS  Failure test: try to write fields with different tile counts, ESMF_IO_Mu
- ltitileUTest.F90, line 260
   PASS  Create single-tile field for failure testing, ESMF_IO_MultitileUTest.F90
  , line 251
   PASS  Create single-tile field for failure testing, ESMF_IO_MultitileUTest.F90
  , line 251
   PASS  Failure test: try to write fields with different tile counts, ESMF_IO_Mu
  ltitileUTest.F90, line 260
+  PASS  Failure test: try to write fields with different tile counts, ESMF_IO_Mu
+ ltitileUTest.F90, line 260
+  PASS  Failure test: try to write fields with different tile counts, ESMF_IO_Mu
+ ltitileUTest.F90, line 260
+  PASS  Create single-tile field for failure testing, ESMF_IO_MultitileUTest.F90
+ , line 251
   PASS  Failure test: try to write fields with different tile counts, ESMF_IO_Mu
  ltitileUTest.F90, line 260
   PASS  Failure test: try to write fields with different tile counts, ESMF_IO_Mu
@@ -264,11 +264,6 @@
   PASS  Write a multi-tile Array to existing files, ESMF_IO_MultitileUTest.F90, 
  line 322
   PASS  Read a multi-tile Array, ESMF_IO_MultitileUTest.F90, line 335
-  PASS  Read a multi-tile Array, ESMF_IO_MultitileUTest.F90, line 335
-  PASS  Read a multi-tile Array, ESMF_IO_MultitileUTest.F90, line 335
-  PASS  Read a multi-tile Array, ESMF_IO_MultitileUTest.F90, line 335
-  PASS  Confirm that Array-read array matches original, ESMF_IO_MultitileUTest.F
- 90, line 348
   PASS  Confirm that Array-read array matches original, ESMF_IO_MultitileUTest.F
  90, line 348
   PASS  Read a multi-tile Array, ESMF_IO_MultitileUTest.F90, line 335
@@ -277,11 +272,16 @@
   PASS  Read a multi-tile Array, ESMF_IO_MultitileUTest.F90, line 335
   PASS  Confirm that Array-read array matches original, ESMF_IO_MultitileUTest.F
  90, line 348
+  PASS  Read a multi-tile Array, ESMF_IO_MultitileUTest.F90, line 335
   PASS  Confirm that Array-read array matches original, ESMF_IO_MultitileUTest.F
  90, line 348
   PASS  Read a multi-tile Array, ESMF_IO_MultitileUTest.F90, line 335
   PASS  Confirm that Array-read array matches original, ESMF_IO_MultitileUTest.F
  90, line 348
+  PASS  Read a multi-tile Array, ESMF_IO_MultitileUTest.F90, line 335
+  PASS  Confirm that Array-read array matches original, ESMF_IO_MultitileUTest.F
+ 90, line 348
+  PASS  Read a multi-tile Array, ESMF_IO_MultitileUTest.F90, line 335
   PASS  Confirm that Array-read array matches original, ESMF_IO_MultitileUTest.F
  90, line 348
   PASS  Read a multi-tile Array, ESMF_IO_MultitileUTest.F90, line 335
@@ -325,16 +325,16 @@
  F90, line 374
   PASS  Confirm that Field-read field matches original with uneven DEs per PET, 
  ESMF_IO_MultitileUTest.F90, line 397
+  PASS  Confirm that Field-read field matches original with uneven DEs per PET, 
+ ESMF_IO_MultitileUTest.F90, line 397
+  PASS  Confirm that Field-read field matches original with uneven DEs per PET, 
+ ESMF_IO_MultitileUTest.F90, line 397
+  PASS  Confirm that Field-read field matches original with uneven DEs per PET, 
+ ESMF_IO_MultitileUTest.F90, line 397
   PASS  Read a multi-tile Field with uneven DEs per PET, ESMF_IO_MultitileUTest.
  F90, line 374
   PASS  Confirm that Field-read field matches original with uneven DEs per PET, 
  ESMF_IO_MultitileUTest.F90, line 397
-  PASS  Confirm that Field-read field matches original with uneven DEs per PET, 
- ESMF_IO_MultitileUTest.F90, line 397
-  PASS  Confirm that Field-read field matches original with uneven DEs per PET, 
- ESMF_IO_MultitileUTest.F90, line 397
-  PASS  Confirm that Field-read field matches original with uneven DEs per PET, 
- ESMF_IO_MultitileUTest.F90, line 397
   PASS  Write a multi-tile Field with uneven DEs per PET and ungridded dims, ESM
  F_IO_MultitileUTest.F90, line 413
   PASS  Write a multi-tile Field with uneven DEs per PET and ungridded dims, ESM
@@ -359,17 +359,6 @@
  _IO_MultitileUTest.F90, line 426
   PASS  Read a multi-tile Field with uneven DEs per PET and ungridded dims, ESMF
  _IO_MultitileUTest.F90, line 426
-  PASS  Read a multi-tile Field with uneven DEs per PET and ungridded dims, ESMF
- _IO_MultitileUTest.F90, line 426
-  PASS  Read a multi-tile Field with uneven DEs per PET and ungridded dims, ESMF
- _IO_MultitileUTest.F90, line 426
-  PASS  Confirm that Field-read field matches original with uneven DEs per PET a
- nd ungridded dims, ESMF_IO_MultitileUTest.F90, line 449
-  PASS  Read a multi-tile Field with uneven DEs per PET and ungridded dims, ESMF
- _IO_MultitileUTest.F90, line 426
-  PASS  Confirm that Field-read field matches original with uneven DEs per PET a
- nd ungridded dims, ESMF_IO_MultitileUTest.F90, line 449
-  Ending Test, file ESMF_IO_MultitileUTest.F90, line 462
   PASS  Confirm that Field-read field matches original with uneven DEs per PET a
  nd ungridded dims, ESMF_IO_MultitileUTest.F90, line 449
   Ending Test, file ESMF_IO_MultitileUTest.F90, line 462
@@ -377,25 +366,36 @@
  _IO_MultitileUTest.F90, line 426
   PASS  Confirm that Field-read field matches original with uneven DEs per PET a
  nd ungridded dims, ESMF_IO_MultitileUTest.F90, line 449
+  PASS  Read a multi-tile Field with uneven DEs per PET and ungridded dims, ESMF
+ _IO_MultitileUTest.F90, line 426
+  PASS  Confirm that Field-read field matches original with uneven DEs per PET a
+ nd ungridded dims, ESMF_IO_MultitileUTest.F90, line 449
+  Ending Test, file ESMF_IO_MultitileUTest.F90, line 462
+  PASS  Read a multi-tile Field with uneven DEs per PET and ungridded dims, ESMF
+ _IO_MultitileUTest.F90, line 426
+  PASS  Confirm that Field-read field matches original with uneven DEs per PET a
+ nd ungridded dims, ESMF_IO_MultitileUTest.F90, line 449
+  Ending Test, file ESMF_IO_MultitileUTest.F90, line 462
+  PASS  Read a multi-tile Field with uneven DEs per PET and ungridded dims, ESMF
+ _IO_MultitileUTest.F90, line 426
+  PASS  Confirm that Field-read field matches original with uneven DEs per PET a
+ nd ungridded dims, ESMF_IO_MultitileUTest.F90, line 449
+  PASS  Confirm that Field-read field matches original with uneven DEs per PET a
+ nd ungridded dims, ESMF_IO_MultitileUTest.F90, line 449
   Ending Test, file ESMF_IO_MultitileUTest.F90, line 462
   PASS  Confirm that Field-read field matches original with uneven DEs per PET a
  nd ungridded dims, ESMF_IO_MultitileUTest.F90, line 449
   Ending Test, file ESMF_IO_MultitileUTest.F90, line 462
   Ending Test, file ESMF_IO_MultitileUTest.F90, line 462
-  PASS  Confirm that Field-read field matches original with uneven DEs per PET a
- nd ungridded dims, ESMF_IO_MultitileUTest.F90, line 449
   Ending Test, file ESMF_IO_MultitileUTest.F90, line 462
   PASS  Confirm that Field-read field matches original with uneven DEs per PET a
  nd ungridded dims, ESMF_IO_MultitileUTest.F90, line 449
   Ending Test, file ESMF_IO_MultitileUTest.F90, line 462
-  PASS  Confirm that Field-read field matches original with uneven DEs per PET a
- nd ungridded dims, ESMF_IO_MultitileUTest.F90, line 449
-  Ending Test, file ESMF_IO_MultitileUTest.F90, line 462
-  PET           2  Test Elapsed Time    75.6430000000000       msec.
-  PET           0  Test Elapsed Time    77.3810000000000       msec.
-  PET           1  Test Elapsed Time    77.1290000000000       msec.
-  PET           5  Test Elapsed Time    77.3420000000000       msec.
-  PET           6  Test Elapsed Time    76.0600000000000       msec.
-  PET           7  Test Elapsed Time    77.5890000000000       msec.
-  PET           4  Test Elapsed Time    77.0040000000000       msec.
-  PET           3  Test Elapsed Time    77.7840000000000       msec.
+  PET           7  Test Elapsed Time    81.0260000000000       msec.
+  PET           1  Test Elapsed Time    79.7830000000000       msec.
+  PET           5  Test Elapsed Time    79.9920000000000       msec.
+  PET           3  Test Elapsed Time    80.1180000000000       msec.
+  PET           0  Test Elapsed Time    80.3830000000000       msec.
+  PET           2  Test Elapsed Time    80.0260000000000       msec.
+  PET           4  Test Elapsed Time    79.6960000000000       msec.
+  PET           6  Test Elapsed Time    80.5380000000000       msec.

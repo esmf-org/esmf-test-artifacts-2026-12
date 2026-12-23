@@ -1,4 +1,4 @@
-2026-12-16 03:24:02
+2026-12-23 03:53:30
   Beginning Test, file ESMF_FieldRedistArbUTest.F90, line 71
   NUMBER_OF_PROCESSORS            4
             1  2D Source field computational bound            1         6666 
@@ -14,7 +14,7 @@
             1  total incorrect results             0
   PASS  Redist the 2D src field to the 2D dest field, ESMF_FieldRedistArbUTest.F90, line 333
   Ending Test, file ESMF_FieldRedistArbUTest.F90, line 392
-  PET            1  Test Elapsed Time     27.51494000000000       msec.
+  PET            1  Test Elapsed Time     26.71281600000000       msec.
   Beginning Test, file ESMF_FieldRedistArbUTest.F90, line 71
   NUMBER_OF_PROCESSORS            4
             3  2D Source field computational bound            1         3335 
@@ -30,7 +30,7 @@
             3  total incorrect results             0
   PASS  Redist the 2D src field to the 2D dest field, ESMF_FieldRedistArbUTest.F90, line 333
   Ending Test, file ESMF_FieldRedistArbUTest.F90, line 392
-  PET            3  Test Elapsed Time     27.42707700000000       msec.
+  PET            3  Test Elapsed Time     26.78358900000000       msec.
   Beginning Test, file ESMF_FieldRedistArbUTest.F90, line 71
   NUMBER_OF_PROCESSORS            4
             0  2D Source field computational bound            1         6666 
@@ -46,7 +46,7 @@
             0  total incorrect results             0
   PASS  Redist the 2D src field to the 2D dest field, ESMF_FieldRedistArbUTest.F90, line 333
   Ending Test, file ESMF_FieldRedistArbUTest.F90, line 392
-  PET            0  Test Elapsed Time     27.34796700000000       msec.
+  PET            0  Test Elapsed Time     26.82424600000000       msec.
   Beginning Test, file ESMF_FieldRedistArbUTest.F90, line 71
   NUMBER_OF_PROCESSORS            4
             2  2D Source field computational bound            1         3333 
@@ -62,4 +62,4 @@
             2  total incorrect results             0
   PASS  Redist the 2D src field to the 2D dest field, ESMF_FieldRedistArbUTest.F90, line 333
   Ending Test, file ESMF_FieldRedistArbUTest.F90, line 392
-  PET            2  Test Elapsed Time     27.98569500000000       msec.
+  PET            2  Test Elapsed Time     27.28315500000000       msec.

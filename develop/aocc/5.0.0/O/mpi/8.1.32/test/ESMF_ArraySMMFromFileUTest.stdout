@@ -1,10 +1,22 @@
-2026-12-16 03:24:02
+2026-12-23 03:53:30
   Beginning Test, file ESMF_ArraySMMFromFileUTest.F90, line 104
   NUMBER_OF_PROCESSORS            4
   PASS  ESMF_ArraySMMFromFile Unit Test, ESMF_ArraySMMFromFileUTest.F90, line 120
   PASS  ESMF_FieldSMMFromFile Unit Test, ESMF_ArraySMMFromFileUTest.F90, line 137
   Ending Test, file ESMF_ArraySMMFromFileUTest.F90, line 142
-  PET            1  Test Elapsed Time     158.3538050000000       msec.
+  PET            1  Test Elapsed Time     156.1867790000000       msec.
+  Beginning Test, file ESMF_ArraySMMFromFileUTest.F90, line 104
+  NUMBER_OF_PROCESSORS            4
+  PASS  ESMF_ArraySMMFromFile Unit Test, ESMF_ArraySMMFromFileUTest.F90, line 120
+  PASS  ESMF_FieldSMMFromFile Unit Test, ESMF_ArraySMMFromFileUTest.F90, line 137
+  Ending Test, file ESMF_ArraySMMFromFileUTest.F90, line 142
+  PET            3  Test Elapsed Time     156.4737980000000       msec.
+  Beginning Test, file ESMF_ArraySMMFromFileUTest.F90, line 104
+  NUMBER_OF_PROCESSORS            4
+  PASS  ESMF_ArraySMMFromFile Unit Test, ESMF_ArraySMMFromFileUTest.F90, line 120
+  PASS  ESMF_FieldSMMFromFile Unit Test, ESMF_ArraySMMFromFileUTest.F90, line 137
+  Ending Test, file ESMF_ArraySMMFromFileUTest.F90, line 142
+  PET            2  Test Elapsed Time     156.4883460000000       msec.
   Beginning Test, file ESMF_ArraySMMFromFileUTest.F90, line 104
   NUMBER_OF_PROCESSORS            4
  test_smm_from_file_weights.nc - ESMF Offline Regridding Weight Generator
@@ -44,16 +56,4 @@
  Conservation error = 0.000000000000000
   PASS  ESMF_FieldSMMFromFile Unit Test, ESMF_ArraySMMFromFileUTest.F90, line 137
   Ending Test, file ESMF_ArraySMMFromFileUTest.F90, line 142
-  PET            0  Test Elapsed Time     158.6960460000000       msec.
-  Beginning Test, file ESMF_ArraySMMFromFileUTest.F90, line 104
-  NUMBER_OF_PROCESSORS            4
-  PASS  ESMF_ArraySMMFromFile Unit Test, ESMF_ArraySMMFromFileUTest.F90, line 120
-  PASS  ESMF_FieldSMMFromFile Unit Test, ESMF_ArraySMMFromFileUTest.F90, line 137
-  Ending Test, file ESMF_ArraySMMFromFileUTest.F90, line 142
-  PET            2  Test Elapsed Time     158.7978560000000       msec.
-  Beginning Test, file ESMF_ArraySMMFromFileUTest.F90, line 104
-  NUMBER_OF_PROCESSORS            4
-  PASS  ESMF_ArraySMMFromFile Unit Test, ESMF_ArraySMMFromFileUTest.F90, line 120
-  PASS  ESMF_FieldSMMFromFile Unit Test, ESMF_ArraySMMFromFileUTest.F90, line 137
-  Ending Test, file ESMF_ArraySMMFromFileUTest.F90, line 142
-  PET            3  Test Elapsed Time     160.1061210000000       msec.
+  PET            0  Test Elapsed Time     158.5796750000000       msec.

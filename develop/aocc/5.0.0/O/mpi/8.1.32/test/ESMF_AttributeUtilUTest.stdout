@@ -1,4 +1,4 @@
-2026-12-16 03:24:02
+2026-12-23 03:53:30
   Beginning Test, file ESMF_AttributeUtilUTest.F90, line 79
   NUMBER_OF_PROCESSORS            2
   PASS  ESMF_InfoFormatKey w/ name, ESMF_AttributeUtilUTest.F90, line 94
@@ -15,7 +15,7 @@
   PASS  Attribute copy by reference preserves 32-bit, ESMF_AttributeUtilUTest.F90, line 394
   PASS  Attribute get by index preserves 32-bit, ESMF_AttributeUtilUTest.F90, line 424
   Ending Test, file ESMF_AttributeUtilUTest.F90, line 462
-  PET            0  Test Elapsed Time     2.601587999999998       msec.
+  PET            1  Test Elapsed Time     2.544861000000002       msec.
   Beginning Test, file ESMF_AttributeUtilUTest.F90, line 79
   NUMBER_OF_PROCESSORS            2
   PASS  ESMF_InfoFormatKey w/ name, ESMF_AttributeUtilUTest.F90, line 94
@@ -32,4 +32,4 @@
   PASS  Attribute copy by reference preserves 32-bit, ESMF_AttributeUtilUTest.F90, line 394
   PASS  Attribute get by index preserves 32-bit, ESMF_AttributeUtilUTest.F90, line 424
   Ending Test, file ESMF_AttributeUtilUTest.F90, line 462
-  PET            1  Test Elapsed Time     2.785132999999999       msec.
+  PET            0  Test Elapsed Time     2.692379000000002       msec.

@@ -1,4 +1,4 @@
-2026-12-16 03:16:33
+2026-12-23 03:46:01
   Beginning Test, file ESMF_ArraySMMFromFileUTest.F90, line 104
   NUMBER_OF_PROCESSORS           4
   Beginning Test, file ESMF_ArraySMMFromFileUTest.F90, line 104
@@ -32,12 +32,12 @@
  0
   PASS  ESMF_FieldSMMFromFile Unit Test, ESMF_ArraySMMFromFileUTest.F90, line 13
  7
-  PASS  ESMF_FieldSMMFromFile Unit Test, ESMF_ArraySMMFromFileUTest.F90, line 13
- 7
   Ending Test, file ESMF_ArraySMMFromFileUTest.F90, line 142
   PASS  ESMF_FieldSMMFromFile Unit Test, ESMF_ArraySMMFromFileUTest.F90, line 13
  7
   Ending Test, file ESMF_ArraySMMFromFileUTest.F90, line 142
+  PASS  ESMF_FieldSMMFromFile Unit Test, ESMF_ArraySMMFromFileUTest.F90, line 13
+ 7
   Ending Test, file ESMF_ArraySMMFromFileUTest.F90, line 142
  test_smm_from_file_weights.nc - ESMF Offline Regridding Weight Generator
   
@@ -57,7 +57,7 @@
   PASS  ESMF_FieldSMMFromFile Unit Test, ESMF_ArraySMMFromFileUTest.F90, line 13
  7
   Ending Test, file ESMF_ArraySMMFromFileUTest.F90, line 142
-  PET           1  Test Elapsed Time    905.158000000000       msec.
-  PET           3  Test Elapsed Time    905.586000000000       msec.
-  PET           2  Test Elapsed Time    905.562000000000       msec.
-  PET           0  Test Elapsed Time    907.704000000000       msec.
+  PET           1  Test Elapsed Time    897.495000000000       msec.
+  PET           2  Test Elapsed Time    897.757000000000       msec.
+  PET           3  Test Elapsed Time    897.658000000000       msec.
+  PET           0  Test Elapsed Time    899.731000000000       msec.

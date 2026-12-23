@@ -1,4 +1,4 @@
-2026-12-16 03:24:02
+2026-12-23 03:53:30
   Beginning Test, file ESMF_InfoArrayUTest.F90, line 72
   NUMBER_OF_PROCESSORS            4
   PASS  ESMF_Info Array Setting/Getting R4, ESMF_InfoArrayUTest.F90, line 104
@@ -20,7 +20,7 @@
   PASS  ESMF_Info Get Array with Scalar Conversion Character, ESMF_InfoArrayUTest.F90, line 419
   PASS  ESMF_Info Get Array with Scalar Conversion Logical, ESMF_InfoArrayUTest.F90, line 435
   Ending Test, file ESMF_InfoArrayUTest.F90, line 443
-  PET            1  Test Elapsed Time     1.461589999999999       msec.
+  PET            0  Test Elapsed Time     1.424981999999998       msec.
   Beginning Test, file ESMF_InfoArrayUTest.F90, line 72
   NUMBER_OF_PROCESSORS            4
   PASS  ESMF_Info Array Setting/Getting R4, ESMF_InfoArrayUTest.F90, line 104
@@ -42,7 +42,7 @@
   PASS  ESMF_Info Get Array with Scalar Conversion Character, ESMF_InfoArrayUTest.F90, line 419
   PASS  ESMF_Info Get Array with Scalar Conversion Logical, ESMF_InfoArrayUTest.F90, line 435
   Ending Test, file ESMF_InfoArrayUTest.F90, line 443
-  PET            2  Test Elapsed Time     1.414882999999999       msec.
+  PET            2  Test Elapsed Time     1.457232999999999       msec.
   Beginning Test, file ESMF_InfoArrayUTest.F90, line 72
   NUMBER_OF_PROCESSORS            4
   PASS  ESMF_Info Array Setting/Getting R4, ESMF_InfoArrayUTest.F90, line 104
@@ -64,7 +64,7 @@
   PASS  ESMF_Info Get Array with Scalar Conversion Character, ESMF_InfoArrayUTest.F90, line 419
   PASS  ESMF_Info Get Array with Scalar Conversion Logical, ESMF_InfoArrayUTest.F90, line 435
   Ending Test, file ESMF_InfoArrayUTest.F90, line 443
-  PET            3  Test Elapsed Time     1.458805000000001       msec.
+  PET            1  Test Elapsed Time     1.492629000000002       msec.
   Beginning Test, file ESMF_InfoArrayUTest.F90, line 72
   NUMBER_OF_PROCESSORS            4
   PASS  ESMF_Info Array Setting/Getting R4, ESMF_InfoArrayUTest.F90, line 104
@@ -86,4 +86,4 @@
   PASS  ESMF_Info Get Array with Scalar Conversion Character, ESMF_InfoArrayUTest.F90, line 419
   PASS  ESMF_Info Get Array with Scalar Conversion Logical, ESMF_InfoArrayUTest.F90, line 435
   Ending Test, file ESMF_InfoArrayUTest.F90, line 443
-  PET            0  Test Elapsed Time     1.738350000000003       msec.
+  PET            3  Test Elapsed Time     1.711580000000001       msec.

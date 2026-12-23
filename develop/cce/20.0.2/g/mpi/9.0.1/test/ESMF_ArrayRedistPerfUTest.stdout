@@ -1,4 +1,4 @@
-2026-12-16 03:21:41
+2026-12-23 03:50:48
   Beginning Test, file ESMF_ArrayRedistPerfUTest.F90, line 75
   NUMBER_OF_PROCESSORS 6
   PASS  GridCreate on src side - Test, ESMF_ArrayRedistPerfUTest.F90, line 104
@@ -20,7 +20,7 @@
   PASS  Check ArrayRedistStore() performance - Test, ESMF_ArrayRedistPerfUTest.F90, line 248
   PASS  Check ArrayRedist() performance - Test, ESMF_ArrayRedistPerfUTest.F90, line 270
   Ending Test, file ESMF_ArrayRedistPerfUTest.F90, line 282
-  PET 1  Test Elapsed Time  1571.3810000000001  msec.
+  PET 1  Test Elapsed Time  1560.0060000000001  msec.
   Beginning Test, file ESMF_ArrayRedistPerfUTest.F90, line 75
   NUMBER_OF_PROCESSORS 6
   PASS  GridCreate on src side - Test, ESMF_ArrayRedistPerfUTest.F90, line 104
@@ -42,7 +42,7 @@
   PASS  Check ArrayRedistStore() performance - Test, ESMF_ArrayRedistPerfUTest.F90, line 248
   PASS  Check ArrayRedist() performance - Test, ESMF_ArrayRedistPerfUTest.F90, line 270
   Ending Test, file ESMF_ArrayRedistPerfUTest.F90, line 282
-  PET 0  Test Elapsed Time  1623.3430000000001  msec.
+  PET 0  Test Elapsed Time  1584.5249999999999  msec.
   Beginning Test, file ESMF_ArrayRedistPerfUTest.F90, line 75
   NUMBER_OF_PROCESSORS 6
   PASS  GridCreate on src side - Test, ESMF_ArrayRedistPerfUTest.F90, line 104
@@ -64,7 +64,7 @@
   PASS  Check ArrayRedistStore() performance - Test, ESMF_ArrayRedistPerfUTest.F90, line 248
   PASS  Check ArrayRedist() performance - Test, ESMF_ArrayRedistPerfUTest.F90, line 270
   Ending Test, file ESMF_ArrayRedistPerfUTest.F90, line 282
-  PET 2  Test Elapsed Time  1594.6410000000001  msec.
+  PET 2  Test Elapsed Time  1576.4939999999999  msec.
   Beginning Test, file ESMF_ArrayRedistPerfUTest.F90, line 75
   NUMBER_OF_PROCESSORS 6
   PASS  GridCreate on src side - Test, ESMF_ArrayRedistPerfUTest.F90, line 104
@@ -86,7 +86,7 @@
   PASS  Check ArrayRedistStore() performance - Test, ESMF_ArrayRedistPerfUTest.F90, line 248
   PASS  Check ArrayRedist() performance - Test, ESMF_ArrayRedistPerfUTest.F90, line 270
   Ending Test, file ESMF_ArrayRedistPerfUTest.F90, line 282
-  PET 4  Test Elapsed Time  1591.3630000000001  msec.
+  PET 4  Test Elapsed Time  1567.1950000000002  msec.
   Beginning Test, file ESMF_ArrayRedistPerfUTest.F90, line 75
   NUMBER_OF_PROCESSORS 6
   PASS  GridCreate on src side - Test, ESMF_ArrayRedistPerfUTest.F90, line 104
@@ -108,7 +108,7 @@
   PASS  Check ArrayRedistStore() performance - Test, ESMF_ArrayRedistPerfUTest.F90, line 248
   PASS  Check ArrayRedist() performance - Test, ESMF_ArrayRedistPerfUTest.F90, line 270
   Ending Test, file ESMF_ArrayRedistPerfUTest.F90, line 282
-  PET 5  Test Elapsed Time  1579.568  msec.
+  PET 5  Test Elapsed Time  1528.662  msec.
   Beginning Test, file ESMF_ArrayRedistPerfUTest.F90, line 75
   NUMBER_OF_PROCESSORS 6
   PASS  GridCreate on src side - Test, ESMF_ArrayRedistPerfUTest.F90, line 104
@@ -130,4 +130,4 @@
   PASS  Check ArrayRedistStore() performance - Test, ESMF_ArrayRedistPerfUTest.F90, line 248
   PASS  Check ArrayRedist() performance - Test, ESMF_ArrayRedistPerfUTest.F90, line 270
   Ending Test, file ESMF_ArrayRedistPerfUTest.F90, line 282
-  PET 3  Test Elapsed Time  1595.181  msec.
+  PET 3  Test Elapsed Time  1579.9540000000002  msec.

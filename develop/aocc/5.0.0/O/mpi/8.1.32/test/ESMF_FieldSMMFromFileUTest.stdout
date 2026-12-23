@@ -1,4 +1,22 @@
-2026-12-16 03:24:02
+2026-12-23 03:53:30
+  Beginning Test, file ESMF_FieldSMMFromFileUTest.F90, line 287
+  NUMBER_OF_PROCESSORS            4
+  PASS  ESMF_FieldSMMFromFile Unit Test, ESMF_FieldSMMFromFileUTest.F90, line 300
+  PASS  ESMF_FieldRegridStoreFromFile Unit Test, ESMF_FieldSMMFromFileUTest.F90, line 315
+  Ending Test, file ESMF_FieldSMMFromFileUTest.F90, line 322
+  PET            1  Test Elapsed Time     89.28236300000000       msec.
+  Beginning Test, file ESMF_FieldSMMFromFileUTest.F90, line 287
+  NUMBER_OF_PROCESSORS            4
+  PASS  ESMF_FieldSMMFromFile Unit Test, ESMF_FieldSMMFromFileUTest.F90, line 300
+  PASS  ESMF_FieldRegridStoreFromFile Unit Test, ESMF_FieldSMMFromFileUTest.F90, line 315
+  Ending Test, file ESMF_FieldSMMFromFileUTest.F90, line 322
+  PET            2  Test Elapsed Time     89.35023400000000       msec.
+  Beginning Test, file ESMF_FieldSMMFromFileUTest.F90, line 287
+  NUMBER_OF_PROCESSORS            4
+  PASS  ESMF_FieldSMMFromFile Unit Test, ESMF_FieldSMMFromFileUTest.F90, line 300
+  PASS  ESMF_FieldRegridStoreFromFile Unit Test, ESMF_FieldSMMFromFileUTest.F90, line 315
+  Ending Test, file ESMF_FieldSMMFromFileUTest.F90, line 322
+  PET            3  Test Elapsed Time     89.48351300000000       msec.
   Beginning Test, file ESMF_FieldSMMFromFileUTest.F90, line 287
   NUMBER_OF_PROCESSORS            4
  data/test_smm_from_file_weights.nc - ESMF Offline Regridding Weight Generator
@@ -21,22 +39,4 @@
   PASS  ESMF_FieldSMMFromFile Unit Test, ESMF_FieldSMMFromFileUTest.F90, line 300
   PASS  ESMF_FieldRegridStoreFromFile Unit Test, ESMF_FieldSMMFromFileUTest.F90, line 315
   Ending Test, file ESMF_FieldSMMFromFileUTest.F90, line 322
-  PET            0  Test Elapsed Time     91.68646199999999       msec.
-  Beginning Test, file ESMF_FieldSMMFromFileUTest.F90, line 287
-  NUMBER_OF_PROCESSORS            4
-  PASS  ESMF_FieldSMMFromFile Unit Test, ESMF_FieldSMMFromFileUTest.F90, line 300
-  PASS  ESMF_FieldRegridStoreFromFile Unit Test, ESMF_FieldSMMFromFileUTest.F90, line 315
-  Ending Test, file ESMF_FieldSMMFromFileUTest.F90, line 322
-  PET            1  Test Elapsed Time     91.33861900000001       msec.
-  Beginning Test, file ESMF_FieldSMMFromFileUTest.F90, line 287
-  NUMBER_OF_PROCESSORS            4
-  PASS  ESMF_FieldSMMFromFile Unit Test, ESMF_FieldSMMFromFileUTest.F90, line 300
-  PASS  ESMF_FieldRegridStoreFromFile Unit Test, ESMF_FieldSMMFromFileUTest.F90, line 315
-  Ending Test, file ESMF_FieldSMMFromFileUTest.F90, line 322
-  PET            3  Test Elapsed Time     91.47505699999999       msec.
-  Beginning Test, file ESMF_FieldSMMFromFileUTest.F90, line 287
-  NUMBER_OF_PROCESSORS            4
-  PASS  ESMF_FieldSMMFromFile Unit Test, ESMF_FieldSMMFromFileUTest.F90, line 300
-  PASS  ESMF_FieldRegridStoreFromFile Unit Test, ESMF_FieldSMMFromFileUTest.F90, line 315
-  Ending Test, file ESMF_FieldSMMFromFileUTest.F90, line 322
-  PET            2  Test Elapsed Time     92.52665500000001       msec.
+  PET            0  Test Elapsed Time     91.16695700000000       msec.

@@ -1,4 +1,4 @@
-2026-12-16 03:21:41
+2026-12-23 03:50:48
   Beginning Test, file ESMF_MeshFileIOUTest.F90, line 65
   NUMBER_OF_PROCESSORS 4
   PASS  Test Mesh create from medium size ESMFMesh file., ESMF_MeshFileIOUTest.F90, line 90
@@ -18,7 +18,7 @@
   PASS  Test create Mesh from spherical 3D UGRID file., ESMF_MeshFileIOUTest.F90, line 364
   PASS  Test creating a dual mesh from file., ESMF_MeshFileIOUTest.F90, line 384
   Ending Test, file ESMF_MeshFileIOUTest.F90, line 393
-  PET 1  Test Elapsed Time  31.925000000000001  msec.
+  PET 1  Test Elapsed Time  29.117000000000004  msec.
   Beginning Test, file ESMF_MeshFileIOUTest.F90, line 65
   NUMBER_OF_PROCESSORS 4
   PASS  Test Mesh create from medium size ESMFMesh file., ESMF_MeshFileIOUTest.F90, line 90
@@ -38,7 +38,7 @@
   PASS  Test create Mesh from spherical 3D UGRID file., ESMF_MeshFileIOUTest.F90, line 364
   PASS  Test creating a dual mesh from file., ESMF_MeshFileIOUTest.F90, line 384
   Ending Test, file ESMF_MeshFileIOUTest.F90, line 393
-  PET 2  Test Elapsed Time  35.837999999999994  msec.
+  PET 2  Test Elapsed Time  29.564999999999998  msec.
   Beginning Test, file ESMF_MeshFileIOUTest.F90, line 65
   NUMBER_OF_PROCESSORS 4
   PASS  Test Mesh create from medium size ESMFMesh file., ESMF_MeshFileIOUTest.F90, line 90
@@ -58,7 +58,7 @@
   PASS  Test create Mesh from spherical 3D UGRID file., ESMF_MeshFileIOUTest.F90, line 364
   PASS  Test creating a dual mesh from file., ESMF_MeshFileIOUTest.F90, line 384
   Ending Test, file ESMF_MeshFileIOUTest.F90, line 393
-  PET 0  Test Elapsed Time  28.600999999999999  msec.
+  PET 0  Test Elapsed Time  38.040000000000006  msec.
   Beginning Test, file ESMF_MeshFileIOUTest.F90, line 65
   NUMBER_OF_PROCESSORS 4
   PASS  Test Mesh create from medium size ESMFMesh file., ESMF_MeshFileIOUTest.F90, line 90
@@ -78,4 +78,4 @@
   PASS  Test create Mesh from spherical 3D UGRID file., ESMF_MeshFileIOUTest.F90, line 364
   PASS  Test creating a dual mesh from file., ESMF_MeshFileIOUTest.F90, line 384
   Ending Test, file ESMF_MeshFileIOUTest.F90, line 393
-  PET 3  Test Elapsed Time  32.181000000000004  msec.
+  PET 3  Test Elapsed Time  33.764999999999993  msec.

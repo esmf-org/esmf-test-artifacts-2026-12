@@ -1,4 +1,4 @@
-2026-12-16 03:16:33
+2026-12-23 03:46:01
   Beginning Test, file ESMF_FieldRegridUTest.F90, line 64
   NUMBER_OF_PROCESSORS           4
   Beginning Test, file ESMF_FieldRegridUTest.F90, line 64
@@ -407,10 +407,10 @@
  est.F90, line 1028
   PASS  Regrid from LocStream to Grid using nearest neighbor, ESMF_FieldRegridUT
  est.F90, line 1028
-           1  Time to do Patch FieldRegridStore()=   3.18083065699989     
-           2  Time to do Patch FieldRegridStore()=   3.18082192099996     
-           3  Time to do Patch FieldRegridStore()=   3.18083178899997     
-           0  Time to do Patch FieldRegridStore()=   3.18104357700008     
+           1  Time to do Patch FieldRegridStore()=   3.16849010300000     
+           2  Time to do Patch FieldRegridStore()=   3.16848518400001     
+           3  Time to do Patch FieldRegridStore()=   3.16842626000000     
+           0  Time to do Patch FieldRegridStore()=   3.16872158299999     
   PASS  Regrid from Grid to a LocStream with regular distribution, bilinear and 
  patch, ESMF_FieldRegridUTest.F90, line 1045
   PASS  Regrid from Grid to a LocStream with regular distribution, bilinear and 
@@ -636,10 +636,10 @@
   Ending Test, file ESMF_FieldRegridUTest.F90, line 1589
   PASS  Test MeshDual with bilinear., ESMF_FieldRegridUTest.F90, line 1583
   Ending Test, file ESMF_FieldRegridUTest.F90, line 1589
-  Ending Test, file ESMF_FieldRegridUTest.F90, line 1589
   PASS  Test MeshDual with bilinear., ESMF_FieldRegridUTest.F90, line 1583
   Ending Test, file ESMF_FieldRegridUTest.F90, line 1589
-  PET           1  Test Elapsed Time    19904.7050000000       msec.
-  PET           2  Test Elapsed Time    19903.3230000000       msec.
-  PET           3  Test Elapsed Time    19905.4880000000       msec.
-  PET           0  Test Elapsed Time    19915.5400000000       msec.
+  Ending Test, file ESMF_FieldRegridUTest.F90, line 1589
+  PET           1  Test Elapsed Time    19779.5540000000       msec.
+  PET           2  Test Elapsed Time    19781.7770000000       msec.
+  PET           3  Test Elapsed Time    19780.1880000000       msec.
+  PET           0  Test Elapsed Time    19792.3960000000       msec.

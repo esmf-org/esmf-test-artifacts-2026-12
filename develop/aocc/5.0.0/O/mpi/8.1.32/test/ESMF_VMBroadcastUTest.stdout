@@ -1,4 +1,4 @@
-2026-12-16 03:24:02
+2026-12-23 03:53:30
   Beginning Test, file ESMF_VMBroadcastUTest.F90, line 84
   NUMBER_OF_PROCESSORS            4
   PASS  Broadcasting 1D integer data Test, ESMF_VMBroadcastUTest.F90, line 158
@@ -24,7 +24,7 @@
   PASS  Releasing VMId array Test, ESMF_VMBroadcastUTest.F90, line 395
   PASS  Releasing VMId solution array Test, ESMF_VMBroadcastUTest.F90, line 405
   Ending Test, file ESMF_VMBroadcastUTest.F90, line 422
-  PET            1  Test Elapsed Time    0.7029679999999983       msec.
+  PET            0  Test Elapsed Time    0.7019359999999968       msec.
   Beginning Test, file ESMF_VMBroadcastUTest.F90, line 84
   NUMBER_OF_PROCESSORS            4
   PASS  Broadcasting 1D integer data Test, ESMF_VMBroadcastUTest.F90, line 158
@@ -50,7 +50,7 @@
   PASS  Releasing VMId array Test, ESMF_VMBroadcastUTest.F90, line 395
   PASS  Releasing VMId solution array Test, ESMF_VMBroadcastUTest.F90, line 405
   Ending Test, file ESMF_VMBroadcastUTest.F90, line 422
-  PET            2  Test Elapsed Time    0.6639449999999991       msec.
+  PET            2  Test Elapsed Time    0.7021270000000003       msec.
   Beginning Test, file ESMF_VMBroadcastUTest.F90, line 84
   NUMBER_OF_PROCESSORS            4
   PASS  Broadcasting 1D integer data Test, ESMF_VMBroadcastUTest.F90, line 158
@@ -76,7 +76,7 @@
   PASS  Releasing VMId array Test, ESMF_VMBroadcastUTest.F90, line 395
   PASS  Releasing VMId solution array Test, ESMF_VMBroadcastUTest.F90, line 405
   Ending Test, file ESMF_VMBroadcastUTest.F90, line 422
-  PET            3  Test Elapsed Time    0.7029979999999998       msec.
+  PET            3  Test Elapsed Time    0.6621319999999993       msec.
   Beginning Test, file ESMF_VMBroadcastUTest.F90, line 84
   NUMBER_OF_PROCESSORS            4
   PASS  Broadcasting 1D integer data Test, ESMF_VMBroadcastUTest.F90, line 158
@@ -102,4 +102,4 @@
   PASS  Releasing VMId array Test, ESMF_VMBroadcastUTest.F90, line 395
   PASS  Releasing VMId solution array Test, ESMF_VMBroadcastUTest.F90, line 405
   Ending Test, file ESMF_VMBroadcastUTest.F90, line 422
-  PET            0  Test Elapsed Time     1.031813999999999       msec.
+  PET            1  Test Elapsed Time    0.9585469999999972       msec.

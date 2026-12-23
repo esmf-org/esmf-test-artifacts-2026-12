@@ -1,4 +1,4 @@
-2026-12-16 03:24:02
+2026-12-23 03:53:30
   Beginning Test, file ESMF_StateReconcileProxyUTest.F90, line 244
   NUMBER_OF_PROCESSORS            4
   PASS  Reconciling a State, ESMF_StateReconcileProxyUTest.F90, line 283
@@ -9,7 +9,7 @@
   PASS  Ensure Re-Reconcile Field (proxy) persistence Test, ESMF_StateReconcileProxyUTest.F90, line 372
   PASS  Ensure Re-Reconcile FieldBundle (proxy) persistence Test, ESMF_StateReconcileProxyUTest.F90, line 381
   Ending Test, file ESMF_StateReconcileProxyUTest.F90, line 400
-  PET            0  Test Elapsed Time     13.00676600000000       msec.
+  PET            0  Test Elapsed Time     12.79124500000000       msec.
   Beginning Test, file ESMF_StateReconcileProxyUTest.F90, line 244
   NUMBER_OF_PROCESSORS            4
   PASS  Reconciling a State, ESMF_StateReconcileProxyUTest.F90, line 283
@@ -20,7 +20,7 @@
   PASS  Ensure Re-Reconcile Field (proxy) persistence Test, ESMF_StateReconcileProxyUTest.F90, line 372
   PASS  Ensure Re-Reconcile FieldBundle (proxy) persistence Test, ESMF_StateReconcileProxyUTest.F90, line 381
   Ending Test, file ESMF_StateReconcileProxyUTest.F90, line 400
-  PET            2  Test Elapsed Time     12.87261500000000       msec.
+  PET            1  Test Elapsed Time     12.87466700000000       msec.
   Beginning Test, file ESMF_StateReconcileProxyUTest.F90, line 244
   NUMBER_OF_PROCESSORS            4
   PASS  Reconciling a State, ESMF_StateReconcileProxyUTest.F90, line 283
@@ -31,7 +31,7 @@
   PASS  Ensure Re-Reconcile Field (proxy) persistence Test, ESMF_StateReconcileProxyUTest.F90, line 372
   PASS  Ensure Re-Reconcile FieldBundle (proxy) persistence Test, ESMF_StateReconcileProxyUTest.F90, line 381
   Ending Test, file ESMF_StateReconcileProxyUTest.F90, line 400
-  PET            3  Test Elapsed Time     13.01625600000000       msec.
+  PET            2  Test Elapsed Time     12.57704300000000       msec.
   Beginning Test, file ESMF_StateReconcileProxyUTest.F90, line 244
   NUMBER_OF_PROCESSORS            4
   PASS  Reconciling a State, ESMF_StateReconcileProxyUTest.F90, line 283
@@ -42,4 +42,4 @@
   PASS  Ensure Re-Reconcile Field (proxy) persistence Test, ESMF_StateReconcileProxyUTest.F90, line 372
   PASS  Ensure Re-Reconcile FieldBundle (proxy) persistence Test, ESMF_StateReconcileProxyUTest.F90, line 381
   Ending Test, file ESMF_StateReconcileProxyUTest.F90, line 400
-  PET            1  Test Elapsed Time     13.35065200000000       msec.
+  PET            3  Test Elapsed Time     13.18380900000000       msec.

@@ -1,4 +1,4 @@
-2026-12-16 03:24:02
+2026-12-23 03:53:30
   Beginning Test, file ESMF_RegridWeightGenUTest.F90, line 62
   NUMBER_OF_PROCESSORS            4
  Starting weight generation with these inputs: 
@@ -112,7 +112,7 @@
   PASS  RegridWeightGen patch Test with route handle, ESMF_RegridWeightGenUTest.F90, line 242
   PASS  RegridWeightGen conserve with route handle, ESMF_RegridWeightGenUTest.F90, line 265
   Ending Test, file ESMF_RegridWeightGenUTest.F90, line 277
-  PET            1  Test Elapsed Time     2451.360453000000       msec.
+  PET            1  Test Elapsed Time     2419.785727000000       msec.
   Beginning Test, file ESMF_RegridWeightGenUTest.F90, line 62
   NUMBER_OF_PROCESSORS            4
   PASS  RegridWeightGen bilinear Test, ESMF_RegridWeightGenUTest.F90, line 94
@@ -125,7 +125,7 @@
   PASS  RegridWeightGen patch Test with route handle, ESMF_RegridWeightGenUTest.F90, line 242
   PASS  RegridWeightGen conserve with route handle, ESMF_RegridWeightGenUTest.F90, line 265
   Ending Test, file ESMF_RegridWeightGenUTest.F90, line 277
-  PET            3  Test Elapsed Time     2451.223866000000       msec.
+  PET            3  Test Elapsed Time     2420.130415000000       msec.
   Beginning Test, file ESMF_RegridWeightGenUTest.F90, line 62
   NUMBER_OF_PROCESSORS            4
   PASS  RegridWeightGen bilinear Test, ESMF_RegridWeightGenUTest.F90, line 94
@@ -138,7 +138,7 @@
   PASS  RegridWeightGen patch Test with route handle, ESMF_RegridWeightGenUTest.F90, line 242
   PASS  RegridWeightGen conserve with route handle, ESMF_RegridWeightGenUTest.F90, line 265
   Ending Test, file ESMF_RegridWeightGenUTest.F90, line 277
-  PET            2  Test Elapsed Time     2451.689907000000       msec.
+  PET            2  Test Elapsed Time     2420.425569000000       msec.
    Source File: data/T42_grid.nc
    Destination File: data/ll2.5deg_grid.nc
    Regrid Method: bilinear
@@ -169,4 +169,4 @@
  
   PASS  RegridWeightGen conserve with route handle, ESMF_RegridWeightGenUTest.F90, line 265
   Ending Test, file ESMF_RegridWeightGenUTest.F90, line 277
-  PET            0  Test Elapsed Time     2455.573176000000       msec.
+  PET            0  Test Elapsed Time     2423.483029000000       msec.

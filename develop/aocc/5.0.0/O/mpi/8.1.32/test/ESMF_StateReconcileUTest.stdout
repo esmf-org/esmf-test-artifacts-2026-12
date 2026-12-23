@@ -1,4 +1,4 @@
-2026-12-16 03:24:02
+2026-12-23 03:53:30
   Beginning Test, file ESMF_StateReconcileUTest.F90, line 680
   NUMBER_OF_PROCESSORS            4
   PASS  Creating a Gridded Component, ESMF_StateReconcileUTest.F90, line 702
@@ -321,7 +321,7 @@
   PASS  Calling GridCompSetEntryPoint, ESMF_StateReconcileUTest.F90, line 1293
   PASS  Calling GridCompInitialize, ESMF_StateReconcileUTest.F90, line 1301
   PASS  Calling initial reconcile for rereconcile tests, ESMF_StateReconcileUTest.F90, line 1308
-  PASS  PET            1 : Calling StateGet to access proxies, ESMF_StateReconcileUTest.F90, line 1317
+  PASS  PET            2 : Calling StateGet to access proxies, ESMF_StateReconcileUTest.F90, line 1317
   PASS  Removing non-proxy item test, ESMF_StateReconcileUTest.F90, line 1326
   PASS  Re-reconciling State test, ESMF_StateReconcileUTest.F90, line 1333
   PASS  Checking for empty State tests, ESMF_StateReconcileUTest.F90, line 1340
@@ -374,7 +374,7 @@
   PASS  Calling GridCompSetEntryPoint, ESMF_StateReconcileUTest.F90, line 1293
   PASS  Calling GridCompInitialize, ESMF_StateReconcileUTest.F90, line 1301
   PASS  Calling initial reconcile for rereconcile tests, ESMF_StateReconcileUTest.F90, line 1308
-  PASS  PET            2 : Calling StateGet to access proxies, ESMF_StateReconcileUTest.F90, line 1317
+  PASS  PET            1 : Calling StateGet to access proxies, ESMF_StateReconcileUTest.F90, line 1317
   PASS  Removing non-proxy item test, ESMF_StateReconcileUTest.F90, line 1326
   PASS  Re-reconciling State test, ESMF_StateReconcileUTest.F90, line 1333
   PASS  Checking for empty State tests, ESMF_StateReconcileUTest.F90, line 1340
@@ -490,7 +490,7 @@
   PASS  Calling GridCompDestroy for shared Grid test, ESMF_StateReconcileUTest.F90, line 1793
   PASS  Calling StateDestroy for shared Grid test, ESMF_StateReconcileUTest.F90, line 1800
   Ending Test, file ESMF_StateReconcileUTest.F90, line 1805
-  PET            1  Test Elapsed Time     27.66469000000000       msec.
+  PET            1  Test Elapsed Time     27.01146500000000       msec.
   PASS  ReconcileExchgAttributes to exchange State attributes test, ESMF_StateReconcileUTest.F90, line 1532
   PASS  Verifying exchange reconciled Base attributes test, ESMF_StateReconcileUTest.F90, line 1545
   PASS  Adding Field to State on PET 0 test, ESMF_StateReconcileUTest.F90, line 1571
@@ -530,7 +530,7 @@
   PASS  Calling GridCompDestroy for shared Grid test, ESMF_StateReconcileUTest.F90, line 1793
   PASS  Calling StateDestroy for shared Grid test, ESMF_StateReconcileUTest.F90, line 1800
   Ending Test, file ESMF_StateReconcileUTest.F90, line 1805
-  PET            3  Test Elapsed Time     27.68450700000000       msec.
+  PET            3  Test Elapsed Time     27.00575400000000       msec.
   PASS  ReconcileExchgAttributes to exchange State attributes test, ESMF_StateReconcileUTest.F90, line 1532
   PASS  Verifying exchange reconciled Base attributes test, ESMF_StateReconcileUTest.F90, line 1545
   PASS  Adding Field to State on PET 0 test, ESMF_StateReconcileUTest.F90, line 1571
@@ -570,7 +570,7 @@
   PASS  Calling GridCompDestroy for shared Grid test, ESMF_StateReconcileUTest.F90, line 1793
   PASS  Calling StateDestroy for shared Grid test, ESMF_StateReconcileUTest.F90, line 1800
   Ending Test, file ESMF_StateReconcileUTest.F90, line 1805
-  PET            2  Test Elapsed Time     27.74890800000000       msec.
+  PET            0  Test Elapsed Time     27.31817300000000       msec.
   PASS  ReconcileExchgAttributes to exchange State attributes test, ESMF_StateReconcileUTest.F90, line 1532
   PASS  Verifying exchange reconciled Base attributes test, ESMF_StateReconcileUTest.F90, line 1545
   PASS  Adding Field to State on PET 0 test, ESMF_StateReconcileUTest.F90, line 1571
@@ -610,4 +610,4 @@
   PASS  Calling GridCompDestroy for shared Grid test, ESMF_StateReconcileUTest.F90, line 1793
   PASS  Calling StateDestroy for shared Grid test, ESMF_StateReconcileUTest.F90, line 1800
   Ending Test, file ESMF_StateReconcileUTest.F90, line 1805
-  PET            0  Test Elapsed Time     28.11013600000000       msec.
+  PET            2  Test Elapsed Time     27.29566600000000       msec.

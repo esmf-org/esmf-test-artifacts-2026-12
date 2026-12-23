@@ -1,4 +1,4 @@
-2026-12-16 03:24:02
+2026-12-23 03:53:30
   Beginning Test, file ESMF_ArrayIOTypesUTest.F90, line 73
   NUMBER_OF_PROCESSORS            4
   PASS  Create Arrays, ESMF_ArrayIOTypesUTest.F90, line 90
@@ -12,7 +12,7 @@
   PASS  Confirm that Array-read array matches original for R4 Array, ESMF_ArrayIOTypesUTest.F90, line 190
   PASS  Confirm that Array-read array matches original for R8 Array, ESMF_ArrayIOTypesUTest.F90, line 203
   Ending Test, file ESMF_ArrayIOTypesUTest.F90, line 211
-  PET            1  Test Elapsed Time     6.149472999999999       msec.
+  PET            3  Test Elapsed Time     6.134252000000000       msec.
   Beginning Test, file ESMF_ArrayIOTypesUTest.F90, line 73
   NUMBER_OF_PROCESSORS            4
   PASS  Create Arrays, ESMF_ArrayIOTypesUTest.F90, line 90
@@ -26,7 +26,7 @@
   PASS  Confirm that Array-read array matches original for R4 Array, ESMF_ArrayIOTypesUTest.F90, line 190
   PASS  Confirm that Array-read array matches original for R8 Array, ESMF_ArrayIOTypesUTest.F90, line 203
   Ending Test, file ESMF_ArrayIOTypesUTest.F90, line 211
-  PET            3  Test Elapsed Time     6.171720999999998       msec.
+  PET            1  Test Elapsed Time     5.907190000000000       msec.
   Beginning Test, file ESMF_ArrayIOTypesUTest.F90, line 73
   NUMBER_OF_PROCESSORS            4
   PASS  Create Arrays, ESMF_ArrayIOTypesUTest.F90, line 90
@@ -40,7 +40,7 @@
   PASS  Confirm that Array-read array matches original for R4 Array, ESMF_ArrayIOTypesUTest.F90, line 190
   PASS  Confirm that Array-read array matches original for R8 Array, ESMF_ArrayIOTypesUTest.F90, line 203
   Ending Test, file ESMF_ArrayIOTypesUTest.F90, line 211
-  PET            0  Test Elapsed Time     6.488809000000002       msec.
+  PET            0  Test Elapsed Time     6.343084999999999       msec.
   Beginning Test, file ESMF_ArrayIOTypesUTest.F90, line 73
   NUMBER_OF_PROCESSORS            4
   PASS  Create Arrays, ESMF_ArrayIOTypesUTest.F90, line 90
@@ -54,4 +54,4 @@
   PASS  Confirm that Array-read array matches original for R4 Array, ESMF_ArrayIOTypesUTest.F90, line 190
   PASS  Confirm that Array-read array matches original for R8 Array, ESMF_ArrayIOTypesUTest.F90, line 203
   Ending Test, file ESMF_ArrayIOTypesUTest.F90, line 211
-  PET            2  Test Elapsed Time     6.054503000000000       msec.
+  PET            2  Test Elapsed Time     6.258173999999999       msec.

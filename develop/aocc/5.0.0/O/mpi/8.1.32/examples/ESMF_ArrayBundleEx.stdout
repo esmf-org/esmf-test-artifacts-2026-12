@@ -1,13 +1,13 @@
-2026-12-16 03:24:02
+2026-12-23 03:53:30
 --- ESMCI::ArrayBundle::print start ---
 ArrayBundle: MyArrayBundle
 arrayCount = 3
-Container::print() multipmap:item=0 key=AonFly value=0x55d2faecedf0
-Container::print() multipmap:item=1 key=Array002 value=0x55d2faeca350
-Container::print() multipmap:item=2 key=Array003 value=0x55d2faecb410
-Container::print()      list:item=0 key=Array002 value=0x55d2faeca350
-Container::print()      list:item=1 key=Array003 value=0x55d2faecb410
-Container::print()      list:item=2 key=AonFly value=0x55d2faecedf0
+Container::print() multipmap:item=0 key=AonFly value=0x562c80977df0
+Container::print() multipmap:item=1 key=Array002 value=0x562c80973350
+Container::print() multipmap:item=2 key=Array003 value=0x562c80974410
+Container::print()      list:item=0 key=Array002 value=0x562c80973350
+Container::print()      list:item=1 key=Array003 value=0x562c80974410
+Container::print()      list:item=2 key=AonFly value=0x562c80977df0
 --- ESMCI::ArrayBundle::print end ---
 --- ESMCI::Array::print start ---
  Base name    = AonFly
@@ -26,19 +26,19 @@ DistGrid dimCount = 2
 deCount = 6
 localDeCount = 2
 ~ local data in LocalArray for DE 0 ~
-LocalArrayPrint: Array at address 0x55d2faece750:
-            rank = 2, typekind = 5, base_addr = 0x55d2faecd610
+LocalArrayPrint: Array at address 0x562c80977750:
+            rank = 2, typekind = 5, base_addr = 0x562c80976610
             dim[0] = 3  dim[1] = 2  
   Real, *4, Dim 2, Data values:
-( 1, 1) =  -6.14863e+35
-( 2, 1) =  3.07865e-41
+( 1, 1) =  -1.39038e-38
+( 2, 1) =  3.09126e-41
 ( 3, 1) =  8.40779e-45
 ( 1, 2) =  0
 ( 2, 2) =  15259.8
 ( 3, 2) =  4.3558e-41
 ~ local data in LocalArray for DE 4 ~
-LocalArrayPrint: Array at address 0x55d2faecea80:
-            rank = 2, typekind = 5, base_addr = 0x55d2faecedc0
+LocalArrayPrint: Array at address 0x562c80977a80:
+            rank = 2, typekind = 5, base_addr = 0x562c80977dc0
             dim[0] = 3  dim[1] = 1  
   Real, *4, Dim 2, Data values:
 ( 1, 1) =  0
@@ -62,19 +62,19 @@ DistGrid dimCount = 2
 deCount = 6
 localDeCount = 2
 ~ local data in LocalArray for DE 0 ~
-LocalArrayPrint: Array at address 0x55d2faec9cf0:
-            rank = 2, typekind = 6, base_addr = 0x55d2faec8160
+LocalArrayPrint: Array at address 0x562c80972cf0:
+            rank = 2, typekind = 6, base_addr = 0x562c80971160
             dim[0] = 3  dim[1] = 2  
   Real, *8, Dim 2, Data values:
 ( 1, 1) =  1.17118e+166
 ( 2, 1) =  1.02299e+200
 ( 3, 1) =  2.26179e-80
 ( 1, 2) =  1.67182e+20
-( 2, 2) =  1.56538e-76
+( 2, 2) =  1.56537e-76
 ( 3, 2) =  2.42187e-28
 ~ local data in LocalArray for DE 4 ~
-LocalArrayPrint: Array at address 0x55d2faeca020:
-            rank = 2, typekind = 6, base_addr = 0x55d2faec94a0
+LocalArrayPrint: Array at address 0x562c80973020:
+            rank = 2, typekind = 6, base_addr = 0x562c809724a0
             dim[0] = 3  dim[1] = 1  
   Real, *8, Dim 2, Data values:
 ( 1, 1) =  4.24399e-314
@@ -92,15 +92,40 @@ LocalArrayPrint: Array at address 0x55d2faeca020:
       "NamedAliasCount": 0
     }
   }
+}Array typekind/rank: Real*8 / 2 
+~ lower class' values ~
+DistGrid dimCount = 2
+deCount = 6
+localDeCount = 2
+~ local data in LocalArray for DE 0 ~
+LocalArrayPrint: Array at address 0x562c80973d10:
+            rank = 2, typekind = 6, base_addr = 0x562c80974050
+            dim[0] = 3  dim[1] = 2  
+  Real, *8, Dim 2, Data values:
+( 1, 1) =  0
+( 2, 1) =  0
+( 3, 1) =  0
+( 1, 2) =  0
+( 2, 2) =  0
+( 3, 2) =  0
+~ local data in LocalArray for DE 4 ~
+LocalArrayPrint: Array at address 0x562c809740a0:
+            rank = 2, typekind = 6, base_addr = 0x562c809743e0
+            dim[0] = 3  dim[1] = 1  
+  Real, *8, Dim 2, Data values:
+( 1, 1) =  0
+( 2, 1) =  0
+( 3, 1) =  0
+--- ESMCI::Array::print end ---
 --- ESMCI::ArrayBundle::print start ---
 ArrayBundle: MyArrayBundle
 arrayCount = 3
-Container::print() multipmap:item=0 key=AonFly value=0x561b0f4b64e0
-Container::print() multipmap:item=1 key=Array002 value=0x561b0f4b1be0
-Container::print() multipmap:item=2 key=Array003 value=0x561b0f4b2be0
-Container::print()      list:item=0 key=Array002 value=0x561b0f4b1be0
-Container::print()      list:item=1 key=Array003 value=0x561b0f4b2be0
-Container::print()      list:item=2 key=AonFly value=0x561b0f4b64e0
+Container::print() multipmap:item=0 key=AonFly value=0x5567d3e6a4e0
+Container::print() multipmap:item=1 key=Array002 value=0x5567d3e65be0
+Container::print() multipmap:item=2 key=Array003 value=0x5567d3e66be0
+Container::print()      list:item=0 key=Array002 value=0x5567d3e65be0
+Container::print()      list:item=1 key=Array003 value=0x5567d3e66be0
+Container::print()      list:item=2 key=AonFly value=0x5567d3e6a4e0
 --- ESMCI::ArrayBundle::print end ---
 --- ESMCI::Array::print start ---
  Base name    = AonFly
@@ -119,21 +144,21 @@ DistGrid dimCount = 2
 deCount = 6
 localDeCount = 2
 ~ local data in LocalArray for DE 1 ~
-LocalArrayPrint: Array at address 0x561b0f4b5e80:
-            rank = 2, typekind = 5, base_addr = 0x561b0f4b4d80
+LocalArrayPrint: Array at address 0x5567d3e69e80:
+            rank = 2, typekind = 5, base_addr = 0x5567d3e68d80
             dim[0] = 2  dim[1] = 2  
   Real, *4, Dim 2, Data values:
-( 1, 1) =  1.00236e-29
-( 2, 1) =  3.08888e-41
+( 1, 1) =  -1.98044e+12
+( 2, 1) =  3.06366e-41
 ( 1, 2) =  8.40779e-45
 ( 2, 2) =  0
 ~ local data in LocalArray for DE 5 ~
-LocalArrayPrint: Array at address 0x561b0f4b61b0:
-            rank = 2, typekind = 5, base_addr = 0x561b0f4b5e60
+LocalArrayPrint: Array at address 0x5567d3e6a1b0:
+            rank = 2, typekind = 5, base_addr = 0x5567d3e69e60
             dim[0] = 2  dim[1] = 1  
   Real, *4, Dim 2, Data values:
-( 1, 1) =  1.00249e-29
-( 2, 1) =  3.08888e-41
+( 1, 1) =  -1.98066e+12
+( 2, 1) =  3.06366e-41
 --- ESMCI::Array::print end ---
 --- ESMCI::Array::print start ---
  Base name    = Array002
@@ -152,8 +177,8 @@ DistGrid dimCount = 2
 deCount = 6
 localDeCount = 2
 ~ local data in LocalArray for DE 1 ~
-LocalArrayPrint: Array at address 0x561b0f4b1580:
-            rank = 2, typekind = 6, base_addr = 0x561b0f4af9a0
+LocalArrayPrint: Array at address 0x5567d3e65580:
+            rank = 2, typekind = 6, base_addr = 0x5567d3e639a0
             dim[0] = 2  dim[1] = 2  
   Real, *8, Dim 2, Data values:
 ( 1, 1) =  1.4274e+64
@@ -161,8 +186,8 @@ LocalArrayPrint: Array at address 0x561b0f4b1580:
 ( 1, 2) =  6.01347e-154
 ( 2, 2) =  6.10916e+223
 ~ local data in LocalArray for DE 5 ~
-LocalArrayPrint: Array at address 0x561b0f4b18b0:
-            rank = 2, typekind = 6, base_addr = 0x561b0f4b0d30
+LocalArrayPrint: Array at address 0x5567d3e658b0:
+            rank = 2, typekind = 6, base_addr = 0x5567d3e64d30
             dim[0] = 2  dim[1] = 1  
   Real, *8, Dim 2, Data values:
 ( 1, 1) =  4.24399e-314
@@ -185,8 +210,8 @@ DistGrid dimCount = 2
 deCount = 6
 localDeCount = 2
 ~ local data in LocalArray for DE 1 ~
-LocalArrayPrint: Array at address 0x561b0f4b2540:
-            rank = 2, typekind = 6, base_addr = 0x561b0f4af950
+LocalArrayPrint: Array at address 0x5567d3e66540:
+            rank = 2, typekind = 6, base_addr = 0x5567d3e63950
             dim[0] = 2  dim[1] = 2  
   Real, *8, Dim 2, Data values:
 ( 1, 1) =  1.4274e+64
@@ -194,8 +219,8 @@ LocalArrayPrint: Array at address 0x561b0f4b2540:
 ( 1, 2) =  6.01347e-154
 ( 2, 2) =  6.10916e+223
 ~ local data in LocalArray for DE 5 ~
-LocalArrayPrint: Array at address 0x561b0f4b2870:
-            rank = 2, typekind = 6, base_addr = 0x561b0f4b2bb0
+LocalArrayPrint: Array at address 0x5567d3e66870:
+            rank = 2, typekind = 6, base_addr = 0x5567d3e66bb0
             dim[0] = 2  dim[1] = 1  
   Real, *8, Dim 2, Data values:
 ( 1, 1) =  0
@@ -204,12 +229,12 @@ LocalArrayPrint: Array at address 0x561b0f4b2870:
 --- ESMCI::ArrayBundle::print start ---
 ArrayBundle: MyArrayBundle
 arrayCount = 3
-Container::print() multipmap:item=0 key=AonFly value=0x556c6b7b9530
-Container::print() multipmap:item=1 key=Array002 value=0x556c6b7b5950
-Container::print() multipmap:item=2 key=Array003 value=0x556c6b7b6660
-Container::print()      list:item=0 key=Array002 value=0x556c6b7b5950
-Container::print()      list:item=1 key=Array003 value=0x556c6b7b6660
-Container::print()      list:item=2 key=AonFly value=0x556c6b7b9530
+Container::print() multipmap:item=0 key=AonFly value=0x55a9e665a530
+Container::print() multipmap:item=1 key=Array002 value=0x55a9e6656950
+Container::print() multipmap:item=2 key=Array003 value=0x55a9e6657660
+Container::print()      list:item=0 key=Array002 value=0x55a9e6656950
+Container::print()      list:item=1 key=Array003 value=0x55a9e6657660
+Container::print()      list:item=2 key=AonFly value=0x55a9e665a530
 --- ESMCI::ArrayBundle::print end ---
 --- ESMCI::Array::print start ---
  Base name    = AonFly
@@ -228,12 +253,12 @@ DistGrid dimCount = 2
 deCount = 6
 localDeCount = 1
 ~ local data in LocalArray for DE 2 ~
-LocalArrayPrint: Array at address 0x556c6b7b9200:
-            rank = 2, typekind = 5, base_addr = 0x556c6b7b6f10
+LocalArrayPrint: Array at address 0x55a9e665a200:
+            rank = 2, typekind = 5, base_addr = 0x55a9e6657f10
             dim[0] = 3  dim[1] = 2  
   Real, *4, Dim 2, Data values:
-( 1, 1) =  3.03965e+26
-( 2, 1) =  3.06436e-41
+( 1, 1) =  -2.70942e+23
+( 2, 1) =  3.07291e-41
 ( 3, 1) =  8.40779e-45
 ( 1, 2) =  0
 ( 2, 2) =  15259.8
@@ -256,15 +281,15 @@ DistGrid dimCount = 2
 deCount = 6
 localDeCount = 1
 ~ local data in LocalArray for DE 2 ~
-LocalArrayPrint: Array at address 0x556c6b7b5620:
-            rank = 2, typekind = 6, base_addr = 0x556c6b7b3c00
+LocalArrayPrint: Array at address 0x55a9e6656620:
+            rank = 2, typekind = 6, base_addr = 0x55a9e6654c00
             dim[0] = 3  dim[1] = 2  
   Real, *8, Dim 2, Data values:
 ( 1, 1) =  1.17118e+166
 ( 2, 1) =  1.02299e+200
 ( 3, 1) =  2.26179e-80
 ( 1, 2) =  1.67182e+20
-( 2, 2) =  1.56538e-76
+( 2, 2) =  1.56537e-76
 ( 3, 2) =  2.42187e-28
 --- ESMCI::Array::print end ---
 --- ESMCI::Array::print start ---
@@ -284,8 +309,8 @@ DistGrid dimCount = 2
 deCount = 6
 localDeCount = 1
 ~ local data in LocalArray for DE 2 ~
-LocalArrayPrint: Array at address 0x556c6b7b62d0:
-            rank = 2, typekind = 6, base_addr = 0x556c6b7b6610
+LocalArrayPrint: Array at address 0x55a9e66572d0:
+            rank = 2, typekind = 6, base_addr = 0x55a9e6657610
             dim[0] = 3  dim[1] = 2  
   Real, *8, Dim 2, Data values:
 ( 1, 1) =  0
@@ -298,12 +323,12 @@ LocalArrayPrint: Array at address 0x556c6b7b62d0:
 --- ESMCI::ArrayBundle::print start ---
 ArrayBundle: MyArrayBundle
 arrayCount = 3
-Container::print() multipmap:item=0 key=AonFly value=0x55e21bdfa200
-Container::print() multipmap:item=1 key=Array002 value=0x55e21bdf6740
-Container::print() multipmap:item=2 key=Array003 value=0x55e21bdf7390
-Container::print()      list:item=0 key=Array002 value=0x55e21bdf6740
-Container::print()      list:item=1 key=Array003 value=0x55e21bdf7390
-Container::print()      list:item=2 key=AonFly value=0x55e21bdfa200
+Container::print() multipmap:item=0 key=AonFly value=0x56455fc23200
+Container::print() multipmap:item=1 key=Array002 value=0x56455fc1f740
+Container::print() multipmap:item=2 key=Array003 value=0x56455fc20390
+Container::print()      list:item=0 key=Array002 value=0x56455fc1f740
+Container::print()      list:item=1 key=Array003 value=0x56455fc20390
+Container::print()      list:item=2 key=AonFly value=0x56455fc23200
 --- ESMCI::ArrayBundle::print end ---
 --- ESMCI::Array::print start ---
  Base name    = AonFly
@@ -322,12 +347,12 @@ DistGrid dimCount = 2
 deCount = 6
 localDeCount = 1
 ~ local data in LocalArray for DE 3 ~
-LocalArrayPrint: Array at address 0x55e21bdf9ed0:
-            rank = 2, typekind = 5, base_addr = 0x55e21bdf7c40
+LocalArrayPrint: Array at address 0x56455fc22ed0:
+            rank = 2, typekind = 5, base_addr = 0x56455fc20c40
             dim[0] = 2  dim[1] = 2  
   Real, *4, Dim 2, Data values:
-( 1, 1) =  3.69726e-22
-( 2, 1) =  3.08089e-41
+( 1, 1) =  2.79653e+19
+( 2, 1) =  3.09477e-41
 ( 1, 2) =  8.40779e-45
 ( 2, 2) =  0
 --- ESMCI::Array::print end ---
@@ -348,8 +373,8 @@ DistGrid dimCount = 2
 deCount = 6
 localDeCount = 1
 ~ local data in LocalArray for DE 3 ~
-LocalArrayPrint: Array at address 0x55e21bdf6410:
-            rank = 2, typekind = 6, base_addr = 0x55e21bdf49a0
+LocalArrayPrint: Array at address 0x56455fc1f410:
+            rank = 2, typekind = 6, base_addr = 0x56455fc1d9a0
             dim[0] = 2  dim[1] = 2  
   Real, *8, Dim 2, Data values:
 ( 1, 1) =  1.4274e+64
@@ -374,39 +399,14 @@ DistGrid dimCount = 2
 deCount = 6
 localDeCount = 1
 ~ local data in LocalArray for DE 3 ~
-LocalArrayPrint: Array at address 0x55e21bdf7060:
-            rank = 2, typekind = 6, base_addr = 0x55e21bdf4950
+LocalArrayPrint: Array at address 0x56455fc20060:
+            rank = 2, typekind = 6, base_addr = 0x56455fc1d950
             dim[0] = 2  dim[1] = 2  
   Real, *8, Dim 2, Data values:
 ( 1, 1) =  1.4274e+64
 ( 2, 1) =  6.01347e-154
 ( 1, 2) =  6.01347e-154
 ( 2, 2) =  6.10916e+223
---- ESMCI::Array::print end ---
-}Array typekind/rank: Real*8 / 2 
-~ lower class' values ~
-DistGrid dimCount = 2
-deCount = 6
-localDeCount = 2
-~ local data in LocalArray for DE 0 ~
-LocalArrayPrint: Array at address 0x55d2faecad10:
-            rank = 2, typekind = 6, base_addr = 0x55d2faecb050
-            dim[0] = 3  dim[1] = 2  
-  Real, *8, Dim 2, Data values:
-( 1, 1) =  0
-( 2, 1) =  0
-( 3, 1) =  0
-( 1, 2) =  0
-( 2, 2) =  0
-( 3, 2) =  0
-~ local data in LocalArray for DE 4 ~
-LocalArrayPrint: Array at address 0x55d2faecb0a0:
-            rank = 2, typekind = 6, base_addr = 0x55d2faecb3e0
-            dim[0] = 3  dim[1] = 1  
-  Real, *8, Dim 2, Data values:
-( 1, 1) =  0
-( 2, 1) =  0
-( 3, 1) =  0
 --- ESMCI::Array::print end ---
   PASS  Example ESMF_ArrayBundleEx, ESMF_ArrayBundleEx.F90, line 267
  PASS: ESMF_ArrayBundleEx.F90

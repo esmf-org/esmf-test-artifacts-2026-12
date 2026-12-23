@@ -1,4 +1,4 @@
-2026-12-16 03:24:02
+2026-12-23 03:53:30
   Beginning Test, file ESMF_FieldRegridDynMaskPredefSrcUTest.F90, line 59
   NUMBER_OF_PROCESSORS            4
   PASS  Regrid between fields using predefined SrcMask R8R8R8, ESMF_FieldRegridDynMaskPredefSrcUTest.F90, line 75
@@ -8,7 +8,7 @@
   PASS  Regrid between fields with ungridded dim using predefined SrcMask R4R8R4, ESMF_FieldRegridDynMaskPredefSrcUTest.F90, line 127
   PASS  Regrid between fields with ungridded dim using predefined SrcMask R4R8R4V, ESMF_FieldRegridDynMaskPredefSrcUTest.F90, line 140
   Ending Test, file ESMF_FieldRegridDynMaskPredefSrcUTest.F90, line 144
-  PET            1  Test Elapsed Time     49.77144500000001       msec.
+  PET            1  Test Elapsed Time     49.80859400000000       msec.
   Beginning Test, file ESMF_FieldRegridDynMaskPredefSrcUTest.F90, line 59
   NUMBER_OF_PROCESSORS            4
   PASS  Regrid between fields using predefined SrcMask R8R8R8, ESMF_FieldRegridDynMaskPredefSrcUTest.F90, line 75
@@ -18,7 +18,7 @@
   PASS  Regrid between fields with ungridded dim using predefined SrcMask R4R8R4, ESMF_FieldRegridDynMaskPredefSrcUTest.F90, line 127
   PASS  Regrid between fields with ungridded dim using predefined SrcMask R4R8R4V, ESMF_FieldRegridDynMaskPredefSrcUTest.F90, line 140
   Ending Test, file ESMF_FieldRegridDynMaskPredefSrcUTest.F90, line 144
-  PET            0  Test Elapsed Time     50.36983700000000       msec.
+  PET            0  Test Elapsed Time     50.49258399999999       msec.
   Beginning Test, file ESMF_FieldRegridDynMaskPredefSrcUTest.F90, line 59
   NUMBER_OF_PROCESSORS            4
   PASS  Regrid between fields using predefined SrcMask R8R8R8, ESMF_FieldRegridDynMaskPredefSrcUTest.F90, line 75
@@ -28,7 +28,7 @@
   PASS  Regrid between fields with ungridded dim using predefined SrcMask R4R8R4, ESMF_FieldRegridDynMaskPredefSrcUTest.F90, line 127
   PASS  Regrid between fields with ungridded dim using predefined SrcMask R4R8R4V, ESMF_FieldRegridDynMaskPredefSrcUTest.F90, line 140
   Ending Test, file ESMF_FieldRegridDynMaskPredefSrcUTest.F90, line 144
-  PET            2  Test Elapsed Time     49.75618100000000       msec.
+  PET            2  Test Elapsed Time     49.76649300000000       msec.
   Beginning Test, file ESMF_FieldRegridDynMaskPredefSrcUTest.F90, line 59
   NUMBER_OF_PROCESSORS            4
   PASS  Regrid between fields using predefined SrcMask R8R8R8, ESMF_FieldRegridDynMaskPredefSrcUTest.F90, line 75
@@ -38,4 +38,4 @@
   PASS  Regrid between fields with ungridded dim using predefined SrcMask R4R8R4, ESMF_FieldRegridDynMaskPredefSrcUTest.F90, line 127
   PASS  Regrid between fields with ungridded dim using predefined SrcMask R4R8R4V, ESMF_FieldRegridDynMaskPredefSrcUTest.F90, line 140
   Ending Test, file ESMF_FieldRegridDynMaskPredefSrcUTest.F90, line 144
-  PET            3  Test Elapsed Time     50.32774500000000       msec.
+  PET            3  Test Elapsed Time     50.43833300000000       msec.

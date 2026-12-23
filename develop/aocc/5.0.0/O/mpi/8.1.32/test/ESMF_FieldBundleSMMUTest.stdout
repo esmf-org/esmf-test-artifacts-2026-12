@@ -1,4 +1,4 @@
-2026-12-16 03:24:02
+2026-12-23 03:53:30
   Beginning Test, file ESMF_FieldBundleSMMUTest.F90, line 57
   NUMBER_OF_PROCESSORS            4
   PASS  ESMF_FieldBundleSMMStoreFromFile Test, ESMF_FieldBundleSMMUTest.F90, line 69
@@ -9,7 +9,7 @@
   PASS  FieldBundleSMM test using lpe for both src and dst, with halos, ESMF_FieldBundleSMMUTest.F90, line 139
   PASS  FieldBundleSMM test using lpe for both src and dst, with halos compatible, ESMF_FieldBundleSMMUTest.F90, line 146
   Ending Test, file ESMF_FieldBundleSMMUTest.F90, line 148
-  PET            3  Test Elapsed Time     44.10712100000001       msec.
+  PET            1  Test Elapsed Time     43.99982799999999       msec.
   Beginning Test, file ESMF_FieldBundleSMMUTest.F90, line 57
   NUMBER_OF_PROCESSORS            4
   PASS  ESMF_FieldBundleSMMStoreFromFile Test, ESMF_FieldBundleSMMUTest.F90, line 69
@@ -20,7 +20,7 @@
   PASS  FieldBundleSMM test using lpe for both src and dst, with halos, ESMF_FieldBundleSMMUTest.F90, line 139
   PASS  FieldBundleSMM test using lpe for both src and dst, with halos compatible, ESMF_FieldBundleSMMUTest.F90, line 146
   Ending Test, file ESMF_FieldBundleSMMUTest.F90, line 148
-  PET            0  Test Elapsed Time     44.59958200000000       msec.
+  PET            3  Test Elapsed Time     44.01655899999999       msec.
   Beginning Test, file ESMF_FieldBundleSMMUTest.F90, line 57
   NUMBER_OF_PROCESSORS            4
   PASS  ESMF_FieldBundleSMMStoreFromFile Test, ESMF_FieldBundleSMMUTest.F90, line 69
@@ -31,7 +31,7 @@
   PASS  FieldBundleSMM test using lpe for both src and dst, with halos, ESMF_FieldBundleSMMUTest.F90, line 139
   PASS  FieldBundleSMM test using lpe for both src and dst, with halos compatible, ESMF_FieldBundleSMMUTest.F90, line 146
   Ending Test, file ESMF_FieldBundleSMMUTest.F90, line 148
-  PET            2  Test Elapsed Time     44.24608000000001       msec.
+  PET            2  Test Elapsed Time     44.24205099999999       msec.
   Beginning Test, file ESMF_FieldBundleSMMUTest.F90, line 57
   NUMBER_OF_PROCESSORS            4
   PASS  ESMF_FieldBundleSMMStoreFromFile Test, ESMF_FieldBundleSMMUTest.F90, line 69
@@ -42,4 +42,4 @@
   PASS  FieldBundleSMM test using lpe for both src and dst, with halos, ESMF_FieldBundleSMMUTest.F90, line 139
   PASS  FieldBundleSMM test using lpe for both src and dst, with halos compatible, ESMF_FieldBundleSMMUTest.F90, line 146
   Ending Test, file ESMF_FieldBundleSMMUTest.F90, line 148
-  PET            1  Test Elapsed Time     44.52545399999999       msec.
+  PET            0  Test Elapsed Time     45.10039400000000       msec.

@@ -1,4 +1,4 @@
-2026-12-16 03:24:02
+2026-12-23 03:53:30
   Beginning Test, file ESMF_GeomUTest.F90, line 58
   NUMBER_OF_PROCESSORS            4
   PASS  Geom equality before assignment Test, ESMF_GeomUTest.F90, line 82
@@ -9,7 +9,7 @@
   PASS  Geom match with different geoms with the same grid, ESMF_GeomUTest.F90, line 200
   PASS  Geom match with different geoms with different grids, ESMF_GeomUTest.F90, line 231
   Ending Test, file ESMF_GeomUTest.F90, line 242
-  PET            0  Test Elapsed Time     1.022637999999999       msec.
+  PET            1  Test Elapsed Time     1.048355000000001       msec.
   Beginning Test, file ESMF_GeomUTest.F90, line 58
   NUMBER_OF_PROCESSORS            4
   PASS  Geom equality before assignment Test, ESMF_GeomUTest.F90, line 82
@@ -20,7 +20,7 @@
   PASS  Geom match with different geoms with the same grid, ESMF_GeomUTest.F90, line 200
   PASS  Geom match with different geoms with different grids, ESMF_GeomUTest.F90, line 231
   Ending Test, file ESMF_GeomUTest.F90, line 242
-  PET            2  Test Elapsed Time     1.022788000000000       msec.
+  PET            2  Test Elapsed Time     1.002088999999998       msec.
   Beginning Test, file ESMF_GeomUTest.F90, line 58
   NUMBER_OF_PROCESSORS            4
   PASS  Geom equality before assignment Test, ESMF_GeomUTest.F90, line 82
@@ -31,7 +31,7 @@
   PASS  Geom match with different geoms with the same grid, ESMF_GeomUTest.F90, line 200
   PASS  Geom match with different geoms with different grids, ESMF_GeomUTest.F90, line 231
   Ending Test, file ESMF_GeomUTest.F90, line 242
-  PET            3  Test Elapsed Time    0.9775730000000025       msec.
+  PET            3  Test Elapsed Time     1.048405999999998       msec.
   Beginning Test, file ESMF_GeomUTest.F90, line 58
   NUMBER_OF_PROCESSORS            4
   PASS  Geom equality before assignment Test, ESMF_GeomUTest.F90, line 82
@@ -42,4 +42,4 @@
   PASS  Geom match with different geoms with the same grid, ESMF_GeomUTest.F90, line 200
   PASS  Geom match with different geoms with different grids, ESMF_GeomUTest.F90, line 231
   Ending Test, file ESMF_GeomUTest.F90, line 242
-  PET            1  Test Elapsed Time     1.267937000000000       msec.
+  PET            0  Test Elapsed Time     1.322359999999998       msec.

@@ -1,7 +1,7 @@
-2026-12-16 03:21:41
-[2026-12-16T04:07:47.217] error: execve(): /tmp/cce_20.0.2_mpi_g_develop/nuopc-app-prototypes/ESMX_StartHereProto/./install/bin/esmx_app: No such file or directory
-[2026-12-16T04:07:47.217] error: execve(): /tmp/cce_20.0.2_mpi_g_develop/nuopc-app-prototypes/ESMX_StartHereProto/./install/bin/esmx_app: No such file or directory
-[2026-12-16T04:07:47.217] error: execve(): /tmp/cce_20.0.2_mpi_g_develop/nuopc-app-prototypes/ESMX_StartHereProto/./install/bin/esmx_app: No such file or directory
-[2026-12-16T04:07:47.217] error: execve(): /tmp/cce_20.0.2_mpi_g_develop/nuopc-app-prototypes/ESMX_StartHereProto/./install/bin/esmx_app: No such file or directory
-srun: error: c5n0008: tasks 0-3: Exited with exit code 2
-srun: Terminating StepId=135894605.403
+2026-12-23 03:50:48
+[2026-12-23T04:39:23.662] error: execve(): /tmp/cce_20.0.2_mpi_g_develop/nuopc-app-prototypes/ESMX_StartHereProto/./install/bin/esmx_app: No such file or directory
+[2026-12-23T04:39:23.663] error: execve(): /tmp/cce_20.0.2_mpi_g_develop/nuopc-app-prototypes/ESMX_StartHereProto/./install/bin/esmx_app: No such file or directory
+[2026-12-23T04:39:23.663] error: execve(): /tmp/cce_20.0.2_mpi_g_develop/nuopc-app-prototypes/ESMX_StartHereProto/./install/bin/esmx_app: No such file or directory
+[2026-12-23T04:39:23.663] error: execve(): /tmp/cce_20.0.2_mpi_g_develop/nuopc-app-prototypes/ESMX_StartHereProto/./install/bin/esmx_app: No such file or directory
+srun: error: c5n1241: tasks 0-3: Exited with exit code 2
+srun: Terminating StepId=135901488.403

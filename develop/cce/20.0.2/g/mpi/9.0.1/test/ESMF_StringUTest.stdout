@@ -1,4 +1,4 @@
-2026-12-16 03:21:41
+2026-12-23 03:50:48
   Beginning Test, file ESMF_StringUTest.F90, line 46
   NUMBER_OF_PROCESSORS 2
  -- entering f90ints subroutine
@@ -299,7 +299,7 @@
 -- leaving c_strings
   PASS  Calling c_strings with fstr2, ESMF_StringUTest.F90, line 112
   Ending Test, file ESMF_StringUTest.F90, line 120
-  PET 1  Test Elapsed Time  0.15799999999999842  msec.
+  PET 1  Test Elapsed Time  0.15599999999999989  msec.
   PASS  Calling c_strings with fstr2, ESMF_StringUTest.F90, line 112
   Ending Test, file ESMF_StringUTest.F90, line 120
-  PET 0  Test Elapsed Time  3.50000000000003086E-2  msec.
+  PET 0  Test Elapsed Time  0.10499999999999746  msec.

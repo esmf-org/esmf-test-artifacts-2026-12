@@ -1,4 +1,4 @@
-2026-12-16 03:16:33
+2026-12-23 03:46:01
   Beginning Test, file ESMF_FieldRedistArbUTest.F90, line 71
   NUMBER_OF_PROCESSORS           4
   Beginning Test, file ESMF_FieldRedistArbUTest.F90, line 71
@@ -9,16 +9,16 @@
   NUMBER_OF_PROCESSORS           4
            0  2D Source field computational bound           1        6666
         6666
+           2  2D Source field computational bound           1        3333
+        3333
+           3  2D Source field computational bound           1        3335
+        3335
            1  2D Source field computational bound           1        6666
         6666
   PASS  Create a 2D src Field on a 2D arb grid, ESMF_FieldRedistArbUTest.F90, li
  ne 174
-           2  2D Source field computational bound           1        3333
-        3333
   PASS  Create a 2D src Field on a 2D arb grid, ESMF_FieldRedistArbUTest.F90, li
  ne 174
-           3  2D Source field computational bound           1        3335
-        3335
   PASS  Create a 2D src Field on a 2D arb grid, ESMF_FieldRedistArbUTest.F90, li
  ne 174
   PASS  Create a 2D src Field on a 2D arb grid, ESMF_FieldRedistArbUTest.F90, li
@@ -31,9 +31,9 @@
  13
   PASS  Create a 3D Field on a 3D arb grid, ESMF_FieldRedistArbUTest.F90, line 2
  13
-           1  3D Source field computational bound           1           1
-        6666           4        6666           4
            0  3D Source field computational bound           1           1
+        6666           4        6666           4
+           1  3D Source field computational bound           1           1
         6666           4        6666           4
   PASS  Create a 3D Field on a 3D arb grid, ESMF_FieldRedistArbUTest.F90, line 2
  13
@@ -79,7 +79,7 @@
   Ending Test, file ESMF_FieldRedistArbUTest.F90, line 392
   Ending Test, file ESMF_FieldRedistArbUTest.F90, line 392
   Ending Test, file ESMF_FieldRedistArbUTest.F90, line 392
-  PET           2  Test Elapsed Time    157.547000000000       msec.
-  PET           0  Test Elapsed Time    157.570000000000       msec.
-  PET           3  Test Elapsed Time    157.585000000000       msec.
-  PET           1  Test Elapsed Time    158.177000000000       msec.
+  PET           1  Test Elapsed Time    156.017000000000       msec.
+  PET           0  Test Elapsed Time    156.143000000000       msec.
+  PET           2  Test Elapsed Time    156.015000000000       msec.
+  PET           3  Test Elapsed Time    156.515000000000       msec.

@@ -1,4 +1,4 @@
-2026-12-16 03:16:33
+2026-12-23 03:46:01
   Beginning Test, file ESMF_InfoUTest.F90, line 87
   NUMBER_OF_PROCESSORS           4
   Beginning Test, file ESMF_InfoUTest.F90, line 87
@@ -15,34 +15,34 @@
   PASS  ESMF_InfoDestroy, ESMF_InfoUTest.F90, line 115
   PASS  ESMF_InfoDestroy, ESMF_InfoUTest.F90, line 115
   PASS  ESMF_InfoDestroy, ESMF_InfoUTest.F90, line 115
+  PASS  ESMF_InfoSet, ESMF_InfoUTest.F90, line 152
   PASS  ESMF_InfoSet, ESMF_InfoUTest.F90, line 152
   PASS  ESMF_InfoGetI4, ESMF_InfoUTest.F90, line 162
   PASS  ESMF_InfoGetI8, ESMF_InfoUTest.F90, line 173
   PASS  ESMF_InfoSet, ESMF_InfoUTest.F90, line 152
   PASS  ESMF_InfoGetI4, ESMF_InfoUTest.F90, line 162
-  PASS  ESMF_InfoGetI8, ESMF_InfoUTest.F90, line 173
-  PASS  ESMF_InfoGetR4, ESMF_InfoUTest.F90, line 184
-  PASS  ESMF_InfoGetR8, ESMF_InfoUTest.F90, line 195
   PASS  ESMF_InfoSet, ESMF_InfoUTest.F90, line 152
   PASS  ESMF_InfoGetI4, ESMF_InfoUTest.F90, line 162
   PASS  ESMF_InfoGetI8, ESMF_InfoUTest.F90, line 173
-  PASS  ESMF_InfoGetR4, ESMF_InfoUTest.F90, line 184
-  PASS  ESMF_InfoSet, ESMF_InfoUTest.F90, line 152
   PASS  ESMF_InfoGetI4, ESMF_InfoUTest.F90, line 162
   PASS  ESMF_InfoGetI8, ESMF_InfoUTest.F90, line 173
   PASS  ESMF_InfoGetR4, ESMF_InfoUTest.F90, line 184
-  PASS  ESMF_InfoGetR8, ESMF_InfoUTest.F90, line 195
+  PASS  ESMF_InfoGetI8, ESMF_InfoUTest.F90, line 173
+  PASS  ESMF_InfoGetR4, ESMF_InfoUTest.F90, line 184
+  PASS  ESMF_InfoGetR4, ESMF_InfoUTest.F90, line 184
   PASS  ESMF_InfoGetR4, ESMF_InfoUTest.F90, line 184
   PASS  ESMF_InfoGetR8, ESMF_InfoUTest.F90, line 195
   PASS  ESMF_InfoGetCH with Default, ESMF_InfoUTest.F90, line 208
   PASS  ESMF_InfoGetR8, ESMF_InfoUTest.F90, line 195
   PASS  ESMF_InfoGetCH with Default, ESMF_InfoUTest.F90, line 208
+  PASS  ESMF_InfoGetR8, ESMF_InfoUTest.F90, line 195
+  PASS  ESMF_InfoGetCH with Default, ESMF_InfoUTest.F90, line 208
+  PASS  ESMF_InfoGetR8, ESMF_InfoUTest.F90, line 195
   PASS  ESMF_InfoGetCH with Default, ESMF_InfoUTest.F90, line 208
   PASS  ESMF_InfoSet/Get Empty Character, ESMF_InfoUTest.F90, line 224
   PASS  ESMF_InfoGetCH, ESMF_InfoUTest.F90, line 235
   PASS  ESMF_InfoSet/Get Empty Character, ESMF_InfoUTest.F90, line 224
   PASS  ESMF_InfoGetCH, ESMF_InfoUTest.F90, line 235
-  PASS  ESMF_InfoGetCH with Default, ESMF_InfoUTest.F90, line 208
   PASS  ESMF_InfoSet/Get Empty Character, ESMF_InfoUTest.F90, line 224
   PASS  ESMF_InfoGetCH, ESMF_InfoUTest.F90, line 235
   PASS  ESMF_InfoSet/Get Empty Character, ESMF_InfoUTest.F90, line 224
@@ -194,11 +194,11 @@
   PASS  ESMF_InfoWrite & ESMF_InfoRead, ESMF_InfoUTest.F90, line 615
   PASS  ESMF_InfoWrite & ESMF_InfoRead, ESMF_InfoUTest.F90, line 615
   PASS  ESMF_InfoWrite & ESMF_InfoRead, ESMF_InfoUTest.F90, line 615
-  PASS  Logical Scalar, ESMF_InfoUTest.F90, line 640
   PASS  ESMF_InfoWrite & ESMF_InfoRead, ESMF_InfoUTest.F90, line 615
   PASS  Logical Scalar, ESMF_InfoUTest.F90, line 640
   PASS  Logical Scalar, ESMF_InfoUTest.F90, line 640
   PASS  Logical Scalar, ESMF_InfoUTest.F90, line 640
+  PASS  Logical Scalar, ESMF_InfoUTest.F90, line 640
   PASS  Test Type Checking, ESMF_InfoUTest.F90, line 658
   PASS  Test Type Checking, ESMF_InfoUTest.F90, line 658
   PASS  Test Type Checking, ESMF_InfoUTest.F90, line 658
@@ -227,19 +227,19 @@
   PASS  ESMF_InfoGet Recursive, ESMF_InfoUTest.F90, line 815
   PASS  ESMF_InfoGet Recursive, ESMF_InfoUTest.F90, line 815
   PASS  ESMF_InfoGet Recursive, ESMF_InfoUTest.F90, line 815
+  PASS  ESMF_InfoSet with Parent Key, ESMF_InfoUTest.F90, line 838
+  PASS  ESMF_InfoSet with Parent Key, ESMF_InfoUTest.F90, line 838
   PASS  ESMF_InfoSet with Parent Key, ESMF_InfoUTest.F90, line 838
   PASS  ESMF_InfoSet with Parent Key, ESMF_InfoUTest.F90, line 838
   PASS  ESMF_InfoGet Character Allocatable, ESMF_InfoUTest.F90, line 860
-  PASS  ESMF_InfoSet with Parent Key, ESMF_InfoUTest.F90, line 838
-  PASS  ESMF_InfoGet Character Allocatable, ESMF_InfoUTest.F90, line 860
-  PASS  ESMF_InfoSet with Parent Key, ESMF_InfoUTest.F90, line 838
   PASS  ESMF_InfoGet Character Allocatable, ESMF_InfoUTest.F90, line 860
   PASS  ESMF_InfoGet Character Allocatable, ESMF_InfoUTest.F90, line 860
   PASS  Check Initialization, ESMF_InfoUTest.F90, line 875
-  PASS  Check Initialization, ESMF_InfoUTest.F90, line 875
+  PASS  ESMF_InfoGet Character Allocatable, ESMF_InfoUTest.F90, line 860
   PASS  Check Initialization, ESMF_InfoUTest.F90, line 875
   PASS  Check Initialization, ESMF_InfoUTest.F90, line 875
   PASS  Dirty State, ESMF_InfoUTest.F90, line 895
+  PASS  Check Initialization, ESMF_InfoUTest.F90, line 875
   PASS  Dirty State, ESMF_InfoUTest.F90, line 895
   PASS  Dirty State, ESMF_InfoUTest.F90, line 895
   PASS  Dirty State, ESMF_InfoUTest.F90, line 895
@@ -271,7 +271,7 @@
   PASS  InfoGetTK for Character, ESMF_InfoUTest.F90, line 1032
   Ending Test, file ESMF_InfoUTest.F90, line 1039
   Ending Test, file ESMF_InfoUTest.F90, line 1039
-  PET           1  Test Elapsed Time    1532.25700000000       msec.
-  PET           3  Test Elapsed Time    1532.09700000000       msec.
-  PET           0  Test Elapsed Time    1531.94400000000       msec.
-  PET           2  Test Elapsed Time    1532.57400000000       msec.
+  PET           3  Test Elapsed Time    1524.36300000000       msec.
+  PET           0  Test Elapsed Time    1524.22800000000       msec.
+  PET           2  Test Elapsed Time    1524.38000000000       msec.
+  PET           1  Test Elapsed Time    1524.65900000000       msec.

@@ -1,4 +1,4 @@
-2026-12-16 03:24:02
+2026-12-23 03:53:30
   Beginning Test, file ESMF_DELayoutUTest.F90, line 82
   NUMBER_OF_PROCESSORS            4
   PASS  Default OLDSTYLE DELayout Create Test, ESMF_DELayoutUTest.F90, line 97
@@ -51,9 +51,9 @@
   localID = 0
 --- ESMCI::VMId::print() end ---
 --- VMK::print() start ---
-vm located at: 0x55bf37e42ea0
+vm located at: 0x561a2c7b5ea0
 npets = 4, mypet=0
-  pth_mutex =		 0x55bf37f8d9d0
+  pth_mutex =		 0x561a2c900be0
   pth_finish_count =	 (nil)
 MPI_Comm_size: 4
 MPI_Comm_rank in local MPI communicator: 0
@@ -117,9 +117,9 @@ threadsflag: 0
   localID = 0
 --- ESMCI::VMId::print() end ---
 --- VMK::print() start ---
-vm located at: 0x560f59a00ea0
+vm located at: 0x55668e701ea0
 npets = 4, mypet=1
-  pth_mutex =		 0x560f59b4ba80
+  pth_mutex =		 0x55668e84ca80
   pth_finish_count =	 (nil)
 MPI_Comm_size: 4
 MPI_Comm_rank in local MPI communicator: 1
@@ -183,9 +183,9 @@ threadsflag: 0
   localID = 0
 --- ESMCI::VMId::print() end ---
 --- VMK::print() start ---
-vm located at: 0x5644f8c4eea0
+vm located at: 0x555868c0cea0
 npets = 4, mypet=2
-  pth_mutex =		 0x5644f8d99a80
+  pth_mutex =		 0x555868d57a80
   pth_finish_count =	 (nil)
 MPI_Comm_size: 4
 MPI_Comm_rank in local MPI communicator: 2
@@ -249,9 +249,9 @@ threadsflag: 0
   localID = 0
 --- ESMCI::VMId::print() end ---
 --- VMK::print() start ---
-vm located at: 0x55e1797f2ea0
+vm located at: 0x55d7dbc80ea0
 npets = 4, mypet=3
-  pth_mutex =		 0x55e17993da80
+  pth_mutex =		 0x55d7dbdcba80
   pth_finish_count =	 (nil)
 MPI_Comm_size: 4
 MPI_Comm_rank in local MPI communicator: 3
@@ -278,9 +278,9 @@ ncores = 4
   localID = 0
 --- ESMCI::VMId::print() end ---
 --- VMK::print() start ---
-vm located at: 0x55bf37e42ea0
+vm located at: 0x561a2c7b5ea0
 npets = 4, mypet=0
-  pth_mutex =		 0x55bf37f8d9d0
+  pth_mutex =		 0x561a2c900be0
   pth_finish_count =	 (nil)
 MPI_Comm_size: 4
 MPI_Comm_rank in local MPI communicator: 0
@@ -315,9 +315,9 @@ ncores = 4
   localID = 0
 --- ESMCI::VMId::print() end ---
 --- VMK::print() start ---
-vm located at: 0x560f59a00ea0
+vm located at: 0x55668e701ea0
 npets = 4, mypet=1
-  pth_mutex =		 0x560f59b4ba80
+  pth_mutex =		 0x55668e84ca80
   pth_finish_count =	 (nil)
 MPI_Comm_size: 4
 MPI_Comm_rank in local MPI communicator: 1
@@ -352,9 +352,9 @@ ncores = 4
   localID = 0
 --- ESMCI::VMId::print() end ---
 --- VMK::print() start ---
-vm located at: 0x5644f8c4eea0
+vm located at: 0x555868c0cea0
 npets = 4, mypet=2
-  pth_mutex =		 0x5644f8d99a80
+  pth_mutex =		 0x555868d57a80
   pth_finish_count =	 (nil)
 MPI_Comm_size: 4
 MPI_Comm_rank in local MPI communicator: 2
@@ -389,9 +389,9 @@ ncores = 4
   localID = 0
 --- ESMCI::VMId::print() end ---
 --- VMK::print() start ---
-vm located at: 0x55e1797f2ea0
+vm located at: 0x55d7dbc80ea0
 npets = 4, mypet=3
-  pth_mutex =		 0x55e17993da80
+  pth_mutex =		 0x55d7dbdcba80
   pth_finish_count =	 (nil)
 MPI_Comm_size: 4
 MPI_Comm_rank in local MPI communicator: 3
@@ -424,7 +424,7 @@ ncores = 4
   PASS  Allocate serialization buffer, ESMF_DELayoutUTest.F90, line 522
   PASS  Serialization DELayout data, ESMF_DELayoutUTest.F90, line 537
   Ending Test, file ESMF_DELayoutUTest.F90, line 545
-  PET            1  Test Elapsed Time     1.356923999999999       msec.
+  PET            0  Test Elapsed Time     1.367373999999998       msec.
   PASS  DELayout with deCount and deGrouping Destroy Test, ESMF_DELayoutUTest.F90, line 433
   PASS  Destroy a destroyed DELayout Test, ESMF_DELayoutUTest.F90, line 441
   PASS  Destroy a non-created DELayout Test, ESMF_DELayoutUTest.F90, line 449
@@ -438,7 +438,7 @@ ncores = 4
   PASS  Allocate serialization buffer, ESMF_DELayoutUTest.F90, line 522
   PASS  Serialization DELayout data, ESMF_DELayoutUTest.F90, line 537
   Ending Test, file ESMF_DELayoutUTest.F90, line 545
-  PET            3  Test Elapsed Time     1.333710999999998       msec.
+  PET            2  Test Elapsed Time     1.322569999999999       msec.
   PASS  DELayout with deCount and deGrouping Destroy Test, ESMF_DELayoutUTest.F90, line 433
   PASS  Destroy a destroyed DELayout Test, ESMF_DELayoutUTest.F90, line 441
   PASS  Destroy a non-created DELayout Test, ESMF_DELayoutUTest.F90, line 449
@@ -452,7 +452,7 @@ ncores = 4
   PASS  Allocate serialization buffer, ESMF_DELayoutUTest.F90, line 522
   PASS  Serialization DELayout data, ESMF_DELayoutUTest.F90, line 537
   Ending Test, file ESMF_DELayoutUTest.F90, line 545
-  PET            0  Test Elapsed Time     1.383483999999997       msec.
+  PET            1  Test Elapsed Time     1.359428999999999       msec.
   PASS  DELayout with deCount and deGrouping Destroy Test, ESMF_DELayoutUTest.F90, line 433
   PASS  Destroy a destroyed DELayout Test, ESMF_DELayoutUTest.F90, line 441
   PASS  Destroy a non-created DELayout Test, ESMF_DELayoutUTest.F90, line 449
@@ -466,4 +466,4 @@ ncores = 4
   PASS  Allocate serialization buffer, ESMF_DELayoutUTest.F90, line 522
   PASS  Serialization DELayout data, ESMF_DELayoutUTest.F90, line 537
   Ending Test, file ESMF_DELayoutUTest.F90, line 545
-  PET            2  Test Elapsed Time     1.650594999999998       msec.
+  PET            3  Test Elapsed Time     1.643562000000001       msec.

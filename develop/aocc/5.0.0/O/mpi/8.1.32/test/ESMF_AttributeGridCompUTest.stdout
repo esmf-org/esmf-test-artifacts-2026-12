@@ -1,4 +1,4 @@
-2026-12-16 03:24:02
+2026-12-23 03:53:30
   Beginning Test, file ESMF_AttributeGridCompUTest.F90, line 181
   NUMBER_OF_PROCESSORS            4
   PASS  Adding an empty value character Attribute to mobj Test, ESMF_AttributeGridCompUTest.F90, line 211
@@ -639,7 +639,7 @@
   PASS  Copying mdesc Attribute hierarchy HYBRID Test, ESMF_AttributeGridCompUTest.F90, line 2002
   PASS  Copy mdesc Attribute by reference to self Test, ESMF_AttributeGridCompUTest.F90, line 2011
   Ending Test, file ESMF_AttributeGridCompUTest.F90, line 2029
-  PET            0  Test Elapsed Time     9.881838999999999       msec.
+  PET            1  Test Elapsed Time     9.636809000000000       msec.
   PASS  Copying mdesc Attribute hierarchy ALIAS Test, ESMF_AttributeGridCompUTest.F90, line 1942
   PASS  Getting a constant character Attribute from the alias mobj Test, ESMF_AttributeGridCompUTest.F90, line 1951
  imacharA
@@ -652,7 +652,7 @@
   PASS  Copying mdesc Attribute hierarchy HYBRID Test, ESMF_AttributeGridCompUTest.F90, line 2002
   PASS  Copy mdesc Attribute by reference to self Test, ESMF_AttributeGridCompUTest.F90, line 2011
   Ending Test, file ESMF_AttributeGridCompUTest.F90, line 2029
-  PET            1  Test Elapsed Time     9.845049000000001       msec.
+  PET            3  Test Elapsed Time     9.615168000000001       msec.
   PASS  Copying mdesc Attribute hierarchy ALIAS Test, ESMF_AttributeGridCompUTest.F90, line 1942
   PASS  Getting a constant character Attribute from the alias mobj Test, ESMF_AttributeGridCompUTest.F90, line 1951
  imacharA
@@ -665,7 +665,7 @@
   PASS  Copying mdesc Attribute hierarchy HYBRID Test, ESMF_AttributeGridCompUTest.F90, line 2002
   PASS  Copy mdesc Attribute by reference to self Test, ESMF_AttributeGridCompUTest.F90, line 2011
   Ending Test, file ESMF_AttributeGridCompUTest.F90, line 2029
-  PET            3  Test Elapsed Time     9.830451999999999       msec.
+  PET            0  Test Elapsed Time     9.680320000000000       msec.
   PASS  Copying mdesc Attribute hierarchy ALIAS Test, ESMF_AttributeGridCompUTest.F90, line 1942
   PASS  Getting a constant character Attribute from the alias mobj Test, ESMF_AttributeGridCompUTest.F90, line 1951
  imacharA
@@ -678,4 +678,4 @@
   PASS  Copying mdesc Attribute hierarchy HYBRID Test, ESMF_AttributeGridCompUTest.F90, line 2002
   PASS  Copy mdesc Attribute by reference to self Test, ESMF_AttributeGridCompUTest.F90, line 2011
   Ending Test, file ESMF_AttributeGridCompUTest.F90, line 2029
-  PET            2  Test Elapsed Time     10.14733700000000       msec.
+  PET            2  Test Elapsed Time     9.923867000000003       msec.

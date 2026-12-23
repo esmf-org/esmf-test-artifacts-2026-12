@@ -1,4 +1,4 @@
-2026-12-16 03:24:02
+2026-12-23 03:53:30
   Beginning Test, file ESMF_XGridMaskingUTest.F90, line 50
   NUMBER_OF_PROCESSORS            2
  Starting test2d_masking_single
@@ -8,7 +8,7 @@
  Starting test3d_masking_global
   PASS  Creating an XGrid in 3D with global Grid masking, ESMF_XGridMaskingUTest.F90, line 78
   Ending Test, file ESMF_XGridMaskingUTest.F90, line 80
-  PET            1  Test Elapsed Time     3054.066814000000       msec.
+  PET            1  Test Elapsed Time     3011.088095000000       msec.
   Beginning Test, file ESMF_XGridMaskingUTest.F90, line 50
   NUMBER_OF_PROCESSORS            2
  Starting test2d_masking_single
@@ -58,4 +58,4 @@
     12.56637061435919     
   PASS  Creating an XGrid in 3D with global Grid masking, ESMF_XGridMaskingUTest.F90, line 78
   Ending Test, file ESMF_XGridMaskingUTest.F90, line 80
-  PET            0  Test Elapsed Time     3058.518722000000       msec.
+  PET            0  Test Elapsed Time     3015.629706000000       msec.

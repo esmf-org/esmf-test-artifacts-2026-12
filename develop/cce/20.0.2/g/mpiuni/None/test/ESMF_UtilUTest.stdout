@@ -1,22 +1,22 @@
-2026-12-16 03:20:55
+2026-12-23 03:50:01
   Beginning Test, file ESMF_UtilUTest.F90, line 125
   NUMBER_OF_PROCESSORS 1
  
   ESMF_VERSION_MAJOR = 9
-  ESMF_VERSION_MINOR = 0
+  ESMF_VERSION_MINOR = 1
   ESMF_VERSION_REVISION      = 0
   ESMF_VERSION_PATCHLEVEL    = 0
-  ESMF_VERSION_STRING=9.0.0 beta snapshot
+  ESMF_VERSION_STRING=9.1.0 beta snapshot
   PASS  Comparing numeric and character major version, ESMF_UtilUTest.F90, line 154
   PASS  Comparing numeric and character minor version, ESMF_UtilUTest.F90, line 165
   PASS  Comparing numeric and character revision, ESMF_UtilUTest.F90, line 180
   PASS  No arg VersionPrint test, ESMF_UtilUTest.F90, line 192
-   ESMF_VERSION_STRING:       9.0.0 beta snapshot
+   ESMF_VERSION_STRING:       9.1.0 beta snapshot
   PASS  One line VersionPrint test, ESMF_UtilUTest.F90, line 200
-   ESMF_VERSION_STRING:       9.0.0 beta snapshot
-   ESMF_VERSION_STRING_GIT:   v9.0.0b20
+   ESMF_VERSION_STRING:       9.1.0 beta snapshot
+   ESMF_VERSION_STRING_GIT:   v9.1.0b00
    ESMF_VERSION_MAJOR:         9
-   ESMF_VERSION_MINOR:         0
+   ESMF_VERSION_MINOR:         1
    ESMF_VERSION_REVISION:      0
    ESMF_VERSION_PATCHLEVEL:    0
    ESMF_VERSION_PUBLIC:        F
@@ -54,12 +54,12 @@
  FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS
  WITH THE SOFTWARE.
   PASS  Multi-line VersionPrint test, ESMF_UtilUTest.F90, line 208
-   ESMF_VERSION_STRING:       9.0.0 beta snapshot
+   ESMF_VERSION_STRING:       9.1.0 beta snapshot
  
-   ESMF_VERSION_STRING:       9.0.0 beta snapshot
-   ESMF_VERSION_STRING_GIT:   v9.0.0b20
+   ESMF_VERSION_STRING:       9.1.0 beta snapshot
+   ESMF_VERSION_STRING_GIT:   v9.1.0b00
    ESMF_VERSION_MAJOR:         9
-   ESMF_VERSION_MINOR:         0
+   ESMF_VERSION_MINOR:         1
    ESMF_VERSION_REVISION:      0
    ESMF_VERSION_PATCHLEVEL:    0
    ESMF_VERSION_PUBLIC:        F
@@ -189,4 +189,4 @@
   PASS  Testing converting C string to Fortran string, ESMF_UtilUTest.F90, line 1083
   PASS  Testing converting Fortran string to C string, ESMF_UtilUTest.F90, line 1099
   Ending Test, file ESMF_UtilUTest.F90, line 1105
-  PET 0  Test Elapsed Time  0.  msec.
+  PET 0  Test Elapsed Time  0.51200000000000034  msec.

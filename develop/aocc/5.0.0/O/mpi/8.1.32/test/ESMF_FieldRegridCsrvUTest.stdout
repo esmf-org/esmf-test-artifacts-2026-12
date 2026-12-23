@@ -1,4 +1,4 @@
-2026-12-16 03:24:02
+2026-12-23 03:53:30
   Beginning Test, file ESMF_FieldRegridCsrvUTest.F90, line 53
   NUMBER_OF_PROCESSORS            4
  === Spherical grids ===
@@ -79,8 +79,8 @@
   
  Interpolation:
  Max Error =    4.0160642570283974E-003
- Min Error =    5.6980057293659365E-004
- Avg Error =    2.2929324149824955E-003
+ Min Error =    5.6980057293673947E-004
+ Avg Error =    2.2929324149825684E-003
   
   PASS  Conservative regridding on a 3D cartesian grid with masks, ESMF_FieldRegridCsrvUTest.F90, line 317
   PASS  Conservative regridding on a 3D cartesian grid with masks interpolation error, ESMF_FieldRegridCsrvUTest.F90, line 328
@@ -371,6 +371,93 @@
  Interpolation:
  Max Error =    8.4827447713094750E-003
  Min Error =    1.2836053828340870E-004
+  PASS  Conservative regridding on a pentagon and hexagon with frac norm: interpolation error, ESMF_FieldRegridCsrvUTest.F90, line 588
+  PASS  Conservative regridding on a pentagon and hexagon with frac norm: conservation error, ESMF_FieldRegridCsrvUTest.F90, line 600
+  PASS  Conservative regridding on a Cart. Mesh with a concave quad., ESMF_FieldRegridCsrvUTest.F90, line 618
+  PASS  Conservative regridding on a Cart. Mesh with a concave quad. interpolation error, ESMF_FieldRegridCsrvUTest.F90, line 630
+  PASS  Conservative regridding on a Cart. Mesh with a concave quad. conservation error, ESMF_FieldRegridCsrvUTest.F90, line 642
+  PASS  Conservative regridding on a Cart. Mesh with a concave quad., ESMF_FieldRegridCsrvUTest.F90, line 661
+  PASS  Conservative regridding on a Cart. Mesh with a concave quad. interpolation error, ESMF_FieldRegridCsrvUTest.F90, line 673
+  PASS  Conservative regridding on a Cart. Mesh with a concave quad. conservation error, ESMF_FieldRegridCsrvUTest.F90, line 685
+  PASS  Conservative regridding on a Sph. Mesh with a concave quad., ESMF_FieldRegridCsrvUTest.F90, line 704
+  PASS  Conservative regridding on a Sph. Mesh with a concave quad. interpolation error, ESMF_FieldRegridCsrvUTest.F90, line 716
+  PASS  Conservative regridding on a sph. Mesh with a concave quad. conservation error, ESMF_FieldRegridCsrvUTest.F90, line 728
+  PASS  Conservative regridding MOAB Mesh to Mesh., ESMF_FieldRegridCsrvUTest.F90, line 748
+  PASS  Conservative regridding MOAB Mesh to Mesh. interpolation error, ESMF_FieldRegridCsrvUTest.F90, line 760
+  PASS  Conservative regridding MOAB Mesh to Mesh. conservation error, ESMF_FieldRegridCsrvUTest.F90, line 772
+  PASS  Conservative regridding on a Mesh with a multipolygon, ESMF_FieldRegridCsrvUTest.F90, line 790
+  PASS  Conservative regridding on a Mesh with a multipolygon interpolation error, ESMF_FieldRegridCsrvUTest.F90, line 802
+  PASS  Conservative regridding on a Mesh with a multipolygon conservation error, ESMF_FieldRegridCsrvUTest.F90, line 814
+  PASS  Conservative regridding on a 2 tile Grid, ESMF_FieldRegridCsrvUTest.F90, line 831
+  PASS  Conservative regridding on a 2 tile Grid interpolation error, ESMF_FieldRegridCsrvUTest.F90, line 843
+  PASS  Conservative regridding on a 2 tile Grid conservation error, ESMF_FieldRegridCsrvUTest.F90, line 855
+  PASS  Conservative regridding on an easy elems Mesh, ESMF_FieldRegridCsrvUTest.F90, line 873
+  PASS  Conservative regridding on an easy elems Mesh interpolation error, ESMF_FieldRegridCsrvUTest.F90, line 885
+  PASS  Conservative regridding on an easy elems Mesh conservation error, ESMF_FieldRegridCsrvUTest.F90, line 897
+  PASS  Test ignoreDegenerate, ESMF_FieldRegridCsrvUTest.F90, line 911
+  PASS  Test per location regrid status output, ESMF_FieldRegridCsrvUTest.F90, line 926
+  PASS  Test conservative regridding of disjoint meshes, ESMF_FieldRegridCsrvUTest.F90, line 942
+  PASS  Test overlap error checking, ESMF_FieldRegridCsrvUTest.F90, line 959
+  Ending Test, file ESMF_FieldRegridCsrvUTest.F90, line 967
+  PET            2  Test Elapsed Time     2096.477121000000       msec.
+  PASS  Conservative regridding on a pentagon and hexagon with frac norm: interpolation error, ESMF_FieldRegridCsrvUTest.F90, line 588
+  PASS  Conservative regridding on a pentagon and hexagon with frac norm: conservation error, ESMF_FieldRegridCsrvUTest.F90, line 600
+  PASS  Conservative regridding on a Cart. Mesh with a concave quad., ESMF_FieldRegridCsrvUTest.F90, line 618
+  PASS  Conservative regridding on a Cart. Mesh with a concave quad. interpolation error, ESMF_FieldRegridCsrvUTest.F90, line 630
+  PASS  Conservative regridding on a Cart. Mesh with a concave quad. conservation error, ESMF_FieldRegridCsrvUTest.F90, line 642
+  PASS  Conservative regridding on a Cart. Mesh with a concave quad., ESMF_FieldRegridCsrvUTest.F90, line 661
+  PASS  Conservative regridding on a Cart. Mesh with a concave quad. interpolation error, ESMF_FieldRegridCsrvUTest.F90, line 673
+  PASS  Conservative regridding on a Cart. Mesh with a concave quad. conservation error, ESMF_FieldRegridCsrvUTest.F90, line 685
+  PASS  Conservative regridding on a Sph. Mesh with a concave quad., ESMF_FieldRegridCsrvUTest.F90, line 704
+  PASS  Conservative regridding on a Sph. Mesh with a concave quad. interpolation error, ESMF_FieldRegridCsrvUTest.F90, line 716
+  PASS  Conservative regridding on a sph. Mesh with a concave quad. conservation error, ESMF_FieldRegridCsrvUTest.F90, line 728
+  PASS  Conservative regridding MOAB Mesh to Mesh., ESMF_FieldRegridCsrvUTest.F90, line 748
+  PASS  Conservative regridding MOAB Mesh to Mesh. interpolation error, ESMF_FieldRegridCsrvUTest.F90, line 760
+  PASS  Conservative regridding MOAB Mesh to Mesh. conservation error, ESMF_FieldRegridCsrvUTest.F90, line 772
+  PASS  Conservative regridding on a Mesh with a multipolygon, ESMF_FieldRegridCsrvUTest.F90, line 790
+  PASS  Conservative regridding on a Mesh with a multipolygon interpolation error, ESMF_FieldRegridCsrvUTest.F90, line 802
+  PASS  Conservative regridding on a Mesh with a multipolygon conservation error, ESMF_FieldRegridCsrvUTest.F90, line 814
+  PASS  Conservative regridding on a 2 tile Grid, ESMF_FieldRegridCsrvUTest.F90, line 831
+  PASS  Conservative regridding on a 2 tile Grid interpolation error, ESMF_FieldRegridCsrvUTest.F90, line 843
+  PASS  Conservative regridding on a 2 tile Grid conservation error, ESMF_FieldRegridCsrvUTest.F90, line 855
+  PASS  Conservative regridding on an easy elems Mesh, ESMF_FieldRegridCsrvUTest.F90, line 873
+  PASS  Conservative regridding on an easy elems Mesh interpolation error, ESMF_FieldRegridCsrvUTest.F90, line 885
+  PASS  Conservative regridding on an easy elems Mesh conservation error, ESMF_FieldRegridCsrvUTest.F90, line 897
+  PASS  Test ignoreDegenerate, ESMF_FieldRegridCsrvUTest.F90, line 911
+  PASS  Test per location regrid status output, ESMF_FieldRegridCsrvUTest.F90, line 926
+  PASS  Test conservative regridding of disjoint meshes, ESMF_FieldRegridCsrvUTest.F90, line 942
+  PASS  Test overlap error checking, ESMF_FieldRegridCsrvUTest.F90, line 959
+  Ending Test, file ESMF_FieldRegridCsrvUTest.F90, line 967
+  PET            1  Test Elapsed Time     2096.263555000000       msec.
+  PASS  Conservative regridding on a pentagon and hexagon with frac norm: interpolation error, ESMF_FieldRegridCsrvUTest.F90, line 588
+  PASS  Conservative regridding on a pentagon and hexagon with frac norm: conservation error, ESMF_FieldRegridCsrvUTest.F90, line 600
+  PASS  Conservative regridding on a Cart. Mesh with a concave quad., ESMF_FieldRegridCsrvUTest.F90, line 618
+  PASS  Conservative regridding on a Cart. Mesh with a concave quad. interpolation error, ESMF_FieldRegridCsrvUTest.F90, line 630
+  PASS  Conservative regridding on a Cart. Mesh with a concave quad. conservation error, ESMF_FieldRegridCsrvUTest.F90, line 642
+  PASS  Conservative regridding on a Cart. Mesh with a concave quad., ESMF_FieldRegridCsrvUTest.F90, line 661
+  PASS  Conservative regridding on a Cart. Mesh with a concave quad. interpolation error, ESMF_FieldRegridCsrvUTest.F90, line 673
+  PASS  Conservative regridding on a Cart. Mesh with a concave quad. conservation error, ESMF_FieldRegridCsrvUTest.F90, line 685
+  PASS  Conservative regridding on a Sph. Mesh with a concave quad., ESMF_FieldRegridCsrvUTest.F90, line 704
+  PASS  Conservative regridding on a Sph. Mesh with a concave quad. interpolation error, ESMF_FieldRegridCsrvUTest.F90, line 716
+  PASS  Conservative regridding on a sph. Mesh with a concave quad. conservation error, ESMF_FieldRegridCsrvUTest.F90, line 728
+  PASS  Conservative regridding MOAB Mesh to Mesh., ESMF_FieldRegridCsrvUTest.F90, line 748
+  PASS  Conservative regridding MOAB Mesh to Mesh. interpolation error, ESMF_FieldRegridCsrvUTest.F90, line 760
+  PASS  Conservative regridding MOAB Mesh to Mesh. conservation error, ESMF_FieldRegridCsrvUTest.F90, line 772
+  PASS  Conservative regridding on a Mesh with a multipolygon, ESMF_FieldRegridCsrvUTest.F90, line 790
+  PASS  Conservative regridding on a Mesh with a multipolygon interpolation error, ESMF_FieldRegridCsrvUTest.F90, line 802
+  PASS  Conservative regridding on a Mesh with a multipolygon conservation error, ESMF_FieldRegridCsrvUTest.F90, line 814
+  PASS  Conservative regridding on a 2 tile Grid, ESMF_FieldRegridCsrvUTest.F90, line 831
+  PASS  Conservative regridding on a 2 tile Grid interpolation error, ESMF_FieldRegridCsrvUTest.F90, line 843
+  PASS  Conservative regridding on a 2 tile Grid conservation error, ESMF_FieldRegridCsrvUTest.F90, line 855
+  PASS  Conservative regridding on an easy elems Mesh, ESMF_FieldRegridCsrvUTest.F90, line 873
+  PASS  Conservative regridding on an easy elems Mesh interpolation error, ESMF_FieldRegridCsrvUTest.F90, line 885
+  PASS  Conservative regridding on an easy elems Mesh conservation error, ESMF_FieldRegridCsrvUTest.F90, line 897
+  PASS  Test ignoreDegenerate, ESMF_FieldRegridCsrvUTest.F90, line 911
+  PASS  Test per location regrid status output, ESMF_FieldRegridCsrvUTest.F90, line 926
+  PASS  Test conservative regridding of disjoint meshes, ESMF_FieldRegridCsrvUTest.F90, line 942
+  PASS  Test overlap error checking, ESMF_FieldRegridCsrvUTest.F90, line 959
+  Ending Test, file ESMF_FieldRegridCsrvUTest.F90, line 967
+  PET            3  Test Elapsed Time     2096.649457000000       msec.
  Avg Error =    4.0467930709652726E-003
   
   PASS  Conservative regridding on an easy elems Mesh, ESMF_FieldRegridCsrvUTest.F90, line 873
@@ -381,91 +468,4 @@
   PASS  Test conservative regridding of disjoint meshes, ESMF_FieldRegridCsrvUTest.F90, line 942
   PASS  Test overlap error checking, ESMF_FieldRegridCsrvUTest.F90, line 959
   Ending Test, file ESMF_FieldRegridCsrvUTest.F90, line 967
-  PET            0  Test Elapsed Time     2132.283129000000       msec.
-  PASS  Conservative regridding on a pentagon and hexagon with frac norm: interpolation error, ESMF_FieldRegridCsrvUTest.F90, line 588
-  PASS  Conservative regridding on a pentagon and hexagon with frac norm: conservation error, ESMF_FieldRegridCsrvUTest.F90, line 600
-  PASS  Conservative regridding on a Cart. Mesh with a concave quad., ESMF_FieldRegridCsrvUTest.F90, line 618
-  PASS  Conservative regridding on a Cart. Mesh with a concave quad. interpolation error, ESMF_FieldRegridCsrvUTest.F90, line 630
-  PASS  Conservative regridding on a Cart. Mesh with a concave quad. conservation error, ESMF_FieldRegridCsrvUTest.F90, line 642
-  PASS  Conservative regridding on a Cart. Mesh with a concave quad., ESMF_FieldRegridCsrvUTest.F90, line 661
-  PASS  Conservative regridding on a Cart. Mesh with a concave quad. interpolation error, ESMF_FieldRegridCsrvUTest.F90, line 673
-  PASS  Conservative regridding on a Cart. Mesh with a concave quad. conservation error, ESMF_FieldRegridCsrvUTest.F90, line 685
-  PASS  Conservative regridding on a Sph. Mesh with a concave quad., ESMF_FieldRegridCsrvUTest.F90, line 704
-  PASS  Conservative regridding on a Sph. Mesh with a concave quad. interpolation error, ESMF_FieldRegridCsrvUTest.F90, line 716
-  PASS  Conservative regridding on a sph. Mesh with a concave quad. conservation error, ESMF_FieldRegridCsrvUTest.F90, line 728
-  PASS  Conservative regridding MOAB Mesh to Mesh., ESMF_FieldRegridCsrvUTest.F90, line 748
-  PASS  Conservative regridding MOAB Mesh to Mesh. interpolation error, ESMF_FieldRegridCsrvUTest.F90, line 760
-  PASS  Conservative regridding MOAB Mesh to Mesh. conservation error, ESMF_FieldRegridCsrvUTest.F90, line 772
-  PASS  Conservative regridding on a Mesh with a multipolygon, ESMF_FieldRegridCsrvUTest.F90, line 790
-  PASS  Conservative regridding on a Mesh with a multipolygon interpolation error, ESMF_FieldRegridCsrvUTest.F90, line 802
-  PASS  Conservative regridding on a Mesh with a multipolygon conservation error, ESMF_FieldRegridCsrvUTest.F90, line 814
-  PASS  Conservative regridding on a 2 tile Grid, ESMF_FieldRegridCsrvUTest.F90, line 831
-  PASS  Conservative regridding on a 2 tile Grid interpolation error, ESMF_FieldRegridCsrvUTest.F90, line 843
-  PASS  Conservative regridding on a 2 tile Grid conservation error, ESMF_FieldRegridCsrvUTest.F90, line 855
-  PASS  Conservative regridding on an easy elems Mesh, ESMF_FieldRegridCsrvUTest.F90, line 873
-  PASS  Conservative regridding on an easy elems Mesh interpolation error, ESMF_FieldRegridCsrvUTest.F90, line 885
-  PASS  Conservative regridding on an easy elems Mesh conservation error, ESMF_FieldRegridCsrvUTest.F90, line 897
-  PASS  Test ignoreDegenerate, ESMF_FieldRegridCsrvUTest.F90, line 911
-  PASS  Test per location regrid status output, ESMF_FieldRegridCsrvUTest.F90, line 926
-  PASS  Test conservative regridding of disjoint meshes, ESMF_FieldRegridCsrvUTest.F90, line 942
-  PASS  Test overlap error checking, ESMF_FieldRegridCsrvUTest.F90, line 959
-  Ending Test, file ESMF_FieldRegridCsrvUTest.F90, line 967
-  PET            1  Test Elapsed Time     2130.048922000000       msec.
-  PASS  Conservative regridding on a pentagon and hexagon with frac norm: interpolation error, ESMF_FieldRegridCsrvUTest.F90, line 588
-  PASS  Conservative regridding on a pentagon and hexagon with frac norm: conservation error, ESMF_FieldRegridCsrvUTest.F90, line 600
-  PASS  Conservative regridding on a Cart. Mesh with a concave quad., ESMF_FieldRegridCsrvUTest.F90, line 618
-  PASS  Conservative regridding on a Cart. Mesh with a concave quad. interpolation error, ESMF_FieldRegridCsrvUTest.F90, line 630
-  PASS  Conservative regridding on a Cart. Mesh with a concave quad. conservation error, ESMF_FieldRegridCsrvUTest.F90, line 642
-  PASS  Conservative regridding on a Cart. Mesh with a concave quad., ESMF_FieldRegridCsrvUTest.F90, line 661
-  PASS  Conservative regridding on a Cart. Mesh with a concave quad. interpolation error, ESMF_FieldRegridCsrvUTest.F90, line 673
-  PASS  Conservative regridding on a Cart. Mesh with a concave quad. conservation error, ESMF_FieldRegridCsrvUTest.F90, line 685
-  PASS  Conservative regridding on a Sph. Mesh with a concave quad., ESMF_FieldRegridCsrvUTest.F90, line 704
-  PASS  Conservative regridding on a Sph. Mesh with a concave quad. interpolation error, ESMF_FieldRegridCsrvUTest.F90, line 716
-  PASS  Conservative regridding on a sph. Mesh with a concave quad. conservation error, ESMF_FieldRegridCsrvUTest.F90, line 728
-  PASS  Conservative regridding MOAB Mesh to Mesh., ESMF_FieldRegridCsrvUTest.F90, line 748
-  PASS  Conservative regridding MOAB Mesh to Mesh. interpolation error, ESMF_FieldRegridCsrvUTest.F90, line 760
-  PASS  Conservative regridding MOAB Mesh to Mesh. conservation error, ESMF_FieldRegridCsrvUTest.F90, line 772
-  PASS  Conservative regridding on a Mesh with a multipolygon, ESMF_FieldRegridCsrvUTest.F90, line 790
-  PASS  Conservative regridding on a Mesh with a multipolygon interpolation error, ESMF_FieldRegridCsrvUTest.F90, line 802
-  PASS  Conservative regridding on a Mesh with a multipolygon conservation error, ESMF_FieldRegridCsrvUTest.F90, line 814
-  PASS  Conservative regridding on a 2 tile Grid, ESMF_FieldRegridCsrvUTest.F90, line 831
-  PASS  Conservative regridding on a 2 tile Grid interpolation error, ESMF_FieldRegridCsrvUTest.F90, line 843
-  PASS  Conservative regridding on a 2 tile Grid conservation error, ESMF_FieldRegridCsrvUTest.F90, line 855
-  PASS  Conservative regridding on an easy elems Mesh, ESMF_FieldRegridCsrvUTest.F90, line 873
-  PASS  Conservative regridding on an easy elems Mesh interpolation error, ESMF_FieldRegridCsrvUTest.F90, line 885
-  PASS  Conservative regridding on an easy elems Mesh conservation error, ESMF_FieldRegridCsrvUTest.F90, line 897
-  PASS  Test ignoreDegenerate, ESMF_FieldRegridCsrvUTest.F90, line 911
-  PASS  Test per location regrid status output, ESMF_FieldRegridCsrvUTest.F90, line 926
-  PASS  Test conservative regridding of disjoint meshes, ESMF_FieldRegridCsrvUTest.F90, line 942
-  PASS  Test overlap error checking, ESMF_FieldRegridCsrvUTest.F90, line 959
-  Ending Test, file ESMF_FieldRegridCsrvUTest.F90, line 967
-  PET            3  Test Elapsed Time     2130.260931000000       msec.
-  PASS  Conservative regridding on a pentagon and hexagon with frac norm: interpolation error, ESMF_FieldRegridCsrvUTest.F90, line 588
-  PASS  Conservative regridding on a pentagon and hexagon with frac norm: conservation error, ESMF_FieldRegridCsrvUTest.F90, line 600
-  PASS  Conservative regridding on a Cart. Mesh with a concave quad., ESMF_FieldRegridCsrvUTest.F90, line 618
-  PASS  Conservative regridding on a Cart. Mesh with a concave quad. interpolation error, ESMF_FieldRegridCsrvUTest.F90, line 630
-  PASS  Conservative regridding on a Cart. Mesh with a concave quad. conservation error, ESMF_FieldRegridCsrvUTest.F90, line 642
-  PASS  Conservative regridding on a Cart. Mesh with a concave quad., ESMF_FieldRegridCsrvUTest.F90, line 661
-  PASS  Conservative regridding on a Cart. Mesh with a concave quad. interpolation error, ESMF_FieldRegridCsrvUTest.F90, line 673
-  PASS  Conservative regridding on a Cart. Mesh with a concave quad. conservation error, ESMF_FieldRegridCsrvUTest.F90, line 685
-  PASS  Conservative regridding on a Sph. Mesh with a concave quad., ESMF_FieldRegridCsrvUTest.F90, line 704
-  PASS  Conservative regridding on a Sph. Mesh with a concave quad. interpolation error, ESMF_FieldRegridCsrvUTest.F90, line 716
-  PASS  Conservative regridding on a sph. Mesh with a concave quad. conservation error, ESMF_FieldRegridCsrvUTest.F90, line 728
-  PASS  Conservative regridding MOAB Mesh to Mesh., ESMF_FieldRegridCsrvUTest.F90, line 748
-  PASS  Conservative regridding MOAB Mesh to Mesh. interpolation error, ESMF_FieldRegridCsrvUTest.F90, line 760
-  PASS  Conservative regridding MOAB Mesh to Mesh. conservation error, ESMF_FieldRegridCsrvUTest.F90, line 772
-  PASS  Conservative regridding on a Mesh with a multipolygon, ESMF_FieldRegridCsrvUTest.F90, line 790
-  PASS  Conservative regridding on a Mesh with a multipolygon interpolation error, ESMF_FieldRegridCsrvUTest.F90, line 802
-  PASS  Conservative regridding on a Mesh with a multipolygon conservation error, ESMF_FieldRegridCsrvUTest.F90, line 814
-  PASS  Conservative regridding on a 2 tile Grid, ESMF_FieldRegridCsrvUTest.F90, line 831
-  PASS  Conservative regridding on a 2 tile Grid interpolation error, ESMF_FieldRegridCsrvUTest.F90, line 843
-  PASS  Conservative regridding on a 2 tile Grid conservation error, ESMF_FieldRegridCsrvUTest.F90, line 855
-  PASS  Conservative regridding on an easy elems Mesh, ESMF_FieldRegridCsrvUTest.F90, line 873
-  PASS  Conservative regridding on an easy elems Mesh interpolation error, ESMF_FieldRegridCsrvUTest.F90, line 885
-  PASS  Conservative regridding on an easy elems Mesh conservation error, ESMF_FieldRegridCsrvUTest.F90, line 897
-  PASS  Test ignoreDegenerate, ESMF_FieldRegridCsrvUTest.F90, line 911
-  PASS  Test per location regrid status output, ESMF_FieldRegridCsrvUTest.F90, line 926
-  PASS  Test conservative regridding of disjoint meshes, ESMF_FieldRegridCsrvUTest.F90, line 942
-  PASS  Test overlap error checking, ESMF_FieldRegridCsrvUTest.F90, line 959
-  Ending Test, file ESMF_FieldRegridCsrvUTest.F90, line 967
-  PET            2  Test Elapsed Time     2131.256990000000       msec.
+  PET            0  Test Elapsed Time     2099.016970000000       msec.

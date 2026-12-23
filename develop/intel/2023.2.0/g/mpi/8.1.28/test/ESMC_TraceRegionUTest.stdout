@@ -1,4 +1,7 @@
-2026-12-16 03:16:33
+2026-12-23 03:46:01
+Beginning Test, file ESMC_TraceRegionUTest.c, line 40
+Beginning Test, file ESMC_TraceRegionUTest.c, line 40NUMBER_OF_PROCESSORS 4
+PASS TraceRegionEnter, ESMC_TraceRegionUTest.c, line 48
 Beginning Test, file ESMC_TraceRegionUTest.c, line 40
 Beginning Test, file ESMC_TraceRegionUTest.c, line 40NUMBER_OF_PROCESSORS 4
 PASS TraceRegionEnter, ESMC_TraceRegionUTest.c, line 48
@@ -14,12 +17,9 @@ Beginning Test, file ESMC_TraceRegionUTest.c, line 40NUMBER_OF_PROCESSORS 4
 PASS TraceRegionEnter, ESMC_TraceRegionUTest.c, line 48
 PASS TraceRegionExit, ESMC_TraceRegionUTest.c, line 56
 Ending Test, file ESMC_TraceRegionUTest.c, line 60
-Beginning Test, file ESMC_TraceRegionUTest.c, line 40
-Beginning Test, file ESMC_TraceRegionUTest.c, line 40NUMBER_OF_PROCESSORS 4
-PASS TraceRegionEnter, ESMC_TraceRegionUTest.c, line 48
 PASS TraceRegionExit, ESMC_TraceRegionUTest.c, line 56
 Ending Test, file ESMC_TraceRegionUTest.c, line 60
-Ending Test, file ESMC_TraceRegionUTest.c, line 60 PET 1 Test Elapsed Time 0.713 msec.
-Ending Test, file ESMC_TraceRegionUTest.c, line 60 PET 2 Test Elapsed Time 0.754 msec.
-Ending Test, file ESMC_TraceRegionUTest.c, line 60 PET 3 Test Elapsed Time 0.712 msec.
-Ending Test, file ESMC_TraceRegionUTest.c, line 60 PET 0 Test Elapsed Time 1.056 msec.
+Ending Test, file ESMC_TraceRegionUTest.c, line 60 PET 1 Test Elapsed Time 0.703 msec.
+Ending Test, file ESMC_TraceRegionUTest.c, line 60 PET 2 Test Elapsed Time 0.693 msec.
+Ending Test, file ESMC_TraceRegionUTest.c, line 60 PET 3 Test Elapsed Time 0.71 msec.
+Ending Test, file ESMC_TraceRegionUTest.c, line 60 PET 0 Test Elapsed Time 0.952 msec.

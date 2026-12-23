@@ -1,4 +1,4 @@
-2026-12-16 03:24:02
+2026-12-23 03:53:30
   Beginning Test, file ESMF_VMSendVMRecvUTest.F90, line 78
   NUMBER_OF_PROCESSORS            4
   PASS  Receiving local data I4 Test, ESMF_VMSendVMRecvUTest.F90, line 127
@@ -23,7 +23,7 @@
   PASS  Sending local data Character String array Test, ESMF_VMSendVMRecvUTest.F90, line 479
   PASS  Verify local data after receive Character String array Test, ESMF_VMSendVMRecvUTest.F90, line 487
   Ending Test, file ESMF_VMSendVMRecvUTest.F90, line 492
-  PET            2  Test Elapsed Time     548.2418220000001       msec.
+  PET            2  Test Elapsed Time     531.5097300000000       msec.
   Beginning Test, file ESMF_VMSendVMRecvUTest.F90, line 78
   NUMBER_OF_PROCESSORS            4
   PASS  Receiving local data I4 Test, ESMF_VMSendVMRecvUTest.F90, line 127
@@ -48,7 +48,7 @@
   PASS  Sending local data Character String array Test, ESMF_VMSendVMRecvUTest.F90, line 479
   PASS  Verify local data after receive Character String array Test, ESMF_VMSendVMRecvUTest.F90, line 487
   Ending Test, file ESMF_VMSendVMRecvUTest.F90, line 492
-  PET            1  Test Elapsed Time     547.5569390000001       msec.
+  PET            1  Test Elapsed Time     530.8587410000001       msec.
   Beginning Test, file ESMF_VMSendVMRecvUTest.F90, line 78
   NUMBER_OF_PROCESSORS            4
   PASS  Sending local data I4 Test, ESMF_VMSendVMRecvUTest.F90, line 127
@@ -73,7 +73,7 @@
   PASS  Receiving local data Character String array Test, ESMF_VMSendVMRecvUTest.F90, line 479
   PASS  Verify local data after receive Character String array Test, ESMF_VMSendVMRecvUTest.F90, line 487
   Ending Test, file ESMF_VMSendVMRecvUTest.F90, line 492
-  PET            0  Test Elapsed Time     549.2462560000000       msec.
+  PET            0  Test Elapsed Time     532.2625120000001       msec.
   Beginning Test, file ESMF_VMSendVMRecvUTest.F90, line 78
   NUMBER_OF_PROCESSORS            4
   PASS  Receiving local data I4 Test, ESMF_VMSendVMRecvUTest.F90, line 127
@@ -98,4 +98,4 @@
   PASS  Sending local data Character String array Test, ESMF_VMSendVMRecvUTest.F90, line 479
   PASS  Verify local data after receive Character String array Test, ESMF_VMSendVMRecvUTest.F90, line 487
   Ending Test, file ESMF_VMSendVMRecvUTest.F90, line 492
-  PET            3  Test Elapsed Time     548.5619020000000       msec.
+  PET            3  Test Elapsed Time     531.7120290000000       msec.

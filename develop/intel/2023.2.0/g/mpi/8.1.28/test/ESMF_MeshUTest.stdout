@@ -1,14 +1,10 @@
-2026-12-16 03:16:33
+2026-12-23 03:46:01
   Beginning Test, file ESMF_MeshUTest.F90, line 110
   NUMBER_OF_PROCESSORS           4
   Beginning Test, file ESMF_MeshUTest.F90, line 110
   NUMBER_OF_PROCESSORS           4
-  PASS  Testing Mesh IsCreated for uncreated object, ESMF_MeshUTest.F90, line 13
- 4
   Beginning Test, file ESMF_MeshUTest.F90, line 110
   NUMBER_OF_PROCESSORS           4
-  PASS  Testing Mesh IsCreated for uncreated object, ESMF_MeshUTest.F90, line 13
- 4
   Beginning Test, file ESMF_MeshUTest.F90, line 110
   NUMBER_OF_PROCESSORS           4
   PASS  Testing Mesh IsCreated for uncreated object, ESMF_MeshUTest.F90, line 13
@@ -17,8 +13,12 @@
  4
   PASS  Testing Mesh IsCreated for uncreated object, ESMF_MeshUTest.F90, line 14
  2
+  PASS  Testing Mesh IsCreated for uncreated object, ESMF_MeshUTest.F90, line 13
+ 4
   PASS  Testing Mesh IsCreated for uncreated object, ESMF_MeshUTest.F90, line 14
  2
+  PASS  Testing Mesh IsCreated for uncreated object, ESMF_MeshUTest.F90, line 13
+ 4
   PASS  Testing Mesh IsCreated for uncreated object, ESMF_MeshUTest.F90, line 14
  2
   PASS  Testing Mesh IsCreated for uncreated object, ESMF_MeshUTest.F90, line 14
@@ -33,21 +33,27 @@
   PASS  Create test Mesh for IsCreated, ESMF_MeshUTest.F90, line 151
   PASS  Testing Mesh IsCreated for created object, ESMF_MeshUTest.F90, line 159
   PASS  Testing Mesh IsCreated for created object, ESMF_MeshUTest.F90, line 167
+  PASS  Testing MeshGet, accessing name, ESMF_MeshUTest.F90, line 175
   PASS  Create test Mesh for IsCreated, ESMF_MeshUTest.F90, line 151
   PASS  Testing Mesh IsCreated for created object, ESMF_MeshUTest.F90, line 159
   PASS  Testing Mesh IsCreated for created object, ESMF_MeshUTest.F90, line 167
-  PASS  Testing MeshGet, accessing name, ESMF_MeshUTest.F90, line 175
   PASS  Testing MeshGet, accessing name, ESMF_MeshUTest.F90, line 175
   PASS  Testing MeshGet, accessing name, ESMF_MeshUTest.F90, line 175
   PASS  Destroy test Mesh for IsCreated, ESMF_MeshUTest.F90, line 184
   PASS  Testing Mesh IsCreated for destroyed object, ESMF_MeshUTest.F90, line 19
  2
-  PASS  Destroy test Mesh for IsCreated, ESMF_MeshUTest.F90, line 184
-  PASS  Testing Mesh IsCreated for destroyed object, ESMF_MeshUTest.F90, line 19
- 2
-  PASS  Destroy test Mesh for IsCreated, ESMF_MeshUTest.F90, line 184
   PASS  Testing Mesh IsCreated for destroyed object, ESMF_MeshUTest.F90, line 20
  0
+  PASS  Destroy test Mesh for IsCreated, ESMF_MeshUTest.F90, line 184
+  PASS  Testing Mesh IsCreated for destroyed object, ESMF_MeshUTest.F90, line 19
+ 2
+  PASS  Destroy test Mesh for IsCreated, ESMF_MeshUTest.F90, line 184
+  PASS  Testing Mesh IsCreated for destroyed object, ESMF_MeshUTest.F90, line 19
+ 2
+  PASS  Testing Mesh IsCreated for destroyed object, ESMF_MeshUTest.F90, line 20
+ 0
+  PASS  Test creating a small 2x2 2D QUAD Mesh in 3 steps on 1 proc, ESMF_MeshUT
+ est.F90, line 343
   PASS  Destroy test Mesh for IsCreated, ESMF_MeshUTest.F90, line 184
   PASS  Testing Mesh IsCreated for destroyed object, ESMF_MeshUTest.F90, line 19
  2
@@ -55,12 +61,14 @@
  0
   PASS  Test creating a small 2x2 2D QUAD Mesh in 3 steps on 1 proc, ESMF_MeshUT
  est.F90, line 343
-  PASS  Testing Mesh IsCreated for destroyed object, ESMF_MeshUTest.F90, line 19
- 2
+  PASS  Test creating a small 2x2 2D QUAD Mesh in 3 steps on 1 proc, ESMF_MeshUT
+ est.F90, line 361
   PASS  Testing Mesh IsCreated for destroyed object, ESMF_MeshUTest.F90, line 20
  0
   PASS  Test creating a small 2x2 2D QUAD Mesh in 3 steps on 1 proc, ESMF_MeshUT
  est.F90, line 343
+  PASS  Test creating a small 2x2 2D QUAD Mesh in 3 steps on 1 proc, ESMF_MeshUT
+ est.F90, line 361
   PASS  Test creating a small 2x2 2D QUAD Mesh in 3 steps on 1 proc, ESMF_MeshUT
   PASS  Test creating a small 2x2 2D QUAD Mesh in 3 steps on 1 proc, ESMF_MeshUT
  est.F90, line 343
@@ -70,33 +78,22 @@
  est.F90, line 380
   PASS  Test creating a small 2x2 2D QUAD Mesh in 3 steps on 1 proc, ESMF_MeshUT
  est.F90, line 398
-  PASS  Testing Mesh IsCreated for destroyed object, ESMF_MeshUTest.F90, line 20
- 0
   PASS  Test creating a small 2x2 2D QUAD Mesh in 3 steps on 1 proc, ESMF_MeshUT
- est.F90, line 343
-  PASS  Test creating a small 2x2 2D QUAD Mesh in 3 steps on 1 proc, ESMF_MeshUT
- est.F90, line 361
-  PASS  Test creating a small 2x2 2D QUAD Mesh in 3 steps on 1 proc, ESMF_MeshUT
- est.F90, line 380
+ est.F90, line 417
   PASS  Test creating a small 2x2 2D QUAD Mesh in 3 steps on 1 proc, ESMF_MeshUT
  est.F90, line 361
   PASS  Test creating a small 2x2 2D QUAD Mesh in 3 steps on 1 proc, ESMF_MeshUT
  est.F90, line 380
   PASS  Test creating a small 2x2 2D QUAD Mesh in 3 steps on 1 proc, ESMF_MeshUT
  est.F90, line 398
-  PASS  Test creating a small 2x2 2D QUAD Mesh in 3 steps on 1 proc, ESMF_MeshUT
- est.F90, line 417
- est.F90, line 361
-  PASS  Test creating a small 2x2 2D QUAD Mesh in 3 steps on 1 proc, ESMF_MeshUT
  est.F90, line 380
   PASS  Test creating a small 2x2 2D QUAD Mesh in 3 steps on 1 proc, ESMF_MeshUT
  est.F90, line 398
   PASS  Test creating a small 2x2 2D QUAD Mesh in 3 steps on 1 proc, ESMF_MeshUT
  est.F90, line 417
   PASS  Test creating a small 2x2 2D QUAD Mesh in 3 steps on 1 proc, ESMF_MeshUT
- est.F90, line 417
   PASS  Test creating a small 2x2 2D QUAD Mesh in 3 steps on 1 proc, ESMF_MeshUT
- est.F90, line 436
+ est.F90, line 380
   PASS  Test creating a small 2x2 2D QUAD Mesh in 3 steps on 1 proc, ESMF_MeshUT
  est.F90, line 398
   PASS  Test creating a small 2x2 2D QUAD Mesh in 3 steps on 1 proc, ESMF_MeshUT
@@ -104,6 +101,9 @@
   PASS  Test creating a small 2x2 2D QUAD Mesh in 3 steps on 1 proc, ESMF_MeshUT
  est.F90, line 436
   PASS  Test creating a small 2x2 2D QUAD Mesh in 3 steps on 1 proc, ESMF_MeshUT
+ est.F90, line 417
+  PASS  Test creating a small 2x2 2D QUAD Mesh in 3 steps on 1 proc, ESMF_MeshUT
+ est.F90, line 436
  est.F90, line 436
   PASS  Test creating a small 2x2 2D QUAD Mesh in 3 steps on 1 proc, ESMF_MeshUT
  est.F90, line 436
@@ -333,17 +333,17 @@
  line 3027
   PASS  Test creating a Mesh with edges in 3 steps, ESMF_MeshUTest.F90, line 304
  0
-  Ending Test, file ESMF_MeshUTest.F90, line 3046
   PASS  Test creating a Mesh with edges in 3 steps, ESMF_MeshUTest.F90, line 304
  0
   Ending Test, file ESMF_MeshUTest.F90, line 3046
-  PASS  Test creating a Mesh with edges in 3 steps, ESMF_MeshUTest.F90, line 304
- 0
   Ending Test, file ESMF_MeshUTest.F90, line 3046
   PASS  Test creating a Mesh with edges in 3 steps, ESMF_MeshUTest.F90, line 304
  0
+  PASS  Test creating a Mesh with edges in 3 steps, ESMF_MeshUTest.F90, line 304
+ 0
   Ending Test, file ESMF_MeshUTest.F90, line 3046
-  PET           0  Test Elapsed Time    113.456000000000       msec.
-  PET           1  Test Elapsed Time    113.553000000000       msec.
-  PET           3  Test Elapsed Time    113.517000000000       msec.
-  PET           2  Test Elapsed Time    113.794000000000       msec.
+  Ending Test, file ESMF_MeshUTest.F90, line 3046
+  PET           1  Test Elapsed Time    113.238000000000       msec.
+  PET           3  Test Elapsed Time    113.341000000000       msec.
+  PET           2  Test Elapsed Time    113.496000000000       msec.
+  PET           0  Test Elapsed Time    113.514000000000       msec.

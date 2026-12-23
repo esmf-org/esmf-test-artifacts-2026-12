@@ -1,4 +1,4 @@
-2026-12-16 03:24:02
+2026-12-23 03:53:30
   Beginning Test, file ESMF_GridCompCreateUTest.F90, line 84
   NUMBER_OF_PROCESSORS            4
   PASS  Testing GridComp IsCreated w/o keyword for uncreated object, ESMF_GridCompCreateUTest.F90, line 92
@@ -417,7 +417,7 @@
   PASS  Creating a Component with empty petList Test, ESMF_GridCompCreateUTest.F90, line 1367
   PASS  Destroying a Component created with empty petList Test, ESMF_GridCompCreateUTest.F90, line 1378
   Ending Test, file ESMF_GridCompCreateUTest.F90, line 1382
-  PET            2  Test Elapsed Time     50.51013600000000       msec.
+  PET            3  Test Elapsed Time     49.66826700000000       msec.
   PASS  Config handling Test - configIsPresent value, ESMF_GridCompCreateUTest.F90, line 1013
   PASS  Config handling Test - get config, ESMF_GridCompCreateUTest.F90, line 1024
   PASS  Config handling Test - access attribute through config, ESMF_GridCompCreateUTest.F90, line 1035
@@ -464,7 +464,7 @@
   PASS  Creating a Component with empty petList Test, ESMF_GridCompCreateUTest.F90, line 1367
   PASS  Destroying a Component created with empty petList Test, ESMF_GridCompCreateUTest.F90, line 1378
   Ending Test, file ESMF_GridCompCreateUTest.F90, line 1382
-  PET            1  Test Elapsed Time     50.65796400000000       msec.
+  PET            0  Test Elapsed Time     49.65594600000001       msec.
   PASS  Config handling Test - configIsPresent value, ESMF_GridCompCreateUTest.F90, line 1013
   PASS  Config handling Test - get config, ESMF_GridCompCreateUTest.F90, line 1024
   PASS  Config handling Test - access attribute through config, ESMF_GridCompCreateUTest.F90, line 1035
@@ -511,7 +511,7 @@
   PASS  Creating a Component with empty petList Test, ESMF_GridCompCreateUTest.F90, line 1367
   PASS  Destroying a Component created with empty petList Test, ESMF_GridCompCreateUTest.F90, line 1378
   Ending Test, file ESMF_GridCompCreateUTest.F90, line 1382
-  PET            3  Test Elapsed Time     50.53259700000000       msec.
+  PET            1  Test Elapsed Time     49.75810600000000       msec.
   PASS  Config handling Test - configIsPresent value, ESMF_GridCompCreateUTest.F90, line 1013
   PASS  Config handling Test - get config, ESMF_GridCompCreateUTest.F90, line 1024
   PASS  Config handling Test - access attribute through config, ESMF_GridCompCreateUTest.F90, line 1035
@@ -558,4 +558,4 @@
   PASS  Creating a Component with empty petList Test, ESMF_GridCompCreateUTest.F90, line 1367
   PASS  Destroying a Component created with empty petList Test, ESMF_GridCompCreateUTest.F90, line 1378
   Ending Test, file ESMF_GridCompCreateUTest.F90, line 1382
-  PET            0  Test Elapsed Time     50.75411600000000       msec.
+  PET            2  Test Elapsed Time     50.01399600000001       msec.

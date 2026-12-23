@@ -1,4 +1,4 @@
-2026-12-16 03:24:02
+2026-12-23 03:53:30
   Beginning Test, file ESMF_AttPackDistGridUTest.F90, line 86
   NUMBER_OF_PROCESSORS            4
   PASS  Creating a custom Attribute package on a DistGrid Test, ESMF_AttPackDistGridUTest.F90, line 145
@@ -270,7 +270,7 @@
   PASS  Removing the entire Attribute package from a DistGrid Test, ESMF_AttPackDistGridUTest.F90, line 925
   PASS  Removing the entire Attribute package from a DistGrid Test, ESMF_AttPackDistGridUTest.F90, line 933
   Ending Test, file ESMF_AttPackDistGridUTest.F90, line 942
-  PET            0  Test Elapsed Time     4.449563000000000       msec.
+  PET            1  Test Elapsed Time     4.509115000000001       msec.
   PASS  Getting a char list Attribute in an Attribute package on a DistGrid Test, ESMF_AttPackDistGridUTest.F90, line 885
   PASS  Removeing an Attribute in an Attribute package on a DistGrid Test, ESMF_AttPackDistGridUTest.F90, line 893
   PASS  Getting a default Attribute character list in an Attribute package on a DistGrid Test, ESMF_AttPackDistGridUTest.F90, line 907
@@ -278,7 +278,7 @@
   PASS  Removing the entire Attribute package from a DistGrid Test, ESMF_AttPackDistGridUTest.F90, line 925
   PASS  Removing the entire Attribute package from a DistGrid Test, ESMF_AttPackDistGridUTest.F90, line 933
   Ending Test, file ESMF_AttPackDistGridUTest.F90, line 942
-  PET            1  Test Elapsed Time     4.487082999999999       msec.
+  PET            3  Test Elapsed Time     4.525925999999999       msec.
   PASS  Getting a char list Attribute in an Attribute package on a DistGrid Test, ESMF_AttPackDistGridUTest.F90, line 885
   PASS  Removeing an Attribute in an Attribute package on a DistGrid Test, ESMF_AttPackDistGridUTest.F90, line 893
   PASS  Getting a default Attribute character list in an Attribute package on a DistGrid Test, ESMF_AttPackDistGridUTest.F90, line 907
@@ -286,7 +286,7 @@
   PASS  Removing the entire Attribute package from a DistGrid Test, ESMF_AttPackDistGridUTest.F90, line 925
   PASS  Removing the entire Attribute package from a DistGrid Test, ESMF_AttPackDistGridUTest.F90, line 933
   Ending Test, file ESMF_AttPackDistGridUTest.F90, line 942
-  PET            3  Test Elapsed Time     4.487114000000000       msec.
+  PET            0  Test Elapsed Time     4.563235999999998       msec.
   PASS  Getting a char list Attribute in an Attribute package on a DistGrid Test, ESMF_AttPackDistGridUTest.F90, line 885
   PASS  Removeing an Attribute in an Attribute package on a DistGrid Test, ESMF_AttPackDistGridUTest.F90, line 893
   PASS  Getting a default Attribute character list in an Attribute package on a DistGrid Test, ESMF_AttPackDistGridUTest.F90, line 907
@@ -294,4 +294,4 @@
   PASS  Removing the entire Attribute package from a DistGrid Test, ESMF_AttPackDistGridUTest.F90, line 925
   PASS  Removing the entire Attribute package from a DistGrid Test, ESMF_AttPackDistGridUTest.F90, line 933
   Ending Test, file ESMF_AttPackDistGridUTest.F90, line 942
-  PET            2  Test Elapsed Time     4.787205999999999       msec.
+  PET            2  Test Elapsed Time     4.800070000000000       msec.

@@ -1,25 +1,25 @@
-2026-12-16 03:24:02
+2026-12-23 03:53:30
   Beginning Test, file ESMF_InfoCacheUTest.F90, line 60
   NUMBER_OF_PROCESSORS            4
   PASS  Initialize + Destroy, ESMF_InfoCacheUTest.F90, line 82
   PASS  Update for State, ESMF_InfoCacheUTest.F90, line 164
   Ending Test, file ESMF_InfoCacheUTest.F90, line 194
-  PET            1  Test Elapsed Time     4.242264999999999       msec.
+  PET            0  Test Elapsed Time     4.287799999999998       msec.
   Beginning Test, file ESMF_InfoCacheUTest.F90, line 60
   NUMBER_OF_PROCESSORS            4
   PASS  Initialize + Destroy, ESMF_InfoCacheUTest.F90, line 82
   PASS  Update for State, ESMF_InfoCacheUTest.F90, line 164
   Ending Test, file ESMF_InfoCacheUTest.F90, line 194
-  PET            2  Test Elapsed Time     4.219951999999999       msec.
+  PET            1  Test Elapsed Time     4.213741000000000       msec.
   Beginning Test, file ESMF_InfoCacheUTest.F90, line 60
   NUMBER_OF_PROCESSORS            4
   PASS  Initialize + Destroy, ESMF_InfoCacheUTest.F90, line 82
   PASS  Update for State, ESMF_InfoCacheUTest.F90, line 164
   Ending Test, file ESMF_InfoCacheUTest.F90, line 194
-  PET            3  Test Elapsed Time     4.294401999999999       msec.
+  PET            3  Test Elapsed Time     4.235773000000002       msec.
   Beginning Test, file ESMF_InfoCacheUTest.F90, line 60
   NUMBER_OF_PROCESSORS            4
   PASS  Initialize + Destroy, ESMF_InfoCacheUTest.F90, line 82
   PASS  Update for State, ESMF_InfoCacheUTest.F90, line 164
   Ending Test, file ESMF_InfoCacheUTest.F90, line 194
-  PET            0  Test Elapsed Time     4.562805000000000       msec.
+  PET            2  Test Elapsed Time     4.481282999999999       msec.

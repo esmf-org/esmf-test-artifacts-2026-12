@@ -1,4 +1,4 @@
-2026-12-16 03:24:02
+2026-12-23 03:53:30
   Beginning Test, file ESMF_FieldHaloUTest.F90, line 71
   NUMBER_OF_PROCESSORS            4
   PASS  grid Create Test-1, ESMF_FieldHaloUTest.F90, line 96
@@ -12,6 +12,19 @@
  Field base status = Ready
    Name = 'Field004'
  Base name    = Field004
+ Status: Base = Ready,  object = Ready
+ Proxy        = no
+ Root Info (Attributes):
+{
+  "ESMF": {
+    "Instance": {
+      "NamedAliasCount": 0
+    }
+  }
+} Field status =             4
+ gridrank =             2
+--- ESMCI::Array::print start ---
+ Base name    = Array006
  Status: Base = Ready,  object = Ready
  Proxy        = no
  Root Info (Attributes):
@@ -62,8 +75,8 @@ DistGrid dimCount = 2
 deCount = 4
 localDeCount = 1
 ~ local data in LocalArray for DE 1 ~
-LocalArrayPrint: Array at address 0x55e64bb51ab0:
-            rank = 2, typekind = 3, base_addr = 0x55e64bb51df0
+LocalArrayPrint: Array at address 0x556a62c78ac0:
+            rank = 2, typekind = 3, base_addr = 0x556a62c78e00
             dim[0] = 14  dim[1] = 9  
   Integer, *4, Dim 2, Data values:
 (-1,-1) =  1
@@ -129,8 +142,8 @@ DistGrid dimCount = 2
 deCount = 4
 localDeCount = 1
 ~ local data in LocalArray for DE 2 ~
-LocalArrayPrint: Array at address 0x55f202678cc0:
-            rank = 2, typekind = 3, base_addr = 0x55f202679000
+LocalArrayPrint: Array at address 0x55efc635fcd0:
+            rank = 2, typekind = 3, base_addr = 0x55efc6360010
             dim[0] = 14  dim[1] = 9  
   Integer, *4, Dim 2, Data values:
 (-1,-1) =  2
@@ -196,8 +209,8 @@ DistGrid dimCount = 2
 deCount = 4
 localDeCount = 1
 ~ local data in LocalArray for DE 3 ~
-LocalArrayPrint: Array at address 0x558eb1be9ab0:
-            rank = 2, typekind = 3, base_addr = 0x558eb1be9df0
+LocalArrayPrint: Array at address 0x559197529ac0:
+            rank = 2, typekind = 3, base_addr = 0x559197529e00
             dim[0] = 14  dim[1] = 9  
   Integer, *4, Dim 2, Data values:
 (-1,-1) =  3
@@ -222,27 +235,14 @@ LocalArrayPrint: Array at address 0x558eb1be9ab0:
 (11, 7) =  3
 (12, 7) =  3
 --- ESMCI::Array::print end ---
-} Field status =             4
- gridrank =             2
---- ESMCI::Array::print start ---
- Base name    = Array006
- Status: Base = Ready,  object = Ready
- Proxy        = no
- Root Info (Attributes):
-{
-  "ESMF": {
-    "Instance": {
-      "NamedAliasCount": 0
-    }
-  }
 }Array typekind/rank: Integer*4 / 2 
 ~ lower class' values ~
 DistGrid dimCount = 2
 deCount = 4
 localDeCount = 1
 ~ local data in LocalArray for DE 0 ~
-LocalArrayPrint: Array at address 0x55e9e034c220:
-            rank = 2, typekind = 3, base_addr = 0x55e9e034c560
+LocalArrayPrint: Array at address 0x55d9dfe3b230:
+            rank = 2, typekind = 3, base_addr = 0x55d9dfe3b570
             dim[0] = 14  dim[1] = 9  
   Integer, *4, Dim 2, Data values:
 (-1,-1) =  0
@@ -308,6 +308,44 @@ LocalArrayPrint: Array at address 0x55e9e034c220:
  Status: Base = Ready,  object = Ready
  Proxy        = no
  Root Info (Attributes):
+{
+  "ESMF": {
+    "Instance": {
+      "NamedAliasCount": 0
+    }
+  }
+}Array typekind/rank: Integer*4 / 2 
+~ lower class' values ~
+DistGrid dimCount = 2
+deCount = 4
+localDeCount = 1
+~ local data in LocalArray for DE 0 ~
+LocalArrayPrint: Array at address 0x55d9dfe3b230:
+            rank = 2, typekind = 3, base_addr = 0x55d9dfe3b570
+            dim[0] = 9  dim[1] = 14  
+  Integer, *4, Dim 2, Data values:
+(-1,-1) =  0
+( 0,-1) =  0
+( 1,-1) =  0
+( 2,-1) =  0
+( 3,-1) =  0
+( 4,-1) =  0
+( 5,-1) =  0
+( 6,-1) =  0
+( 7,-1) =  0
+(-1, 0) =  0
+  skipping to end ...
+( 7,11) =  3
+(-1,12) =  0
+( 0,12) =  0
+( 1,12) =  2
+( 2,12) =  2
+( 3,12) =  2
+( 4,12) =  2
+( 5,12) =  2
+( 6,12) =  3
+( 7,12) =  3
+--- ESMCI::Array::print end ---
  arrayrank =             2
  gridToFieldMap ungriddedLBound ungriddedUBound totalLWidth totalUWidth
             1           -1           -1                 2            2
@@ -361,8 +399,8 @@ DistGrid dimCount = 2
 deCount = 4
 localDeCount = 1
 ~ local data in LocalArray for DE 1 ~
-LocalArrayPrint: Array at address 0x55e64bb51ab0:
-            rank = 2, typekind = 3, base_addr = 0x55e64bb51df0
+LocalArrayPrint: Array at address 0x556a62c78ac0:
+            rank = 2, typekind = 3, base_addr = 0x556a62c78e00
             dim[0] = 9  dim[1] = 14  
   Integer, *4, Dim 2, Data values:
 (-1,-1) =  1
@@ -440,8 +478,8 @@ DistGrid dimCount = 2
 deCount = 4
 localDeCount = 1
 ~ local data in LocalArray for DE 2 ~
-LocalArrayPrint: Array at address 0x55f202678cc0:
-            rank = 2, typekind = 3, base_addr = 0x55f202679000
+LocalArrayPrint: Array at address 0x55efc635fcd0:
+            rank = 2, typekind = 3, base_addr = 0x55efc6360010
             dim[0] = 9  dim[1] = 14  
   Integer, *4, Dim 2, Data values:
 (-1,-1) =  2
@@ -519,8 +557,8 @@ DistGrid dimCount = 2
 deCount = 4
 localDeCount = 1
 ~ local data in LocalArray for DE 3 ~
-LocalArrayPrint: Array at address 0x558eb1be9ab0:
-            rank = 2, typekind = 3, base_addr = 0x558eb1be9df0
+LocalArrayPrint: Array at address 0x559197529ac0:
+            rank = 2, typekind = 3, base_addr = 0x559197529e00
             dim[0] = 9  dim[1] = 14  
   Integer, *4, Dim 2, Data values:
 (-1,-1) =  0
@@ -545,44 +583,6 @@ LocalArrayPrint: Array at address 0x558eb1be9ab0:
 ( 6,12) =  3
 ( 7,12) =  3
 --- ESMCI::Array::print end ---
-{
-  "ESMF": {
-    "Instance": {
-      "NamedAliasCount": 0
-    }
-  }
-}Array typekind/rank: Integer*4 / 2 
-~ lower class' values ~
-DistGrid dimCount = 2
-deCount = 4
-localDeCount = 1
-~ local data in LocalArray for DE 0 ~
-LocalArrayPrint: Array at address 0x55e9e034c220:
-            rank = 2, typekind = 3, base_addr = 0x55e9e034c560
-            dim[0] = 9  dim[1] = 14  
-  Integer, *4, Dim 2, Data values:
-(-1,-1) =  0
-( 0,-1) =  0
-( 1,-1) =  0
-( 2,-1) =  0
-( 3,-1) =  0
-( 4,-1) =  0
-( 5,-1) =  0
-( 6,-1) =  0
-( 7,-1) =  0
-(-1, 0) =  0
-  skipping to end ...
-( 7,11) =  3
-(-1,12) =  0
-( 0,12) =  0
-( 1,12) =  2
-( 2,12) =  2
-( 3,12) =  2
-( 4,12) =  2
-( 5,12) =  2
-( 6,12) =  3
-( 7,12) =  3
---- ESMCI::Array::print end ---
  arrayrank =             2
  gridToFieldMap ungriddedLBound ungriddedUBound totalLWidth totalUWidth
             1           -1           -1                 2            2
@@ -598,7 +598,7 @@ LocalArrayPrint: Array at address 0x55e9e034c220:
   PASS  Field Destroy Test-2, ESMF_FieldHaloUTest.F90, line 677
   PASS  Grid Destroy Test-2, ESMF_FieldHaloUTest.F90, line 684
   Ending Test, file ESMF_FieldHaloUTest.F90, line 692
-  PET            3  Test Elapsed Time     3.829821000000001       msec.
+  PET            1  Test Elapsed Time     3.743829000000001       msec.
  arrayrank =             2
  gridToFieldMap ungriddedLBound ungriddedUBound totalLWidth totalUWidth
             1           -1           -1                 2            2
@@ -614,7 +614,7 @@ LocalArrayPrint: Array at address 0x55e9e034c220:
   PASS  Field Destroy Test-2, ESMF_FieldHaloUTest.F90, line 677
   PASS  Grid Destroy Test-2, ESMF_FieldHaloUTest.F90, line 684
   Ending Test, file ESMF_FieldHaloUTest.F90, line 692
-  PET            0  Test Elapsed Time     3.904952000000000       msec.
+  PET            0  Test Elapsed Time     3.849558000000000       msec.
  arrayrank =             2
  gridToFieldMap ungriddedLBound ungriddedUBound totalLWidth totalUWidth
             1           -1           -1                 2            2
@@ -630,7 +630,7 @@ LocalArrayPrint: Array at address 0x55e9e034c220:
   PASS  Field Destroy Test-2, ESMF_FieldHaloUTest.F90, line 677
   PASS  Grid Destroy Test-2, ESMF_FieldHaloUTest.F90, line 684
   Ending Test, file ESMF_FieldHaloUTest.F90, line 692
-  PET            2  Test Elapsed Time     3.903078000000001       msec.
+  PET            2  Test Elapsed Time     3.842445000000000       msec.
  arrayrank =             2
  gridToFieldMap ungriddedLBound ungriddedUBound totalLWidth totalUWidth
             1           -1           -1                 2            2
@@ -646,4 +646,4 @@ LocalArrayPrint: Array at address 0x55e9e034c220:
   PASS  Field Destroy Test-2, ESMF_FieldHaloUTest.F90, line 677
   PASS  Grid Destroy Test-2, ESMF_FieldHaloUTest.F90, line 684
   Ending Test, file ESMF_FieldHaloUTest.F90, line 692
-  PET            1  Test Elapsed Time     4.194375000000000       msec.
+  PET            3  Test Elapsed Time     4.120906000000001       msec.

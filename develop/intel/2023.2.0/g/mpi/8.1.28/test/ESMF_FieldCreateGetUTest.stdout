@@ -1,4 +1,4 @@
-2026-12-16 03:16:33
+2026-12-23 03:46:01
   Beginning Test, file ESMF_FieldCreateGetUTest.F90, line 53
   NUMBER_OF_PROCESSORS           4
   Beginning Test, file ESMF_FieldCreateGetUTest.F90, line 53
@@ -9,11 +9,11 @@
   NUMBER_OF_PROCESSORS           4
   PASS  Creating an empty Field, ESMF_FieldCreateGetUTest.F90, line 62
   PASS  Creating an empty Field, ESMF_FieldCreateGetUTest.F90, line 62
-  PASS  Get info associated with the empty field, ESMF_FieldCreateGetUTest.F90, 
   PASS  Creating an empty Field, ESMF_FieldCreateGetUTest.F90, line 62
   PASS  Creating an empty Field, ESMF_FieldCreateGetUTest.F90, line 62
   PASS  Get info associated with the empty field, ESMF_FieldCreateGetUTest.F90, 
  line 70
+  PASS  Get info associated with the empty field, ESMF_FieldCreateGetUTest.F90, 
  line 70
   PASS  Get info associated with the empty field, ESMF_FieldCreateGetUTest.F90, 
  line 70
@@ -339,29 +339,35 @@
  dimension divisible, with extra padding and halo, 1,2 dimension swapped, ESMF_F
  ieldCreateGetUTest.F90, line 448
   PASS  Creating a Field from a fortran array 2d both dims distributed, neither 
- dimension divisible, with extra padding and halo, non unique gridToFieldMap, ES
- MF_FieldCreateGetUTest.F90, line 461
-  PASS  Creating a Field from a fortran array 2d both dims distributed, neither 
  dimension divisible, with extra padding and halo, 1,2 dimension swapped, ESMF_F
  ieldCreateGetUTest.F90, line 448
   PASS  Creating a Field from a fortran array 2d both dims distributed, neither 
  dimension divisible, with extra padding and halo, 1,2 dimension swapped, ESMF_F
  ieldCreateGetUTest.F90, line 448
   PASS  Creating a Field from a fortran array 2d both dims distributed, neither 
- dimension divisible, with extra padding and halo, non unique gridToFieldMap, ES
- MF_FieldCreateGetUTest.F90, line 461
-  PASS  Creating a Field from a fortran array 2d both dims distributed, neither 
- dimension divisible, with extra padding and halo, non unique gridToFieldMap, ES
- MF_FieldCreateGetUTest.F90, line 461
-  PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, 2nd dimens
- ion undistributed, 3rd dimension ungridded, ESMF_FieldCreateGetUTest.F90, line 
- 470
-  PASS  Creating a Field from a fortran array 2d both dims distributed, neither 
  dimension divisible, with extra padding and halo, 1,2 dimension swapped, ESMF_F
  ieldCreateGetUTest.F90, line 448
   PASS  Creating a Field from a fortran array 2d both dims distributed, neither 
  dimension divisible, with extra padding and halo, non unique gridToFieldMap, ES
  MF_FieldCreateGetUTest.F90, line 461
+  PASS  Creating a Field from a fortran array 2d both dims distributed, neither 
+ dimension divisible, with extra padding and halo, non unique gridToFieldMap, ES
+ MF_FieldCreateGetUTest.F90, line 461
+  PASS  Creating a Field from a fortran array 2d both dims distributed, neither 
+ dimension divisible, with extra padding and halo, non unique gridToFieldMap, ES
+ MF_FieldCreateGetUTest.F90, line 461
+  PASS  Creating a Field from a fortran array 2d both dims distributed, neither 
+ dimension divisible, with extra padding and halo, non unique gridToFieldMap, ES
+ MF_FieldCreateGetUTest.F90, line 461
+  PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, 2nd dimens
+ ion undistributed, 3rd dimension ungridded, ESMF_FieldCreateGetUTest.F90, line 
+ 470
+  PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, 2nd dimens
+ ion undistributed, 3rd dimension ungridded, ESMF_FieldCreateGetUTest.F90, line 
+ 470
+  PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, 2nd dimens
+ ion undistributed, 3rd dimension ungridded, ESMF_FieldCreateGetUTest.F90, line 
+ 470
   PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, 2nd dimens
  ion undistributed, 3rd dimension ungridded, ESMF_FieldCreateGetUTest.F90, line 
  470
@@ -369,14 +375,8 @@
  ion undistributed, 3rd dimension ungridded with specified ungriddedbounds, ESMF
  _FieldCreateGetUTest.F90, line 479
   PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, 2nd dimens
- ion undistributed, 3rd dimension ungridded, ESMF_FieldCreateGetUTest.F90, line 
- 470
-  PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, 2nd dimens
- ion undistributed, 3rd dimension ungridded, ESMF_FieldCreateGetUTest.F90, line 
- 470
-  PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, 2nd dimens
- ion undistributed, 3rd dimension ungridded with smaller pecified ungriddedbound
- s, ESMF_FieldCreateGetUTest.F90, line 488
+ ion undistributed, 3rd dimension ungridded with specified ungriddedbounds, ESMF
+ _FieldCreateGetUTest.F90, line 479
   PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, 2nd dimens
  ion undistributed, 3rd dimension ungridded with specified ungriddedbounds, ESMF
  _FieldCreateGetUTest.F90, line 479
@@ -384,20 +384,17 @@
  ion undistributed, 3rd dimension ungridded with specified ungriddedbounds, ESMF
  _FieldCreateGetUTest.F90, line 479
   PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, 2nd dimens
- ion undistributed, 3rd dimension ungridded with bigger specified ungriddedbound
- s, ESMF_FieldCreateGetUTest.F90, line 497
+ ion undistributed, 3rd dimension ungridded with smaller pecified ungriddedbound
+ s, ESMF_FieldCreateGetUTest.F90, line 488
   PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, 2nd dimens
  ion undistributed, 3rd dimension ungridded with smaller pecified ungriddedbound
  s, ESMF_FieldCreateGetUTest.F90, line 488
   PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, 2nd dimens
- ion undistributed, 3rd dimension ungridded with specified ungriddedbounds, ESMF
- _FieldCreateGetUTest.F90, line 479
+ ion undistributed, 3rd dimension ungridded with smaller pecified ungriddedbound
+ s, ESMF_FieldCreateGetUTest.F90, line 488
   PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, 2nd dimens
  ion undistributed, 3rd dimension ungridded with smaller pecified ungriddedbound
  s, ESMF_FieldCreateGetUTest.F90, line 488
-  PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, 1nd dimens
- ion undistributed, 3rd dimension ungridded, ESMF_FieldCreateGetUTest.F90, line 
- 506
   PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, 2nd dimens
  ion undistributed, 3rd dimension ungridded with bigger specified ungriddedbound
  s, ESMF_FieldCreateGetUTest.F90, line 497
@@ -405,20 +402,25 @@
  ion undistributed, 3rd dimension ungridded with bigger specified ungriddedbound
  s, ESMF_FieldCreateGetUTest.F90, line 497
   PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, 2nd dimens
- ion undistributed, 3rd dimension ungridded with smaller pecified ungriddedbound
- s, ESMF_FieldCreateGetUTest.F90, line 488
-  PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, 1nd dimens
- ion undistributed, 3rd dimension ungridded, ESMF_FieldCreateGetUTest.F90, line 
- 506
-  PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, 1nd dimens
- ion undistributed, 3rd dimension ungridded, ESMF_FieldCreateGetUTest.F90, line 
- 506
+ ion undistributed, 3rd dimension ungridded with bigger specified ungriddedbound
+ s, ESMF_FieldCreateGetUTest.F90, line 497
   PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, 2nd dimens
  ion undistributed, 3rd dimension ungridded with bigger specified ungriddedbound
  s, ESMF_FieldCreateGetUTest.F90, line 497
   PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, 1nd dimens
  ion undistributed, 3rd dimension ungridded, ESMF_FieldCreateGetUTest.F90, line 
  506
+  PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, 1nd dimens
+ ion undistributed, 3rd dimension ungridded, ESMF_FieldCreateGetUTest.F90, line 
+ 506
+  PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, 1nd dimens
+ ion undistributed, 3rd dimension ungridded, ESMF_FieldCreateGetUTest.F90, line 
+ 506
+  PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, 1nd dimens
+ ion undistributed, 3rd dimension ungridded, ESMF_FieldCreateGetUTest.F90, line 
+ 506
+  PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, grid has e
+ xtra padding, ESMF_FieldCreateGetUTest.F90, line 517
   PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, grid has e
  xtra padding, ESMF_FieldCreateGetUTest.F90, line 517
   PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, grid has e
@@ -431,15 +433,11 @@
   PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, grid has e
  xtra padding, use GetAllocBounds internally, ESMF_FieldCreateGetUTest.F90, line
   528
-  PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, grid has e
- xtra padding, use GetAllocBounds internally, ESMF_FieldCreateGetUTest.F90, line
-  528
-  PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, grid has e
- xtra padding, ESMF_FieldCreateGetUTest.F90, line 517
   PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, grid has n
  o extra padding, ESMF_FieldCreateGetUTest.F90, line 540
-  PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, grid has n
- o extra padding, ESMF_FieldCreateGetUTest.F90, line 540
+  PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, grid has e
+ xtra padding, use GetAllocBounds internally, ESMF_FieldCreateGetUTest.F90, line
+  528
   PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, grid has n
  o extra padding, ESMF_FieldCreateGetUTest.F90, line 540
   PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, grid has e
@@ -451,63 +449,62 @@
   PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, grid has e
  xtra padding, use GetAllocBounds internally, ESMF_FieldCreateGetUTest.F90, line
   552
-  PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, grid has e
- xtra padding, use GetAllocBounds internally, ESMF_FieldCreateGetUTest.F90, line
-  552
+  PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, grid has n
+ o extra padding, ESMF_FieldCreateGetUTest.F90, line 540
+  PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, grid has n
+ o extra padding, ESMF_FieldCreateGetUTest.F90, line 540
   PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, grid has e
  xtra padding, cornor stagger, ESMF_FieldCreateGetUTest.F90, line 563
   PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, grid has e
  xtra padding, cornor stagger, ESMF_FieldCreateGetUTest.F90, line 563
-  PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, grid has n
- o extra padding, ESMF_FieldCreateGetUTest.F90, line 540
+  PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, grid has e
+ xtra padding, use GetAllocBounds internally, ESMF_FieldCreateGetUTest.F90, line
+  552
   PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, grid has e
  xtra padding, cornor stagger, use GetAllocBounds internally, ESMF_FieldCreateGe
  tUTest.F90, line 574
   PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, grid has e
- xtra padding, cornor stagger, use GetAllocBounds internally, ESMF_FieldCreateGe
- tUTest.F90, line 574
-  PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, grid has e
- xtra padding, cornor stagger, ESMF_FieldCreateGetUTest.F90, line 563
-  PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, grid has e
  xtra padding, use GetAllocBounds internally, ESMF_FieldCreateGetUTest.F90, line
   552
+  PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, grid has e
+ xtra padding, cornor stagger, use GetAllocBounds internally, ESMF_FieldCreateGe
+ tUTest.F90, line 574
   PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, grid has n
  o extra padding, corner stagger, ESMF_FieldCreateGetUTest.F90, line 586
   PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, grid has n
  o extra padding, corner stagger, ESMF_FieldCreateGetUTest.F90, line 586
   PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, grid has e
- xtra padding, cornor stagger, use GetAllocBounds internally, ESMF_FieldCreateGe
- tUTest.F90, line 574
-  PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, grid has n
- o extra padding, corner stagger, use GetAllocBounds internally, ESMF_FieldCreat
- eGetUTest.F90, line 598
+ xtra padding, cornor stagger, ESMF_FieldCreateGetUTest.F90, line 563
   PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, grid has e
  xtra padding, cornor stagger, ESMF_FieldCreateGetUTest.F90, line 563
   PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, grid has n
  o extra padding, corner stagger, use GetAllocBounds internally, ESMF_FieldCreat
  eGetUTest.F90, line 598
   PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, grid has n
- o extra padding, corner stagger, ESMF_FieldCreateGetUTest.F90, line 586
+ o extra padding, corner stagger, use GetAllocBounds internally, ESMF_FieldCreat
+ eGetUTest.F90, line 598
+  PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, grid has e
+ xtra padding, cornor stagger, use GetAllocBounds internally, ESMF_FieldCreateGe
+ tUTest.F90, line 574
   PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, grid has e
  xtra padding, cornor stagger, use GetAllocBounds internally, ESMF_FieldCreateGe
  tUTest.F90, line 574
   PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, grid has n
- o extra padding, corner stagger, use GetAllocBounds internally, ESMF_FieldCreat
- eGetUTest.F90, line 598
+ o extra padding, corner stagger, ESMF_FieldCreateGetUTest.F90, line 586
+  PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, grid has n
+ o extra padding, corner stagger, ESMF_FieldCreateGetUTest.F90, line 586
+  PASS  Creating a Field from a fortran array 3d 1,3 dim distributed, 2nd dimens
+ ion undistributed, 1,3 dimension swapped, ESMF_FieldCreateGetUTest.F90, line 61
+ 3
   PASS  Creating a Field from a fortran array 3d 1,3 dim distributed, 2nd dimens
  ion undistributed, 1,3 dimension swapped, ESMF_FieldCreateGetUTest.F90, line 61
  3
   PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, grid has n
- o extra padding, corner stagger, ESMF_FieldCreateGetUTest.F90, line 586
-  PASS  Creating a Field from a fortran array 3d 1,3 dim distributed, 2nd dimens
- ion undistributed, 1,3 dimension swapped, ESMF_FieldCreateGetUTest.F90, line 61
- 3
+ o extra padding, corner stagger, use GetAllocBounds internally, ESMF_FieldCreat
+ eGetUTest.F90, line 598
   PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, grid has n
  o extra padding, corner stagger, use GetAllocBounds internally, ESMF_FieldCreat
  eGetUTest.F90, line 598
-  PASS  Creating a Field from a fortran array 3d 1,3 dim distributed, 2nd dimens
- ion undistributed, 1,3 dimension swapped, ESMF_FieldCreateGetUTest.F90, line 61
- 3
   PASS  Creating a Field from a fortran array 3d 1,3 dim distributed, 2nd dimens
  ion undistributed, 1,3 dimension swapped, use GetAllocBounds internally, ESMF_F
  ieldCreateGetUTest.F90, line 628
@@ -516,6 +513,12 @@
  ieldCreateGetUTest.F90, line 628
   PASS  Creating a Field from a fortran array 3d 1,3 dim distributed, 2nd dimens
  ion undistributed, 1,3 dimension swapped, ESMF_FieldCreateGetUTest.F90, line 61
+ 3
+  PASS  Creating a Field from a fortran array 3d 1,3 dim distributed, 2nd dimens
+ ion undistributed, 1,3 dimension swapped, ESMF_FieldCreateGetUTest.F90, line 61
+ 3
+  PASS  Creating a Field from a fortran array 3d 2,3 dim distributed, 1st dimens
+ ion undistributed, 2,3 dimension swapped, ESMF_FieldCreateGetUTest.F90, line 64
  3
   PASS  Creating a Field from a fortran array 3d 1,3 dim distributed, 2nd dimens
  ion undistributed, 1,3 dimension swapped, use GetAllocBounds internally, ESMF_F
@@ -523,15 +526,9 @@
   PASS  Creating a Field from a fortran array 3d 2,3 dim distributed, 1st dimens
  ion undistributed, 2,3 dimension swapped, ESMF_FieldCreateGetUTest.F90, line 64
  3
-  PASS  Creating a Field from a fortran array 3d 2,3 dim distributed, 1st dimens
- ion undistributed, 2,3 dimension swapped, ESMF_FieldCreateGetUTest.F90, line 64
- 3
   PASS  Creating a Field from a fortran array 3d 1,3 dim distributed, 2nd dimens
  ion undistributed, 1,3 dimension swapped, use GetAllocBounds internally, ESMF_F
  ieldCreateGetUTest.F90, line 628
-  PASS  Creating a Field from a fortran array 3d 2,3 dim distributed, 1st dimens
- ion undistributed, 2,3 dimension swapped, ESMF_FieldCreateGetUTest.F90, line 64
- 3
   PASS  Creating a Field from a fortran array 3d 2,3 dim distributed, 1st dimens
  ion undistributed, 2,3 dimension swapped, use GetAllocBounds internally, ESMF_F
  ieldCreateGetUTest.F90, line 658
@@ -540,95 +537,98 @@
  ieldCreateGetUTest.F90, line 658
   PASS  Creating a Field from a fortran array, 2d, both dimensions distributed, 
  ESMF_FieldCreateGetUTest.F90, line 666
-  PASS  Creating a Field from a fortran array, 2d, both dimensions distributed, 
- ESMF_FieldCreateGetUTest.F90, line 666
-  PASS  Creating a Field from a fortran array pointer, 2d, both dimensions distr
- ibuted, ESMF_FieldCreateGetUTest.F90, line 674
-  PASS  Creating a Field from a fortran array 3d 2,3 dim distributed, 1st dimens
- ion undistributed, 2,3 dimension swapped, use GetAllocBounds internally, ESMF_F
- ieldCreateGetUTest.F90, line 658
-  PASS  Creating a Field from a fortran array pointer, 2d, both dimensions distr
- ibuted, ESMF_FieldCreateGetUTest.F90, line 674
   PASS  Creating a Field from a fortran array 3d 2,3 dim distributed, 1st dimens
  ion undistributed, 2,3 dimension swapped, ESMF_FieldCreateGetUTest.F90, line 64
  3
   PASS  Creating a Field from a fortran array, 2d, both dimensions distributed, 
  ESMF_FieldCreateGetUTest.F90, line 666
-  PASS  Creating a Field from a fortran array pointer, 2d, one dimension distrib
- uted, ESMF_FieldCreateGetUTest.F90, line 682
-  PASS  Creating a Field from a fortran array pointer, 2d, one dimension distrib
- uted, ESMF_FieldCreateGetUTest.F90, line 682
   PASS  Creating a Field from a fortran array pointer, 2d, both dimensions distr
  ibuted, ESMF_FieldCreateGetUTest.F90, line 674
-  PASS  Creating a Field from a fortran array, 2d, both dimensions distributed, 
- with halo width, ESMF_FieldCreateGetUTest.F90, line 691
-  PASS  Creating a Field from a fortran array, 2d, both dimensions distributed, 
- with halo width, ESMF_FieldCreateGetUTest.F90, line 691
-  PASS  Creating a Field from a fortran array, 2d, both dimensions distributed, 
- with halo width, gridToFieldMap has dimensions swapped, ESMF_FieldCreateGetUTes
- t.F90, line 701
+  PASS  Creating a Field from a fortran array 3d 2,3 dim distributed, 1st dimens
+ ion undistributed, 2,3 dimension swapped, ESMF_FieldCreateGetUTest.F90, line 64
+ 3
+  PASS  Creating a Field from a fortran array pointer, 2d, both dimensions distr
+ ibuted, ESMF_FieldCreateGetUTest.F90, line 674
   PASS  Creating a Field from a fortran array pointer, 2d, one dimension distrib
  uted, ESMF_FieldCreateGetUTest.F90, line 682
-  PASS  Creating a Field from a fortran array, 2d, both dimensions distributed, 
- with halo width, gridToFieldMap has dimensions swapped, ESMF_FieldCreateGetUTes
- t.F90, line 701
   PASS  Creating a Field from a fortran array 3d 2,3 dim distributed, 1st dimens
  ion undistributed, 2,3 dimension swapped, use GetAllocBounds internally, ESMF_F
  ieldCreateGetUTest.F90, line 658
-  PASS  Creating a Field from a fortran array, 2d, both dimensions distributed, 
- with halo width and gridToFieldMap, ESMF_FieldCreateGetUTest.F90, line 710
+  PASS  Creating a Field from a fortran array pointer, 2d, one dimension distrib
+ uted, ESMF_FieldCreateGetUTest.F90, line 682
   PASS  Creating a Field from a fortran array, 2d, both dimensions distributed, 
  ESMF_FieldCreateGetUTest.F90, line 666
   PASS  Creating a Field from a fortran array, 2d, both dimensions distributed, 
  with halo width, ESMF_FieldCreateGetUTest.F90, line 691
   PASS  Creating a Field from a fortran array, 2d, both dimensions distributed, 
- with halo width and gridToFieldMap, ESMF_FieldCreateGetUTest.F90, line 710
+ with halo width, gridToFieldMap has dimensions swapped, ESMF_FieldCreateGetUTes
+ t.F90, line 701
+  PASS  Creating a Field from a fortran array 3d 2,3 dim distributed, 1st dimens
+ ion undistributed, 2,3 dimension swapped, use GetAllocBounds internally, ESMF_F
+ ieldCreateGetUTest.F90, line 658
+  PASS  Creating a Field from a fortran array, 2d, both dimensions distributed, 
+ with halo width, ESMF_FieldCreateGetUTest.F90, line 691
   PASS  Creating a Field from a fortran array, 2d, both dimensions distributed, 
  with halo width, gridToFieldMap has dimensions swapped, ESMF_FieldCreateGetUTes
  t.F90, line 701
   PASS  Creating a Field from a fortran array pointer, 2d, both dimensions distr
  ibuted, ESMF_FieldCreateGetUTest.F90, line 674
+  PASS  Creating a Field from a fortran array, 2d, both dimensions distributed, 
+ ESMF_FieldCreateGetUTest.F90, line 666
   PASS  Creating a Field from a fortran array, 2d, both dimensions distributed, 
  with halo width and gridToFieldMap, ESMF_FieldCreateGetUTest.F90, line 710
   PASS  Creating a Field from a fortran array pointer, 2d, one dimension distrib
  uted, ESMF_FieldCreateGetUTest.F90, line 682
-  PASS  Creating a Field from a fortran array, 3d, 1,2 dimensions distributed, w
- ith halo width, ESMF_FieldCreateGetUTest.F90, line 719
-  PASS  Creating a Field from a fortran array, 3d, 1,2 dimensions distributed, w
- ith halo width, ESMF_FieldCreateGetUTest.F90, line 719
+  PASS  Creating a Field from a fortran array, 2d, both dimensions distributed, 
+ with halo width and gridToFieldMap, ESMF_FieldCreateGetUTest.F90, line 710
+  PASS  Creating a Field from a fortran array pointer, 2d, both dimensions distr
+ ibuted, ESMF_FieldCreateGetUTest.F90, line 674
   PASS  Creating a Field from a fortran array, 2d, both dimensions distributed, 
  with halo width, ESMF_FieldCreateGetUTest.F90, line 691
+  PASS  Creating a Field from a fortran array pointer, 2d, one dimension distrib
+ uted, ESMF_FieldCreateGetUTest.F90, line 682
   PASS  Creating a Field from a fortran array, 2d, both dimensions distributed, 
  with halo width, gridToFieldMap has dimensions swapped, ESMF_FieldCreateGetUTes
  t.F90, line 701
   PASS  Creating a Field from a fortran array, 3d, 1,2 dimensions distributed, w
  ith halo width, ESMF_FieldCreateGetUTest.F90, line 719
+  PASS  Creating a Field from a fortran array, 2d, both dimensions distributed, 
+ with halo width, ESMF_FieldCreateGetUTest.F90, line 691
+  PASS  Creating a Field from a fortran array, 3d, 1,2 dimensions distributed, w
+ ith halo width, ESMF_FieldCreateGetUTest.F90, line 719
+  PASS  Creating a Field from a fortran array, 2d, both dimensions distributed, 
+ with halo width and gridToFieldMap, ESMF_FieldCreateGetUTest.F90, line 710
+  PASS  Creating a Field from a fortran array, 2d, both dimensions distributed, 
+ with halo width, gridToFieldMap has dimensions swapped, ESMF_FieldCreateGetUTes
+ t.F90, line 701
   PASS  Creating a Field from a fortran array, 2d, both dimensions distributed, 
  with halo width and gridToFieldMap, ESMF_FieldCreateGetUTest.F90, line 710
   PASS  Creating a Field from a fortran array, 3d, 1,2 dimensions distributed, w
  ith halo width and gridToFieldMap /2,1/, ESMF_FieldCreateGetUTest.F90, line 728
   PASS  Creating a Field from a fortran array, 3d, 1,2 dimensions distributed, w
- ith halo width and gridToFieldMap /2,1/, ESMF_FieldCreateGetUTest.F90, line 728
+ ith halo width, ESMF_FieldCreateGetUTest.F90, line 719
   PASS  Creating a Field from a fortran array, 3d, 1,2 dimensions distributed, w
  ith halo width and gridToFieldMap /2,1/, ESMF_FieldCreateGetUTest.F90, line 728
   PASS  Creating a Field from a fortran array, 3d, 1,2 dimensions distributed, w
  ith halo width, ESMF_FieldCreateGetUTest.F90, line 719
   PASS  Creating a Field from a fortran array, 3d, 1,3 dimensions distributed, w
  ith halo width and gridToFieldMap /1,3/, ESMF_FieldCreateGetUTest.F90, line 737
-  PASS  Creating a Field from a fortran array, 3d, 1,3 dimensions distributed, w
- ith halo width and gridToFieldMap /1,3/, ESMF_FieldCreateGetUTest.F90, line 737
+  PASS  Creating a Field from a fortran array, 3d, 1,2 dimensions distributed, w
+ ith halo width and gridToFieldMap /2,1/, ESMF_FieldCreateGetUTest.F90, line 728
   PASS  Creating a Field from a fortran array, 3d, 1,3 dimensions distributed, w
  ith halo width and gridToFieldMap /1,3/, ESMF_FieldCreateGetUTest.F90, line 737
   PASS  Creating a Field from a fortran array, 3d, 1,2 dimensions distributed, w
  ith halo width and gridToFieldMap /2,1/, ESMF_FieldCreateGetUTest.F90, line 728
+  PASS  Creating a Field from a fortran array, 3d, 1,3 dimensions distributed, w
+ ith halo width and gridToFieldMap /1,3/, ESMF_FieldCreateGetUTest.F90, line 737
   PASS  Creating a Field from a fortran array, 3d, 1,3 dimensions distributed, w
  ith halo width and gridToFieldMap /3,1/, ESMF_FieldCreateGetUTest.F90, line 746
   PASS  Creating a Field from a fortran array, 3d, 1,3 dimensions distributed, w
  ith halo width and gridToFieldMap /3,1/, ESMF_FieldCreateGetUTest.F90, line 746
   PASS  Creating a Field from a fortran array, 3d, 1,3 dimensions distributed, w
- ith halo width and gridToFieldMap /3,1/, ESMF_FieldCreateGetUTest.F90, line 746
-  PASS  Creating a Field from a fortran array, 3d, 1,3 dimensions distributed, w
  ith halo width and gridToFieldMap /1,3/, ESMF_FieldCreateGetUTest.F90, line 737
+  PASS  Creating a Field from a fortran array, 3d, 1,3 dimensions distributed, w
+ ith halo width and gridToFieldMap /3,1/, ESMF_FieldCreateGetUTest.F90, line 746
   PASS  Creating a Field from a fortran array, 3d, 1,3 dimensions distributed, w
  ith halo width and gridToFieldMap /3,1/, ESMF_FieldCreateGetUTest.F90, line 746
   PASS  Creating a Field from a fortran array 3d all dims distributed, with halo
@@ -648,17 +648,17 @@
   PASS  Creating a Field from a fortran array 3d all dims distributed, with halo
   width, fieldget checked, ESMF_FieldCreateGetUTest.F90, line 773
   PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, 1,2 dimens
- ion swapped, fieldget checked, ESMF_FieldCreateGetUTest.F90, line 800
-  PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, 1,2 dimens
  ion swapped, ESMF_FieldCreateGetUTest.F90, line 786
   PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, 1,2 dimens
  ion swapped, ESMF_FieldCreateGetUTest.F90, line 786
-  PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, 1,2 dimens
- ion swapped, fieldget checked, ESMF_FieldCreateGetUTest.F90, line 800
   PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, 1,2 dimens
  ion swapped, fieldget checked, ESMF_FieldCreateGetUTest.F90, line 800
   PASS  Creating a Field from a fortran array 3d all dims distributed, with halo
   width, fieldget checked, ESMF_FieldCreateGetUTest.F90, line 773
+  PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, 1,2 dimens
+ ion swapped, fieldget checked, ESMF_FieldCreateGetUTest.F90, line 800
+  PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, 1,2 dimens
+ ion swapped, fieldget checked, ESMF_FieldCreateGetUTest.F90, line 800
   PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, 1,2 dimens
  ion swapped, ESMF_FieldCreateGetUTest.F90, line 786
   PASS  Creating a Field from a fortran array 3d grid 2d distgrid 2d, 1,2 dimens
@@ -706,21 +706,6 @@
   PASS  Creating a Field from a fortran array 3d all dims distributed, with halo
  , corner stagger, get test, grid without padding, ESMF_FieldCreateGetUTest.F90,
   line 877
-  PASS  Creating a Field from a fortran array 2d both dims distributed, with ext
- ra padding and halo, 1,2 dimension swapped, ESMF_FieldCreateGetUTest.F90, line 
- 889
-  PASS  Creating a Field from a fortran array 2d both dims distributed and divis
- ible, with extra padding and halo, 1,2 dimension swapped, ESMF_FieldCreateGetUT
- est.F90, line 901
-  PASS  Creating a Field from a fortran array 2d both dims distributed, neither 
- dimension divisible, with extra padding and halo, 1,2 dimension swapped, ESMF_F
- ieldCreateGetUTest.F90, line 914
-  PASS  Creating a Field from a fortran array 3d all dims distributed, neither d
- imension divisible, with halo, non unique gridToFieldMap, ESMF_FieldCreateGetUT
- est.F90, line 929
-  PASS  Creating a Field from a fortran array 3d all dims distributed, with halo
- , corner stagger, get test, grid without padding, ESMF_FieldCreateGetUTest.F90,
-  line 877
   PASS  Creating a Field from a fortran array 3d all dims distributed, with halo
  , corner stagger, get test, grid without padding, ESMF_FieldCreateGetUTest.F90,
   line 877
@@ -736,18 +721,24 @@
   PASS  Creating a Field from a fortran array 2d both dims distributed and divis
  ible, with extra padding and halo, 1,2 dimension swapped, ESMF_FieldCreateGetUT
  est.F90, line 901
-  PASS  Creating a Field from a fortran array 2d both dims distributed, neither 
- dimension divisible, with extra padding and halo, 1,2 dimension swapped, ESMF_F
- ieldCreateGetUTest.F90, line 914
   PASS  Creating a Field from a fortran array 3d all dims distributed, with halo
  , corner stagger, get test, grid without padding, ESMF_FieldCreateGetUTest.F90,
   line 877
-  PASS  Creating a Field from a fortran array 3d all dims distributed, neither d
- imension divisible, with halo, non unique gridToFieldMap, ESMF_FieldCreateGetUT
- est.F90, line 929
+  PASS  Creating a Field from a fortran array 3d all dims distributed, with halo
+ , corner stagger, get test, grid without padding, ESMF_FieldCreateGetUTest.F90,
+  line 877
   PASS  Creating a Field from a fortran array 2d both dims distributed, neither 
  dimension divisible, with extra padding and halo, 1,2 dimension swapped, ESMF_F
  ieldCreateGetUTest.F90, line 914
+  PASS  Creating a Field from a fortran array 2d both dims distributed, neither 
+ dimension divisible, with extra padding and halo, 1,2 dimension swapped, ESMF_F
+ ieldCreateGetUTest.F90, line 914
+  PASS  Creating a Field from a fortran array 2d both dims distributed, with ext
+ ra padding and halo, 1,2 dimension swapped, ESMF_FieldCreateGetUTest.F90, line 
+ 889
+  PASS  Creating a Field from a fortran array 3d all dims distributed, neither d
+ imension divisible, with halo, non unique gridToFieldMap, ESMF_FieldCreateGetUT
+ est.F90, line 929
   PASS  Creating a Field from a fortran array 3d all dims distributed, neither d
  imension divisible, with halo, non unique gridToFieldMap, ESMF_FieldCreateGetUT
  est.F90, line 929
@@ -757,9 +748,18 @@
   PASS  Creating a Field from a fortran array 2d both dims distributed and divis
  ible, with extra padding and halo, 1,2 dimension swapped, ESMF_FieldCreateGetUT
  est.F90, line 901
+  PASS  Creating a Field from a fortran array 2d both dims distributed and divis
+ ible, with extra padding and halo, 1,2 dimension swapped, ESMF_FieldCreateGetUT
+ est.F90, line 901
   PASS  Creating a Field from a fortran array 2d both dims distributed, neither 
  dimension divisible, with extra padding and halo, 1,2 dimension swapped, ESMF_F
  ieldCreateGetUTest.F90, line 914
+  PASS  Creating a Field from a fortran array 2d both dims distributed, neither 
+ dimension divisible, with extra padding and halo, 1,2 dimension swapped, ESMF_F
+ ieldCreateGetUTest.F90, line 914
+  PASS  Creating a Field from a fortran array 3d all dims distributed, neither d
+ imension divisible, with halo, non unique gridToFieldMap, ESMF_FieldCreateGetUT
+ est.F90, line 929
   PASS  Creating a Field from a fortran array 3d all dims distributed, neither d
  imension divisible, with halo, non unique gridToFieldMap, ESMF_FieldCreateGetUT
  est.F90, line 929
@@ -771,6 +771,9 @@
  imension divisible, with halo, ESMF_FieldCreateGetUTest.F90, line 944
   PASS  Creating a Field from a fortran array 3d all dims distributed, neither d
  imension divisible, with halo, ESMF_FieldCreateGetUTest.F90, line 944
+  PASS  Creating a Field from a fortran array 3d all dims distributed, neither d
+ imension divisible, with extra padding and halo, ESMF_FieldCreateGetUTest.F90, 
+ line 958
   PASS  Creating a Field from a fortran array 3d all dims distributed, neither d
  imension divisible, with extra padding and halo, ESMF_FieldCreateGetUTest.F90, 
  line 958
@@ -784,8 +787,8 @@
  imension divisible, minindex starts from numbers greater than 1, with halo and 
  data copy, ESMF_FieldCreateGetUTest.F90, line 974
   PASS  Creating a Field from a fortran array 3d all dims distributed, neither d
- imension divisible, with extra padding and halo, ESMF_FieldCreateGetUTest.F90, 
- line 958
+ imension divisible, minindex starts from numbers greater than 1, with halo and 
+ data copy, ESMF_FieldCreateGetUTest.F90, line 974
   PASS  Creating a Field from a fortran array 3d all dims distributed, neither d
  imension divisible, minindex starts from numbers greater than 1, with halo and 
  data copy, ESMF_FieldCreateGetUTest.F90, line 974
@@ -796,8 +799,8 @@
  imension divisible, with extra padding, halo, and data copy, ESMF_FieldCreateGe
  tUTest.F90, line 989
   PASS  Creating a Field from a fortran array 3d all dims distributed, neither d
- imension divisible, minindex starts from numbers greater than 1, with halo and 
- data copy, ESMF_FieldCreateGetUTest.F90, line 974
+ imension divisible, with extra padding, halo, and data copy, ESMF_FieldCreateGe
+ tUTest.F90, line 989
   PASS  Creating a Field from a fortran array 3d all dims distributed, neither d
  imension divisible, with extra padding, halo, and data copy, ESMF_FieldCreateGe
  tUTest.F90, line 989
@@ -806,18 +809,15 @@
  tUTest.F90, line 989
   PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds, ESMF_FieldCr
  eateGetUTest.F90, line 1004
-  PASS  Creating a Field from a fortran array 3d all dims distributed, neither d
- imension divisible, with extra padding, halo, and data copy, ESMF_FieldCreateGe
- tUTest.F90, line 989
+  PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds, ESMF_FieldCr
+ eateGetUTest.F90, line 1004
+  PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds, ESMF_FieldCr
+ eateGetUTest.F90, line 1004
   PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds, ESMF_FieldCr
  eateGetUTest.F90, line 1004
   PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds allocate the 
  Fortran array from bounds instead of counts, ESMF_FieldCreateGetUTest.F90, line
   1018
-  PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds, ESMF_FieldCr
- eateGetUTest.F90, line 1004
-  PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds, ESMF_FieldCr
- eateGetUTest.F90, line 1004
   PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds allocate the 
  Fortran array from bounds instead of counts, ESMF_FieldCreateGetUTest.F90, line
   1018
@@ -868,19 +868,19 @@
  line 1168
   PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
   interface, irregular gridToFieldMap, ESMF_FieldCreateGetUTest.F90, line 1112
+  PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
+  interface, fieldget=true, ESMF_FieldCreateGetUTest.F90, line 1093
   PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
   interface, irregular gridToFieldMap, data copy, ESMF_FieldCreateGetUTest.F90, 
  line 1188
   PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
-  interface, fieldget=true, ESMF_FieldCreateGetUTest.F90, line 1093
-  PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
   interface, irregular gridToFieldMap, ESMF_FieldCreateGetUTest.F90, line 1131
-  PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
-  interface, irregular gridToFieldMap, edge1 stagger, ESMF_FieldCreateGetUTest.F
- 90, line 1208
   PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
   interface, irregular gridToFieldMap, data copy, ESMF_FieldCreateGetUTest.F90, 
  line 1168
+  PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
+  interface, irregular gridToFieldMap, edge1 stagger, ESMF_FieldCreateGetUTest.F
+ 90, line 1208
   PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
   interface, irregular gridToFieldMap, ESMF_FieldCreateGetUTest.F90, line 1112
   PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
@@ -904,13 +904,13 @@
   interface, irregular gridToFieldMap, edge1 stagger, ESMF_FieldCreateGetUTest.F
  90, line 1208
   PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
-  interface, irregular gridToFieldMap, edge1 stagger distgrid padded, ESMF_Field
- CreateGetUTest.F90, line 1250
-  PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
   interface, irregular gridToFieldMap, ESMF_FieldCreateGetUTest.F90, line 1131
   PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
   interface, irregular gridToFieldMap, data copy, ESMF_FieldCreateGetUTest.F90, 
  line 1168
+  PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
+  interface, irregular gridToFieldMap, edge1 stagger distgrid padded, ESMF_Field
+ CreateGetUTest.F90, line 1250
   PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
   interface, irregular gridToFieldMap, data copy, ESMF_FieldCreateGetUTest.F90, 
  line 1188
@@ -924,35 +924,35 @@
   interface, irregular gridToFieldMap, edge1 stagger, ESMF_FieldCreateGetUTest.F
  90, line 1228
   PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
-  interface, irregular gridToFieldMap and distgridToGridMap, ESMF_FieldCreateGet
- UTest.F90, line 1292
-  PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
   interface, irregular gridToFieldMap, edge1 stagger, ESMF_FieldCreateGetUTest.F
  90, line 1208
   PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
+  interface, irregular gridToFieldMap and distgridToGridMap, ESMF_FieldCreateGet
+ UTest.F90, line 1292
+  PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
   interface, irregular gridToFieldMap, edge1 stagger distgrid padded, ESMF_Field
  CreateGetUTest.F90, line 1250
   PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
   interface, irregular gridToFieldMap, edge1 stagger distgrid padded, ESMF_Field
  CreateGetUTest.F90, line 1250
+  PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
+  interface, irregular gridToFieldMap, edge1 stagger distgrid padded, ESMF_Field
+ CreateGetUTest.F90, line 1272
   PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
   interface, irregular gridToFieldMap and distgridToGridMap, ESMF_FieldCreateGet
  UTest.F90, line 1312
   PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
-  interface, irregular gridToFieldMap, edge1 stagger distgrid padded, ESMF_Field
- CreateGetUTest.F90, line 1272
-  PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
   interface, irregular gridToFieldMap, edge1 stagger, ESMF_FieldCreateGetUTest.F
  90, line 1228
-  PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
-  interface, irregular gridToFieldMap and distgridToGridMap, ESMF_FieldCreateGet
- UTest.F90, line 1333
   PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
   interface, irregular gridToFieldMap, edge1 stagger distgrid padded, ESMF_Field
  CreateGetUTest.F90, line 1272
   PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
   interface, irregular gridToFieldMap and distgridToGridMap, ESMF_FieldCreateGet
  UTest.F90, line 1292
+  PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
+  interface, irregular gridToFieldMap and distgridToGridMap, ESMF_FieldCreateGet
+ UTest.F90, line 1333
   PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
   interface, irregular gridToFieldMap and distgridToGridMap, ESMF_FieldCreateGet
  UTest.F90, line 1292
@@ -965,6 +965,9 @@
   PASS  Creating a 7D field from a 4D grid and 3D ungridded bounds using generic
   interface, irregular gridToFieldMap and distgridToGridMap, ESMF_FieldCreateGet
  UTest.F90, line 1375
+  PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
+  interface, irregular gridToFieldMap and distgridToGridMap, ESMF_FieldCreateGet
+ UTest.F90, line 1312
   PASS  Creating a 7D field from a 4D grid and 3D ungridded bounds using generic
   interface, irregular gridToFieldMap and distgridToGridMap, ESMF_FieldCreateGet
  UTest.F90, line 1396
@@ -982,18 +985,24 @@
   fieldget, ESMF_FieldCreateGetUTest.F90, line 1495
   PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap ar
  bitrary distgridToGridMap, ESMF_FieldCreateGetUTest.F90, line 1516
-  PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
-  interface, irregular gridToFieldMap and distgridToGridMap, ESMF_FieldCreateGet
- UTest.F90, line 1312
   PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap ar
  bitrary distgridToGridMap, arbitrary haloWidth, ESMF_FieldCreateGetUTest.F90, l
  ine 1538
   PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap ar
  bitrary distgridToGridMap, arbitrary haloWidth, ESMF_DATACOPY_VALUE, ESMF_Field
  CreateGetUTest.F90, line 1561
+  PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
+  interface, irregular gridToFieldMap, edge1 stagger distgrid padded, ESMF_Field
+ CreateGetUTest.F90, line 1272
+  PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
+  interface, irregular gridToFieldMap and distgridToGridMap, ESMF_FieldCreateGet
+ UTest.F90, line 1312
   PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap ar
  bitrary distgridToGridMap, arbitrary haloWidth, ESMF_DATACOPY_VALUE, CORNER STA
  GGER, ESMF_FieldCreateGetUTest.F90, line 1585
+  PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
+  interface, irregular gridToFieldMap and distgridToGridMap, ESMF_FieldCreateGet
+ UTest.F90, line 1333
   PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap ar
  bitrary distgridToGridMap, arbitrary haloWidth, EDGE1 STAGGER, ESMF_FieldCreate
  GetUTest.F90, line 1608
@@ -1005,15 +1014,6 @@
   fieldget, ESMF_FieldCreateGetUTest.F90, line 1665
   PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap ar
  bitrary distgridToGridMap, ESMF_FieldCreateGetUTest.F90, line 1686
-  PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
-  interface, irregular gridToFieldMap and distgridToGridMap, ESMF_FieldCreateGet
- UTest.F90, line 1312
-  PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
-  interface, irregular gridToFieldMap, edge1 stagger distgrid padded, ESMF_Field
- CreateGetUTest.F90, line 1272
-  PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
-  interface, irregular gridToFieldMap and distgridToGridMap, ESMF_FieldCreateGet
- UTest.F90, line 1333
   PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap ar
  bitrary distgridToGridMap, arbitrary haloWidth, ESMF_FieldCreateGetUTest.F90, l
  ine 1708
@@ -1023,20 +1023,20 @@
   PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap ar
  bitrary distgridToGridMap, arbitrary haloWidth, ESMF_DATACOPY_VALUE, CORNER STA
  GGER, ESMF_FieldCreateGetUTest.F90, line 1755
-  PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap ar
- bitrary distgridToGridMap, arbitrary haloWidth, EDGE1 STAGGER, ESMF_FieldCreate
- GetUTest.F90, line 1778
   PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
   interface, irregular gridToFieldMap and distgridToGridMap, ESMF_FieldCreateGet
  UTest.F90, line 1333
   PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
   interface, irregular gridToFieldMap and distgridToGridMap, ESMF_FieldCreateGet
  UTest.F90, line 1292
-  PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
-  interface, ESMF_FieldCreateGetUTest.F90, line 1798
+  PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap ar
+ bitrary distgridToGridMap, arbitrary haloWidth, EDGE1 STAGGER, ESMF_FieldCreate
+ GetUTest.F90, line 1778
   PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
   interface, irregular gridToFieldMap and distgridToGridMap, ESMF_FieldCreateGet
  UTest.F90, line 1354
+  PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
+  interface, ESMF_FieldCreateGetUTest.F90, line 1798
   PASS  Creating a 7D field from a 4D grid and 3D ungridded bounds using generic
   interface, irregular gridToFieldMap and distgridToGridMap, ESMF_FieldCreateGet
  UTest.F90, line 1375
@@ -1057,8 +1057,6 @@
   fieldget, ESMF_FieldCreateGetUTest.F90, line 1495
   PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap ar
  bitrary distgridToGridMap, ESMF_FieldCreateGetUTest.F90, line 1516
-  PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
-  interface, fieldget=true, ESMF_FieldCreateGetUTest.F90, line 1817
   PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap ar
  bitrary distgridToGridMap, arbitrary haloWidth, ESMF_FieldCreateGetUTest.F90, l
  ine 1538
@@ -1066,27 +1064,16 @@
  bitrary distgridToGridMap, arbitrary haloWidth, ESMF_DATACOPY_VALUE, ESMF_Field
  CreateGetUTest.F90, line 1561
   PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
+  interface, fieldget=true, ESMF_FieldCreateGetUTest.F90, line 1817
+  PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
   interface, irregular gridToFieldMap and distgridToGridMap, ESMF_FieldCreateGet
  UTest.F90, line 1354
-  PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap ar
- bitrary distgridToGridMap, arbitrary haloWidth, ESMF_DATACOPY_VALUE, CORNER STA
- GGER, ESMF_FieldCreateGetUTest.F90, line 1585
   PASS  Creating a 7D field from a 4D grid and 3D ungridded bounds using generic
   interface, irregular gridToFieldMap and distgridToGridMap, ESMF_FieldCreateGet
  UTest.F90, line 1375
-  PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
-  interface, irregular gridToFieldMap, ESMF_FieldCreateGetUTest.F90, line 1836
   PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap ar
- bitrary distgridToGridMap, arbitrary haloWidth, EDGE1 STAGGER, ESMF_FieldCreate
- GetUTest.F90, line 1608
-  PASS  Creating a 7D field using generic interface, ESMF_FieldCreateGetUTest.F9
- 0, line 1626
-  PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap, E
- SMF_FieldCreateGetUTest.F90, line 1645
-  PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap no
-  fieldget, ESMF_FieldCreateGetUTest.F90, line 1665
-  PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap ar
- bitrary distgridToGridMap, ESMF_FieldCreateGetUTest.F90, line 1686
+ bitrary distgridToGridMap, arbitrary haloWidth, ESMF_DATACOPY_VALUE, CORNER STA
+ GGER, ESMF_FieldCreateGetUTest.F90, line 1585
   PASS  Creating a 7D field from a 4D grid and 3D ungridded bounds using generic
   interface, irregular gridToFieldMap and distgridToGridMap, ESMF_FieldCreateGet
  UTest.F90, line 1396
@@ -1096,47 +1083,80 @@
   PASS  Creating a 7D field from a 1D grid and 6D ungridded bounds using generic
   interface, irregular gridToFieldMap and distgridToGridMap, ESMF_FieldCreateGet
  UTest.F90, line 1438
+  PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap ar
+ bitrary distgridToGridMap, arbitrary haloWidth, EDGE1 STAGGER, ESMF_FieldCreate
+ GetUTest.F90, line 1608
   PASS  Creating a 7D field using generic interface, ESMF_FieldCreateGetUTest.F9
  0, line 1456
+  PASS  Creating a 7D field using generic interface, ESMF_FieldCreateGetUTest.F9
+ 0, line 1626
   PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap, E
  SMF_FieldCreateGetUTest.F90, line 1475
+  PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap, E
+ SMF_FieldCreateGetUTest.F90, line 1645
   PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap no
   fieldget, ESMF_FieldCreateGetUTest.F90, line 1495
-  PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
-  interface, irregular gridToFieldMap, data copy, ESMF_FieldCreateGetUTest.F90, 
- line 1855
+  PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap no
+  fieldget, ESMF_FieldCreateGetUTest.F90, line 1665
   PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap ar
  bitrary distgridToGridMap, ESMF_FieldCreateGetUTest.F90, line 1516
-  PASS  Creating a 7D field from a 1D grid and 6D ungridded bounds using generic
-  interface, irregular gridToFieldMap and distgridToGridMap, ESMF_FieldCreateGet
- UTest.F90, line 1876
   PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap ar
- bitrary distgridToGridMap, arbitrary haloWidth, ESMF_FieldCreateGetUTest.F90, l
- ine 1708
-  PASS  Creating a 7D field from a 4D grid and 3D ungridded bounds using generic
-  interface, irregular gridToFieldMap and distgridToGridMap, ESMF_FieldCreateGet
- UTest.F90, line 1897
-  PASS  Creating a 7D field from a 4D grid and 3D ungridded bounds using generic
-  interface, irregular gridToFieldMap and distgridToGridMap, ESMF_FieldCreateGet
- UTest.F90, line 1916
+ bitrary distgridToGridMap, ESMF_FieldCreateGetUTest.F90, line 1686
   PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
   interface, irregular gridToFieldMap and distgridToGridMap, ESMF_FieldCreateGet
  UTest.F90, line 1312
   PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap ar
  bitrary distgridToGridMap, arbitrary haloWidth, ESMF_FieldCreateGetUTest.F90, l
  ine 1538
+  PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap ar
+ bitrary distgridToGridMap, arbitrary haloWidth, ESMF_FieldCreateGetUTest.F90, l
+ ine 1708
+  PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
+  interface, irregular gridToFieldMap, ESMF_FieldCreateGetUTest.F90, line 1836
+  PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap ar
+ bitrary distgridToGridMap, arbitrary haloWidth, ESMF_DATACOPY_VALUE, ESMF_Field
+ CreateGetUTest.F90, line 1561
+  PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap ar
+ bitrary distgridToGridMap, arbitrary haloWidth, ESMF_DATACOPY_VALUE, ESMF_Field
+ CreateGetUTest.F90, line 1731
+  PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
+  interface, irregular gridToFieldMap, data copy, ESMF_FieldCreateGetUTest.F90, 
+ line 1855
+  PASS  Creating a 7D field from a 1D grid and 6D ungridded bounds using generic
+  interface, irregular gridToFieldMap and distgridToGridMap, ESMF_FieldCreateGet
+ UTest.F90, line 1876
+  PASS  Creating a 7D field from a 4D grid and 3D ungridded bounds using generic
+  interface, irregular gridToFieldMap and distgridToGridMap, ESMF_FieldCreateGet
+ UTest.F90, line 1897
+  PASS  Creating a 7D field from a 4D grid and 3D ungridded bounds using generic
+  interface, irregular gridToFieldMap and distgridToGridMap, ESMF_FieldCreateGet
+ UTest.F90, line 1916
+  PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap ar
+ bitrary distgridToGridMap, arbitrary haloWidth, ESMF_DATACOPY_VALUE, CORNER STA
+ GGER, ESMF_FieldCreateGetUTest.F90, line 1585
+  PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap ar
+ bitrary distgridToGridMap, arbitrary haloWidth, ESMF_DATACOPY_VALUE, CORNER STA
+ GGER, ESMF_FieldCreateGetUTest.F90, line 1755
   PASS  Creating a 7D field from a 4D grid and 3D ungridded bounds using generic
   interface, irregular gridToFieldMap and distgridToGridMap data copy, center st
  agger, ESMF_FieldCreateGetUTest.F90, line 1939
   PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap ar
- bitrary distgridToGridMap, arbitrary haloWidth, ESMF_DATACOPY_VALUE, ESMF_Field
- CreateGetUTest.F90, line 1731
+ bitrary distgridToGridMap, arbitrary haloWidth, EDGE1 STAGGER, ESMF_FieldCreate
+ GetUTest.F90, line 1608
+  PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap ar
+ bitrary distgridToGridMap, arbitrary haloWidth, EDGE1 STAGGER, ESMF_FieldCreate
+ GetUTest.F90, line 1778
+  PASS  Creating a 7D field using generic interface, ESMF_FieldCreateGetUTest.F9
+ 0, line 1626
+  PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap, E
+ SMF_FieldCreateGetUTest.F90, line 1645
+  PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap no
+  fieldget, ESMF_FieldCreateGetUTest.F90, line 1665
   PASS  Creating a 7D field from a 4D grid and 3D ungridded bounds using generic
   interface, irregular gridToFieldMap and distgridToGridMap data copy, corner st
  agger, ESMF_FieldCreateGetUTest.F90, line 1962
   PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap ar
- bitrary distgridToGridMap, arbitrary haloWidth, ESMF_DATACOPY_VALUE, ESMF_Field
- CreateGetUTest.F90, line 1561
+ bitrary distgridToGridMap, ESMF_FieldCreateGetUTest.F90, line 1686
   PASS  Creating a 7D field from a 4D grid and 4D ungridded bounds using generic
   interface, irregular gridToFieldMap and distgridToGridMap data copy, corner st
  agger, replicated dimension, ESMF_FieldCreateGetUTest.F90, line 1985
@@ -1162,41 +1182,21 @@
  idToFieldMap and distgridToGridMap corner stagger, replicated dimension, ESMF_F
  ieldCreateGetUTest.F90, line 2117
   PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap ar
- bitrary distgridToGridMap, arbitrary haloWidth, ESMF_DATACOPY_VALUE, CORNER STA
- GGER, ESMF_FieldCreateGetUTest.F90, line 1755
-  PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap ar
- bitrary distgridToGridMap, arbitrary haloWidth, ESMF_DATACOPY_VALUE, CORNER STA
- GGER, ESMF_FieldCreateGetUTest.F90, line 1585
-  PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap ar
- bitrary distgridToGridMap, arbitrary haloWidth, EDGE1 STAGGER, ESMF_FieldCreate
- GetUTest.F90, line 1778
-  PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap ar
- bitrary distgridToGridMap, arbitrary haloWidth, EDGE1 STAGGER, ESMF_FieldCreate
- GetUTest.F90, line 1608
-  PASS  Creating a 7D field using generic interface, ESMF_FieldCreateGetUTest.F9
- 0, line 1626
-  PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap, E
- SMF_FieldCreateGetUTest.F90, line 1645
-  PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap no
-  fieldget, ESMF_FieldCreateGetUTest.F90, line 1665
-  PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap ar
- bitrary distgridToGridMap, ESMF_FieldCreateGetUTest.F90, line 1686
-  PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap ar
  bitrary distgridToGridMap, arbitrary haloWidth, ESMF_FieldCreateGetUTest.F90, l
  ine 1708
   PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
-  interface, ESMF_FieldCreateGetUTest.F90, line 2137
+  interface, irregular gridToFieldMap and distgridToGridMap, ESMF_FieldCreateGet
+ UTest.F90, line 1333
   PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap ar
  bitrary distgridToGridMap, arbitrary haloWidth, ESMF_DATACOPY_VALUE, ESMF_Field
  CreateGetUTest.F90, line 1731
-  PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
-  interface, irregular gridToFieldMap and distgridToGridMap, ESMF_FieldCreateGet
- UTest.F90, line 1333
   PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap ar
  bitrary distgridToGridMap, arbitrary haloWidth, ESMF_DATACOPY_VALUE, CORNER STA
  GGER, ESMF_FieldCreateGetUTest.F90, line 1755
   PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
   interface, ESMF_FieldCreateGetUTest.F90, line 1798
+  PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
+  interface, ESMF_FieldCreateGetUTest.F90, line 2137
   PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap ar
  bitrary distgridToGridMap, arbitrary haloWidth, EDGE1 STAGGER, ESMF_FieldCreate
  GetUTest.F90, line 1778
@@ -1207,17 +1207,32 @@
   PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
   interface, ESMF_FieldCreateGetUTest.F90, line 1798
   PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
-  interface, fieldget=true, ESMF_FieldCreateGetUTest.F90, line 2179
-  PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
   interface, irregular gridToFieldMap and distgridToGridMap, ESMF_FieldCreateGet
  UTest.F90, line 1354
   PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
-  interface, irregular gridToFieldMap, ESMF_FieldCreateGetUTest.F90, line 1836
-  PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
-  interface, irregular gridToFieldMap, ESMF_FieldCreateGetUTest.F90, line 2198
+  interface, fieldget=true, ESMF_FieldCreateGetUTest.F90, line 2179
   PASS  Creating a 7D field from a 4D grid and 3D ungridded bounds using generic
   interface, irregular gridToFieldMap and distgridToGridMap, ESMF_FieldCreateGet
  UTest.F90, line 1375
+  PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
+  interface, irregular gridToFieldMap, ESMF_FieldCreateGetUTest.F90, line 1836
+  PASS  Creating a 7D field from a 4D grid and 3D ungridded bounds using generic
+  interface, irregular gridToFieldMap and distgridToGridMap, ESMF_FieldCreateGet
+ UTest.F90, line 1396
+  PASS  Creating a 7D field from a 1D grid and 6D ungridded bounds using generic
+  interface, irregular gridToFieldMap and distgridToGridMap, ESMF_FieldCreateGet
+ UTest.F90, line 1417
+  PASS  Creating a 7D field from a 1D grid and 6D ungridded bounds using generic
+  interface, irregular gridToFieldMap and distgridToGridMap, ESMF_FieldCreateGet
+ UTest.F90, line 1438
+  PASS  Creating a 7D field using generic interface, ESMF_FieldCreateGetUTest.F9
+ 0, line 1456
+  PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap, E
+ SMF_FieldCreateGetUTest.F90, line 1475
+  PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap no
+  fieldget, ESMF_FieldCreateGetUTest.F90, line 1495
+  PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap ar
+ bitrary distgridToGridMap, ESMF_FieldCreateGetUTest.F90, line 1516
   PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
   interface, irregular gridToFieldMap, data copy, ESMF_FieldCreateGetUTest.F90, 
  line 1855
@@ -1225,51 +1240,30 @@
   interface, irregular gridToFieldMap and distgridToGridMap, ESMF_FieldCreateGet
  UTest.F90, line 1876
   PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
+  interface, fieldget=true, ESMF_FieldCreateGetUTest.F90, line 1817
+  PASS  Creating a 7D field from a 4D grid and 3D ungridded bounds using generic
+  interface, irregular gridToFieldMap and distgridToGridMap, ESMF_FieldCreateGet
+ UTest.F90, line 1897
+  PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap ar
+ bitrary distgridToGridMap, arbitrary haloWidth, ESMF_FieldCreateGetUTest.F90, l
+ ine 1538
+  PASS  Creating a 7D field from a 4D grid and 3D ungridded bounds using generic
+  interface, irregular gridToFieldMap and distgridToGridMap, ESMF_FieldCreateGet
+ UTest.F90, line 1916
+  PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
+  interface, irregular gridToFieldMap, ESMF_FieldCreateGetUTest.F90, line 2198
+  PASS  Creating a 7D field from a 4D grid and 3D ungridded bounds using generic
+  interface, irregular gridToFieldMap and distgridToGridMap data copy, center st
+ agger, ESMF_FieldCreateGetUTest.F90, line 1939
+  PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap ar
+ bitrary distgridToGridMap, arbitrary haloWidth, ESMF_DATACOPY_VALUE, ESMF_Field
+ CreateGetUTest.F90, line 1561
+  PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
   interface, irregular gridToFieldMap, data copy, ESMF_FieldCreateGetUTest.F90, 
  line 2217
   PASS  Creating a 7D field from a 1D grid and 6D ungridded bounds using generic
   interface, irregular gridToFieldMap and distgridToGridMap, ESMF_FieldCreateGet
  UTest.F90, line 2238
-  PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
-  interface, fieldget=true, ESMF_FieldCreateGetUTest.F90, line 1817
-  PASS  Creating a 7D field from a 4D grid and 3D ungridded bounds using generic
-  interface, irregular gridToFieldMap and distgridToGridMap, ESMF_FieldCreateGet
- UTest.F90, line 1897
-  PASS  Creating a 7D field from a 4D grid and 3D ungridded bounds using generic
-  interface, irregular gridToFieldMap and distgridToGridMap, ESMF_FieldCreateGet
- UTest.F90, line 1396
-  PASS  Creating a 7D field from a 1D grid and 6D ungridded bounds using generic
-  interface, irregular gridToFieldMap and distgridToGridMap, ESMF_FieldCreateGet
- UTest.F90, line 1417
-  PASS  Creating a 7D field from a 4D grid and 3D ungridded bounds using generic
-  interface, irregular gridToFieldMap and distgridToGridMap, ESMF_FieldCreateGet
- UTest.F90, line 1916
-  PASS  Creating a 7D field from a 1D grid and 6D ungridded bounds using generic
-  interface, irregular gridToFieldMap and distgridToGridMap, ESMF_FieldCreateGet
- UTest.F90, line 1438
-  PASS  Creating a 7D field from a 4D grid and 3D ungridded bounds using generic
-  interface, irregular gridToFieldMap and distgridToGridMap, ESMF_FieldCreateGet
- UTest.F90, line 2259
-  PASS  Creating a 7D field using generic interface, ESMF_FieldCreateGetUTest.F9
- 0, line 1456
-  PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap, E
- SMF_FieldCreateGetUTest.F90, line 1475
-  PASS  Creating a 7D field from a 4D grid and 3D ungridded bounds using generic
-  interface, irregular gridToFieldMap and distgridToGridMap, ESMF_FieldCreateGet
- UTest.F90, line 2279
-  PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap no
-  fieldget, ESMF_FieldCreateGetUTest.F90, line 1495
-  PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap ar
- bitrary distgridToGridMap, ESMF_FieldCreateGetUTest.F90, line 1516
-  PASS  Creating a 7D field from a 4D grid and 3D ungridded bounds using generic
-  interface, irregular gridToFieldMap and distgridToGridMap data copy, center st
- agger, ESMF_FieldCreateGetUTest.F90, line 1939
-  PASS  Creating a 7D field from a 4D grid and 3D ungridded bounds using generic
-  interface, irregular gridToFieldMap and distgridToGridMap data copy, corner st
- agger, ESMF_FieldCreateGetUTest.F90, line 2304
-  PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap ar
- bitrary distgridToGridMap, arbitrary haloWidth, ESMF_FieldCreateGetUTest.F90, l
- ine 1538
   PASS  Creating a 7D field from a 4D grid and 3D ungridded bounds using generic
   interface, irregular gridToFieldMap and distgridToGridMap data copy, corner st
  agger, ESMF_FieldCreateGetUTest.F90, line 1962
@@ -1291,23 +1285,27 @@
   PASS  Complete a 3D field from a 4D grid and 1D ungridded bounds using generic
   interface, irregular gridToFieldMap and distgridToGridMap data copy, corner st
  agger, replicated dimension, ESMF_FieldCreateGetUTest.F90, line 2081
+  PASS  Creating a 7D field from a 4D grid and 3D ungridded bounds using generic
+  interface, irregular gridToFieldMap and distgridToGridMap, ESMF_FieldCreateGet
+ UTest.F90, line 2259
+  PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap ar
+ bitrary distgridToGridMap, arbitrary haloWidth, ESMF_DATACOPY_VALUE, CORNER STA
+ GGER, ESMF_FieldCreateGetUTest.F90, line 1585
   PASS  Complete a 3D field from a 4D grid using generic interface, irregular gr
  idToFieldMap and distgridToGridMap data copy, corner stagger, replicated dimens
  ion, ESMF_FieldCreateGetUTest.F90, line 2099
   PASS  Complete a 2D field from a 3D grid using generic interface, irregular gr
  idToFieldMap and distgridToGridMap corner stagger, replicated dimension, ESMF_F
  ieldCreateGetUTest.F90, line 2117
-  PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap ar
- bitrary distgridToGridMap, arbitrary haloWidth, ESMF_DATACOPY_VALUE, ESMF_Field
- CreateGetUTest.F90, line 1561
-  PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap ar
- bitrary distgridToGridMap, arbitrary haloWidth, ESMF_DATACOPY_VALUE, CORNER STA
- GGER, ESMF_FieldCreateGetUTest.F90, line 1585
+  PASS  Creating a 7D field from a 4D grid and 3D ungridded bounds using generic
+  interface, irregular gridToFieldMap and distgridToGridMap, ESMF_FieldCreateGet
+ UTest.F90, line 2279
+  PASS  Creating a 7D field from a 4D grid and 3D ungridded bounds using generic
+  interface, irregular gridToFieldMap and distgridToGridMap data copy, corner st
+ agger, ESMF_FieldCreateGetUTest.F90, line 2304
   PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap ar
  bitrary distgridToGridMap, arbitrary haloWidth, EDGE1 STAGGER, ESMF_FieldCreate
  GetUTest.F90, line 1608
-  PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
-  interface, irregular gridToFieldMap, ESMF_FieldCreateGetUTest.F90, line 1836
   PASS  Creating a 7D field using generic interface, ESMF_FieldCreateGetUTest.F9
  0, line 1626
   PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap, E
@@ -1317,34 +1315,36 @@
   PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap ar
  bitrary distgridToGridMap, ESMF_FieldCreateGetUTest.F90, line 1686
   PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
+  interface, irregular gridToFieldMap, ESMF_FieldCreateGetUTest.F90, line 1836
+  PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap ar
+ bitrary distgridToGridMap, arbitrary haloWidth, ESMF_FieldCreateGetUTest.F90, l
+ ine 1708
+  PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
   interface, irregular gridToFieldMap, data copy, ESMF_FieldCreateGetUTest.F90, 
  line 1855
   PASS  Creating a 7D field from a 1D grid and 6D ungridded bounds using generic
   interface, irregular gridToFieldMap and distgridToGridMap, ESMF_FieldCreateGet
  UTest.F90, line 1876
-  PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap ar
- bitrary distgridToGridMap, arbitrary haloWidth, ESMF_FieldCreateGetUTest.F90, l
- ine 1708
   PASS  Creating a 7D field from a 4D grid and 3D ungridded bounds using generic
   interface, irregular gridToFieldMap and distgridToGridMap, ESMF_FieldCreateGet
  UTest.F90, line 1897
-  PASS  Creating a 7D field from a 4D grid and 3D ungridded bounds using generic
-  interface, irregular gridToFieldMap and distgridToGridMap, ESMF_FieldCreateGet
- UTest.F90, line 1916
-  PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
-  interface, ESMF_FieldCreateGetUTest.F90, line 2137
   PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap ar
  bitrary distgridToGridMap, arbitrary haloWidth, ESMF_DATACOPY_VALUE, ESMF_Field
  CreateGetUTest.F90, line 1731
   PASS  Creating a 7D field from a 4D grid and 3D ungridded bounds using generic
+  interface, irregular gridToFieldMap and distgridToGridMap, ESMF_FieldCreateGet
+ UTest.F90, line 1916
+  PASS  Creating a 7D field from a 4D grid and 3D ungridded bounds using generic
   interface, irregular gridToFieldMap and distgridToGridMap data copy, center st
  agger, ESMF_FieldCreateGetUTest.F90, line 1939
-  PASS  Creating a 7D field from a 4D grid and 3D ungridded bounds using generic
-  interface, irregular gridToFieldMap and distgridToGridMap data copy, corner st
- agger, ESMF_FieldCreateGetUTest.F90, line 1962
+  PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
+  interface, ESMF_FieldCreateGetUTest.F90, line 2137
   PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap ar
  bitrary distgridToGridMap, arbitrary haloWidth, ESMF_DATACOPY_VALUE, CORNER STA
  GGER, ESMF_FieldCreateGetUTest.F90, line 1755
+  PASS  Creating a 7D field from a 4D grid and 3D ungridded bounds using generic
+  interface, irregular gridToFieldMap and distgridToGridMap data copy, corner st
+ agger, ESMF_FieldCreateGetUTest.F90, line 1962
   PASS  Creating a 7D field from a 4D grid and 4D ungridded bounds using generic
   interface, irregular gridToFieldMap and distgridToGridMap data copy, corner st
  agger, replicated dimension, ESMF_FieldCreateGetUTest.F90, line 1985
@@ -1357,6 +1357,9 @@
   PASS  Complete a 7D field from a 4D grid and 4D ungridded bounds using generic
   interface, irregular gridToFieldMap and distgridToGridMap data copy, corner st
  agger, replicated dimension, ESMF_FieldCreateGetUTest.F90, line 2044
+  PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap ar
+ bitrary distgridToGridMap, arbitrary haloWidth, EDGE1 STAGGER, ESMF_FieldCreate
+ GetUTest.F90, line 1778
   PASS  Complete a 3D field from a 4D grid using generic interface, irregular gr
  idToFieldMap and distgridToGridMap data copy, corner stagger, replicated dimens
  ion, ESMF_FieldCreateGetUTest.F90, line 2062
@@ -1369,9 +1372,6 @@
   PASS  Complete a 2D field from a 3D grid using generic interface, irregular gr
  idToFieldMap and distgridToGridMap corner stagger, replicated dimension, ESMF_F
  ieldCreateGetUTest.F90, line 2117
-  PASS  Creating a 7D field using generic interface, arbitrary gridToFieldMap ar
- bitrary distgridToGridMap, arbitrary haloWidth, EDGE1 STAGGER, ESMF_FieldCreate
- GetUTest.F90, line 1778
   PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
   interface, ESMF_FieldCreateGetUTest.F90, line 2159
   PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
@@ -1383,6 +1383,8 @@
   PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
   interface, ESMF_FieldCreateGetUTest.F90, line 2159
   PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
+  interface, fieldget=true, ESMF_FieldCreateGetUTest.F90, line 1817
+  PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
   interface, irregular gridToFieldMap, ESMF_FieldCreateGetUTest.F90, line 2198
   PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
   interface, irregular gridToFieldMap, data copy, ESMF_FieldCreateGetUTest.F90, 
@@ -1390,8 +1392,6 @@
   PASS  Creating a 7D field from a 1D grid and 6D ungridded bounds using generic
   interface, irregular gridToFieldMap and distgridToGridMap, ESMF_FieldCreateGet
  UTest.F90, line 2238
-  PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
-  interface, fieldget=true, ESMF_FieldCreateGetUTest.F90, line 1817
   PASS  Creating a 7D field from a 4D grid and 3D ungridded bounds using generic
   interface, irregular gridToFieldMap and distgridToGridMap, ESMF_FieldCreateGet
  UTest.F90, line 2259
@@ -1411,8 +1411,6 @@
   PASS  Creating a 7D field from a 1D grid and 6D ungridded bounds using generic
   interface, irregular gridToFieldMap and distgridToGridMap, ESMF_FieldCreateGet
  UTest.F90, line 1876
-  PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
-  interface, irregular gridToFieldMap, ESMF_FieldCreateGetUTest.F90, line 2198
   PASS  Creating a 7D field from a 4D grid and 3D ungridded bounds using generic
   interface, irregular gridToFieldMap and distgridToGridMap, ESMF_FieldCreateGet
  UTest.F90, line 1897
@@ -1420,26 +1418,25 @@
   interface, irregular gridToFieldMap and distgridToGridMap, ESMF_FieldCreateGet
  UTest.F90, line 1916
   PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
+  interface, irregular gridToFieldMap, ESMF_FieldCreateGetUTest.F90, line 2198
+  PASS  Creating a 7D field from a 4D grid and 3D ungridded bounds using generic
+  interface, irregular gridToFieldMap and distgridToGridMap data copy, center st
+ agger, ESMF_FieldCreateGetUTest.F90, line 1939
+  PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
   interface, irregular gridToFieldMap, data copy, ESMF_FieldCreateGetUTest.F90, 
  line 2217
   PASS  Creating a 7D field from a 1D grid and 6D ungridded bounds using generic
   interface, irregular gridToFieldMap and distgridToGridMap, ESMF_FieldCreateGet
  UTest.F90, line 2238
   PASS  Creating a 7D field from a 4D grid and 3D ungridded bounds using generic
-  interface, irregular gridToFieldMap and distgridToGridMap data copy, center st
- agger, ESMF_FieldCreateGetUTest.F90, line 1939
-  PASS  Creating a 7D field from a 4D grid and 3D ungridded bounds using generic
   interface, irregular gridToFieldMap and distgridToGridMap, ESMF_FieldCreateGet
  UTest.F90, line 2259
-  PASS  Creating a 7D field from a 4D grid and 3D ungridded bounds using generic
-  interface, irregular gridToFieldMap and distgridToGridMap, ESMF_FieldCreateGet
- UTest.F90, line 2279
   PASS  Creating a 7D field from a 4D grid and 3D ungridded bounds using generic
   interface, irregular gridToFieldMap and distgridToGridMap data copy, corner st
  agger, ESMF_FieldCreateGetUTest.F90, line 1962
   PASS  Creating a 7D field from a 4D grid and 3D ungridded bounds using generic
-  interface, irregular gridToFieldMap and distgridToGridMap data copy, corner st
- agger, ESMF_FieldCreateGetUTest.F90, line 2304
+  interface, irregular gridToFieldMap and distgridToGridMap, ESMF_FieldCreateGet
+ UTest.F90, line 2279
   PASS  Creating a 7D field from a 4D grid and 4D ungridded bounds using generic
   interface, irregular gridToFieldMap and distgridToGridMap data copy, corner st
  agger, replicated dimension, ESMF_FieldCreateGetUTest.F90, line 1985
@@ -1464,6 +1461,9 @@
   PASS  Complete a 2D field from a 3D grid using generic interface, irregular gr
  idToFieldMap and distgridToGridMap corner stagger, replicated dimension, ESMF_F
  ieldCreateGetUTest.F90, line 2117
+  PASS  Creating a 7D field from a 4D grid and 3D ungridded bounds using generic
+  interface, irregular gridToFieldMap and distgridToGridMap data copy, corner st
+ agger, ESMF_FieldCreateGetUTest.F90, line 2304
   PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
   interface, ESMF_FieldCreateGetUTest.F90, line 2137
   PASS  Creating a 7D field from a 5D grid and 2D ungridded bounds using generic
@@ -1567,7 +1567,7 @@
   PASS  Test resetting a Field back to a less complete status, ESMF_FieldCreateG
  etUTest.F90, line 2398
   Ending Test, file ESMF_FieldCreateGetUTest.F90, line 2400
-  PET           1  Test Elapsed Time    14326.8400000000       msec.
-  PET           3  Test Elapsed Time    14326.6740000000       msec.
-  PET           0  Test Elapsed Time    14326.3460000000       msec.
-  PET           2  Test Elapsed Time    14327.0200000000       msec.
+  PET           3  Test Elapsed Time    13979.4110000000       msec.
+  PET           0  Test Elapsed Time    13978.6310000000       msec.
+  PET           2  Test Elapsed Time    13979.3040000000       msec.
+  PET           1  Test Elapsed Time    13979.6050000000       msec.

@@ -1,4 +1,4 @@
-2026-12-16 03:24:02
+2026-12-23 03:53:30
  --------------------------------------- 
  Start of  System Test ESMF_ArrayRedistOpenMPSTest
  --------------------------------------- 
@@ -26,10 +26,10 @@
   localID = 0
 --- ESMCI::VMId::print() end ---
 --- VMK::print() start ---
-vm located at: 0x561a51770a20
+vm located at: 0x55586525ac30
 npets = 4, mypet=0
-  pth_mutex =		 0x561a517774c0
-  pth_finish_count =	 0x561a51776e90
+  pth_mutex =		 0x5558652616d0
+  pth_finish_count =	 0x5558652610a0
 MPI_Comm_size: 4
 MPI_Comm_rank in local MPI communicator: 0
 MPI_Comm_rank in MPI_COMM_WORLD: 0
@@ -74,6 +74,7 @@ ncores = 8
  User Comp1 Init starting
 --- ESMCI::VM::print() start ---
 --- ESMCI::VMId::print() start ---
+  vmKeyWidth = 1
  --------------------------------------- 
  Start of  System Test ESMF_ArrayRedistOpenMPSTest
  --------------------------------------- 
@@ -100,10 +101,6 @@ ncores = 8
   vmKey=0xF0000000
   localID = 0
 --- ESMCI::VMId::print() end ---
-  vmKeyWidth = 1
-  vmKey=0xF0000000
-  localID = 0
---- ESMCI::VMId::print() end ---
  --------------------------------------- 
  Start of  System Test ESMF_ArrayRedistOpenMPSTest
  --------------------------------------- 
@@ -124,14 +121,20 @@ ncores = 8
  User Coupler Register returning
  Cpl SetServices finished, rc=             0            0
  User Comp1 Init starting
+--- ESMCI::VM::print() start ---
+--- ESMCI::VMId::print() start ---
+  vmKeyWidth = 1
+  vmKey=0xF0000000
+  localID = 0
+--- ESMCI::VMId::print() end ---
 --- VMK::print() start ---
-vm located at: 0x55ba7e09cdf0
-npets = 4, mypet=1
-  pth_mutex =		 0x55ba7e0a2c70
-  pth_finish_count =	 0x55ba7e0a2f20
+vm located at: 0x555c1bbfc000
+npets = 4, mypet=2
+  pth_mutex =		 0x555c1bc01ed0
+  pth_finish_count =	 0x555c1bc01b80
 MPI_Comm_size: 4
-MPI_Comm_rank in local MPI communicator: 1
-MPI_Comm_rank in MPI_COMM_WORLD: 1
+MPI_Comm_rank in local MPI communicator: 2
+MPI_Comm_rank in MPI_COMM_WORLD: 2
 MPI thread level support: 3
 mpi_mutex_flag: 0
 mpionly: 1
@@ -151,17 +154,14 @@ ncores = 8
   cpuid[7]=7, ssiid[7]=0
 --- VMK::print() end ---
 --- ESMCI::VM::print() end ---
---- ESMCI::VM::print() start ---
---- ESMCI::VMId::print() start ---
-  vmKeyWidth = 1
   vmKey=0xF0000000
   localID = 0
 --- ESMCI::VMId::print() end ---
 --- VMK::print() start ---
-vm located at: 0x56000e282df0
+vm located at: 0x55b8e9960df0
 npets = 4, mypet=3
-  pth_mutex =		 0x56000e288c90
-  pth_finish_count =	 0x56000e2891f0
+  pth_mutex =		 0x55b8e9966c90
+  pth_finish_count =	 0x55b8e99671f0
 MPI_Comm_size: 4
 MPI_Comm_rank in local MPI communicator: 3
 MPI_Comm_rank in MPI_COMM_WORLD: 3
@@ -185,13 +185,13 @@ ncores = 8
 --- VMK::print() end ---
 --- ESMCI::VM::print() end ---
 --- VMK::print() start ---
-vm located at: 0x55f60eed5000
-npets = 4, mypet=2
-  pth_mutex =		 0x55f60eedaed0
-  pth_finish_count =	 0x55f60eedab80
+vm located at: 0x5582d8dbfdf0
+npets = 4, mypet=1
+  pth_mutex =		 0x5582d8dc5c90
+  pth_finish_count =	 0x5582d8dc5c50
 MPI_Comm_size: 4
-MPI_Comm_rank in local MPI communicator: 2
-MPI_Comm_rank in MPI_COMM_WORLD: 2
+MPI_Comm_rank in local MPI communicator: 1
+MPI_Comm_rank in MPI_COMM_WORLD: 1
 MPI thread level support: 3
 mpi_mutex_flag: 0
 mpionly: 1
@@ -5280,159 +5280,6 @@ ncores = 8
  user_model1.run(): tid =             0  is working on column j =           472
  user_model1.run(): tid =             0  is working on column j =           473
  user_model1.run(): tid =             0  is working on column j =           474
- user_model1.run(): tid =             0  is working on column j =           522
- user_model1.run(): tid =             0  is working on column j =           523
- user_model1.run(): tid =             0  is working on column j =           524
- user_model1.run(): tid =             0  is working on column j =           525
- user_model1.run(): tid =             0  is working on column j =           526
- user_model1.run(): tid =             0  is working on column j =           527
- user_model1.run(): tid =             0  is working on column j =           528
- user_model1.run(): tid =             0  is working on column j =           529
- user_model1.run(): tid =             0  is working on column j =           530
- user_model1.run(): tid =             0  is working on column j =           531
- user_model1.run(): tid =             0  is working on column j =           532
- user_model1.run(): tid =             0  is working on column j =           533
- user_model1.run(): tid =             0  is working on column j =           534
- user_model1.run(): tid =             0  is working on column j =           535
- user_model1.run(): tid =             0  is working on column j =           536
- user_model1.run(): tid =             0  is working on column j =           537
- user_model1.run(): tid =             0  is working on column j =           538
- user_model1.run(): tid =             0  is working on column j =           539
- user_model1.run(): tid =             0  is working on column j =           540
- user_model1.run(): tid =             0  is working on column j =           541
- user_model1.run(): tid =             0  is working on column j =           542
- user_model1.run(): tid =             0  is working on column j =           543
- user_model1.run(): tid =             0  is working on column j =           544
- user_model1.run(): tid =             0  is working on column j =           545
- user_model1.run(): tid =             0  is working on column j =           546
- user_model1.run(): tid =             0  is working on column j =           547
- user_model1.run(): tid =             0  is working on column j =           548
- user_model1.run(): tid =             0  is working on column j =           549
- user_model1.run(): tid =             0  is working on column j =           550
- user_model1.run(): tid =             0  is working on column j =           551
- user_model1.run(): tid =             0  is working on column j =           552
- user_model1.run(): tid =             0  is working on column j =           553
- user_model1.run(): tid =             0  is working on column j =           554
- user_model1.run(): tid =             0  is working on column j =           555
- user_model1.run(): tid =             0  is working on column j =           556
- user_model1.run(): tid =             0  is working on column j =           557
- user_model1.run(): tid =             0  is working on column j =           558
- user_model1.run(): tid =             0  is working on column j =           559
- user_model1.run(): tid =             0  is working on column j =           560
- user_model1.run(): tid =             0  is working on column j =           561
- user_model1.run(): tid =             0  is working on column j =           562
- user_model1.run(): tid =             0  is working on column j =           563
- user_model1.run(): tid =             0  is working on column j =           564
- user_model1.run(): tid =             0  is working on column j =           565
- user_model1.run(): tid =             0  is working on column j =           566
- user_model1.run(): tid =             0  is working on column j =           567
- user_model1.run(): tid =             0  is working on column j =           568
- user_model1.run(): tid =             0  is working on column j =           569
- user_model1.run(): tid =             0  is working on column j =           570
- user_model1.run(): tid =             0  is working on column j =           571
- user_model1.run(): tid =             0  is working on column j =           572
- user_model1.run(): tid =             0  is working on column j =           522
- user_model1.run(): tid =             0  is working on column j =           523
- user_model1.run(): tid =             0  is working on column j =           524
- user_model1.run(): tid =             0  is working on column j =           525
- user_model1.run(): tid =             0  is working on column j =           526
- user_model1.run(): tid =             0  is working on column j =           527
- user_model1.run(): tid =             0  is working on column j =           528
- user_model1.run(): tid =             0  is working on column j =           529
- user_model1.run(): tid =             0  is working on column j =           530
- user_model1.run(): tid =             0  is working on column j =           531
- user_model1.run(): tid =             0  is working on column j =           532
- user_model1.run(): tid =             0  is working on column j =           533
- user_model1.run(): tid =             0  is working on column j =           534
- user_model1.run(): tid =             0  is working on column j =           535
- user_model1.run(): tid =             0  is working on column j =           536
- user_model1.run(): tid =             0  is working on column j =           537
- user_model1.run(): tid =             0  is working on column j =           538
- user_model1.run(): tid =             0  is working on column j =           539
- user_model1.run(): tid =             0  is working on column j =           540
- user_model1.run(): tid =             0  is working on column j =           541
- user_model1.run(): tid =             0  is working on column j =           542
- user_model1.run(): tid =             0  is working on column j =           543
- user_model1.run(): tid =             0  is working on column j =           544
- user_model1.run(): tid =             0  is working on column j =           545
- user_model1.run(): tid =             0  is working on column j =           546
- user_model1.run(): tid =             0  is working on column j =           547
- user_model1.run(): tid =             0  is working on column j =           548
- user_model1.run(): tid =             0  is working on column j =           549
- user_model1.run(): tid =             0  is working on column j =           550
- user_model1.run(): tid =             0  is working on column j =           551
- user_model1.run(): tid =             0  is working on column j =           552
- user_model1.run(): tid =             0  is working on column j =           553
- user_model1.run(): tid =             0  is working on column j =           554
- user_model1.run(): tid =             0  is working on column j =           555
- user_model1.run(): tid =             0  is working on column j =           556
- user_model1.run(): tid =             0  is working on column j =           557
- user_model1.run(): tid =             0  is working on column j =           558
- user_model1.run(): tid =             0  is working on column j =           559
- user_model1.run(): tid =             0  is working on column j =           560
- user_model1.run(): tid =             0  is working on column j =           561
- user_model1.run(): tid =             0  is working on column j =           562
- user_model1.run(): tid =             0  is working on column j =           563
- user_model1.run(): tid =             0  is working on column j =           564
- user_model1.run(): tid =             0  is working on column j =           565
- user_model1.run(): tid =             0  is working on column j =           566
- user_model1.run(): tid =             0  is working on column j =           567
- user_model1.run(): tid =             0  is working on column j =           568
- user_model1.run(): tid =             0  is working on column j =           569
- user_model1.run(): tid =             0  is working on column j =           570
- user_model1.run(): tid =             0  is working on column j =           571
- user_model1.run(): tid =             0  is working on column j =           572
- user_model1.run(): tid =             0  is working on column j =           522
- user_model1.run(): tid =             0  is working on column j =           523
- user_model1.run(): tid =             0  is working on column j =           524
- user_model1.run(): tid =             0  is working on column j =           525
- user_model1.run(): tid =             0  is working on column j =           526
- user_model1.run(): tid =             0  is working on column j =           527
- user_model1.run(): tid =             0  is working on column j =           528
- user_model1.run(): tid =             0  is working on column j =           529
- user_model1.run(): tid =             0  is working on column j =           530
- user_model1.run(): tid =             0  is working on column j =           531
- user_model1.run(): tid =             0  is working on column j =           532
- user_model1.run(): tid =             0  is working on column j =           533
- user_model1.run(): tid =             0  is working on column j =           534
- user_model1.run(): tid =             0  is working on column j =           535
- user_model1.run(): tid =             0  is working on column j =           536
- user_model1.run(): tid =             0  is working on column j =           537
- user_model1.run(): tid =             0  is working on column j =           538
- user_model1.run(): tid =             0  is working on column j =           539
- user_model1.run(): tid =             0  is working on column j =           540
- user_model1.run(): tid =             0  is working on column j =           541
- user_model1.run(): tid =             0  is working on column j =           542
- user_model1.run(): tid =             0  is working on column j =           543
- user_model1.run(): tid =             0  is working on column j =           544
- user_model1.run(): tid =             0  is working on column j =           545
- user_model1.run(): tid =             0  is working on column j =           546
- user_model1.run(): tid =             0  is working on column j =           547
- user_model1.run(): tid =             0  is working on column j =           548
- user_model1.run(): tid =             0  is working on column j =           549
- user_model1.run(): tid =             0  is working on column j =           550
- user_model1.run(): tid =             0  is working on column j =           551
- user_model1.run(): tid =             0  is working on column j =           552
- user_model1.run(): tid =             0  is working on column j =           553
- user_model1.run(): tid =             0  is working on column j =           554
- user_model1.run(): tid =             0  is working on column j =           555
- user_model1.run(): tid =             0  is working on column j =           556
- user_model1.run(): tid =             0  is working on column j =           557
- user_model1.run(): tid =             0  is working on column j =           558
- user_model1.run(): tid =             0  is working on column j =           559
- user_model1.run(): tid =             0  is working on column j =           560
- user_model1.run(): tid =             0  is working on column j =           561
- user_model1.run(): tid =             0  is working on column j =           562
- user_model1.run(): tid =             0  is working on column j =           563
- user_model1.run(): tid =             0  is working on column j =           564
- user_model1.run(): tid =             0  is working on column j =           565
- user_model1.run(): tid =             0  is working on column j =           566
- user_model1.run(): tid =             0  is working on column j =           567
- user_model1.run(): tid =             0  is working on column j =           568
- user_model1.run(): tid =             0  is working on column j =           569
- user_model1.run(): tid =             0  is working on column j =           570
- user_model1.run(): tid =             0  is working on column j =           571
- user_model1.run(): tid =             0  is working on column j =           572
  user_model1.run(): tid =             0  is working on column j =           475
  user_model1.run(): tid =             0  is working on column j =           476
  user_model1.run(): tid =             0  is working on column j =           477
@@ -5484,67 +5331,159 @@ ncores = 8
  user_model1.run(): tid =             0  is working on column j =           523
  user_model1.run(): tid =             0  is working on column j =           524
  user_model1.run(): tid =             0  is working on column j =           525
- user_model1.run(): tid =             0  is working on column j =           573
- user_model1.run(): tid =             0  is working on column j =           574
- user_model1.run(): tid =             0  is working on column j =           575
- user_model1.run(): tid =             0  is working on column j =           576
- user_model1.run(): tid =             0  is working on column j =           577
- user_model1.run(): tid =             0  is working on column j =           578
- user_model1.run(): tid =             0  is working on column j =           579
- user_model1.run(): tid =             0  is working on column j =           580
- user_model1.run(): tid =             0  is working on column j =           581
- user_model1.run(): tid =             0  is working on column j =           582
- user_model1.run(): tid =             0  is working on column j =           583
- user_model1.run(): tid =             0  is working on column j =           584
- user_model1.run(): tid =             0  is working on column j =           585
- user_model1.run(): tid =             0  is working on column j =           586
- user_model1.run(): tid =             0  is working on column j =           587
- user_model1.run(): tid =             0  is working on column j =           588
- user_model1.run(): tid =             0  is working on column j =           589
- user_model1.run(): tid =             0  is working on column j =           590
- user_model1.run(): tid =             0  is working on column j =           591
- user_model1.run(): tid =             0  is working on column j =           592
- user_model1.run(): tid =             0  is working on column j =           593
- user_model1.run(): tid =             0  is working on column j =           594
- user_model1.run(): tid =             0  is working on column j =           595
- user_model1.run(): tid =             0  is working on column j =           596
- user_model1.run(): tid =             0  is working on column j =           597
- user_model1.run(): tid =             0  is working on column j =           598
- user_model1.run(): tid =             0  is working on column j =           599
- user_model1.run(): tid =             0  is working on column j =           600
- user_model1.run(): tid =             0  is working on column j =           601
- user_model1.run(): tid =             0  is working on column j =           602
- user_model1.run(): tid =             0  is working on column j =           603
- user_model1.run(): tid =             0  is working on column j =           604
- user_model1.run(): tid =             0  is working on column j =           605
- user_model1.run(): tid =             0  is working on column j =           606
- user_model1.run(): tid =             0  is working on column j =           607
- user_model1.run(): tid =             0  is working on column j =           608
- user_model1.run(): tid =             0  is working on column j =           609
- user_model1.run(): tid =             0  is working on column j =           610
- user_model1.run(): tid =             0  is working on column j =           611
- user_model1.run(): tid =             0  is working on column j =           612
- user_model1.run(): tid =             0  is working on column j =           613
- user_model1.run(): tid =             0  is working on column j =           614
- user_model1.run(): tid =             0  is working on column j =           615
- user_model1.run(): tid =             0  is working on column j =           616
- user_model1.run(): tid =             0  is working on column j =           617
- user_model1.run(): tid =             0  is working on column j =           618
- user_model1.run(): tid =             0  is working on column j =           619
- user_model1.run(): tid =             0  is working on column j =           620
- user_model1.run(): tid =             0  is working on column j =           621
- user_model1.run(): tid =             0  is working on column j =           622
- user_model1.run(): tid =             0  is working on column j =           623
- user_model1.run(): tid =             0  is working on column j =           573
- user_model1.run(): tid =             0  is working on column j =           574
- user_model1.run(): tid =             0  is working on column j =           575
- user_model1.run(): tid =             0  is working on column j =           576
- user_model1.run(): tid =             0  is working on column j =           577
- user_model1.run(): tid =             0  is working on column j =           573
- user_model1.run(): tid =             0  is working on column j =           574
- user_model1.run(): tid =             0  is working on column j =           575
- user_model1.run(): tid =             0  is working on column j =           576
- user_model1.run(): tid =             0  is working on column j =           577
+ user_model1.run(): tid =             0  is working on column j =           526
+ user_model1.run(): tid =             0  is working on column j =           527
+ user_model1.run(): tid =             0  is working on column j =           528
+ user_model1.run(): tid =             0  is working on column j =           529
+ user_model1.run(): tid =             0  is working on column j =           530
+ user_model1.run(): tid =             0  is working on column j =           531
+ user_model1.run(): tid =             0  is working on column j =           532
+ user_model1.run(): tid =             0  is working on column j =           533
+ user_model1.run(): tid =             0  is working on column j =           534
+ user_model1.run(): tid =             0  is working on column j =           535
+ user_model1.run(): tid =             0  is working on column j =           536
+ user_model1.run(): tid =             0  is working on column j =           537
+ user_model1.run(): tid =             0  is working on column j =           538
+ user_model1.run(): tid =             0  is working on column j =           539
+ user_model1.run(): tid =             0  is working on column j =           540
+ user_model1.run(): tid =             0  is working on column j =           541
+ user_model1.run(): tid =             0  is working on column j =           542
+ user_model1.run(): tid =             0  is working on column j =           543
+ user_model1.run(): tid =             0  is working on column j =           544
+ user_model1.run(): tid =             0  is working on column j =           545
+ user_model1.run(): tid =             0  is working on column j =           546
+ user_model1.run(): tid =             0  is working on column j =           547
+ user_model1.run(): tid =             0  is working on column j =           548
+ user_model1.run(): tid =             0  is working on column j =           549
+ user_model1.run(): tid =             0  is working on column j =           550
+ user_model1.run(): tid =             0  is working on column j =           551
+ user_model1.run(): tid =             0  is working on column j =           552
+ user_model1.run(): tid =             0  is working on column j =           553
+ user_model1.run(): tid =             0  is working on column j =           554
+ user_model1.run(): tid =             0  is working on column j =           555
+ user_model1.run(): tid =             0  is working on column j =           556
+ user_model1.run(): tid =             0  is working on column j =           557
+ user_model1.run(): tid =             0  is working on column j =           558
+ user_model1.run(): tid =             0  is working on column j =           559
+ user_model1.run(): tid =             0  is working on column j =           560
+ user_model1.run(): tid =             0  is working on column j =           561
+ user_model1.run(): tid =             0  is working on column j =           562
+ user_model1.run(): tid =             0  is working on column j =           563
+ user_model1.run(): tid =             0  is working on column j =           564
+ user_model1.run(): tid =             0  is working on column j =           565
+ user_model1.run(): tid =             0  is working on column j =           566
+ user_model1.run(): tid =             0  is working on column j =           567
+ user_model1.run(): tid =             0  is working on column j =           568
+ user_model1.run(): tid =             0  is working on column j =           569
+ user_model1.run(): tid =             0  is working on column j =           570
+ user_model1.run(): tid =             0  is working on column j =           571
+ user_model1.run(): tid =             0  is working on column j =           572
+ user_model1.run(): tid =             0  is working on column j =           522
+ user_model1.run(): tid =             0  is working on column j =           523
+ user_model1.run(): tid =             0  is working on column j =           524
+ user_model1.run(): tid =             0  is working on column j =           525
+ user_model1.run(): tid =             0  is working on column j =           526
+ user_model1.run(): tid =             0  is working on column j =           527
+ user_model1.run(): tid =             0  is working on column j =           528
+ user_model1.run(): tid =             0  is working on column j =           529
+ user_model1.run(): tid =             0  is working on column j =           530
+ user_model1.run(): tid =             0  is working on column j =           531
+ user_model1.run(): tid =             0  is working on column j =           532
+ user_model1.run(): tid =             0  is working on column j =           533
+ user_model1.run(): tid =             0  is working on column j =           534
+ user_model1.run(): tid =             0  is working on column j =           535
+ user_model1.run(): tid =             0  is working on column j =           536
+ user_model1.run(): tid =             0  is working on column j =           537
+ user_model1.run(): tid =             0  is working on column j =           538
+ user_model1.run(): tid =             0  is working on column j =           539
+ user_model1.run(): tid =             0  is working on column j =           540
+ user_model1.run(): tid =             0  is working on column j =           541
+ user_model1.run(): tid =             0  is working on column j =           542
+ user_model1.run(): tid =             0  is working on column j =           543
+ user_model1.run(): tid =             0  is working on column j =           544
+ user_model1.run(): tid =             0  is working on column j =           545
+ user_model1.run(): tid =             0  is working on column j =           546
+ user_model1.run(): tid =             0  is working on column j =           547
+ user_model1.run(): tid =             0  is working on column j =           548
+ user_model1.run(): tid =             0  is working on column j =           549
+ user_model1.run(): tid =             0  is working on column j =           550
+ user_model1.run(): tid =             0  is working on column j =           551
+ user_model1.run(): tid =             0  is working on column j =           552
+ user_model1.run(): tid =             0  is working on column j =           553
+ user_model1.run(): tid =             0  is working on column j =           554
+ user_model1.run(): tid =             0  is working on column j =           555
+ user_model1.run(): tid =             0  is working on column j =           556
+ user_model1.run(): tid =             0  is working on column j =           557
+ user_model1.run(): tid =             0  is working on column j =           558
+ user_model1.run(): tid =             0  is working on column j =           559
+ user_model1.run(): tid =             0  is working on column j =           560
+ user_model1.run(): tid =             0  is working on column j =           561
+ user_model1.run(): tid =             0  is working on column j =           562
+ user_model1.run(): tid =             0  is working on column j =           563
+ user_model1.run(): tid =             0  is working on column j =           564
+ user_model1.run(): tid =             0  is working on column j =           565
+ user_model1.run(): tid =             0  is working on column j =           566
+ user_model1.run(): tid =             0  is working on column j =           567
+ user_model1.run(): tid =             0  is working on column j =           568
+ user_model1.run(): tid =             0  is working on column j =           569
+ user_model1.run(): tid =             0  is working on column j =           570
+ user_model1.run(): tid =             0  is working on column j =           571
+ user_model1.run(): tid =             0  is working on column j =           572
+ user_model1.run(): tid =             0  is working on column j =           522
+ user_model1.run(): tid =             0  is working on column j =           523
+ user_model1.run(): tid =             0  is working on column j =           524
+ user_model1.run(): tid =             0  is working on column j =           525
+ user_model1.run(): tid =             0  is working on column j =           526
+ user_model1.run(): tid =             0  is working on column j =           527
+ user_model1.run(): tid =             0  is working on column j =           528
+ user_model1.run(): tid =             0  is working on column j =           529
+ user_model1.run(): tid =             0  is working on column j =           530
+ user_model1.run(): tid =             0  is working on column j =           531
+ user_model1.run(): tid =             0  is working on column j =           532
+ user_model1.run(): tid =             0  is working on column j =           533
+ user_model1.run(): tid =             0  is working on column j =           534
+ user_model1.run(): tid =             0  is working on column j =           535
+ user_model1.run(): tid =             0  is working on column j =           536
+ user_model1.run(): tid =             0  is working on column j =           537
+ user_model1.run(): tid =             0  is working on column j =           538
+ user_model1.run(): tid =             0  is working on column j =           539
+ user_model1.run(): tid =             0  is working on column j =           540
+ user_model1.run(): tid =             0  is working on column j =           541
+ user_model1.run(): tid =             0  is working on column j =           542
+ user_model1.run(): tid =             0  is working on column j =           543
+ user_model1.run(): tid =             0  is working on column j =           544
+ user_model1.run(): tid =             0  is working on column j =           545
+ user_model1.run(): tid =             0  is working on column j =           546
+ user_model1.run(): tid =             0  is working on column j =           547
+ user_model1.run(): tid =             0  is working on column j =           548
+ user_model1.run(): tid =             0  is working on column j =           549
+ user_model1.run(): tid =             0  is working on column j =           550
+ user_model1.run(): tid =             0  is working on column j =           551
+ user_model1.run(): tid =             0  is working on column j =           552
+ user_model1.run(): tid =             0  is working on column j =           553
+ user_model1.run(): tid =             0  is working on column j =           554
+ user_model1.run(): tid =             0  is working on column j =           555
+ user_model1.run(): tid =             0  is working on column j =           556
+ user_model1.run(): tid =             0  is working on column j =           557
+ user_model1.run(): tid =             0  is working on column j =           558
+ user_model1.run(): tid =             0  is working on column j =           559
+ user_model1.run(): tid =             0  is working on column j =           560
+ user_model1.run(): tid =             0  is working on column j =           561
+ user_model1.run(): tid =             0  is working on column j =           562
+ user_model1.run(): tid =             0  is working on column j =           563
+ user_model1.run(): tid =             0  is working on column j =           564
+ user_model1.run(): tid =             0  is working on column j =           565
+ user_model1.run(): tid =             0  is working on column j =           566
+ user_model1.run(): tid =             0  is working on column j =           567
+ user_model1.run(): tid =             0  is working on column j =           568
+ user_model1.run(): tid =             0  is working on column j =           569
+ user_model1.run(): tid =             0  is working on column j =           570
+ user_model1.run(): tid =             0  is working on column j =           571
+ user_model1.run(): tid =             0  is working on column j =           572
+ user_model1.run(): tid =             0  is working on column j =           522
+ user_model1.run(): tid =             0  is working on column j =           523
+ user_model1.run(): tid =             0  is working on column j =           524
+ user_model1.run(): tid =             0  is working on column j =           525
  user_model1.run(): tid =             0  is working on column j =           526
  user_model1.run(): tid =             0  is working on column j =           527
  user_model1.run(): tid =             0  is working on column j =           528
@@ -5596,57 +5535,7 @@ ncores = 8
  user_model1.run(): tid =             0  is working on column j =           574
  user_model1.run(): tid =             0  is working on column j =           575
  user_model1.run(): tid =             0  is working on column j =           576
- user_model1.run(): tid =             0  is working on column j =           624
- user_model1.run(): tid =             0  is working on column j =           625
- user_model1.run(): tid =             0  is working on column j =           626
- user_model1.run(): tid =             0  is working on column j =           627
- user_model1.run(): tid =             0  is working on column j =           628
- user_model1.run(): tid =             0  is working on column j =           629
- user_model1.run(): tid =             0  is working on column j =           630
- user_model1.run(): tid =             0  is working on column j =           631
- user_model1.run(): tid =             0  is working on column j =           632
- user_model1.run(): tid =             0  is working on column j =           633
- user_model1.run(): tid =             0  is working on column j =           634
- user_model1.run(): tid =             0  is working on column j =           635
- user_model1.run(): tid =             0  is working on column j =           636
- user_model1.run(): tid =             0  is working on column j =           637
- user_model1.run(): tid =             0  is working on column j =           638
- user_model1.run(): tid =             0  is working on column j =           639
- user_model1.run(): tid =             0  is working on column j =           640
- user_model1.run(): tid =             0  is working on column j =           641
- user_model1.run(): tid =             0  is working on column j =           642
- user_model1.run(): tid =             0  is working on column j =           643
- user_model1.run(): tid =             0  is working on column j =           644
- user_model1.run(): tid =             0  is working on column j =           645
- user_model1.run(): tid =             0  is working on column j =           646
- user_model1.run(): tid =             0  is working on column j =           647
- user_model1.run(): tid =             0  is working on column j =           648
- user_model1.run(): tid =             0  is working on column j =           649
- user_model1.run(): tid =             0  is working on column j =           650
- user_model1.run(): tid =             0  is working on column j =           651
- user_model1.run(): tid =             0  is working on column j =           652
- user_model1.run(): tid =             0  is working on column j =           653
- user_model1.run(): tid =             0  is working on column j =           654
- user_model1.run(): tid =             0  is working on column j =           655
- user_model1.run(): tid =             0  is working on column j =           656
- user_model1.run(): tid =             0  is working on column j =           657
- user_model1.run(): tid =             0  is working on column j =           658
- user_model1.run(): tid =             0  is working on column j =           659
- user_model1.run(): tid =             0  is working on column j =           660
- user_model1.run(): tid =             0  is working on column j =           661
- user_model1.run(): tid =             0  is working on column j =           662
- user_model1.run(): tid =             0  is working on column j =           663
- user_model1.run(): tid =             0  is working on column j =           664
- user_model1.run(): tid =             0  is working on column j =           665
- user_model1.run(): tid =             0  is working on column j =           666
- user_model1.run(): tid =             0  is working on column j =           667
- user_model1.run(): tid =             0  is working on column j =           668
- user_model1.run(): tid =             0  is working on column j =           669
- user_model1.run(): tid =             0  is working on column j =           670
- user_model1.run(): tid =             0  is working on column j =           671
- user_model1.run(): tid =             0  is working on column j =           672
- user_model1.run(): tid =             0  is working on column j =           673
- user_model1.run(): tid =             0  is working on column j =           674
+ user_model1.run(): tid =             0  is working on column j =           577
  user_model1.run(): tid =             0  is working on column j =           578
  user_model1.run(): tid =             0  is working on column j =           579
  user_model1.run(): tid =             0  is working on column j =           580
@@ -5693,11 +5582,11 @@ ncores = 8
  user_model1.run(): tid =             0  is working on column j =           621
  user_model1.run(): tid =             0  is working on column j =           622
  user_model1.run(): tid =             0  is working on column j =           623
- user_model1.run(): tid =             0  is working on column j =           624
- user_model1.run(): tid =             0  is working on column j =           625
- user_model1.run(): tid =             0  is working on column j =           626
- user_model1.run(): tid =             0  is working on column j =           627
- user_model1.run(): tid =             0  is working on column j =           628
+ user_model1.run(): tid =             0  is working on column j =           573
+ user_model1.run(): tid =             0  is working on column j =           574
+ user_model1.run(): tid =             0  is working on column j =           575
+ user_model1.run(): tid =             0  is working on column j =           576
+ user_model1.run(): tid =             0  is working on column j =           577
  user_model1.run(): tid =             0  is working on column j =           578
  user_model1.run(): tid =             0  is working on column j =           579
  user_model1.run(): tid =             0  is working on column j =           580
@@ -5744,11 +5633,61 @@ ncores = 8
  user_model1.run(): tid =             0  is working on column j =           621
  user_model1.run(): tid =             0  is working on column j =           622
  user_model1.run(): tid =             0  is working on column j =           623
- user_model1.run(): tid =             0  is working on column j =           624
- user_model1.run(): tid =             0  is working on column j =           625
- user_model1.run(): tid =             0  is working on column j =           626
- user_model1.run(): tid =             0  is working on column j =           627
- user_model1.run(): tid =             0  is working on column j =           628
+ user_model1.run(): tid =             0  is working on column j =           573
+ user_model1.run(): tid =             0  is working on column j =           574
+ user_model1.run(): tid =             0  is working on column j =           575
+ user_model1.run(): tid =             0  is working on column j =           576
+ user_model1.run(): tid =             0  is working on column j =           577
+ user_model1.run(): tid =             0  is working on column j =           578
+ user_model1.run(): tid =             0  is working on column j =           579
+ user_model1.run(): tid =             0  is working on column j =           580
+ user_model1.run(): tid =             0  is working on column j =           581
+ user_model1.run(): tid =             0  is working on column j =           582
+ user_model1.run(): tid =             0  is working on column j =           583
+ user_model1.run(): tid =             0  is working on column j =           584
+ user_model1.run(): tid =             0  is working on column j =           585
+ user_model1.run(): tid =             0  is working on column j =           586
+ user_model1.run(): tid =             0  is working on column j =           587
+ user_model1.run(): tid =             0  is working on column j =           588
+ user_model1.run(): tid =             0  is working on column j =           589
+ user_model1.run(): tid =             0  is working on column j =           590
+ user_model1.run(): tid =             0  is working on column j =           591
+ user_model1.run(): tid =             0  is working on column j =           592
+ user_model1.run(): tid =             0  is working on column j =           593
+ user_model1.run(): tid =             0  is working on column j =           594
+ user_model1.run(): tid =             0  is working on column j =           595
+ user_model1.run(): tid =             0  is working on column j =           596
+ user_model1.run(): tid =             0  is working on column j =           597
+ user_model1.run(): tid =             0  is working on column j =           598
+ user_model1.run(): tid =             0  is working on column j =           599
+ user_model1.run(): tid =             0  is working on column j =           600
+ user_model1.run(): tid =             0  is working on column j =           601
+ user_model1.run(): tid =             0  is working on column j =           602
+ user_model1.run(): tid =             0  is working on column j =           603
+ user_model1.run(): tid =             0  is working on column j =           604
+ user_model1.run(): tid =             0  is working on column j =           605
+ user_model1.run(): tid =             0  is working on column j =           606
+ user_model1.run(): tid =             0  is working on column j =           607
+ user_model1.run(): tid =             0  is working on column j =           608
+ user_model1.run(): tid =             0  is working on column j =           609
+ user_model1.run(): tid =             0  is working on column j =           610
+ user_model1.run(): tid =             0  is working on column j =           611
+ user_model1.run(): tid =             0  is working on column j =           612
+ user_model1.run(): tid =             0  is working on column j =           613
+ user_model1.run(): tid =             0  is working on column j =           614
+ user_model1.run(): tid =             0  is working on column j =           615
+ user_model1.run(): tid =             0  is working on column j =           616
+ user_model1.run(): tid =             0  is working on column j =           617
+ user_model1.run(): tid =             0  is working on column j =           618
+ user_model1.run(): tid =             0  is working on column j =           619
+ user_model1.run(): tid =             0  is working on column j =           620
+ user_model1.run(): tid =             0  is working on column j =           621
+ user_model1.run(): tid =             0  is working on column j =           622
+ user_model1.run(): tid =             0  is working on column j =           623
+ user_model1.run(): tid =             0  is working on column j =           573
+ user_model1.run(): tid =             0  is working on column j =           574
+ user_model1.run(): tid =             0  is working on column j =           575
+ user_model1.run(): tid =             0  is working on column j =           576
  user_model1.run(): tid =             0  is working on column j =           577
  user_model1.run(): tid =             0  is working on column j =           578
  user_model1.run(): tid =             0  is working on column j =           579
@@ -5800,57 +5739,7 @@ ncores = 8
  user_model1.run(): tid =             0  is working on column j =           625
  user_model1.run(): tid =             0  is working on column j =           626
  user_model1.run(): tid =             0  is working on column j =           627
- user_model1.run(): tid =             0  is working on column j =           675
- user_model1.run(): tid =             0  is working on column j =           676
- user_model1.run(): tid =             0  is working on column j =           677
- user_model1.run(): tid =             0  is working on column j =           678
- user_model1.run(): tid =             0  is working on column j =           679
- user_model1.run(): tid =             0  is working on column j =           680
- user_model1.run(): tid =             0  is working on column j =           681
- user_model1.run(): tid =             0  is working on column j =           682
- user_model1.run(): tid =             0  is working on column j =           683
- user_model1.run(): tid =             0  is working on column j =           684
- user_model1.run(): tid =             0  is working on column j =           685
- user_model1.run(): tid =             0  is working on column j =           686
- user_model1.run(): tid =             0  is working on column j =           687
- user_model1.run(): tid =             0  is working on column j =           688
- user_model1.run(): tid =             0  is working on column j =           689
- user_model1.run(): tid =             0  is working on column j =           690
- user_model1.run(): tid =             0  is working on column j =           691
- user_model1.run(): tid =             0  is working on column j =           692
- user_model1.run(): tid =             0  is working on column j =           693
- user_model1.run(): tid =             0  is working on column j =           694
- user_model1.run(): tid =             0  is working on column j =           695
- user_model1.run(): tid =             0  is working on column j =           696
- user_model1.run(): tid =             0  is working on column j =           697
- user_model1.run(): tid =             0  is working on column j =           698
- user_model1.run(): tid =             0  is working on column j =           699
- user_model1.run(): tid =             0  is working on column j =           700
- user_model1.run(): tid =             0  is working on column j =           701
- user_model1.run(): tid =             0  is working on column j =           702
- user_model1.run(): tid =             0  is working on column j =           703
- user_model1.run(): tid =             0  is working on column j =           704
- user_model1.run(): tid =             0  is working on column j =           705
- user_model1.run(): tid =             0  is working on column j =           706
- user_model1.run(): tid =             0  is working on column j =           707
- user_model1.run(): tid =             0  is working on column j =           708
- user_model1.run(): tid =             0  is working on column j =           709
- user_model1.run(): tid =             0  is working on column j =           710
- user_model1.run(): tid =             0  is working on column j =           711
- user_model1.run(): tid =             0  is working on column j =           712
- user_model1.run(): tid =             0  is working on column j =           713
- user_model1.run(): tid =             0  is working on column j =           714
- user_model1.run(): tid =             0  is working on column j =           715
- user_model1.run(): tid =             0  is working on column j =           716
- user_model1.run(): tid =             0  is working on column j =           717
- user_model1.run(): tid =             0  is working on column j =           718
- user_model1.run(): tid =             0  is working on column j =           719
- user_model1.run(): tid =             0  is working on column j =           720
- user_model1.run(): tid =             0  is working on column j =           721
- user_model1.run(): tid =             0  is working on column j =           722
- user_model1.run(): tid =             0  is working on column j =           723
- user_model1.run(): tid =             0  is working on column j =           724
- user_model1.run(): tid =             0  is working on column j =           725
+ user_model1.run(): tid =             0  is working on column j =           628
  user_model1.run(): tid =             0  is working on column j =           629
  user_model1.run(): tid =             0  is working on column j =           630
  user_model1.run(): tid =             0  is working on column j =           631
@@ -5897,11 +5786,11 @@ ncores = 8
  user_model1.run(): tid =             0  is working on column j =           672
  user_model1.run(): tid =             0  is working on column j =           673
  user_model1.run(): tid =             0  is working on column j =           674
- user_model1.run(): tid =             0  is working on column j =           675
- user_model1.run(): tid =             0  is working on column j =           676
- user_model1.run(): tid =             0  is working on column j =           677
- user_model1.run(): tid =             0  is working on column j =           678
- user_model1.run(): tid =             0  is working on column j =           679
+ user_model1.run(): tid =             0  is working on column j =           624
+ user_model1.run(): tid =             0  is working on column j =           625
+ user_model1.run(): tid =             0  is working on column j =           626
+ user_model1.run(): tid =             0  is working on column j =           627
+ user_model1.run(): tid =             0  is working on column j =           628
  user_model1.run(): tid =             0  is working on column j =           629
  user_model1.run(): tid =             0  is working on column j =           630
  user_model1.run(): tid =             0  is working on column j =           631
@@ -5948,11 +5837,61 @@ ncores = 8
  user_model1.run(): tid =             0  is working on column j =           672
  user_model1.run(): tid =             0  is working on column j =           673
  user_model1.run(): tid =             0  is working on column j =           674
- user_model1.run(): tid =             0  is working on column j =           675
- user_model1.run(): tid =             0  is working on column j =           676
- user_model1.run(): tid =             0  is working on column j =           677
- user_model1.run(): tid =             0  is working on column j =           678
- user_model1.run(): tid =             0  is working on column j =           679
+ user_model1.run(): tid =             0  is working on column j =           624
+ user_model1.run(): tid =             0  is working on column j =           625
+ user_model1.run(): tid =             0  is working on column j =           626
+ user_model1.run(): tid =             0  is working on column j =           627
+ user_model1.run(): tid =             0  is working on column j =           628
+ user_model1.run(): tid =             0  is working on column j =           629
+ user_model1.run(): tid =             0  is working on column j =           630
+ user_model1.run(): tid =             0  is working on column j =           631
+ user_model1.run(): tid =             0  is working on column j =           632
+ user_model1.run(): tid =             0  is working on column j =           633
+ user_model1.run(): tid =             0  is working on column j =           634
+ user_model1.run(): tid =             0  is working on column j =           635
+ user_model1.run(): tid =             0  is working on column j =           636
+ user_model1.run(): tid =             0  is working on column j =           637
+ user_model1.run(): tid =             0  is working on column j =           638
+ user_model1.run(): tid =             0  is working on column j =           639
+ user_model1.run(): tid =             0  is working on column j =           640
+ user_model1.run(): tid =             0  is working on column j =           641
+ user_model1.run(): tid =             0  is working on column j =           642
+ user_model1.run(): tid =             0  is working on column j =           643
+ user_model1.run(): tid =             0  is working on column j =           644
+ user_model1.run(): tid =             0  is working on column j =           645
+ user_model1.run(): tid =             0  is working on column j =           646
+ user_model1.run(): tid =             0  is working on column j =           647
+ user_model1.run(): tid =             0  is working on column j =           648
+ user_model1.run(): tid =             0  is working on column j =           649
+ user_model1.run(): tid =             0  is working on column j =           650
+ user_model1.run(): tid =             0  is working on column j =           651
+ user_model1.run(): tid =             0  is working on column j =           652
+ user_model1.run(): tid =             0  is working on column j =           653
+ user_model1.run(): tid =             0  is working on column j =           654
+ user_model1.run(): tid =             0  is working on column j =           655
+ user_model1.run(): tid =             0  is working on column j =           656
+ user_model1.run(): tid =             0  is working on column j =           657
+ user_model1.run(): tid =             0  is working on column j =           658
+ user_model1.run(): tid =             0  is working on column j =           659
+ user_model1.run(): tid =             0  is working on column j =           660
+ user_model1.run(): tid =             0  is working on column j =           661
+ user_model1.run(): tid =             0  is working on column j =           662
+ user_model1.run(): tid =             0  is working on column j =           663
+ user_model1.run(): tid =             0  is working on column j =           664
+ user_model1.run(): tid =             0  is working on column j =           665
+ user_model1.run(): tid =             0  is working on column j =           666
+ user_model1.run(): tid =             0  is working on column j =           667
+ user_model1.run(): tid =             0  is working on column j =           668
+ user_model1.run(): tid =             0  is working on column j =           669
+ user_model1.run(): tid =             0  is working on column j =           670
+ user_model1.run(): tid =             0  is working on column j =           671
+ user_model1.run(): tid =             0  is working on column j =           672
+ user_model1.run(): tid =             0  is working on column j =           673
+ user_model1.run(): tid =             0  is working on column j =           674
+ user_model1.run(): tid =             0  is working on column j =           624
+ user_model1.run(): tid =             0  is working on column j =           625
+ user_model1.run(): tid =             0  is working on column j =           626
+ user_model1.run(): tid =             0  is working on column j =           627
  user_model1.run(): tid =             0  is working on column j =           628
  user_model1.run(): tid =             0  is working on column j =           629
  user_model1.run(): tid =             0  is working on column j =           630
@@ -6004,11 +5943,7 @@ ncores = 8
  user_model1.run(): tid =             0  is working on column j =           676
  user_model1.run(): tid =             0  is working on column j =           677
  user_model1.run(): tid =             0  is working on column j =           678
- user_model1.run(): tid =             0  is working on column j =           726
- user_model1.run(): tid =             0  is working on column j =           727
- user_model1.run(): tid =             0  is working on column j =           728
- user_model1.run(): tid =             0  is working on column j =           729
- user_model1.run(): tid =             0  is working on column j =           730
+ user_model1.run(): tid =             0  is working on column j =           679
  user_model1.run(): tid =             0  is working on column j =           680
  user_model1.run(): tid =             0  is working on column j =           681
  user_model1.run(): tid =             0  is working on column j =           682
@@ -6055,11 +5990,11 @@ ncores = 8
  user_model1.run(): tid =             0  is working on column j =           723
  user_model1.run(): tid =             0  is working on column j =           724
  user_model1.run(): tid =             0  is working on column j =           725
- user_model1.run(): tid =             0  is working on column j =           726
- user_model1.run(): tid =             0  is working on column j =           727
- user_model1.run(): tid =             0  is working on column j =           728
- user_model1.run(): tid =             0  is working on column j =           729
- user_model1.run(): tid =             0  is working on column j =           730
+ user_model1.run(): tid =             0  is working on column j =           675
+ user_model1.run(): tid =             0  is working on column j =           676
+ user_model1.run(): tid =             0  is working on column j =           677
+ user_model1.run(): tid =             0  is working on column j =           678
+ user_model1.run(): tid =             0  is working on column j =           679
  user_model1.run(): tid =             0  is working on column j =           680
  user_model1.run(): tid =             0  is working on column j =           681
  user_model1.run(): tid =             0  is working on column j =           682
@@ -6106,11 +6041,61 @@ ncores = 8
  user_model1.run(): tid =             0  is working on column j =           723
  user_model1.run(): tid =             0  is working on column j =           724
  user_model1.run(): tid =             0  is working on column j =           725
- user_model1.run(): tid =             0  is working on column j =           726
- user_model1.run(): tid =             0  is working on column j =           727
- user_model1.run(): tid =             0  is working on column j =           728
- user_model1.run(): tid =             0  is working on column j =           729
- user_model1.run(): tid =             0  is working on column j =           730
+ user_model1.run(): tid =             0  is working on column j =           675
+ user_model1.run(): tid =             0  is working on column j =           676
+ user_model1.run(): tid =             0  is working on column j =           677
+ user_model1.run(): tid =             0  is working on column j =           678
+ user_model1.run(): tid =             0  is working on column j =           679
+ user_model1.run(): tid =             0  is working on column j =           680
+ user_model1.run(): tid =             0  is working on column j =           681
+ user_model1.run(): tid =             0  is working on column j =           682
+ user_model1.run(): tid =             0  is working on column j =           683
+ user_model1.run(): tid =             0  is working on column j =           684
+ user_model1.run(): tid =             0  is working on column j =           685
+ user_model1.run(): tid =             0  is working on column j =           686
+ user_model1.run(): tid =             0  is working on column j =           687
+ user_model1.run(): tid =             0  is working on column j =           688
+ user_model1.run(): tid =             0  is working on column j =           689
+ user_model1.run(): tid =             0  is working on column j =           690
+ user_model1.run(): tid =             0  is working on column j =           691
+ user_model1.run(): tid =             0  is working on column j =           692
+ user_model1.run(): tid =             0  is working on column j =           693
+ user_model1.run(): tid =             0  is working on column j =           694
+ user_model1.run(): tid =             0  is working on column j =           695
+ user_model1.run(): tid =             0  is working on column j =           696
+ user_model1.run(): tid =             0  is working on column j =           697
+ user_model1.run(): tid =             0  is working on column j =           698
+ user_model1.run(): tid =             0  is working on column j =           699
+ user_model1.run(): tid =             0  is working on column j =           700
+ user_model1.run(): tid =             0  is working on column j =           701
+ user_model1.run(): tid =             0  is working on column j =           702
+ user_model1.run(): tid =             0  is working on column j =           703
+ user_model1.run(): tid =             0  is working on column j =           704
+ user_model1.run(): tid =             0  is working on column j =           705
+ user_model1.run(): tid =             0  is working on column j =           706
+ user_model1.run(): tid =             0  is working on column j =           707
+ user_model1.run(): tid =             0  is working on column j =           708
+ user_model1.run(): tid =             0  is working on column j =           709
+ user_model1.run(): tid =             0  is working on column j =           710
+ user_model1.run(): tid =             0  is working on column j =           711
+ user_model1.run(): tid =             0  is working on column j =           712
+ user_model1.run(): tid =             0  is working on column j =           713
+ user_model1.run(): tid =             0  is working on column j =           714
+ user_model1.run(): tid =             0  is working on column j =           715
+ user_model1.run(): tid =             0  is working on column j =           716
+ user_model1.run(): tid =             0  is working on column j =           717
+ user_model1.run(): tid =             0  is working on column j =           718
+ user_model1.run(): tid =             0  is working on column j =           719
+ user_model1.run(): tid =             0  is working on column j =           720
+ user_model1.run(): tid =             0  is working on column j =           721
+ user_model1.run(): tid =             0  is working on column j =           722
+ user_model1.run(): tid =             0  is working on column j =           723
+ user_model1.run(): tid =             0  is working on column j =           724
+ user_model1.run(): tid =             0  is working on column j =           725
+ user_model1.run(): tid =             0  is working on column j =           675
+ user_model1.run(): tid =             0  is working on column j =           676
+ user_model1.run(): tid =             0  is working on column j =           677
+ user_model1.run(): tid =             0  is working on column j =           678
  user_model1.run(): tid =             0  is working on column j =           679
  user_model1.run(): tid =             0  is working on column j =           680
  user_model1.run(): tid =             0  is working on column j =           681
@@ -6163,6 +6148,21 @@ ncores = 8
  user_model1.run(): tid =             0  is working on column j =           728
  user_model1.run(): tid =             0  is working on column j =           729
  user_model1.run(): tid =             0  is working on column j =           730
+ user_model1.run(): tid =             0  is working on column j =           726
+ user_model1.run(): tid =             0  is working on column j =           727
+ user_model1.run(): tid =             0  is working on column j =           728
+ user_model1.run(): tid =             0  is working on column j =           729
+ user_model1.run(): tid =             0  is working on column j =           730
+ user_model1.run(): tid =             0  is working on column j =           726
+ user_model1.run(): tid =             0  is working on column j =           727
+ user_model1.run(): tid =             0  is working on column j =           728
+ user_model1.run(): tid =             0  is working on column j =           729
+ user_model1.run(): tid =             0  is working on column j =           730
+ user_model1.run(): tid =             0  is working on column j =           726
+ user_model1.run(): tid =             0  is working on column j =           727
+ user_model1.run(): tid =             0  is working on column j =           728
+ user_model1.run(): tid =             0  is working on column j =           729
+ user_model1.run(): tid =             0  is working on column j =           730
  
   System Test ESMF_ArrayRedistOpenMPSTest
   SUCCESS:  System Test ESMF_ArrayRedistOpenMPSTest finished correctly.
@@ -6195,56 +6195,6 @@ ncores = 8
   System Test ESMF_ArrayRedistOpenMPSTest
   SUCCESS:  System Test ESMF_ArrayRedistOpenMPSTest finished correctly.
  
- --------------------------------------- 
- Start of  System Test ESMF_ArrayRedistOpenMPSTest
- --------------------------------------- 
- Created component user model 1rc =            0
- Created component user model 2rc =            0
- Created component user one-way coupler, rc =            0
- Comp Creates finished
- Comp1 SetVM finished, rc=             0            0
- Comp1 SetServices finished, rc=             0            0
- Comp2 SetVM finished, rc=             0            0
- User Comp2 Register starting
- Registered Initialize, Run, and Finalize routines
- User Comp2 Register returning
- Comp2 SetServices finished, rc=             0            0
- Cpl SetVM finished, rc=             0            0
- User Coupler Register starting
- Registered Initialize, Run, and Finalize routines
- User Coupler Register returning
- Cpl SetServices finished, rc=             0            0
- Comp 1 Initialize finished, rc =            0            0
- User Comp2 Init starting
- User Comp2 Init returning
- Comp 2 Initialize finished, rc =            0            0
- User Coupler Init starting
- Import State contains             0  items.
- User Coupler Init returning
- Coupler Initialize finished, rc =            0            0
- Comp 1 Run returned, rc =            0            0
- User Coupler Run starting
- User Coupler Run returning
- Coupler Run returned, rc =            0            0
- User Comp2 Run starting
- User Comp2 Run returning
- Comp 2 Run returned, rc =            0            0
- User Coupler Final starting
- User Coupler Final returning
- Coupler Finalize finished, rc =            0            0
- Comp 1 Finalize finished, rc =            0            0
- User Comp2 Final starting
- User Comp2 Final returning
- Comp 2 Finalize finished, rc =            0            0
- All Destroy routines done
-  System Test ESMF_ArrayRedistOpenMPSTest                                                                                                                                                                                                                        
-  complete.
- ------------------------------------------------------------
- ------------------------------------------------------------
- Test finished, localPet =             5
- ------------------------------------------------------------
- ------------------------------------------------------------
-  PASS  System Test ESMF_ArrayRedistOpenMPSTest, ESMF_ArrayRedistOpenMPSTest.F90, line 391
  user_model1.run(): tid =             0  is working on column j =           731
  user_model1.run(): tid =             0  is working on column j =           732
  user_model1.run(): tid =             0  is working on column j =           733
@@ -6325,48 +6275,7 @@ ncores = 8
   complete.
  ------------------------------------------------------------
  ------------------------------------------------------------
- Test finished, localPet =             3
- ------------------------------------------------------------
- ------------------------------------------------------------
-  PASS  System Test ESMF_ArrayRedistOpenMPSTest, ESMF_ArrayRedistOpenMPSTest.F90, line 391
- --------------------------------------- 
- Start of  System Test ESMF_ArrayRedistOpenMPSTest
- --------------------------------------- 
- Created component user model 1rc =            0
- Created component user model 2rc =            0
- Created component user one-way coupler, rc =            0
- Comp Creates finished
- Comp1 SetVM finished, rc=             0            0
- Comp1 SetServices finished, rc=             0            0
- Comp2 SetVM finished, rc=             0            0
- Comp2 SetServices finished, rc=             0            0
- Cpl SetVM finished, rc=             0            0
- User Coupler Register starting
- Registered Initialize, Run, and Finalize routines
- User Coupler Register returning
- Cpl SetServices finished, rc=             0            0
- Comp 1 Initialize finished, rc =            0            0
- Comp 2 Initialize finished, rc =            0            0
- User Coupler Init starting
- Import State contains             0  items.
- User Coupler Init returning
- Coupler Initialize finished, rc =            0            0
- Comp 1 Run returned, rc =            0            0
- User Coupler Run starting
- User Coupler Run returning
- Coupler Run returned, rc =            0            0
- Comp 2 Run returned, rc =            0            0
- User Coupler Final starting
- User Coupler Final returning
- Coupler Finalize finished, rc =            0            0
- Comp 1 Finalize finished, rc =            0            0
- Comp 2 Finalize finished, rc =            0            0
- All Destroy routines done
-  System Test ESMF_ArrayRedistOpenMPSTest                                                                                                                                                                                                                        
-  complete.
- ------------------------------------------------------------
- ------------------------------------------------------------
- Test finished, localPet =             6
+ Test finished, localPet =             2
  ------------------------------------------------------------
  ------------------------------------------------------------
   PASS  System Test ESMF_ArrayRedistOpenMPSTest, ESMF_ArrayRedistOpenMPSTest.F90, line 391
@@ -6450,7 +6359,57 @@ ncores = 8
   complete.
  ------------------------------------------------------------
  ------------------------------------------------------------
- Test finished, localPet =             2
+ Test finished, localPet =             3
+ ------------------------------------------------------------
+ ------------------------------------------------------------
+  PASS  System Test ESMF_ArrayRedistOpenMPSTest, ESMF_ArrayRedistOpenMPSTest.F90, line 391
+ --------------------------------------- 
+ Start of  System Test ESMF_ArrayRedistOpenMPSTest
+ --------------------------------------- 
+ Created component user model 1rc =            0
+ Created component user model 2rc =            0
+ Created component user one-way coupler, rc =            0
+ Comp Creates finished
+ Comp1 SetVM finished, rc=             0            0
+ Comp1 SetServices finished, rc=             0            0
+ Comp2 SetVM finished, rc=             0            0
+ User Comp2 Register starting
+ Registered Initialize, Run, and Finalize routines
+ User Comp2 Register returning
+ Comp2 SetServices finished, rc=             0            0
+ Cpl SetVM finished, rc=             0            0
+ User Coupler Register starting
+ Registered Initialize, Run, and Finalize routines
+ User Coupler Register returning
+ Cpl SetServices finished, rc=             0            0
+ Comp 1 Initialize finished, rc =            0            0
+ User Comp2 Init starting
+ User Comp2 Init returning
+ Comp 2 Initialize finished, rc =            0            0
+ User Coupler Init starting
+ Import State contains             0  items.
+ User Coupler Init returning
+ Coupler Initialize finished, rc =            0            0
+ Comp 1 Run returned, rc =            0            0
+ User Coupler Run starting
+ User Coupler Run returning
+ Coupler Run returned, rc =            0            0
+ User Comp2 Run starting
+ User Comp2 Run returning
+ Comp 2 Run returned, rc =            0            0
+ User Coupler Final starting
+ User Coupler Final returning
+ Coupler Finalize finished, rc =            0            0
+ Comp 1 Finalize finished, rc =            0            0
+ User Comp2 Final starting
+ User Comp2 Final returning
+ Comp 2 Finalize finished, rc =            0            0
+ All Destroy routines done
+  System Test ESMF_ArrayRedistOpenMPSTest                                                                                                                                                                                                                        
+  complete.
+ ------------------------------------------------------------
+ ------------------------------------------------------------
+ Test finished, localPet =             5
  ------------------------------------------------------------
  ------------------------------------------------------------
   PASS  System Test ESMF_ArrayRedistOpenMPSTest, ESMF_ArrayRedistOpenMPSTest.F90, line 391
@@ -6492,6 +6451,47 @@ ncores = 8
  ------------------------------------------------------------
  ------------------------------------------------------------
  Test finished, localPet =             7
+ ------------------------------------------------------------
+ ------------------------------------------------------------
+  PASS  System Test ESMF_ArrayRedistOpenMPSTest, ESMF_ArrayRedistOpenMPSTest.F90, line 391
+ --------------------------------------- 
+ Start of  System Test ESMF_ArrayRedistOpenMPSTest
+ --------------------------------------- 
+ Created component user model 1rc =            0
+ Created component user model 2rc =            0
+ Created component user one-way coupler, rc =            0
+ Comp Creates finished
+ Comp1 SetVM finished, rc=             0            0
+ Comp1 SetServices finished, rc=             0            0
+ Comp2 SetVM finished, rc=             0            0
+ Comp2 SetServices finished, rc=             0            0
+ Cpl SetVM finished, rc=             0            0
+ User Coupler Register starting
+ Registered Initialize, Run, and Finalize routines
+ User Coupler Register returning
+ Cpl SetServices finished, rc=             0            0
+ Comp 1 Initialize finished, rc =            0            0
+ Comp 2 Initialize finished, rc =            0            0
+ User Coupler Init starting
+ Import State contains             0  items.
+ User Coupler Init returning
+ Coupler Initialize finished, rc =            0            0
+ Comp 1 Run returned, rc =            0            0
+ User Coupler Run starting
+ User Coupler Run returning
+ Coupler Run returned, rc =            0            0
+ Comp 2 Run returned, rc =            0            0
+ User Coupler Final starting
+ User Coupler Final returning
+ Coupler Finalize finished, rc =            0            0
+ Comp 1 Finalize finished, rc =            0            0
+ Comp 2 Finalize finished, rc =            0            0
+ All Destroy routines done
+  System Test ESMF_ArrayRedistOpenMPSTest                                                                                                                                                                                                                        
+  complete.
+ ------------------------------------------------------------
+ ------------------------------------------------------------
+ Test finished, localPet =             6
  ------------------------------------------------------------
  ------------------------------------------------------------
   PASS  System Test ESMF_ArrayRedistOpenMPSTest, ESMF_ArrayRedistOpenMPSTest.F90, line 391

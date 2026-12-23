@@ -1,4 +1,4 @@
-2026-12-16 03:16:33
+2026-12-23 03:46:01
   Beginning Test, file ESMF_FieldLSSMMUTest.F90, line 58
   NUMBER_OF_PROCESSORS           4
   Beginning Test, file ESMF_FieldLSSMMUTest.F90, line 58
@@ -19,7 +19,7 @@
  SMMUTest.F90, line 72
   Ending Test, file ESMF_FieldLSSMMUTest.F90, line 75
   Ending Test, file ESMF_FieldLSSMMUTest.F90, line 75
-  PET           3  Test Elapsed Time    6.60400000000000       msec.
-  PET           0  Test Elapsed Time    6.68200000000000       msec.
-  PET           2  Test Elapsed Time    6.68300000000000       msec.
-  PET           1  Test Elapsed Time    6.93900000000000       msec.
+  PET           3  Test Elapsed Time    6.91600000000000       msec.
+  PET           0  Test Elapsed Time    6.98900000000000       msec.
+  PET           2  Test Elapsed Time    6.98600000000000       msec.
+  PET           1  Test Elapsed Time    7.20200000000000       msec.

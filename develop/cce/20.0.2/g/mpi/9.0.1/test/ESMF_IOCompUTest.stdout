@@ -1,4 +1,4 @@
-2026-12-16 03:21:41
+2026-12-23 03:50:48
   Beginning Test, file ESMF_IOCompUTest.F90, line 77
   NUMBER_OF_PROCESSORS 4
   INFO  ESMF was built with NetCDF support
@@ -27,6 +27,10 @@
  |write     |, min/max:  -0.998672783,  0.998672783
  |read      |, min/max:  -0.998672783,  0.998672783
  |read-write|, min/max:  2*0.
+ Comparing ESMF_TYPEKIND_R8 Fields
+ |write     |, min/max:  -0.71304864784846744,  0.71304864784846733
+ |read      |, min/max:  -0.71304864784846744,  0.71304864784846733
+ |read-write|, min/max:  2*0.
   Beginning Test, file ESMF_IOCompUTest.F90, line 77
   NUMBER_OF_PROCESSORS 4
   INFO  ESMF was built with NetCDF support
@@ -43,10 +47,6 @@
  |write     |, min/max:  290,  481
  |read      |, min/max:  290,  481
  |read-write|, min/max:  2*0
- Comparing ESMF_TYPEKIND_R8 Fields
- |write     |, min/max:  -0.71304864784846744,  0.71304864784846733
- |read      |, min/max:  -0.71304864784846744,  0.71304864784846733
- |read-write|, min/max:  2*0.
  Comparing ESMF_TYPEKIND_I4 Fields
  |write     |, min/max:  290,  481
  |read      |, min/max:  290,  481
@@ -85,6 +85,34 @@
  |write     |, min/max:  386,  577
  |read      |, min/max:  386,  577
  |read-write|, min/max:  2*0
+ Comparing ESMF_TYPEKIND_I4 Fields
+ |write     |, min/max:  2,  193
+ |read      |, min/max:  2,  193
+ |read-write|, min/max:  2*0
+ |write     |, min/max:  386,  577
+ |read      |, min/max:  386,  577
+ |read-write|, min/max:  2*0
+ Comparing ESMF_TYPEKIND_I4 Fields
+ |write     |, min/max:  2,  194
+ |read      |, min/max:  2,  194
+ |read-write|, min/max:  2*0
+ |write     |, min/max:  386,  578
+ |read      |, min/max:  386,  578
+ |read-write|, min/max:  2*0
+ Comparing ESMF_TYPEKIND_R4 Fields
+ |write     |, min/max:  -0.698655486,  0.698655486
+ |read      |, min/max:  -0.698655486,  0.698655486
+ |read-write|, min/max:  2*0.
+ |write     |, min/max:  -0.46851626,  0.46851626
+ |read      |, min/max:  -0.46851626,  0.46851626
+ |read-write|, min/max:  2*0.
+ Comparing ESMF_TYPEKIND_R8 Fields
+ |write     |, min/max:  -0.81519783675202728,  0.56795557741591873
+ |read      |, min/max:  -0.81519783675202728,  0.56795557741591873
+ |read-write|, min/max:  2*0.
+ |write     |, min/max:  -0.99995525659124862,  -0.47394896575296319
+ |read      |, min/max:  -0.99995525659124862,  -0.47394896575296319
+ |read-write|, min/max:  2*0.
   Beginning Test, file ESMF_IOCompUTest.F90, line 77
   NUMBER_OF_PROCESSORS 4
   INFO  ESMF was built with NetCDF support
@@ -101,20 +129,6 @@
  |read      |, min/max:  482,  672
  |read-write|, min/max:  2*0
  Comparing ESMF_TYPEKIND_I4 Fields
- |write     |, min/max:  2,  193
- |read      |, min/max:  2,  193
- |read-write|, min/max:  2*0
- |write     |, min/max:  386,  577
- |read      |, min/max:  386,  577
- |read-write|, min/max:  2*0
- Comparing ESMF_TYPEKIND_I4 Fields
- |write     |, min/max:  2,  194
- |read      |, min/max:  2,  194
- |read-write|, min/max:  2*0
- |write     |, min/max:  386,  578
- |read      |, min/max:  386,  578
- |read-write|, min/max:  2*0
- Comparing ESMF_TYPEKIND_I4 Fields
  |write     |, min/max:  98,  289
  |read      |, min/max:  98,  289
  |read-write|, min/max:  2*0
@@ -128,13 +142,6 @@
  |write     |, min/max:  482,  673
  |read      |, min/max:  482,  673
  |read-write|, min/max:  2*0
- Comparing ESMF_TYPEKIND_R4 Fields
- |write     |, min/max:  -0.698655486,  0.698655486
- |read      |, min/max:  -0.698655486,  0.698655486
- |read-write|, min/max:  2*0.
- |write     |, min/max:  -0.46851626,  0.46851626
- |read      |, min/max:  -0.46851626,  0.46851626
- |read-write|, min/max:  2*0.
  Comparing ESMF_TYPEKIND_I4 Fields
  |write     |, min/max:  98,  290
  |read      |, min/max:  98,  290
@@ -142,13 +149,6 @@
  |write     |, min/max:  482,  674
  |read      |, min/max:  482,  674
  |read-write|, min/max:  2*0
- Comparing ESMF_TYPEKIND_R8 Fields
- |write     |, min/max:  -0.81519783675202728,  0.56795557741591873
- |read      |, min/max:  -0.81519783675202728,  0.56795557741591873
- |read-write|, min/max:  2*0.
- |write     |, min/max:  -0.99995525659124862,  -0.47394896575296319
- |read      |, min/max:  -0.99995525659124862,  -0.47394896575296319
- |read-write|, min/max:  2*0.
  Comparing ESMF_TYPEKIND_R4 Fields
  |write     |, min/max:  -0.46851626,  0.46851626
  |read      |, min/max:  -0.46851626,  0.46851626
@@ -229,12 +229,8 @@
   PASS  Read through ESMFIO Component Test, ESMF_IOCompUTest.F90, line 268
   PASS  Destroy ESMFIO Component Test, ESMF_IOCompUTest.F90, line 279
  Comparing ESMF_TYPEKIND_I4 Fields
- |write     |, min/max:  2,  270
- |read      |, min/max:  2,  270
- |read-write|, min/max:  2*0
- Comparing ESMF_TYPEKIND_I4 Fields
- |write     |, min/max:  182,  451
- |read      |, min/max:  182,  451
+ |write     |, min/max:  272,  540
+ |read      |, min/max:  272,  540
  |read-write|, min/max:  2*0
   PASS  Compare read vs. written ESMF_TYPEKIND_I4 Field center values, ESMF_IOCompUTest.F90, line 157
   PASS  Compare read vs. written ESMF_TYPEKIND_I4 Field edge1 values, ESMF_IOCompUTest.F90, line 167
@@ -248,6 +244,14 @@
   PASS  Read through ESMFIO Component Test, ESMF_IOCompUTest.F90, line 268
   PASS  Destroy ESMFIO Component Test, ESMF_IOCompUTest.F90, line 279
  Comparing ESMF_TYPEKIND_I4 Fields
+ |write     |, min/max:  2,  270
+ |read      |, min/max:  2,  270
+ |read-write|, min/max:  2*0
+ Comparing ESMF_TYPEKIND_I4 Fields
+ |write     |, min/max:  182,  451
+ |read      |, min/max:  182,  451
+ |read-write|, min/max:  2*0
+ Comparing ESMF_TYPEKIND_I4 Fields
  |write     |, min/max:  272,  540
  |read      |, min/max:  272,  540
  |read-write|, min/max:  2*0
@@ -260,8 +264,8 @@
  |read      |, min/max:  182,  451
  |read-write|, min/max:  2*0
  Comparing ESMF_TYPEKIND_I4 Fields
- |write     |, min/max:  272,  540
- |read      |, min/max:  272,  540
+ |write     |, min/max:  272,  541
+ |read      |, min/max:  272,  541
  |read-write|, min/max:  2*0
  Comparing ESMF_TYPEKIND_I4 Fields
  |write     |, min/max:  2,  271
@@ -287,17 +291,13 @@
  |write     |, min/max:  -1.,  0.99984771
  |read      |, min/max:  -1.,  0.99984771
  |read-write|, min/max:  2*0.
- Comparing ESMF_TYPEKIND_I4 Fields
- |write     |, min/max:  272,  541
- |read      |, min/max:  272,  541
- |read-write|, min/max:  2*0
- Comparing ESMF_TYPEKIND_R8 Fields
- |write     |, min/max:  0.,  0.99984769515639127
- |read      |, min/max:  0.,  0.99984769515639127
- |read-write|, min/max:  2*0.
  Comparing ESMF_TYPEKIND_R4 Fields
  |write     |, min/max:  -0.99984771,  0.99969542
  |read      |, min/max:  -0.99984771,  0.99969542
+ |read-write|, min/max:  2*0.
+ Comparing ESMF_TYPEKIND_R8 Fields
+ |write     |, min/max:  0.,  0.99984769515639127
+ |read      |, min/max:  0.,  0.99984769515639127
  |read-write|, min/max:  2*0.
  Comparing ESMF_TYPEKIND_R8 Fields
  |write     |, min/max:  -1.,  -1.06865168404189874E-18
@@ -310,7 +310,7 @@
   PASS  Compare read vs. written ESMF_TYPEKIND_R4 Field values, ESMF_IOCompUTest.F90, line 335
   PASS  Compare read vs. written ESMF_TYPEKIND_R8 Field values, ESMF_IOCompUTest.F90, line 345
   Ending Test, file ESMF_IOCompUTest.F90, line 368
-  PET 1  Test Elapsed Time  28.835999999999999  msec.
+  PET 0  Test Elapsed Time  24.329999999999998  msec.
   PASS  Compare read vs. written ESMF_TYPEKIND_I4 Field center values, ESMF_IOCompUTest.F90, line 295
   PASS  Compare read vs. written ESMF_TYPEKIND_I4 Field edge1 values, ESMF_IOCompUTest.F90, line 305
   PASS  Compare read vs. written ESMF_TYPEKIND_I4 Field edge2 values, ESMF_IOCompUTest.F90, line 315
@@ -318,7 +318,7 @@
   PASS  Compare read vs. written ESMF_TYPEKIND_R4 Field values, ESMF_IOCompUTest.F90, line 335
   PASS  Compare read vs. written ESMF_TYPEKIND_R8 Field values, ESMF_IOCompUTest.F90, line 345
   Ending Test, file ESMF_IOCompUTest.F90, line 368
-  PET 0  Test Elapsed Time  35.888999999999996  msec.
+  PET 2  Test Elapsed Time  31.27  msec.
   PASS  Compare read vs. written ESMF_TYPEKIND_I4 Field center values, ESMF_IOCompUTest.F90, line 295
   PASS  Compare read vs. written ESMF_TYPEKIND_I4 Field edge1 values, ESMF_IOCompUTest.F90, line 305
   PASS  Compare read vs. written ESMF_TYPEKIND_I4 Field edge2 values, ESMF_IOCompUTest.F90, line 315
@@ -326,7 +326,7 @@
   PASS  Compare read vs. written ESMF_TYPEKIND_R4 Field values, ESMF_IOCompUTest.F90, line 335
   PASS  Compare read vs. written ESMF_TYPEKIND_R8 Field values, ESMF_IOCompUTest.F90, line 345
   Ending Test, file ESMF_IOCompUTest.F90, line 368
-  PET 2  Test Elapsed Time  28.003  msec.
+  PET 1  Test Elapsed Time  33.015000000000001  msec.
   PASS  Compare read vs. written ESMF_TYPEKIND_I4 Field center values, ESMF_IOCompUTest.F90, line 295
   PASS  Compare read vs. written ESMF_TYPEKIND_I4 Field edge1 values, ESMF_IOCompUTest.F90, line 305
   PASS  Compare read vs. written ESMF_TYPEKIND_I4 Field edge2 values, ESMF_IOCompUTest.F90, line 315
@@ -334,4 +334,4 @@
   PASS  Compare read vs. written ESMF_TYPEKIND_R4 Field values, ESMF_IOCompUTest.F90, line 335
   PASS  Compare read vs. written ESMF_TYPEKIND_R8 Field values, ESMF_IOCompUTest.F90, line 345
   Ending Test, file ESMF_IOCompUTest.F90, line 368
-  PET 3  Test Elapsed Time  33.04699999999999  msec.
+  PET 3  Test Elapsed Time  39.466999999999992  msec.

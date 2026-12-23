@@ -1,4 +1,4 @@
-2026-12-16 03:21:41
+2026-12-23 03:50:48
   Beginning Test, file ESMF_CplCompCreateUTest.F90, line 83
   NUMBER_OF_PROCESSORS 4
   PASS  Testing CplComp IsCreated w/o keyword for uncreated object, ESMF_CplCompCreateUTest.F90, line 91
@@ -182,7 +182,7 @@
   PASS  Creating a Component with empty petList Test, ESMF_CplCompCreateUTest.F90, line 846
   PASS  Destroying a Component created with empty petList Test, ESMF_CplCompCreateUTest.F90, line 857
   Ending Test, file ESMF_CplCompCreateUTest.F90, line 861
-  PET 0  Test Elapsed Time  0.37299999999999922  msec.
+  PET 0  Test Elapsed Time  7.0189999999999992  msec.
   PASS  Config handling Test - configFileIsPresent before setting, ESMF_CplCompCreateUTest.F90, line 464
   PASS  Config handling Test - configFileIsPresent value before setting, ESMF_CplCompCreateUTest.F90, line 472
   PASS  Setting a ConfigFile Test, ESMF_CplCompCreateUTest.F90, line 483
@@ -222,7 +222,7 @@
   PASS  Creating a Component with empty petList Test, ESMF_CplCompCreateUTest.F90, line 846
   PASS  Destroying a Component created with empty petList Test, ESMF_CplCompCreateUTest.F90, line 857
   Ending Test, file ESMF_CplCompCreateUTest.F90, line 861
-  PET 1  Test Elapsed Time  0.72299999999999798  msec.
+  PET 1  Test Elapsed Time  7.0009999999999968  msec.
   Beginning Test, file ESMF_CplCompCreateUTest.F90, line 83
   NUMBER_OF_PROCESSORS 4
   PASS  Testing CplComp IsCreated w/o keyword for uncreated object, ESMF_CplCompCreateUTest.F90, line 91
@@ -310,7 +310,7 @@
   PASS  Creating a Component with empty petList Test, ESMF_CplCompCreateUTest.F90, line 846
   PASS  Destroying a Component created with empty petList Test, ESMF_CplCompCreateUTest.F90, line 857
   Ending Test, file ESMF_CplCompCreateUTest.F90, line 861
-  PET 3  Test Elapsed Time  0.54500000000000037  msec.
+  PET 3  Test Elapsed Time  6.9919999999999982  msec.
   PASS  Config handling Test - configFileIsPresent before setting, ESMF_CplCompCreateUTest.F90, line 464
   PASS  Config handling Test - configFileIsPresent value before setting, ESMF_CplCompCreateUTest.F90, line 472
   PASS  Setting a ConfigFile Test, ESMF_CplCompCreateUTest.F90, line 483
@@ -350,4 +350,4 @@
   PASS  Creating a Component with empty petList Test, ESMF_CplCompCreateUTest.F90, line 846
   PASS  Destroying a Component created with empty petList Test, ESMF_CplCompCreateUTest.F90, line 857
   Ending Test, file ESMF_CplCompCreateUTest.F90, line 861
-  PET 2  Test Elapsed Time  0.58500000000000041  msec.
+  PET 2  Test Elapsed Time  7.2530000000000001  msec.

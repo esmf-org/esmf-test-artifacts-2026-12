@@ -1,4 +1,4 @@
-2026-12-16 03:21:41
+2026-12-23 03:50:48
 Beginning Test, file ESMC_FieldGridRegridCsrvUTest.c, line 69
 Beginning Test, file ESMC_FieldGridRegridCsrvUTest.c, line 69NUMBER_OF_PROCESSORS 1
 PASS GridCreate, ESMC_FieldGridRegridCsrvUTest.c, line 114
@@ -22,5 +22,5 @@ PASS Get a void * C pointer to data from ESMC_Field object, ESMC_FieldGridRegrid
 PASS Get a void * C pointer to data from ESMC_Field object, ESMC_FieldGridRegridCsrvUTest.c, line 470
 PASS Create an InterArray for maskValues in ESMC_FieldRegridStore(), ESMC_FieldGridRegridCsrvUTest.c, line 485
 PASS Create an ESMC_RouteHandle via ESMC_FieldRegridStore(), ESMC_FieldGridRegridCsrvUTest.c, line 510
-srun: error: c5n0008: task 0: Segmentation fault
-srun: Terminating StepId=135894605.131
+srun: error: c5n1241: task 0: Segmentation fault
+srun: Terminating StepId=135901488.131

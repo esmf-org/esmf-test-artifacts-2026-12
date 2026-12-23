@@ -1,4 +1,4 @@
-2026-12-16 03:24:02
+2026-12-23 03:53:30
   Beginning Test, file ESMF_FieldRegridUTest.F90, line 64
   NUMBER_OF_PROCESSORS            4
   PASS  Regrid between a 0 to 360 sphere and a -180 to 180 sphere, ESMF_FieldRegridUTest.F90, line 87
@@ -199,7 +199,7 @@
   PASS  Regrid from 3D Cart LocStream to LocStream with Nearest DTOS, ESMF_FieldRegridUTest.F90, line 996
   PASS  Regrid from LocStream with clustering to Mesh using nearest neighbor, ESMF_FieldRegridUTest.F90, line 1011
   PASS  Regrid from LocStream to Grid using nearest neighbor, ESMF_FieldRegridUTest.F90, line 1028
-            0  Time to do Patch FieldRegridStore()=   0.2646174809997319     
+            0  Time to do Patch FieldRegridStore()=   0.2703275209998992     
   PASS  Regrid from Grid to a LocStream with regular distribution, bilinear and patch, ESMF_FieldRegridUTest.F90, line 1045
   PASS  Test regridding with sphere and gc bilinear, ESMF_FieldRegridUTest.F90, line 855
   PASS  Test regridding with coarse sphere and gc bilinear, ESMF_FieldRegridUTest.F90, line 871
@@ -213,7 +213,7 @@
   PASS  Regrid from 3D Cart LocStream to LocStream with Nearest DTOS, ESMF_FieldRegridUTest.F90, line 996
   PASS  Regrid from LocStream with clustering to Mesh using nearest neighbor, ESMF_FieldRegridUTest.F90, line 1011
   PASS  Regrid from LocStream to Grid using nearest neighbor, ESMF_FieldRegridUTest.F90, line 1028
-            1  Time to do Patch FieldRegridStore()=   0.2645203140000376     
+            1  Time to do Patch FieldRegridStore()=   0.2702382689999467     
   PASS  Regrid from Grid to a LocStream with regular distribution, bilinear and patch, ESMF_FieldRegridUTest.F90, line 1045
   PASS  Test regridding with sphere and gc bilinear, ESMF_FieldRegridUTest.F90, line 855
   PASS  Test regridding with coarse sphere and gc bilinear, ESMF_FieldRegridUTest.F90, line 871
@@ -227,7 +227,7 @@
   PASS  Regrid from 3D Cart LocStream to LocStream with Nearest DTOS, ESMF_FieldRegridUTest.F90, line 996
   PASS  Regrid from LocStream with clustering to Mesh using nearest neighbor, ESMF_FieldRegridUTest.F90, line 1011
   PASS  Regrid from LocStream to Grid using nearest neighbor, ESMF_FieldRegridUTest.F90, line 1028
-            2  Time to do Patch FieldRegridStore()=   0.2645618740002647     
+            2  Time to do Patch FieldRegridStore()=   0.2703006900001128     
   PASS  Regrid from Grid to a LocStream with regular distribution, bilinear and patch, ESMF_FieldRegridUTest.F90, line 1045
   PASS  Test regridding with sphere and gc bilinear, ESMF_FieldRegridUTest.F90, line 855
   PASS  Test regridding with coarse sphere and gc bilinear, ESMF_FieldRegridUTest.F90, line 871
@@ -241,7 +241,7 @@
   PASS  Regrid from 3D Cart LocStream to LocStream with Nearest DTOS, ESMF_FieldRegridUTest.F90, line 996
   PASS  Regrid from LocStream with clustering to Mesh using nearest neighbor, ESMF_FieldRegridUTest.F90, line 1011
   PASS  Regrid from LocStream to Grid using nearest neighbor, ESMF_FieldRegridUTest.F90, line 1028
-            3  Time to do Patch FieldRegridStore()=   0.2644565420000617     
+            3  Time to do Patch FieldRegridStore()=   0.2701976890000424     
   PASS  Regrid from Grid to a LocStream with regular distribution, bilinear and patch, ESMF_FieldRegridUTest.F90, line 1045
   PASS  Regrid from Grid to a LocStream with a local count, ESMF_FieldRegridUTest.F90, line 1066
   PASS  Regrid from 3d Grid to a 3d LocStream, ESMF_FieldRegridUTest.F90, line 1082
@@ -280,7 +280,7 @@
   PASS  Test transpose regrid routeHandle., ESMF_FieldRegridUTest.F90, line 1566
   PASS  Test MeshDual with bilinear., ESMF_FieldRegridUTest.F90, line 1583
   Ending Test, file ESMF_FieldRegridUTest.F90, line 1589
-  PET            1  Test Elapsed Time     3377.976661000000       msec.
+  PET            0  Test Elapsed Time     3350.265890000000       msec.
   PASS  Regrid from Mesh to LocStream with mask using Bilinear, ESMF_FieldRegridUTest.F90, line 1100
   PASS  Patch regridding from Mesh to LocStream with mask using Bilinear, ESMF_FieldRegridUTest.F90, line 1117
   PASS  Regrid from Grid to Grid/Mesh/LocStream (GML) with identical points, ESMF_FieldRegridUTest.F90, line 1137
@@ -310,7 +310,7 @@
   PASS  Test transpose regrid routeHandle., ESMF_FieldRegridUTest.F90, line 1566
   PASS  Test MeshDual with bilinear., ESMF_FieldRegridUTest.F90, line 1583
   Ending Test, file ESMF_FieldRegridUTest.F90, line 1589
-  PET            3  Test Elapsed Time     3378.866349000000       msec.
+  PET            2  Test Elapsed Time     3344.158224000000       msec.
   PASS  Regrid from Mesh to LocStream with mask using Bilinear, ESMF_FieldRegridUTest.F90, line 1100
   PASS  Patch regridding from Mesh to LocStream with mask using Bilinear, ESMF_FieldRegridUTest.F90, line 1117
   PASS  Regrid from Grid to Grid/Mesh/LocStream (GML) with identical points, ESMF_FieldRegridUTest.F90, line 1137
@@ -340,7 +340,7 @@
   PASS  Test transpose regrid routeHandle., ESMF_FieldRegridUTest.F90, line 1566
   PASS  Test MeshDual with bilinear., ESMF_FieldRegridUTest.F90, line 1583
   Ending Test, file ESMF_FieldRegridUTest.F90, line 1589
-  PET            2  Test Elapsed Time     3378.995786999999       msec.
+  PET            1  Test Elapsed Time     3343.070271000000       msec.
   PASS  Regrid from Mesh to LocStream with mask using Bilinear, ESMF_FieldRegridUTest.F90, line 1100
   PASS  Patch regridding from Mesh to LocStream with mask using Bilinear, ESMF_FieldRegridUTest.F90, line 1117
   PASS  Regrid from Grid to Grid/Mesh/LocStream (GML) with identical points, ESMF_FieldRegridUTest.F90, line 1137
@@ -370,4 +370,4 @@
   PASS  Test transpose regrid routeHandle., ESMF_FieldRegridUTest.F90, line 1566
   PASS  Test MeshDual with bilinear., ESMF_FieldRegridUTest.F90, line 1583
   Ending Test, file ESMF_FieldRegridUTest.F90, line 1589
-  PET            0  Test Elapsed Time     3388.799297000000       msec.
+  PET            3  Test Elapsed Time     3345.407494000000       msec.

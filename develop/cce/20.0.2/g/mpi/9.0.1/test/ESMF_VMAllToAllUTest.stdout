@@ -1,4 +1,4 @@
-2026-12-16 03:21:41
+2026-12-23 03:50:48
   Beginning Test, file ESMF_VMAllToAllUTest.F90, line 72
   NUMBER_OF_PROCESSORS 4
   PASS  AllToAll Test iarray1 -> iarray2, ESMF_VMAllToAllUTest.F90, line 127
@@ -14,7 +14,7 @@
   PASS  AllToAll Test r8array2 -> r8array3, ESMF_VMAllToAllUTest.F90, line 251
   PASS  Verify r8array3 data against r8array1 after alltoallv, ESMF_VMAllToAllUTest.F90, line 265
   Ending Test, file ESMF_VMAllToAllUTest.F90, line 267
-  PET 1  Test Elapsed Time  0.22000000000000144  msec.
+  PET 0  Test Elapsed Time  0.23000000000000104  msec.
   Beginning Test, file ESMF_VMAllToAllUTest.F90, line 72
   NUMBER_OF_PROCESSORS 4
   PASS  AllToAll Test iarray1 -> iarray2, ESMF_VMAllToAllUTest.F90, line 127
@@ -30,7 +30,7 @@
   PASS  AllToAll Test r8array2 -> r8array3, ESMF_VMAllToAllUTest.F90, line 251
   PASS  Verify r8array3 data against r8array1 after alltoallv, ESMF_VMAllToAllUTest.F90, line 265
   Ending Test, file ESMF_VMAllToAllUTest.F90, line 267
-  PET 3  Test Elapsed Time  0.16999999999999826  msec.
+  PET 2  Test Elapsed Time  0.13900000000000023  msec.
   Beginning Test, file ESMF_VMAllToAllUTest.F90, line 72
   NUMBER_OF_PROCESSORS 4
   PASS  AllToAll Test iarray1 -> iarray2, ESMF_VMAllToAllUTest.F90, line 127
@@ -46,7 +46,7 @@
   PASS  AllToAll Test r8array2 -> r8array3, ESMF_VMAllToAllUTest.F90, line 251
   PASS  Verify r8array3 data against r8array1 after alltoallv, ESMF_VMAllToAllUTest.F90, line 265
   Ending Test, file ESMF_VMAllToAllUTest.F90, line 267
-  PET 0  Test Elapsed Time  0.21299999999999791  msec.
+  PET 3  Test Elapsed Time  0.13900000000000023  msec.
   Beginning Test, file ESMF_VMAllToAllUTest.F90, line 72
   NUMBER_OF_PROCESSORS 4
   PASS  AllToAll Test iarray1 -> iarray2, ESMF_VMAllToAllUTest.F90, line 127
@@ -62,4 +62,4 @@
   PASS  AllToAll Test r8array2 -> r8array3, ESMF_VMAllToAllUTest.F90, line 251
   PASS  Verify r8array3 data against r8array1 after alltoallv, ESMF_VMAllToAllUTest.F90, line 265
   Ending Test, file ESMF_VMAllToAllUTest.F90, line 267
-  PET 2  Test Elapsed Time  0.29299999999999815  msec.
+  PET 1  Test Elapsed Time  0.18199999999999988  msec.

@@ -1,4 +1,4 @@
-2026-12-16 03:16:33
+2026-12-23 03:46:01
 --- ESMCI::Array::print start ---
  Base name    = Array008
  Status: Base = Ready,  object = Ready
@@ -26,8 +26,8 @@ DistGrid dimCount = 2
 deCount = 4
 localDeCount = 1
 ~ local data in LocalArray for DE 0 ~
-LocalArrayPrint: Array at address 0x5f7830:
-            rank = 2, typekind = 6, base_addr = 0x7f1b77887f00
+LocalArrayPrint: Array at address 0x5f7a40:
+            rank = 2, typekind = 6, base_addr = 0x7f0aa3cb7f00
             dim[0] = 3  dim[1] = 10  
   Real, *8, Dim 2, Data values:
 ( 1, 1) =  513.58
@@ -65,7 +65,7 @@ deCount = 4
 localDeCount = 1
 ~ local data in LocalArray for DE 1 ~
 LocalArrayPrint: Array at address 0x5f7070:
-            rank = 2, typekind = 6, base_addr = 0x7f1341123f00
+            rank = 2, typekind = 6, base_addr = 0x7ff03d557f00
             dim[0] = 3  dim[1] = 10  
   Real, *8, Dim 2, Data values:
 ( 1, 1) =  1.2345
@@ -103,7 +103,7 @@ deCount = 4
 localDeCount = 1
 ~ local data in LocalArray for DE 2 ~
 LocalArrayPrint: Array at address 0x5fa1b0:
-            rank = 2, typekind = 6, base_addr = 0x7fc7531f7f00
+            rank = 2, typekind = 6, base_addr = 0x7f26b1047f00
             dim[0] = 3  dim[1] = 10  
   Real, *8, Dim 2, Data values:
 ( 1, 1) =  513.58
@@ -133,6 +133,7 @@ LocalArrayPrint: Array at address 0x5fa1b0:
   0.000000000000000E+000  0.000000000000000E+000  0.000000000000000E+000
   0.000000000000000E+000  0.000000000000000E+000  0.000000000000000E+000
   0.000000000000000E+000  0.000000000000000E+000  0.000000000000000E+000
+  0.000000000000000E+000  0.000000000000000E+000  0.000000000000000E+000
  localPet =            2 myFarray2D2:   0.000000000000000E+000
   0.000000000000000E+000  0.000000000000000E+000  0.000000000000000E+000
   0.000000000000000E+000  0.000000000000000E+000  0.000000000000000E+000
@@ -142,13 +143,6 @@ LocalArrayPrint: Array at address 0x5fa1b0:
   0.000000000000000E+000  0.000000000000000E+000  0.000000000000000E+000
   0.000000000000000E+000  0.000000000000000E+000  0.000000000000000E+000
   0.000000000000000E+000  0.000000000000000E+000  0.000000000000000E+000
-  0.000000000000000E+000  0.000000000000000E+000  0.000000000000000E+000
-  0.000000000000000E+000  0.000000000000000E+000
---- ESMCI::Array::print start ---
- Base name    = Array008
- Status: Base = Ready,  object = Ready
- Proxy        = no
- Root Info (Attributes):
   0.000000000000000E+000  0.000000000000000E+000  0.000000000000000E+000
   0.000000000000000E+000  0.000000000000000E+000  0.000000000000000E+000
   0.000000000000000E+000  0.000000000000000E+000  0.000000000000000E+000
@@ -173,7 +167,7 @@ deCount = 4
 localDeCount = 1
 ~ local data in LocalArray for DE 1 ~
 LocalArrayPrint: Array at address 0x5f7070:
-            rank = 2, typekind = 6, base_addr = 0x7f1341123f00
+            rank = 2, typekind = 6, base_addr = 0x7ff03d557f00
             dim[0] = 3  dim[1] = 10  
   Real, *8, Dim 2, Data values:
 ( 1, 1) =  1.2345
@@ -198,6 +192,12 @@ LocalArrayPrint: Array at address 0x5f7070:
 ( 2,10) =  1.2345
 ( 3,10) =  1.2345
 --- ESMCI::Array::print end ---
+  0.000000000000000E+000  0.000000000000000E+000
+--- ESMCI::Array::print start ---
+ Base name    = Array008
+ Status: Base = Ready,  object = Ready
+ Proxy        = no
+ Root Info (Attributes):
 {
   "ESMF": {
     "Instance": {
@@ -211,7 +211,7 @@ deCount = 4
 localDeCount = 1
 ~ local data in LocalArray for DE 2 ~
 LocalArrayPrint: Array at address 0x5fa1b0:
-            rank = 2, typekind = 6, base_addr = 0x7fc7531f7f00
+            rank = 2, typekind = 6, base_addr = 0x7f26b1047f00
             dim[0] = 3  dim[1] = 10  
   Real, *8, Dim 2, Data values:
 ( 1, 1) =  513.58
@@ -254,7 +254,7 @@ deCount = 4
 localDeCount = 1
 ~ local data in LocalArray for DE 3 ~
 LocalArrayPrint: Array at address 0x5f9100:
-            rank = 2, typekind = 6, base_addr = 0x7fe2b4d77f00
+            rank = 2, typekind = 6, base_addr = 0x7ffab6a87f00
             dim[0] = 3  dim[1] = 10  
   Real, *8, Dim 2, Data values:
 ( 1, 1) =  513.58
@@ -296,6 +296,8 @@ LocalArrayPrint: Array at address 0x5f9100:
  Proxy        = no
  Root Info (Attributes):
  localPet =            0 myFarray2D2:    513.579500000000     
+   613.579500000000        713.579500000000        514.814000000000     
+   614.814000000000        714.814000000000        516.048500000000     
 {
   "ESMF": {
     "Instance": {
@@ -309,7 +311,7 @@ deCount = 4
 localDeCount = 1
 ~ local data in LocalArray for DE 3 ~
 LocalArrayPrint: Array at address 0x5f9100:
-            rank = 2, typekind = 6, base_addr = 0x7fe2b4d77f00
+            rank = 2, typekind = 6, base_addr = 0x7ffab6a87f00
             dim[0] = 3  dim[1] = 10  
   Real, *8, Dim 2, Data values:
 ( 1, 1) =  5.4321
@@ -334,8 +336,6 @@ LocalArrayPrint: Array at address 0x5f9100:
 ( 2,10) =  5.4321
 ( 3,10) =  5.4321
 --- ESMCI::Array::print end ---
-   613.579500000000        713.579500000000        514.814000000000     
-   614.814000000000        714.814000000000        516.048500000000     
    616.048500000000        716.048500000000        517.283000000000     
    617.283000000000        717.283000000000        518.517500000000     
    618.517500000000        718.517500000000        519.752000000000     
@@ -361,8 +361,8 @@ DistGrid dimCount = 2
 deCount = 4
 localDeCount = 1
 ~ local data in LocalArray for DE 0 ~
-LocalArrayPrint: Array at address 0x5f7830:
-            rank = 2, typekind = 6, base_addr = 0x7f1b77887f00
+LocalArrayPrint: Array at address 0x5f7a40:
+            rank = 2, typekind = 6, base_addr = 0x7f0aa3cb7f00
             dim[0] = 3  dim[1] = 10  
   Real, *8, Dim 2, Data values:
 ( 1, 1) =  513.58
@@ -423,10 +423,6 @@ LocalArrayPrint: Array at address 0x5f7830:
  localPet =            0 myFarray2D2:    5.43209981918335     
    5.43209981918335        5.43209981918335        5.43209981918335     
    5.43209981918335        5.43209981918335        5.43209981918335     
-  PASS  Example ESMF_ArrayScatterGatherEx, ESMF_ArrayScatterGatherEx.F90, line 3
- 28
-  PASS  Example ESMF_ArrayScatterGatherEx, ESMF_ArrayScatterGatherEx.F90, line 3
- 28
    5.43209981918335        5.43209981918335        5.43209981918335     
    5.43209981918335        5.43209981918335        5.43209981918335     
    5.43209981918335        5.43209981918335        5.43209981918335     
@@ -435,6 +431,10 @@ LocalArrayPrint: Array at address 0x5f7830:
    5.43209981918335        5.43209981918335        5.43209981918335     
    5.43209981918335        5.43209981918335        5.43209981918335     
    5.43209981918335        5.43209981918335     
+  PASS  Example ESMF_ArrayScatterGatherEx, ESMF_ArrayScatterGatherEx.F90, line 3
+ 28
+  PASS  Example ESMF_ArrayScatterGatherEx, ESMF_ArrayScatterGatherEx.F90, line 3
+ 28
   PASS  Example ESMF_ArrayScatterGatherEx, ESMF_ArrayScatterGatherEx.F90, line 3
  28
   PASS  Example ESMF_ArrayScatterGatherEx, ESMF_ArrayScatterGatherEx.F90, line 3

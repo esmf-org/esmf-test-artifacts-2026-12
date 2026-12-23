@@ -1,4 +1,4 @@
-2026-12-16 03:24:02
+2026-12-23 03:53:30
   Beginning Test, file ESMF_ArrayBundleIOUTest.F90, line 70
   NUMBER_OF_PROCESSORS            4
   PASS  ArrayCreate Allocate 2D ESMF_TYPEKIND_R8 Test, ESMF_ArrayBundleIOUTest.F90, line 109
@@ -45,7 +45,7 @@
   PASS  ArrayDestroy Test, ESMF_ArrayBundleIOUTest.F90, line 517
   PASS  GridDestroy Test, ESMF_ArrayBundleIOUTest.F90, line 527
   Ending Test, file ESMF_ArrayBundleIOUTest.F90, line 531
-  PET            1  Test Elapsed Time     11.60419600000000       msec.
+  PET            2  Test Elapsed Time     11.43226000000000       msec.
   Beginning Test, file ESMF_ArrayBundleIOUTest.F90, line 70
   NUMBER_OF_PROCESSORS            4
   PASS  ArrayCreate Allocate 2D ESMF_TYPEKIND_R8 Test, ESMF_ArrayBundleIOUTest.F90, line 109
@@ -92,7 +92,7 @@
   PASS  ArrayDestroy Test, ESMF_ArrayBundleIOUTest.F90, line 517
   PASS  GridDestroy Test, ESMF_ArrayBundleIOUTest.F90, line 527
   Ending Test, file ESMF_ArrayBundleIOUTest.F90, line 531
-  PET            2  Test Elapsed Time     11.43206600000000       msec.
+  PET            3  Test Elapsed Time     11.52384000000000       msec.
   Beginning Test, file ESMF_ArrayBundleIOUTest.F90, line 70
   NUMBER_OF_PROCESSORS            4
   PASS  ArrayCreate Allocate 2D ESMF_TYPEKIND_R8 Test, ESMF_ArrayBundleIOUTest.F90, line 109
@@ -139,7 +139,7 @@
   PASS  ArrayDestroy Test, ESMF_ArrayBundleIOUTest.F90, line 517
   PASS  GridDestroy Test, ESMF_ArrayBundleIOUTest.F90, line 527
   Ending Test, file ESMF_ArrayBundleIOUTest.F90, line 531
-  PET            0  Test Elapsed Time     11.82696600000000       msec.
+  PET            0  Test Elapsed Time     12.00855400000000       msec.
   Beginning Test, file ESMF_ArrayBundleIOUTest.F90, line 70
   NUMBER_OF_PROCESSORS            4
   PASS  ArrayCreate Allocate 2D ESMF_TYPEKIND_R8 Test, ESMF_ArrayBundleIOUTest.F90, line 109
@@ -186,4 +186,4 @@
   PASS  ArrayDestroy Test, ESMF_ArrayBundleIOUTest.F90, line 517
   PASS  GridDestroy Test, ESMF_ArrayBundleIOUTest.F90, line 527
   Ending Test, file ESMF_ArrayBundleIOUTest.F90, line 531
-  PET            3  Test Elapsed Time     12.00788500000000       msec.
+  PET            1  Test Elapsed Time     11.78003000000000       msec.

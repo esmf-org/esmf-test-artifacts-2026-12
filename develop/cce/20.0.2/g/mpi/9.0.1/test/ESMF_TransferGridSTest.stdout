@@ -1,4 +1,4 @@
-2026-12-16 03:21:41
+2026-12-23 03:50:48
  --------------------------------------- 
  Start of  System Test ESMF_TransferGridSTest
  --------------------------------------- 
@@ -113,8 +113,8 @@ DistGrid dimCount = 2
 deCount = 2
 localDeCount = 2
 ~ local data in LocalArray for DE 0 ~
-LocalArrayPrint: Array at address 0xb85660:
-            rank = 2, typekind = 6, base_addr = 0xb3c480
+LocalArrayPrint: Array at address 0xb857e0:
+            rank = 2, typekind = 6, base_addr = 0xb6cec0
             dim[0] = 50  dim[1] = 150  
   Real, *8, Dim 2, Data values:
 ( 1, 1) =  0
@@ -139,8 +139,8 @@ LocalArrayPrint: Array at address 0xb85660:
 (49,150) =  0.0816692
 (50,150) =  0.0409127
 ~ local data in LocalArray for DE 1 ~
-LocalArrayPrint: Array at address 0xb85260:
-            rank = 2, typekind = 6, base_addr = 0xb71fc0
+LocalArrayPrint: Array at address 0xb85400:
+            rank = 2, typekind = 6, base_addr = 0xb3c4c0
             dim[0] = 50  dim[1] = 150  
   Real, *8, Dim 2, Data values:
 (51, 1) =  -4.65376e-06

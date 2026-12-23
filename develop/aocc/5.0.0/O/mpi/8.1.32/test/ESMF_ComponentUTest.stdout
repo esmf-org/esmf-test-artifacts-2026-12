@@ -1,4 +1,4 @@
-2026-12-16 03:24:02
+2026-12-23 03:53:30
   Beginning Test, file ESMF_ComponentUTest.F90, line 48
   NUMBER_OF_PROCESSORS            4
   PASS  Creating a Gridded Component, ESMF_ComponentUTest.F90, line 58
@@ -25,7 +25,7 @@
   PASS  Printing a Gridded Component, ESMF_ComponentUTest.F90, line 192
   PASS  Destroying a Gridded Component, ESMF_ComponentUTest.F90, line 200
   Ending Test, file ESMF_ComponentUTest.F90, line 204
-  PET            0  Test Elapsed Time     3.468484000000001       msec.
+  PET            1  Test Elapsed Time     3.387440999999998       msec.
   Beginning Test, file ESMF_ComponentUTest.F90, line 48
   NUMBER_OF_PROCESSORS            4
   PASS  Creating a Gridded Component, ESMF_ComponentUTest.F90, line 58
@@ -52,7 +52,7 @@
   PASS  Printing a Gridded Component, ESMF_ComponentUTest.F90, line 192
   PASS  Destroying a Gridded Component, ESMF_ComponentUTest.F90, line 200
   Ending Test, file ESMF_ComponentUTest.F90, line 204
-  PET            1  Test Elapsed Time     3.447945000000001       msec.
+  PET            2  Test Elapsed Time     3.325826000000001       msec.
   Beginning Test, file ESMF_ComponentUTest.F90, line 48
   NUMBER_OF_PROCESSORS            4
   PASS  Creating a Gridded Component, ESMF_ComponentUTest.F90, line 58
@@ -79,7 +79,7 @@
   PASS  Printing a Gridded Component, ESMF_ComponentUTest.F90, line 192
   PASS  Destroying a Gridded Component, ESMF_ComponentUTest.F90, line 200
   Ending Test, file ESMF_ComponentUTest.F90, line 204
-  PET            3  Test Elapsed Time     3.427105999999999       msec.
+  PET            3  Test Elapsed Time     3.387440999999998       msec.
   Beginning Test, file ESMF_ComponentUTest.F90, line 48
   NUMBER_OF_PROCESSORS            4
   PASS  Creating a Gridded Component, ESMF_ComponentUTest.F90, line 58
@@ -106,4 +106,4 @@
   PASS  Printing a Gridded Component, ESMF_ComponentUTest.F90, line 192
   PASS  Destroying a Gridded Component, ESMF_ComponentUTest.F90, line 200
   Ending Test, file ESMF_ComponentUTest.F90, line 204
-  PET            2  Test Elapsed Time     3.709424999999999       msec.
+  PET            0  Test Elapsed Time     3.628843999999999       msec.

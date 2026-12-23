@@ -1,4 +1,4 @@
-2026-12-16 03:16:33
+2026-12-23 03:46:01
   Beginning Test, file ESMF_FieldRedistUTest.F90, line 57
   NUMBER_OF_PROCESSORS           4
   Beginning Test, file ESMF_FieldRedistUTest.F90, line 57
@@ -55,7 +55,7 @@
   PASS  FieldRedist on Fields built on Meshes, ESMF_FieldRedistUTest.F90, line 1
  19
   Ending Test, file ESMF_FieldRedistUTest.F90, line 122
-  PET           1  Test Elapsed Time    65.3500000000000       msec.
-  PET           0  Test Elapsed Time    65.4290000000000       msec.
-  PET           2  Test Elapsed Time    65.4210000000000       msec.
-  PET           3  Test Elapsed Time    65.7560000000000       msec.
+  PET           0  Test Elapsed Time    64.4240000000000       msec.
+  PET           2  Test Elapsed Time    64.5150000000000       msec.
+  PET           1  Test Elapsed Time    64.5130000000000       msec.
+  PET           3  Test Elapsed Time    64.8090000000000       msec.

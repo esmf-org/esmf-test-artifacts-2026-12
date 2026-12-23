@@ -1,4 +1,4 @@
-2026-12-16 03:24:02
+2026-12-23 03:53:30
   Beginning Test, file ESMF_ArrayArbIdxSMMUTest.F90, line 87
   NUMBER_OF_PROCESSORS            6
   PASS  srcDistgrid Create Test, ESMF_ArrayArbIdxSMMUTest.F90, line 119
@@ -298,14 +298,6 @@
   PASS  ArraySMM: srcArray3 -> dstArray3 Test, ESMF_ArrayArbIdxSMMUTest.F90, line 1055
 --- ESMCI::Array::print start ---
  Base name    = Array011
- Status: Base = Ready,  object = Ready
- Proxy        = no
- Root Info (Attributes):
-  PASS  routehandle3 Release Test, ESMF_ArrayArbIdxSMMUTest.F90, line 1013
-  PASS  ArraySMMStore with tensor mixing factorIndexList Test, ESMF_ArrayArbIdxSMMUTest.F90, line 1047
-  PASS  ArraySMM: srcArray3 -> dstArray3 Test, ESMF_ArrayArbIdxSMMUTest.F90, line 1055
---- ESMCI::Array::print start ---
- Base name    = Array011
   PASS  routehandle3 Release Test, ESMF_ArrayArbIdxSMMUTest.F90, line 1013
   PASS  ArraySMMStore with tensor mixing factorIndexList Test, ESMF_ArrayArbIdxSMMUTest.F90, line 1047
   PASS  ArraySMM: srcArray3 -> dstArray3 Test, ESMF_ArrayArbIdxSMMUTest.F90, line 1055
@@ -314,12 +306,14 @@
  Status: Base = Ready,  object = Ready
  Proxy        = no
  Root Info (Attributes):
-{
-  "ESMF": {
-    "Instance": {
-      "NamedAliasCount": 0
-    }
-  }
+  PASS  routehandle3 Release Test, ESMF_ArrayArbIdxSMMUTest.F90, line 1013
+  PASS  ArraySMMStore with tensor mixing factorIndexList Test, ESMF_ArrayArbIdxSMMUTest.F90, line 1047
+  PASS  ArraySMM: srcArray3 -> dstArray3 Test, ESMF_ArrayArbIdxSMMUTest.F90, line 1055
+--- ESMCI::Array::print start ---
+ Base name    = Array011
+ Status: Base = Ready,  object = Ready
+ Proxy        = no
+ Root Info (Attributes):
   PASS  routehandle3 Release Test, ESMF_ArrayArbIdxSMMUTest.F90, line 1013
   PASS  ArraySMMStore with tensor mixing factorIndexList Test, ESMF_ArrayArbIdxSMMUTest.F90, line 1047
   PASS  ArraySMM: srcArray3 -> dstArray3 Test, ESMF_ArrayArbIdxSMMUTest.F90, line 1055
@@ -347,6 +341,15 @@
   PASS  ArraySMM: srcArray3 -> dstArray3 Test, ESMF_ArrayArbIdxSMMUTest.F90, line 1055
 --- ESMCI::Array::print start ---
  Base name    = Array011
+ Status: Base = Ready,  object = Ready
+ Proxy        = no
+ Root Info (Attributes):
+{
+  "ESMF": {
+    "Instance": {
+      "NamedAliasCount": 0
+    }
+  }
  Status: Base = Ready,  object = Ready
  Proxy        = no
  Root Info (Attributes):
@@ -362,8 +365,8 @@ DistGrid dimCount = 1
 deCount = 6
 localDeCount = 1
 ~ local data in LocalArray for DE 0 ~
-LocalArrayPrint: Array at address 0x55677260e7a0:
-            rank = 2, typekind = 3, base_addr = 0x55677260c880
+LocalArrayPrint: Array at address 0x55c83ec9d590:
+            rank = 2, typekind = 3, base_addr = 0x55c83ec9b670
             dim[0] = 2  dim[1] = 2  
   Integer, *4, Dim 2, Data values:
 ( 1, 1) =  350
@@ -371,9 +374,27 @@ LocalArrayPrint: Array at address 0x55677260e7a0:
 ( 1, 2) =  0
 ( 2, 2) =  0
 --- ESMCI::Array::print end ---
- Status: Base = Ready,  object = Ready
- Proxy        = no
- Root Info (Attributes):
+{
+  "ESMF": {
+    "Instance": {
+      "NamedAliasCount": 0
+    }
+  }
+}Array typekind/rank: Integer*4 / 2 
+~ lower class' values ~
+DistGrid dimCount = 1
+deCount = 6
+localDeCount = 1
+~ local data in LocalArray for DE 1 ~
+LocalArrayPrint: Array at address 0x55f6651dab80:
+            rank = 2, typekind = 3, base_addr = 0x55f6651d8c60
+            dim[0] = 2  dim[1] = 2  
+  Integer, *4, Dim 2, Data values:
+( 1, 1) =  0
+( 2, 1) =  282
+( 1, 2) =  0
+( 2, 2) =  0
+--- ESMCI::Array::print end ---
 {
   "ESMF": {
     "Instance": {
@@ -386,8 +407,8 @@ DistGrid dimCount = 1
 deCount = 6
 localDeCount = 1
 ~ local data in LocalArray for DE 2 ~
-LocalArrayPrint: Array at address 0x555eb9602df0:
-            rank = 2, typekind = 3, base_addr = 0x555eb9600ed0
+LocalArrayPrint: Array at address 0x55817276bdf0:
+            rank = 2, typekind = 3, base_addr = 0x558172769ed0
             dim[0] = 2  dim[1] = 2  
   Integer, *4, Dim 2, Data values:
 ( 1, 1) =  0
@@ -406,9 +427,24 @@ LocalArrayPrint: Array at address 0x555eb9602df0:
 DistGrid dimCount = 1
 deCount = 6
 localDeCount = 1
+~ local data in LocalArray for DE 3 ~
+LocalArrayPrint: Array at address 0x55c8b1e4db90:
+            rank = 2, typekind = 3, base_addr = 0x55c8b1e4bc70
+            dim[0] = 2  dim[1] = 2  
+  Integer, *4, Dim 2, Data values:
+( 1, 1) =  0
+( 2, 1) =  0
+( 1, 2) =  1879
+( 2, 2) =  0
+--- ESMCI::Array::print end ---
+}Array typekind/rank: Integer*4 / 2 
+~ lower class' values ~
+DistGrid dimCount = 1
+deCount = 6
+localDeCount = 1
 ~ local data in LocalArray for DE 4 ~
-LocalArrayPrint: Array at address 0x5595cdb2dd90:
-            rank = 2, typekind = 3, base_addr = 0x5595cdb2be70
+LocalArrayPrint: Array at address 0x56366a151da0:
+            rank = 2, typekind = 3, base_addr = 0x56366a14fe80
             dim[0] = 2  dim[1] = 2  
   Integer, *4, Dim 2, Data values:
 ( 1, 1) =  0
@@ -416,55 +452,19 @@ LocalArrayPrint: Array at address 0x5595cdb2dd90:
 ( 1, 2) =  0
 ( 2, 2) =  665
 --- ESMCI::Array::print end ---
-{
-  "ESMF": {
-    "Instance": {
-      "NamedAliasCount": 0
-    }
-  }
 }Array typekind/rank: Integer*4 / 2 
 ~ lower class' values ~
 DistGrid dimCount = 1
 deCount = 6
 localDeCount = 1
 ~ local data in LocalArray for DE 5 ~
-LocalArrayPrint: Array at address 0x55874660acc0:
-            rank = 2, typekind = 3, base_addr = 0x558746608da0
+LocalArrayPrint: Array at address 0x55b637883cc0:
+            rank = 2, typekind = 3, base_addr = 0x55b637881da0
             dim[0] = 2  dim[1] = 2  
   Integer, *4, Dim 2, Data values:
 ( 1, 1) =  0
 ( 2, 1) =  0
 ( 1, 2) =  0
-( 2, 2) =  0
---- ESMCI::Array::print end ---
-}Array typekind/rank: Integer*4 / 2 
-~ lower class' values ~
-DistGrid dimCount = 1
-deCount = 6
-localDeCount = 1
-~ local data in LocalArray for DE 1 ~
-LocalArrayPrint: Array at address 0x561d838beb80:
-            rank = 2, typekind = 3, base_addr = 0x561d838bcc60
-            dim[0] = 2  dim[1] = 2  
-  Integer, *4, Dim 2, Data values:
-( 1, 1) =  0
-( 2, 1) =  282
-( 1, 2) =  0
-( 2, 2) =  0
---- ESMCI::Array::print end ---
-}Array typekind/rank: Integer*4 / 2 
-~ lower class' values ~
-DistGrid dimCount = 1
-deCount = 6
-localDeCount = 1
-~ local data in LocalArray for DE 3 ~
-LocalArrayPrint: Array at address 0x55c63ed66b90:
-            rank = 2, typekind = 3, base_addr = 0x55c63ed64c70
-            dim[0] = 2  dim[1] = 2  
-  Integer, *4, Dim 2, Data values:
-( 1, 1) =  0
-( 2, 1) =  0
-( 1, 2) =  1879
 ( 2, 2) =  0
 --- ESMCI::Array::print end ---
   PASS  dstArray3 Get Test, ESMF_ArrayArbIdxSMMUTest.F90, line 1084
@@ -482,7 +482,7 @@ LocalArrayPrint: Array at address 0x55c63ed66b90:
   PASS  dstDistgrid Destroy Test, ESMF_ArrayArbIdxSMMUTest.F90, line 1211
   PASS  routehandle Release Test, ESMF_ArrayArbIdxSMMUTest.F90, line 1218
   Ending Test, file ESMF_ArrayArbIdxSMMUTest.F90, line 1225
-  PET            3  Test Elapsed Time     9.597847000000000       msec.
+  PET            3  Test Elapsed Time     9.882149000000000       msec.
   PASS  dstArray3 Get Test, ESMF_ArrayArbIdxSMMUTest.F90, line 1084
   PASS  Verify results in dstArray3 (tensor dim j=1) Test, ESMF_ArrayArbIdxSMMUTest.F90, line 1110
   PASS  Verify results in dstArray3 (tensor dim j=2) Test, ESMF_ArrayArbIdxSMMUTest.F90, line 1134
@@ -498,7 +498,7 @@ LocalArrayPrint: Array at address 0x55c63ed66b90:
   PASS  dstDistgrid Destroy Test, ESMF_ArrayArbIdxSMMUTest.F90, line 1211
   PASS  routehandle Release Test, ESMF_ArrayArbIdxSMMUTest.F90, line 1218
   Ending Test, file ESMF_ArrayArbIdxSMMUTest.F90, line 1225
-  PET            5  Test Elapsed Time     9.763747000000000       msec.
+  PET            5  Test Elapsed Time     10.04763900000000       msec.
   PASS  dstArray3 Get Test, ESMF_ArrayArbIdxSMMUTest.F90, line 1084
   PASS  Verify results in dstArray3 (tensor dim j=1) Test, ESMF_ArrayArbIdxSMMUTest.F90, line 1095
   PASS  Verify results in dstArray3 (tensor dim j=2) Test, ESMF_ArrayArbIdxSMMUTest.F90, line 1119
@@ -514,7 +514,7 @@ LocalArrayPrint: Array at address 0x55c63ed66b90:
   PASS  dstDistgrid Destroy Test, ESMF_ArrayArbIdxSMMUTest.F90, line 1211
   PASS  routehandle Release Test, ESMF_ArrayArbIdxSMMUTest.F90, line 1218
   Ending Test, file ESMF_ArrayArbIdxSMMUTest.F90, line 1225
-  PET            0  Test Elapsed Time     9.756823999999998       msec.
+  PET            0  Test Elapsed Time     10.08286600000000       msec.
   PASS  dstArray3 Get Test, ESMF_ArrayArbIdxSMMUTest.F90, line 1084
   PASS  Verify results in dstArray3 (tensor dim j=1) Test, ESMF_ArrayArbIdxSMMUTest.F90, line 1101
   PASS  Verify results in dstArray3 (tensor dim j=2) Test, ESMF_ArrayArbIdxSMMUTest.F90, line 1125
@@ -530,7 +530,7 @@ LocalArrayPrint: Array at address 0x55c63ed66b90:
   PASS  dstDistgrid Destroy Test, ESMF_ArrayArbIdxSMMUTest.F90, line 1211
   PASS  routehandle Release Test, ESMF_ArrayArbIdxSMMUTest.F90, line 1218
   Ending Test, file ESMF_ArrayArbIdxSMMUTest.F90, line 1225
-  PET            2  Test Elapsed Time     9.762524000000001       msec.
+  PET            2  Test Elapsed Time     10.06909900000000       msec.
   PASS  dstArray3 Get Test, ESMF_ArrayArbIdxSMMUTest.F90, line 1084
   PASS  Verify results in dstArray3 (tensor dim j=1) Test, ESMF_ArrayArbIdxSMMUTest.F90, line 1107
   PASS  Verify results in dstArray3 (tensor dim j=2) Test, ESMF_ArrayArbIdxSMMUTest.F90, line 1131
@@ -546,7 +546,7 @@ LocalArrayPrint: Array at address 0x55c63ed66b90:
   PASS  dstDistgrid Destroy Test, ESMF_ArrayArbIdxSMMUTest.F90, line 1211
   PASS  routehandle Release Test, ESMF_ArrayArbIdxSMMUTest.F90, line 1218
   Ending Test, file ESMF_ArrayArbIdxSMMUTest.F90, line 1225
-  PET            4  Test Elapsed Time     9.747525999999999       msec.
+  PET            4  Test Elapsed Time     10.07794700000000       msec.
   PASS  dstArray3 Get Test, ESMF_ArrayArbIdxSMMUTest.F90, line 1084
   PASS  Verify results in dstArray3 (tensor dim j=1) Test, ESMF_ArrayArbIdxSMMUTest.F90, line 1098
   PASS  Verify results in dstArray3 (tensor dim j=2) Test, ESMF_ArrayArbIdxSMMUTest.F90, line 1122
@@ -562,4 +562,4 @@ LocalArrayPrint: Array at address 0x55c63ed66b90:
   PASS  dstDistgrid Destroy Test, ESMF_ArrayArbIdxSMMUTest.F90, line 1211
   PASS  routehandle Release Test, ESMF_ArrayArbIdxSMMUTest.F90, line 1218
   Ending Test, file ESMF_ArrayArbIdxSMMUTest.F90, line 1225
-  PET            1  Test Elapsed Time     10.14576400000000       msec.
+  PET            1  Test Elapsed Time     10.48228400000000       msec.

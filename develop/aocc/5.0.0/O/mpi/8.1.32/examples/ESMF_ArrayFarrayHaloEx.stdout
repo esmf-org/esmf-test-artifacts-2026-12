@@ -1,4 +1,4 @@
-2026-12-16 03:24:02
+2026-12-23 03:53:30
 --- ESMCI::Array::print start ---
  Base name    = Array002
  Status: Base = Ready,  object = Ready
@@ -10,6 +10,38 @@
       "NamedAliasCount": 0
     }
   }
+}Array typekind/rank: Real*8 / 2 
+~ lower class' values ~
+DistGrid dimCount = 2
+deCount = 4
+localDeCount = 1
+~ local data in LocalArray for DE 0 ~
+LocalArrayPrint: Array at address 0x55629ff02230:
+            rank = 2, typekind = 6, base_addr = 0x55629ff01800
+            dim[0] = 14  dim[1] = 14  
+  Real, *8, Dim 2, Data values:
+(-1,-1) =  36.71
+( 0,-1) =  36.71
+( 1,-1) =  36.71
+( 2,-1) =  36.71
+( 3,-1) =  36.71
+( 4,-1) =  36.71
+( 5,-1) =  36.71
+( 6,-1) =  36.71
+( 7,-1) =  36.71
+( 8,-1) =  36.71
+  skipping to end ...
+( 3,12) =  36.71
+( 4,12) =  36.71
+( 5,12) =  36.71
+( 6,12) =  36.71
+( 7,12) =  36.71
+( 8,12) =  36.71
+( 9,12) =  36.71
+(10,12) =  36.71
+(11,12) =  36.71
+(12,12) =  36.71
+--- ESMCI::Array::print end ---
 --- ESMCI::Array::print start ---
  Base name    = Array002
  Status: Base = Ready,  object = Ready
@@ -27,8 +59,8 @@ DistGrid dimCount = 2
 deCount = 4
 localDeCount = 1
 ~ local data in LocalArray for DE 1 ~
-LocalArrayPrint: Array at address 0x55816f7e6ac0:
-            rank = 2, typekind = 6, base_addr = 0x55816f7e6090
+LocalArrayPrint: Array at address 0x5648e7f37ac0:
+            rank = 2, typekind = 6, base_addr = 0x5648e7f37090
             dim[0] = 14  dim[1] = 14  
   Real, *8, Dim 2, Data values:
 (-1,-1) =  36.71
@@ -70,8 +102,8 @@ DistGrid dimCount = 2
 deCount = 4
 localDeCount = 1
 ~ local data in LocalArray for DE 2 ~
-LocalArrayPrint: Array at address 0x55f119e15cd0:
-            rank = 2, typekind = 6, base_addr = 0x55f119e152a0
+LocalArrayPrint: Array at address 0x55b65ab28cd0:
+            rank = 2, typekind = 6, base_addr = 0x55b65ab282a0
             dim[0] = 14  dim[1] = 14  
   Real, *8, Dim 2, Data values:
 (-1,-1) =  36.71
@@ -113,40 +145,8 @@ DistGrid dimCount = 2
 deCount = 4
 localDeCount = 1
 ~ local data in LocalArray for DE 3 ~
-LocalArrayPrint: Array at address 0x557d8e7adac0:
-            rank = 2, typekind = 6, base_addr = 0x557d8e7ad090
-            dim[0] = 14  dim[1] = 14  
-  Real, *8, Dim 2, Data values:
-(-1,-1) =  36.71
-( 0,-1) =  36.71
-( 1,-1) =  36.71
-( 2,-1) =  36.71
-( 3,-1) =  36.71
-( 4,-1) =  36.71
-( 5,-1) =  36.71
-( 6,-1) =  36.71
-( 7,-1) =  36.71
-( 8,-1) =  36.71
-  skipping to end ...
-( 3,12) =  36.71
-( 4,12) =  36.71
-( 5,12) =  36.71
-( 6,12) =  36.71
-( 7,12) =  36.71
-( 8,12) =  36.71
-( 9,12) =  36.71
-(10,12) =  36.71
-(11,12) =  36.71
-(12,12) =  36.71
---- ESMCI::Array::print end ---
-}Array typekind/rank: Real*8 / 2 
-~ lower class' values ~
-DistGrid dimCount = 2
-deCount = 4
-localDeCount = 1
-~ local data in LocalArray for DE 0 ~
-LocalArrayPrint: Array at address 0x5612c60a2230:
-            rank = 2, typekind = 6, base_addr = 0x5612c60a1800
+LocalArrayPrint: Array at address 0x55da70f79ac0:
+            rank = 2, typekind = 6, base_addr = 0x55da70f79090
             dim[0] = 14  dim[1] = 14  
   Real, *8, Dim 2, Data values:
 (-1,-1) =  36.71

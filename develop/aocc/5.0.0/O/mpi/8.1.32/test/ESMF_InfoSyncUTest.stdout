@@ -1,4 +1,4 @@
-2026-12-16 03:24:02
+2026-12-23 03:53:30
   Beginning Test, file ESMF_InfoSyncUTest.F90, line 73
   NUMBER_OF_PROCESSORS            4
   PASS  Destroying a handle, ESMF_InfoSyncUTest.F90, line 96
@@ -9,7 +9,7 @@
   PASS  Mark Clean, ESMF_InfoSyncUTest.F90, line 304
   PASS  Find a Field, ESMF_InfoSyncUTest.F90, line 322
   Ending Test, file ESMF_InfoSyncUTest.F90, line 383
-  PET            0  Test Elapsed Time     11.35026100000000       msec.
+  PET            0  Test Elapsed Time     11.38737100000000       msec.
   Beginning Test, file ESMF_InfoSyncUTest.F90, line 73
   NUMBER_OF_PROCESSORS            4
   PASS  Destroying a handle, ESMF_InfoSyncUTest.F90, line 96
@@ -20,7 +20,7 @@
   PASS  Mark Clean, ESMF_InfoSyncUTest.F90, line 304
   PASS  Find a Field, ESMF_InfoSyncUTest.F90, line 322
   Ending Test, file ESMF_InfoSyncUTest.F90, line 383
-  PET            1  Test Elapsed Time     11.32140700000000       msec.
+  PET            1  Test Elapsed Time     11.35841700000000       msec.
   Beginning Test, file ESMF_InfoSyncUTest.F90, line 73
   NUMBER_OF_PROCESSORS            4
   PASS  Destroying a handle, ESMF_InfoSyncUTest.F90, line 96
@@ -31,7 +31,7 @@
   PASS  Mark Clean, ESMF_InfoSyncUTest.F90, line 304
   PASS  Find a Field, ESMF_InfoSyncUTest.F90, line 322
   Ending Test, file ESMF_InfoSyncUTest.F90, line 383
-  PET            3  Test Elapsed Time     11.29621000000000       msec.
+  PET            3  Test Elapsed Time     11.34589400000000       msec.
   Beginning Test, file ESMF_InfoSyncUTest.F90, line 73
   NUMBER_OF_PROCESSORS            4
   PASS  Destroying a handle, ESMF_InfoSyncUTest.F90, line 96
@@ -42,4 +42,4 @@
   PASS  Mark Clean, ESMF_InfoSyncUTest.F90, line 304
   PASS  Find a Field, ESMF_InfoSyncUTest.F90, line 322
   Ending Test, file ESMF_InfoSyncUTest.F90, line 383
-  PET            2  Test Elapsed Time     11.59421900000000       msec.
+  PET            2  Test Elapsed Time     11.62190100000000       msec.

@@ -1,4 +1,4 @@
-2026-12-16 03:24:02
+2026-12-23 03:53:30
   Beginning Test, file ESMF_TraceUTest.F90, line 64
   NUMBER_OF_PROCESSORS            4
   PASS  Test trace user region enter, ESMF_TraceUTest.F90, line 80
@@ -19,7 +19,7 @@
  Attempt to open trace file: traceout/esmf_stream_0000
   PASS  Verify trace stream file exists, ESMF_TraceUTest.F90, line 210
   Ending Test, file ESMF_TraceUTest.F90, line 216
-  PET            0  Test Elapsed Time     5001.167636000000       msec.
+  PET            0  Test Elapsed Time     5001.135877000001       msec.
   Beginning Test, file ESMF_TraceUTest.F90, line 64
   NUMBER_OF_PROCESSORS            4
   PASS  Test trace user region enter, ESMF_TraceUTest.F90, line 80
@@ -40,7 +40,7 @@
  Attempt to open trace file: traceout/esmf_stream_0001
   PASS  Verify trace stream file exists, ESMF_TraceUTest.F90, line 210
   Ending Test, file ESMF_TraceUTest.F90, line 216
-  PET            1  Test Elapsed Time     5001.226406000000       msec.
+  PET            1  Test Elapsed Time     5001.134064000000       msec.
   Beginning Test, file ESMF_TraceUTest.F90, line 64
   NUMBER_OF_PROCESSORS            4
   PASS  Test trace user region enter, ESMF_TraceUTest.F90, line 80
@@ -61,7 +61,7 @@
  Attempt to open trace file: traceout/esmf_stream_0003
   PASS  Verify trace stream file exists, ESMF_TraceUTest.F90, line 210
   Ending Test, file ESMF_TraceUTest.F90, line 216
-  PET            3  Test Elapsed Time     5001.216177000000       msec.
+  PET            3  Test Elapsed Time     5001.122050000000       msec.
   Beginning Test, file ESMF_TraceUTest.F90, line 64
   NUMBER_OF_PROCESSORS            4
   PASS  Test trace user region enter, ESMF_TraceUTest.F90, line 80
@@ -82,4 +82,4 @@
  Attempt to open trace file: traceout/esmf_stream_0002
   PASS  Verify trace stream file exists, ESMF_TraceUTest.F90, line 210
   Ending Test, file ESMF_TraceUTest.F90, line 216
-  PET            2  Test Elapsed Time     5001.208331000000       msec.
+  PET            2  Test Elapsed Time     5001.401866000000       msec.
