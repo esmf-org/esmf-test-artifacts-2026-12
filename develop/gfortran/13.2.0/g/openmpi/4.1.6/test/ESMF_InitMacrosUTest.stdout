@@ -1,0 +1,7 @@
+2026-12-23 07:35:27
+[2026-12-23T07:47:18.437] error: execve(): /scratch3/NCEPDEV/stmp/Gerhard.Theurich/ESMF-Nightly-Testing-Hera/gfortran_13.2.0_openmpi_g_develop/esmf/test/testg/Linux.gfortran.64.openmpi.default/./ESMF_InitMacrosUTest: Text file busy
+[2026-12-23T07:47:18.438] error: execve(): /scratch3/NCEPDEV/stmp/Gerhard.Theurich/ESMF-Nightly-Testing-Hera/gfortran_13.2.0_openmpi_g_develop/esmf/test/testg/Linux.gfortran.64.openmpi.default/./ESMF_InitMacrosUTest: Text file busy
+[2026-12-23T07:47:18.438] error: execve(): /scratch3/NCEPDEV/stmp/Gerhard.Theurich/ESMF-Nightly-Testing-Hera/gfortran_13.2.0_openmpi_g_develop/esmf/test/testg/Linux.gfortran.64.openmpi.default/./ESMF_InitMacrosUTest: Text file busy
+[2026-12-23T07:47:18.438] error: execve(): /scratch3/NCEPDEV/stmp/Gerhard.Theurich/ESMF-Nightly-Testing-Hera/gfortran_13.2.0_openmpi_g_develop/esmf/test/testg/Linux.gfortran.64.openmpi.default/./ESMF_InitMacrosUTest: Text file busy
+srun: error: h24c54: tasks 0-3: Exited with exit code 26
+srun: Terminating StepId=35843652.11
