@@ -1,0 +1,169 @@
+2026-12-23 07:36:09
+20261223 075007.790 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261223 075007.790 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20261223 075007.790 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20261223 075007.790 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20261223 075007.790 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20261223 075007.790 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261223 075007.790 INFO             PET0 Running with ESMF Version   : v9.1.0b00
+20261223 075007.790 INFO             PET0 ESMF library build date/time: "Dec 23 2026" "07:33:27"
+20261223 075007.790 INFO             PET0 ESMF library build location : /scratch3/NCEPDEV/stmp/Gerhard.Theurich/ESMF-Nightly-Testing-Hera/intel_2023.2.0_intelmpi_g_develop/esmf
+20261223 075007.790 INFO             PET0 ESMF_COMM                   : intelmpi
+20261223 075007.791 INFO             PET0 ESMF_MOAB                   : enabled
+20261223 075007.791 INFO             PET0 ESMF_LAPACK                 : enabled
+20261223 075007.791 INFO             PET0 ESMF_NETCDF                 : enabled
+20261223 075007.791 INFO             PET0 ESMF_PNETCDF                : disabled
+20261223 075007.791 INFO             PET0 ESMF_PIO                    : enabled
+20261223 075007.791 INFO             PET0 ESMF_YAMLCPP                : enabled
+20261223 075007.792 INFO             PET0  Beginning Test, file ESMF_VMSendVMRecvUTest.F90, line 78
+20261223 075007.792 INFO             PET0  NUMBER_OF_PROCESSORS           4
+20261223 075007.792 INFO             PET0  src=           3  dst=           1
+20261223 075007.812 INFO             PET0  PASS  Sending local data I4 Test, ESMF_VMSendVMRecvUTest.F90, line 127
+20261223 075007.919 INFO             PET0  PASS  Receiving local data I4 Test, ESMF_VMSendVMRecvUTest.F90, line 147
+20261223 075007.919 INFO             PET0  PASS  Verify local data after receive I4 Test, ESMF_VMSendVMRecvUTest.F90, line 155
+20261223 075007.942 INFO             PET0  PASS  Sending local data I8 Test, ESMF_VMSendVMRecvUTest.F90, line 182
+20261223 075008.059 INFO             PET0  PASS  Receiving local data I8 Test, ESMF_VMSendVMRecvUTest.F90, line 202
+20261223 075008.059 INFO             PET0  PASS  Verify local data after receive I8 Test, ESMF_VMSendVMRecvUTest.F90, line 210
+20261223 075008.077 INFO             PET0  PASS  Sending local data R4 Test, ESMF_VMSendVMRecvUTest.F90, line 237
+20261223 075008.180 INFO             PET0  PASS  Receiving local data R4 Test, ESMF_VMSendVMRecvUTest.F90, line 257
+20261223 075008.180 INFO             PET0  PASS  Verify local data after receive R4 Test, ESMF_VMSendVMRecvUTest.F90, line 265
+20261223 075008.205 INFO             PET0  PASS  Sending local data R8 Test, ESMF_VMSendVMRecvUTest.F90, line 292
+20261223 075008.323 INFO             PET0  PASS  Receiving local data R8 Test, ESMF_VMSendVMRecvUTest.F90, line 312
+20261223 075008.323 INFO             PET0  PASS  Verify local data after receive R8 Test, ESMF_VMSendVMRecvUTest.F90, line 320
+20261223 075008.495 INFO             PET0  PASS  Sending local data Logical Test, ESMF_VMSendVMRecvUTest.F90, line 348
+20261223 075009.337 INFO             PET0  PASS  Receiving local data Logical Test, ESMF_VMSendVMRecvUTest.F90, line 369
+20261223 075009.337 INFO             PET0  PASS  Verify local data after receive Logical Test, ESMF_VMSendVMRecvUTest.F90, line 377
+20261223 075009.337 INFO             PET0  PASS  Sending local data Character String Test, ESMF_VMSendVMRecvUTest.F90, line 401
+20261223 075009.337 INFO             PET0  PASS  Receiving local data Character String Test, ESMF_VMSendVMRecvUTest.F90, line 420
+20261223 075009.337 INFO             PET0  PASS  Verify local data after receive Character String Test, ESMF_VMSendVMRecvUTest.F90, line 428
+20261223 075009.342 INFO             PET0  PASS  Sending local data Character String array Test, ESMF_VMSendVMRecvUTest.F90, line 456
+20261223 075009.368 INFO             PET0  PASS  Receiving local data Character String array Test, ESMF_VMSendVMRecvUTest.F90, line 479
+20261223 075009.368 INFO             PET0  PASS  Verify local data after receive Character String array Test, ESMF_VMSendVMRecvUTest.F90, line 487
+20261223 075009.368 INFO             PET0  Ending Test, file ESMF_VMSendVMRecvUTest.F90, line 492
+20261223 075009.368 INFO             PET0  Finalizing ESMF
+20261223 075007.791 INFO             PET1 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261223 075007.791 INFO             PET1 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20261223 075007.791 INFO             PET1 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20261223 075007.791 INFO             PET1 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20261223 075007.791 INFO             PET1 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20261223 075007.791 INFO             PET1 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261223 075007.791 INFO             PET1 Running with ESMF Version   : v9.1.0b00
+20261223 075007.791 INFO             PET1 ESMF library build date/time: "Dec 23 2026" "07:33:27"
+20261223 075007.791 INFO             PET1 ESMF library build location : /scratch3/NCEPDEV/stmp/Gerhard.Theurich/ESMF-Nightly-Testing-Hera/intel_2023.2.0_intelmpi_g_develop/esmf
+20261223 075007.791 INFO             PET1 ESMF_COMM                   : intelmpi
+20261223 075007.792 INFO             PET1 ESMF_MOAB                   : enabled
+20261223 075007.792 INFO             PET1 ESMF_LAPACK                 : enabled
+20261223 075007.792 INFO             PET1 ESMF_NETCDF                 : enabled
+20261223 075007.792 INFO             PET1 ESMF_PNETCDF                : disabled
+20261223 075007.792 INFO             PET1 ESMF_PIO                    : enabled
+20261223 075007.792 INFO             PET1 ESMF_YAMLCPP                : enabled
+20261223 075007.792 INFO             PET1  Beginning Test, file ESMF_VMSendVMRecvUTest.F90, line 78
+20261223 075007.792 INFO             PET1  NUMBER_OF_PROCESSORS           4
+20261223 075007.792 INFO             PET1  src=           0  dst=           2
+20261223 075007.826 INFO             PET1  PASS  Receiving local data I4 Test, ESMF_VMSendVMRecvUTest.F90, line 127
+20261223 075007.843 INFO             PET1  PASS  Sending local data I4 Test, ESMF_VMSendVMRecvUTest.F90, line 147
+20261223 075007.843 INFO             PET1  PASS  Verify local data after receive I4 Test, ESMF_VMSendVMRecvUTest.F90, line 155
+20261223 075007.957 INFO             PET1  PASS  Receiving local data I8 Test, ESMF_VMSendVMRecvUTest.F90, line 182
+20261223 075007.977 INFO             PET1  PASS  Sending local data I8 Test, ESMF_VMSendVMRecvUTest.F90, line 202
+20261223 075007.977 INFO             PET1  PASS  Verify local data after receive I8 Test, ESMF_VMSendVMRecvUTest.F90, line 210
+20261223 075008.091 INFO             PET1  PASS  Receiving local data R4 Test, ESMF_VMSendVMRecvUTest.F90, line 237
+20261223 075008.107 INFO             PET1  PASS  Sending local data R4 Test, ESMF_VMSendVMRecvUTest.F90, line 257
+20261223 075008.107 INFO             PET1  PASS  Verify local data after receive R4 Test, ESMF_VMSendVMRecvUTest.F90, line 265
+20261223 075008.220 INFO             PET1  PASS  Receiving local data R8 Test, ESMF_VMSendVMRecvUTest.F90, line 292
+20261223 075008.243 INFO             PET1  PASS  Sending local data R8 Test, ESMF_VMSendVMRecvUTest.F90, line 312
+20261223 075008.243 INFO             PET1  PASS  Verify local data after receive R8 Test, ESMF_VMSendVMRecvUTest.F90, line 320
+20261223 075008.570 INFO             PET1  PASS  Receiving local data Logical Test, ESMF_VMSendVMRecvUTest.F90, line 348
+20261223 075008.646 INFO             PET1  PASS  Sending local data Logical Test, ESMF_VMSendVMRecvUTest.F90, line 369
+20261223 075008.646 INFO             PET1  PASS  Verify local data after receive Logical Test, ESMF_VMSendVMRecvUTest.F90, line 377
+20261223 075009.337 INFO             PET1  PASS  Receiving local data Character String Test, ESMF_VMSendVMRecvUTest.F90, line 401
+20261223 075009.337 INFO             PET1  PASS  Sending local data Character String Test, ESMF_VMSendVMRecvUTest.F90, line 420
+20261223 075009.337 INFO             PET1  PASS  Verify local data after receive Character String Test, ESMF_VMSendVMRecvUTest.F90, line 428
+20261223 075009.346 INFO             PET1  PASS  Receiving local data Character String array Test, ESMF_VMSendVMRecvUTest.F90, line 456
+20261223 075009.349 INFO             PET1  PASS  Sending local data Character String array Test, ESMF_VMSendVMRecvUTest.F90, line 479
+20261223 075009.349 INFO             PET1  PASS  Verify local data after receive Character String array Test, ESMF_VMSendVMRecvUTest.F90, line 487
+20261223 075009.349 INFO             PET1  Ending Test, file ESMF_VMSendVMRecvUTest.F90, line 492
+20261223 075009.349 INFO             PET1  Finalizing ESMF
+20261223 075007.790 INFO             PET2 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261223 075007.790 INFO             PET2 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20261223 075007.790 INFO             PET2 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20261223 075007.790 INFO             PET2 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20261223 075007.790 INFO             PET2 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20261223 075007.790 INFO             PET2 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261223 075007.790 INFO             PET2 Running with ESMF Version   : v9.1.0b00
+20261223 075007.790 INFO             PET2 ESMF library build date/time: "Dec 23 2026" "07:33:27"
+20261223 075007.790 INFO             PET2 ESMF library build location : /scratch3/NCEPDEV/stmp/Gerhard.Theurich/ESMF-Nightly-Testing-Hera/intel_2023.2.0_intelmpi_g_develop/esmf
+20261223 075007.790 INFO             PET2 ESMF_COMM                   : intelmpi
+20261223 075007.791 INFO             PET2 ESMF_MOAB                   : enabled
+20261223 075007.791 INFO             PET2 ESMF_LAPACK                 : enabled
+20261223 075007.791 INFO             PET2 ESMF_NETCDF                 : enabled
+20261223 075007.791 INFO             PET2 ESMF_PNETCDF                : disabled
+20261223 075007.791 INFO             PET2 ESMF_PIO                    : enabled
+20261223 075007.791 INFO             PET2 ESMF_YAMLCPP                : enabled
+20261223 075007.792 INFO             PET2  Beginning Test, file ESMF_VMSendVMRecvUTest.F90, line 78
+20261223 075007.792 INFO             PET2  NUMBER_OF_PROCESSORS           4
+20261223 075007.792 INFO             PET2  src=           1  dst=           3
+20261223 075007.858 INFO             PET2  PASS  Receiving local data I4 Test, ESMF_VMSendVMRecvUTest.F90, line 127
+20261223 075007.875 INFO             PET2  PASS  Sending local data I4 Test, ESMF_VMSendVMRecvUTest.F90, line 147
+20261223 075007.875 INFO             PET2  PASS  Verify local data after receive I4 Test, ESMF_VMSendVMRecvUTest.F90, line 155
+20261223 075007.993 INFO             PET2  PASS  Receiving local data I8 Test, ESMF_VMSendVMRecvUTest.F90, line 182
+20261223 075008.012 INFO             PET2  PASS  Sending local data I8 Test, ESMF_VMSendVMRecvUTest.F90, line 202
+20261223 075008.012 INFO             PET2  PASS  Verify local data after receive I8 Test, ESMF_VMSendVMRecvUTest.F90, line 210
+20261223 075008.122 INFO             PET2  PASS  Receiving local data R4 Test, ESMF_VMSendVMRecvUTest.F90, line 237
+20261223 075008.137 INFO             PET2  PASS  Sending local data R4 Test, ESMF_VMSendVMRecvUTest.F90, line 257
+20261223 075008.137 INFO             PET2  PASS  Verify local data after receive R4 Test, ESMF_VMSendVMRecvUTest.F90, line 265
+20261223 075008.257 INFO             PET2  PASS  Receiving local data R8 Test, ESMF_VMSendVMRecvUTest.F90, line 292
+20261223 075008.278 INFO             PET2  PASS  Sending local data R8 Test, ESMF_VMSendVMRecvUTest.F90, line 312
+20261223 075008.278 INFO             PET2  PASS  Verify local data after receive R8 Test, ESMF_VMSendVMRecvUTest.F90, line 320
+20261223 075008.724 INFO             PET2  PASS  Receiving local data Logical Test, ESMF_VMSendVMRecvUTest.F90, line 348
+20261223 075008.801 INFO             PET2  PASS  Sending local data Logical Test, ESMF_VMSendVMRecvUTest.F90, line 369
+20261223 075008.801 INFO             PET2  PASS  Verify local data after receive Logical Test, ESMF_VMSendVMRecvUTest.F90, line 377
+20261223 075009.337 INFO             PET2  PASS  Receiving local data Character String Test, ESMF_VMSendVMRecvUTest.F90, line 401
+20261223 075009.337 INFO             PET2  PASS  Sending local data Character String Test, ESMF_VMSendVMRecvUTest.F90, line 420
+20261223 075009.337 INFO             PET2  PASS  Verify local data after receive Character String Test, ESMF_VMSendVMRecvUTest.F90, line 428
+20261223 075009.353 INFO             PET2  PASS  Receiving local data Character String array Test, ESMF_VMSendVMRecvUTest.F90, line 456
+20261223 075009.356 INFO             PET2  PASS  Sending local data Character String array Test, ESMF_VMSendVMRecvUTest.F90, line 479
+20261223 075009.356 INFO             PET2  PASS  Verify local data after receive Character String array Test, ESMF_VMSendVMRecvUTest.F90, line 487
+20261223 075009.356 INFO             PET2  Ending Test, file ESMF_VMSendVMRecvUTest.F90, line 492
+20261223 075009.356 INFO             PET2  Finalizing ESMF
+20261223 075007.791 INFO             PET3 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261223 075007.791 INFO             PET3 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20261223 075007.791 INFO             PET3 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20261223 075007.791 INFO             PET3 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20261223 075007.791 INFO             PET3 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20261223 075007.791 INFO             PET3 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261223 075007.791 INFO             PET3 Running with ESMF Version   : v9.1.0b00
+20261223 075007.791 INFO             PET3 ESMF library build date/time: "Dec 23 2026" "07:33:27"
+20261223 075007.791 INFO             PET3 ESMF library build location : /scratch3/NCEPDEV/stmp/Gerhard.Theurich/ESMF-Nightly-Testing-Hera/intel_2023.2.0_intelmpi_g_develop/esmf
+20261223 075007.791 INFO             PET3 ESMF_COMM                   : intelmpi
+20261223 075007.791 INFO             PET3 ESMF_MOAB                   : enabled
+20261223 075007.791 INFO             PET3 ESMF_LAPACK                 : enabled
+20261223 075007.791 INFO             PET3 ESMF_NETCDF                 : enabled
+20261223 075007.791 INFO             PET3 ESMF_PNETCDF                : disabled
+20261223 075007.791 INFO             PET3 ESMF_PIO                    : enabled
+20261223 075007.791 INFO             PET3 ESMF_YAMLCPP                : enabled
+20261223 075007.792 INFO             PET3  Beginning Test, file ESMF_VMSendVMRecvUTest.F90, line 78
+20261223 075007.792 INFO             PET3  NUMBER_OF_PROCESSORS           4
+20261223 075007.792 INFO             PET3  src=           2  dst=           0
+20261223 075007.889 INFO             PET3  PASS  Receiving local data I4 Test, ESMF_VMSendVMRecvUTest.F90, line 127
+20261223 075007.905 INFO             PET3  PASS  Sending local data I4 Test, ESMF_VMSendVMRecvUTest.F90, line 147
+20261223 075007.905 INFO             PET3  PASS  Verify local data after receive I4 Test, ESMF_VMSendVMRecvUTest.F90, line 155
+20261223 075008.028 INFO             PET3  PASS  Receiving local data I8 Test, ESMF_VMSendVMRecvUTest.F90, line 182
+20261223 075008.045 INFO             PET3  PASS  Sending local data I8 Test, ESMF_VMSendVMRecvUTest.F90, line 202
+20261223 075008.045 INFO             PET3  PASS  Verify local data after receive I8 Test, ESMF_VMSendVMRecvUTest.F90, line 210
+20261223 075008.152 INFO             PET3  PASS  Receiving local data R4 Test, ESMF_VMSendVMRecvUTest.F90, line 237
+20261223 075008.166 INFO             PET3  PASS  Sending local data R4 Test, ESMF_VMSendVMRecvUTest.F90, line 257
+20261223 075008.166 INFO             PET3  PASS  Verify local data after receive R4 Test, ESMF_VMSendVMRecvUTest.F90, line 265
+20261223 075008.293 INFO             PET3  PASS  Receiving local data R8 Test, ESMF_VMSendVMRecvUTest.F90, line 292
+20261223 075008.310 INFO             PET3  PASS  Sending local data R8 Test, ESMF_VMSendVMRecvUTest.F90, line 312
+20261223 075008.310 INFO             PET3  PASS  Verify local data after receive R8 Test, ESMF_VMSendVMRecvUTest.F90, line 320
+20261223 075008.983 INFO             PET3  PASS  Receiving local data Logical Test, ESMF_VMSendVMRecvUTest.F90, line 348
+20261223 075009.154 INFO             PET3  PASS  Sending local data Logical Test, ESMF_VMSendVMRecvUTest.F90, line 369
+20261223 075009.154 INFO             PET3  PASS  Verify local data after receive Logical Test, ESMF_VMSendVMRecvUTest.F90, line 377
+20261223 075009.337 INFO             PET3  PASS  Receiving local data Character String Test, ESMF_VMSendVMRecvUTest.F90, line 401
+20261223 075009.337 INFO             PET3  PASS  Sending local data Character String Test, ESMF_VMSendVMRecvUTest.F90, line 420
+20261223 075009.337 INFO             PET3  PASS  Verify local data after receive Character String Test, ESMF_VMSendVMRecvUTest.F90, line 428
+20261223 075009.360 INFO             PET3  PASS  Receiving local data Character String array Test, ESMF_VMSendVMRecvUTest.F90, line 456
+20261223 075009.364 INFO             PET3  PASS  Sending local data Character String array Test, ESMF_VMSendVMRecvUTest.F90, line 479
+20261223 075009.364 INFO             PET3  PASS  Verify local data after receive Character String array Test, ESMF_VMSendVMRecvUTest.F90, line 487
+20261223 075009.364 INFO             PET3  Ending Test, file ESMF_VMSendVMRecvUTest.F90, line 492
+20261223 075009.364 INFO             PET3  Finalizing ESMF
